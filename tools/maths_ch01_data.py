@@ -44,26 +44,26 @@ json.dump({"chapter":1,"title":T,"questions":qs},open("docs/maths/mcqs/ch01.json
 from collections import Counter; print(Counter(q["a"] for q in qs))
 
 short=[
-("Define rational numbers. Give two examples.","A number that can be written as p/q, where p and q are integers and q ≠ 0, is called a rational number. Examples: 3/4, −5 (= −5/1), 0.25."),
-("Define irrational numbers. Give two examples.","A number that cannot be written as p/q (p, q integers, q ≠ 0) is called an irrational number. Its decimal form is non-terminating and non-recurring. Examples: √2, π."),
-("Define a terminating decimal and a non-terminating recurring decimal. Give one example of each.","A decimal with a finite number of digits after the decimal point is a terminating decimal, e.g. 0.375. A decimal in which a digit or block of digits repeats infinitely is a non-terminating recurring decimal, e.g. 0.333…"),
-("Write the set of real numbers R in terms of the sets Q and Q′. What does each symbol denote?","R = Q ∪ Q′, where Q is the set of rational numbers and Q′ is the set of irrational numbers. Hence every real number is either rational or irrational."),
-("Identify each as rational or irrational: (i) 2.353535…  (ii) 2.236067…  (iii) π  (iv) 0.6","(i) Rational: non-terminating but recurring.\n(ii) Irrational: non-terminating and non-recurring.\n(iii) Irrational: π = 3.14159… never repeats.\n(iv) Rational: a terminating decimal, 0.6 = 3/5."),
-("Express 0.7777… and 0.9393… in the form p/q.","Let x = 0.7777…; 10x − x = 7, so x = 7/9.\nLet y = 0.9393…; 100y − y = 93, so 99y = 93 and y = 93/99 = 31/33."),
-("Find two rational numbers between 4 and 5.","Average of 4 and 5 = (4 + 5)/2 = 9/2. Average of 9/2 and 5 = (9/2 + 5)/2 = 19/4. Hence 9/2 and 19/4 lie between 4 and 5."),
-("Find two rational numbers between 3/5 and 4/5.","Average = (3/5 + 4/5)/2 = 7/10. Average of 7/10 and 4/5 = (7/10 + 8/10)/2 = 3/4. Hence 7/10 and 3/4 lie between 3/5 and 4/5."),
-("Is 0 a rational number? Explain.","Yes. 0 can be written as 0/1 = p/q with p = 0, q = 1 ≠ 0, so it satisfies the definition of a rational number."),
-("State the trichotomy property of real numbers.","For any two real numbers a and b, exactly one of the following holds: a < b, or a = b, or a > b."),
-("Name the property used: (i) 16 + 0 = 16  (ii) 100 × 1 = 100  (iii) √2 + √3 = √3 + √2  (iv) 4 × (5 × 8) = (4 × 5) × 8","(i) Additive identity property.\n(ii) Multiplicative identity property.\n(iii) Commutative property w.r.t. addition.\n(iv) Associative property w.r.t. multiplication."),
-("Name the property used: (i) a < b ⇒ a + c < b + c  (ii) ac < bc and c > 0 ⇒ a < b  (iii) ac < bc and c < 0 ⇒ a > b  (iv) a > b or a = b or a < b","(i) Additive property of order.\n(ii) Cancellation (division) property w.r.t. multiplication for c > 0.\n(iii) Multiplicative property of order for c < 0 (inequality reverses).\n(iv) Trichotomy property."),
-("Define nth root, radical, index and radicand.","If x^n = a, then x is called an nth root of a, written x = a^(1/n) or ⁿ√a. The symbol √ is called the radical, n is the index of the radical, and a (the number under the radical sign) is the radicand."),
-("What is a surd? Is √9 a surd? Is √5 a surd?","An irrational radical with a rational radicand is called a surd. √5 is a surd because it is irrational. √9 = 3 is rational, so it is not a surd."),
-("Define a monomial surd, a binomial surd and conjugate surds with examples.","A surd with a single term is a monomial surd, e.g. √5. A surd that is the sum of two monomial surds is a binomial surd, e.g. √3 + √5. Surds √a + √b and √a − √b are conjugate surds of each other; their product is rational."),
-("State any four laws of indices.","(i) a^m · a^n = a^(m+n)  (ii) (a^m)^n = a^(mn)  (iii) (ab)^n = a^n b^n  (iv) a^m / a^n = a^(m−n)  (also a^0 = 1)."),
-("Simplify: (27)^(2/3) × (16)^(−1/2)","(27)^(2/3) = (3³)^(2/3) = 3² = 9\n(16)^(−1/2) = 1/√16 = 1/4\nProduct = 9 × 1/4 = 9/4."),
-("Simplify: (81/16)^(−3/4)","(81/16)^(−3/4) = (16/81)^(3/4) = [(2/3)⁴]^(3/4) = (2/3)³ = 8/27."),
-("Rationalize the denominator of 1/(4 + √3).","1/(4 + √3) × (4 − √3)/(4 − √3) = (4 − √3)/(16 − 3) = (4 − √3)/13."),
-("Simplify (3 + √5)(3 − √5) and state whether the result is rational or irrational.","(3 + √5)(3 − √5) = 3² − (√5)² = 9 − 5 = 4. The product of conjugate surds is a rational number."),
+('Define rational numbers. Give one example.','A number that can be written as p/q, where p and q are integers and q ≠ 0, is a rational number. Example: 3/4.','Section 1.1'),
+('Define irrational numbers. Give one example.','A number that cannot be written as p/q (p, q integers, q ≠ 0) is an irrational number; its decimal form is non-terminating and non-recurring. Example: √2.','Section 1.1'),
+('Identify as rational or irrational: 0.6','Rational. 0.6 is a terminating decimal, 0.6 = 6/10 = 3/5.','Exercise 1.1, Q1'),
+('Identify as rational or irrational: (2 − √2)(2 + √2)','(2 − √2)(2 + √2) = 2² − (√2)² = 4 − 2 = 2, which is a rational number.','Exercise 1.1, Q1'),
+('Represent √2 on the number line.','Mark 0 and 1 on the number line. At 1 draw a perpendicular of length 1 to get a right triangle with legs 1 and 1; its hypotenuse is √(1² + 1²) = √2. With centre 0 and radius √2, draw an arc to cut the number line; the cut point represents √2.','Exercise 1.1, Q2'),
+('Express 0.3737… in the form p/q.','Let x = 0.3737…; then 100x = 37.3737…. Subtracting, 99x = 37, so x = 37/99.','Exercise 1.1, Q3'),
+('Name the property used: a(b + c) = ab + ac','Distributive property of multiplication over addition.','Exercise 1.1, Q4'),
+('Name the property used: if ac < bc and c < 0, then a > b.','Multiplicative property of order (the inequality reverses when multiplied by a negative number).','Exercise 1.1, Q5'),
+('Find two rational numbers between 1/3 and 1/4.','Average of 1/3 and 1/4 = 7/24. Average of 7/24 and 1/3 = (7/24 + 8/24)/2 = 5/16. Hence 7/24 and 5/16 lie between 1/4 and 1/3.','Exercise 1.1, Q6'),
+('Rationalize the denominator of (√3 − √2)/(√3 + √2).','Multiply by (√3 − √2)/(√3 − √2): (√3 − √2)² / (3 − 2) = (3 + 2 − 2√6)/1 = 5 − 2√6.','Exercise 1.2, Q1'),
+('Simplify: (81/16)^(−3/4)','(81/16)^(−3/4) = (16/81)^(3/4) = [(2/3)⁴]^(3/4) = (2/3)³ = 8/27.','Exercise 1.2, Q2'),
+('If x = 3 + √8, find the value of x + 1/x.','1/x = 1/(3 + √8) × (3 − √8)/(3 − √8) = (3 − √8)/(9 − 8) = 3 − √8. So x + 1/x = (3 + √8) + (3 − √8) = 6.','Exercise 1.2, Q3'),
+('Find rational numbers p and q such that (3 + √2)/(3 − √2) = p + q√2.','Multiply by (3 + √2)/(3 + √2): (3 + √2)²/(9 − 2) = (11 + 6√2)/7 = 11/7 + (6/7)√2. So p = 11/7 and q = 6/7.','Exercise 1.2, Q4'),
+('Simplify: (0.04)^(−3/2)','(0.04)^(−3/2) = (1/25)^(−3/2) = 25^(3/2) = (5²)^(3/2) = 5³ = 125.','Exercise 1.2, Q5'),
+('If a = 1/2, b = 1/3 and c = 1/4, verify that a(b + c) = ab + ac.','b + c = 1/3 + 1/4 = 7/12, so a(b + c) = 1/2 × 7/12 = 7/24.\nab + ac = 1/6 + 1/8 = 4/24 + 3/24 = 7/24. Hence both sides are equal.','Review Exercise 1, Q2'),
+('Is 0 a rational number? Explain.','Yes. 0 = 0/1 = p/q with p = 0 and q = 1 ≠ 0, so it satisfies the definition of a rational number.','Review Exercise 1, Q4'),
+('State the trichotomy property of real numbers.','For any two real numbers a and b, exactly one of the following holds: a < b, or a = b, or a > b.','Review Exercise 1, Q5'),
+('Find two rational numbers between 4 and 5.','Average of 4 and 5 = 9/2. Average of 9/2 and 5 = 19/4. Hence 9/2 and 19/4 lie between 4 and 5.','Review Exercise 1, Q6'),
+('Simplify: (32)^(3/5)','(32)^(3/5) = (2⁵)^(3/5) = 2³ = 8.','Review Exercise 1, Q7'),
+('What is a surd? Is √9 a surd?','An irrational radical with a rational radicand is a surd. √9 = 3 is rational, so it is not a surd.','Section 1.2.2'),
 ]
 assert len(short)==20
 long_=[
@@ -76,9 +76,10 @@ long_=[
 ("Find the rational numbers p and q such that (8 − 3√2)/(4 + 3√2) = p + q√2.","Multiply numerator and denominator by (4 − 3√2):\nNumerator: (8 − 3√2)(4 − 3√2) = 32 − 24√2 − 12√2 + 18 = 50 − 36√2.\nDenominator: 16 − 18 = −2.\nSo the expression = (50 − 36√2)/(−2) = −25 + 18√2.\nHence p = −25 and q = 18.","Exercise 1.2, Q4"),
 ("Simplify: [5·(25)^(n+1) − 25·(5)^(2n)] / [5·(5)^(2n+3) − (25)^(n+1)]","Write 25 = 5². Numerator: 5·5^(2n+2) − 5²·5^(2n) = 5^(2n+3) − 5^(2n+2) = 5^(2n+2)(5 − 1) = 4·5^(2n+2).\nDenominator: 5^(2n+4) − 5^(2n+2) = 5^(2n+2)(25 − 1) = 24·5^(2n+2).\nRatio = 4/24 = 1/6.","Exercise 1.2, Q5"),
 ]
+long_[1]=('Find two rational numbers between: (i) 1/3 and 1/4  (ii) 3 and 4  (iii) 3/5 and 4/5', '(i) Average of 1/3 and 1/4 = 7/24; average of 7/24 and 1/3 = 5/16. So 7/24 and 5/16.\n(ii) Average of 3 and 4 = 7/2; average of 7/2 and 4 = 15/4. So 7/2 and 15/4.\n(iii) Average of 3/5 and 4/5 = 7/10; average of 7/10 and 4/5 = 3/4. So 7/10 and 3/4.', 'Exercise 1.1, Q6')
 assert len(long_)==8
-json.dump({"chapter":1,"title":T,"time":"1 Hour 30 Minutes","take_short":12,"take_long":4,
- "short":[{"q":q,"a":a} for q,a in short],
+json.dump({"chapter":1,"title":T,"time":"1 Hour 30 Minutes","take_short":12,"take_long":2,
+ "short":[{"q":t[0],"a":t[1],"src":t[2]} for t in short],
  "long":[{"q":q,"a":a,"m":4,"src":s} for q,a,s in long_]},open("docs/maths/subjective/ch01.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 # Forms quick-import text + md key
 L='ABCD'

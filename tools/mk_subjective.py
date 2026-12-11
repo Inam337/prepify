@@ -12,9 +12,10 @@ from reportlab.pdfgen import canvas as cv
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import pdf_fonts as _pdf_fonts
 from pdf_fonts import BASE as _ARIAL, SYMSET as _SYM
-NAVY=colors.HexColor('#0a2259'); BLUE=colors.HexColor('#1478f0'); GOLD=colors.HexColor('#f5a623'); GREY=colors.HexColor('#5b6b8a')
-LOGO=ROOT+'/assets/img/logo-full.png'
+NAVY=colors.HexColor('#190A05'); BLUE=colors.HexColor('#870000'); GOLD=colors.HexColor('#9a8478'); GREY=colors.HexColor('#6b5b55')
+LOGO=ROOT+'/assets/img/logo-full-brown.png'
 W,H=A4; M=15*mm; HEAD=26*mm; FOOT=18*mm
 
 def fx(s):
@@ -30,7 +31,7 @@ QS=P('qs',fontSize=10.5,leading=13.6,leftIndent=26,firstLineIndent=-26)
 SUB=P('sub',fontSize=10.5,leading=13.6,leftIndent=44,firstLineIndent=-18)
 SEC=P('sec',fontName='AB',fontSize=11,leading=14,textColor=colors.white)
 NOTE=P('note',fontSize=9.2,leading=12,textColor=colors.HexColor('#333333'))
-ANS=P('ans',fontSize=9.4,leading=12.4,leftIndent=26,textColor=colors.HexColor('#12365f'))
+ANS=P('ans',fontSize=9.4,leading=12.4,leftIndent=26,textColor=colors.HexColor('#4a1510'))
 
 class NumCanvas(cv.Canvas):
     def __init__(s,*a,**k): super().__init__(*a,**k); s._p=[]
@@ -49,9 +50,11 @@ class NumCanvas(cv.Canvas):
         s.drawString(M,FOOT-12.6*mm,'the board is not affiliated with Prepify. Reproduction or redistribution without written permission is prohibited.')
         s.setFont('AB',8); s.setFillColor(NAVY); s.drawRightString(W-M,FOOT-6*mm,'Page %d of %d'%(s._pageNumber,n))
         s.setFont('A',7); s.setFillColor(GREY); s.drawRightString(W-M,FOOT-9.6*mm,'prepify  |  Prepare Smarter. Perform Better.')
+        s.setFont('AB',7.5); s.setFillColor(NAVY); s.drawRightString(W-M,FOOT-12.6*mm,'Prepared By: Inam Malik')
 
 def page_deco(title_l,title_r):
     def f(c,d):
+        _pdf_fonts.watermark(c,W,H,'AB')
         c.saveState()
         c.drawImage(LOGO,M,H-HEAD+2*mm,width=34*mm,height=34*mm*430/1360,mask='auto')
         c.setFillColor(NAVY); c.setFont('AB',11); c.drawRightString(W-M,H-11*mm,title_l)
@@ -65,6 +68,7 @@ HEAD1=44*mm
 SUBJ_TITLE='PHYSICS  (CLASS 9th)'
 def first_deco(kind):
     def f(c,d):
+        _pdf_fonts.watermark(c,W,H,'AB')
         c.saveState()
         c.setFillColor(NAVY); c.rect(0,H-9*mm,W,9*mm,stroke=0,fill=1)
         c.setFillColor(GOLD); c.rect(0,H-10.2*mm,W,1.2*mm,stroke=0,fill=1)
@@ -119,7 +123,7 @@ def _make(n,k):
         ch=Paragraph('<b>Chapter %d:</b> %s'%(n,fx(d['title'])),P('ch',fontSize=11,leading=14,textColor=NAVY,alignment=TA_CENTER))
         kinds='Short · Long · Numerical' if num else 'Short · Long'
         info=Table([[cell('TIME ALLOWED',d['time']),cell('MAXIMUM MARKS',str(total)),cell('PAPER',('Marking Scheme' if key else kinds)),cell('SESSION','2026')]],colWidths=[40*mm,36*mm,64*mm,40*mm])
-        info.setStyle(TableStyle([('BOX',(0,0),(-1,-1),1,NAVY),('INNERGRID',(0,0),(-1,-1),.5,colors.HexColor('#b9c6e0')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#f3f7fd')),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),5),('LEFTPADDING',(0,0),(-1,-1),7)]))
+        info.setStyle(TableStyle([('BOX',(0,0),(-1,-1),1,NAVY),('INNERGRID',(0,0),(-1,-1),.5,colors.HexColor('#d9c8c2')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#faf5f3')),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),5),('LEFTPADDING',(0,0),(-1,-1),7)]))
         el=[ch,Spacer(1,5),info]
         if not key:
             el.append(Spacer(1,sp(6)))
@@ -162,7 +166,7 @@ def _make(n,k):
     if num:
         K.append(bar('Q.3  Numerical Problems (all) – solutions','%d marks'%marks_n)); K.append(Spacer(1,5))
         for i,x in enumerate(num,1):
-            L=x['q'].split('\n'); blk=[Paragraph('<b>(%d)</b>&nbsp;&nbsp;%s <font color="#5b6b8a">[%s · %d marks]</font>'%(i,fx(L[0]),x['src'],x['m']),QS)]
+            L=x['q'].split('\n'); blk=[Paragraph('<b>(%d)</b>&nbsp;&nbsp;%s <font color="#6b5b55">[%s · %d marks]</font>'%(i,fx(L[0]),x['src'],x['m']),QS)]
             for l in L[1:]: blk.append(Paragraph(fx(l),ParagraphStyle('np',parent=Q,leftIndent=44)))
             blk.append(Paragraph('<b>Solution.</b>',ANS)); blk+= lines(x['a'],ANS); blk.append(Spacer(1,7)); K.append(KeepTogether(blk))
     build(out+'ch%02d-subjective-key.pdf'%n,ttl,'Marking Scheme · Teacher copy',K,'Marking Scheme · Teacher copy')

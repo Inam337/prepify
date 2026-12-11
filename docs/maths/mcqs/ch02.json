@@ -267,16 +267,16 @@
    "why": "An antilogarithm finds the number whose logarithm is given."
   },
   {
-   "q": "The product law of logarithms states that log_b (xy) =",
+   "q": "The value of log₂ 16 is:",
    "o": [
-    "log_b x − log_b y",
-    "log_b x + log_b y",
-    "log_b x × log_b y",
-    "y log_b x"
+    "2",
+    "4",
+    "8",
+    "16"
    ],
    "a": 1,
-   "src": "Section 2.4",
-   "why": "The logarithm of a product is the sum of the logarithms of the factors."
+   "src": "Exercise 2.2, Q2(ii)",
+   "why": "2⁴ = 16, so log₂ 16 = 4."
   },
   {
    "q": "The standard form of 5.2 × 10⁶ is:",

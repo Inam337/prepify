@@ -1,0 +1,210 @@
+1. A common factor of two or more algebraic expressions is an expression that:
+A. is always equal to 1
+B. is the sum of the expressions
+C. divides each of them exactly
+D. is their product
+Answer: C
+
+2. The factorization of 6x + 12 is:
+A. 6(x + 2)
+B. 6(x + 12)
+C. 2(3x + 12)
+D. x(6 + 12)
+Answer: A
+
+3. The factorization of 15y² + 20y is:
+A. 5(3y² + 4y)
+B. 15y(y + 20)
+C. y(15y + 20)
+D. 5y(3y + 4)
+Answer: D
+
+4. An algebraic expression with three terms is called a:
+A. binomial
+B. trinomial
+C. monomial
+D. constant
+Answer: B
+
+5. The factorization of x² + 9x + 14 is:
+A. (x + 2)(x + 7)
+B. (x + 1)(x + 14)
+C. (x − 2)(x − 7)
+D. (x + 3)(x + 6)
+Answer: A
+
+6. The factorization of x² − 11x + 24 is:
+A. (x + 8)(x + 3)
+B. (x − 6)(x − 4)
+C. (x − 12)(x − 2)
+D. (x − 8)(x − 3)
+Answer: D
+
+7. The factorization of x² + x − 12 is:
+A. (x − 4)(x + 3)
+B. (x + 4)(x − 3)
+C. (x + 6)(x − 2)
+D. (x + 12)(x − 1)
+Answer: B
+
+8. The factorization of x² − x − 56 is:
+A. (x + 8)(x − 7)
+B. (x − 14)(x + 4)
+C. (x − 8)(x + 7)
+D. (x − 28)(x + 2)
+Answer: C
+
+9. The factorization of 2x² + 7x + 3 is:
+A. (2x + 3)(x + 1)
+B. (2x − 1)(x − 3)
+C. (x + 7)(2x + 3)
+D. (2x + 1)(x + 3)
+Answer: D
+
+10. The factorization of 3x² − 4x − 4 is:
+A. (3x − 2)(x + 2)
+B. (3x + 2)(x − 2)
+C. (3x + 4)(x − 1)
+D. (3x − 4)(x + 1)
+Answer: B
+
+11. The factorization of a⁴ + a²b² + b⁴ is:
+A. (a² + b²)²
+B. (a² − b²)²
+C. (a² + ab + b²)(a² − ab + b²)
+D. (a + b)⁴
+Answer: C
+
+12. The factorization of x⁴ + 4x² + 16 is:
+A. (x² + 2x + 4)(x² − 2x + 4)
+B. (x² + 4)²
+C. (x² + 2x + 4)²
+D. (x² − 4)(x² + 4)
+Answer: A
+
+13. The factorization of 8x³ + 60x² + 150x + 125 is:
+A. (2x + 5)²
+B. (2x + 5)³
+C. (2x − 5)³
+D. (8x + 5)³
+Answer: B
+
+14. The identity for the difference of two cubes is a³ − b³ =
+A. (a − b)(a² − ab + b²)
+B. (a + b)(a² + ab + b²)
+C. (a − b)(a² + ab + b²)
+D. (a − b)³
+Answer: C
+
+15. The factorization of 8x³ + 27 is:
+A. (2x + 3)(4x² − 6x + 9)
+B. (2x + 3)(4x² + 6x + 9)
+C. (2x − 3)(4x² + 6x + 9)
+D. (2x + 3)³
+Answer: A
+
+16. The factorization of x³ − 27y³ is:
+A. (x + 3y)(x² − 3xy + 9y²)
+B. (x − 3y)³
+C. (x − 3y)(x² − 3xy + 9y²)
+D. (x − 3y)(x² + 3xy + 9y²)
+Answer: D
+
+17. The highest common factor (HCF) of algebraic expressions is the greatest expression that:
+A. is divisible by all of them
+B. is their product
+C. divides them without leaving a remainder
+D. is their sum
+Answer: C
+
+18. The HCF of 6x²y and 9xy² is:
+A. 3xy
+B. 6x²y²
+C. 18x²y²
+D. xy²
+Answer: A
+
+19. The LCM of 4x²y and 8x³y² is:
+A. 4x²y
+B. 32x⁵y³
+C. 8x²y
+D. 8x³y²
+Answer: D
+
+20. The LCM of x² − 3x + 2, x² − 1 and x² − 5x + 4 is:
+A. (x − 1)(x − 2)(x − 4)
+B. (x − 1)(x + 1)(x − 2)(x − 4)
+C. (x − 1)²(x + 1)(x − 2)(x − 4)
+D. (x + 1)(x − 2)(x − 4)
+Answer: B
+
+21. The factorization of 12x + 36 is:
+A. 12(x + 3)
+B. 12(3x)
+C. 12(3x + 1)
+D. x(12 + 36x)
+Answer: A
+
+22. The factors of 4x² − 12x + 9 are:
+A. (2x + 3)(2x + 3)
+B. (2x − 3)(2x + 3)
+C. (2 + 3x)(2 − 3x)
+D. (2x − 3)(2x − 3)
+Answer: D
+
+23. The HCF of a³b² and ab² is:
+A. a³b²
+B. ab²
+C. a³b³
+D. a²b
+Answer: B
+
+24. The LCM of 16x², 4x and 30xy is:
+A. 480xy
+B. 120xy
+C. 240x²y
+D. 240xy
+Answer: C
+
+25. For two polynomials, the product of their LCM and HCF is equal to their:
+A. sum
+B. difference
+C. quotient
+D. product
+Answer: D
+
+26. The LCM of (a − b)² and (a − b)⁴ is:
+A. (a − b)²
+B. (a − b)⁴
+C. (a − b)³
+D. (a − b)⁶
+Answer: B
+
+27. The factorization of x³ + 3x² + 3x + 1 is:
+A. (x − 1)³
+B. (x + 1)(x² + x + 1)
+C. (x + 1)³
+D. (x − 1)(x² − x + 1)
+Answer: C
+
+28. The degree of a cubic polynomial is:
+A. 3
+B. 1
+C. 2
+D. 4
+Answer: A
+
+29. One of the factors of x³ − 27 is:
+A. x + 3
+B. x − 3
+C. x² − 3x + 9
+D. x² + 9
+Answer: B
+
+30. The factorization of x⁴ + 2x² + 9 is:
+A. (x² + 3)²
+B. (x² + 2x + 9)(x² − 2x + 9)
+C. (x² + 2x + 3)(x² − 2x + 3)
+D. (x² − 3)(x² + 3)
+Answer: C
+

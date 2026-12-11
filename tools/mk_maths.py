@@ -22,7 +22,7 @@ def info_table(time,marks,paper,n,title):
     cell=lambda l,v:[Paragraph(l,L9),Paragraph(v,V9)]
     ch=Paragraph('<b>Chapter %d:</b> %s'%(n,fx(title)),P('ch',fontSize=11,leading=14,textColor=NAVY,alignment=TA_CENTER))
     info=Table([[cell('TIME ALLOWED',time),cell('MAXIMUM MARKS',marks),cell('PAPER',paper),cell('SESSION','2026')]],colWidths=[40*mm,36*mm,64*mm,40*mm])
-    info.setStyle(TableStyle([('BOX',(0,0),(-1,-1),1,NAVY),('INNERGRID',(0,0),(-1,-1),.5,colors.HexColor('#b9c6e0')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#f3f7fd')),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),5),('LEFTPADDING',(0,0),(-1,-1),7)]))
+    info.setStyle(TableStyle([('BOX',(0,0),(-1,-1),1,NAVY),('INNERGRID',(0,0),(-1,-1),.5,colors.HexColor('#d9c8c2')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#faf5f3')),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),5),('LEFTPADDING',(0,0),(-1,-1),7)]))
     return [ch,Spacer(1,5),info,Spacer(1,6)]
 def id_box():
     rb=Table([['']*8],colWidths=[6.2*mm]*8,rowHeights=[6.5*mm]); rb.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.7,NAVY)]))
@@ -43,17 +43,17 @@ def make_mcq(n):
     L='ABCD'; cols=5; cells=[Paragraph('<b>%d</b> – %s'%(i,L[q['a']]),OPT) for i,q in enumerate(qs,1)]
     while len(cells)%cols: cells.append('')
     t=Table([cells[r:r+cols] for r in range(0,len(cells),cols)],colWidths=[36*mm]*cols)
-    t.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.5,colors.HexColor('#c9d6ee')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#f3f7fd')),('TOPPADDING',(0,0),(-1,-1),5),('BOTTOMPADDING',(0,0),(-1,-1),5)]))
+    t.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.5,colors.HexColor('#e4d5cf')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#faf5f3')),('TOPPADDING',(0,0),(-1,-1),5),('BOTTOMPADDING',(0,0),(-1,-1),5)]))
     K=info_table('40 Minutes',str(N),'Answer Key',n,d['title'])+[bar('Answer Key','Total: %d marks'%N),Spacer(1,6),t,Spacer(1,10),Paragraph('<b>Explanations</b>',P('x',fontName='AB',fontSize=11,textColor=NAVY,spaceAfter=4))]
     for i,q in enumerate(qs,1):
-        K.append(Paragraph('<b>%d. (%s)</b> %s <font color="#5b6b8a">[%s]</font>'%(i,L[q['a']],fx(q['why']),fx(q['src'])),P('e',fontSize=9,leading=11.5,spaceAfter=3,leftIndent=16,firstLineIndent=-16)))
+        K.append(Paragraph('<b>%d. (%s)</b> %s <font color="#6b5b55">[%s]</font>'%(i,L[q['a']],fx(q['why']),fx(q['src'])),P('e',fontSize=9,leading=11.5,spaceAfter=3,leftIndent=16,firstLineIndent=-16)))
     build(OUT+'ch%02d-key.pdf'%n,ttl,'Answer Key · Teacher copy',K,'Answer Key · Teacher copy')
 
 # ---------------- subjective paper / marking scheme
 def make_subj(n):
     d=json.load(open(SRC+'subjective/ch%02d.json'%n,encoding='utf-8'))
     ttl='Mathematics Class 9 - Chapter %d: %s'%(n,d['title']); sh,lg=d['short'],d['long']; ts,tl=d['take_short'],d['take_long']
-    ms_,ml=ts*2,tl*4; total=ms_+ml
+    tl=2; ms_,ml=ts*2,tl*8; total=ms_+ml; pairs=[lg[i:i+2] for i in range(0,len(lg),2)]
     def paper(key):
         S=info_table(d['time'],str(total),'Marking Scheme' if key else 'Short · Long',n,d['title'])
         if not key:
@@ -62,13 +62,15 @@ def make_subj(n):
         for i,q in enumerate(sh,1):
             b=[Paragraph('<b>(%s)</b>&nbsp;&nbsp;%s'%(ROM20[i-1],fx(q['q'])),QS)]
             if key:
-                b+= [Paragraph('<b>Ans.</b> '+fx(q['a']).replace('\n','<br/>'),ANS)]
+                b+= [Paragraph('<b>Ans.</b> '+fx(q['a']).replace('\n','<br/>'),ANS),Paragraph('<font color="#6b5b55">[%s]</font>'%fx(q.get('src','')),ANS)]
             b.append(Spacer(1,4 if not key else 6)); S.append(KeepTogether(b))
-        S+=[Spacer(1,4),bar('Q.2  Long Questions – attempt any %d out of %d'%(tl,len(lg)),'%d × 4 = %d'%(tl,ml)),Spacer(1,5)]
-        for i,q in enumerate(lg,1):
-            b=[Paragraph('<b>(%s)</b>&nbsp;&nbsp;%s&nbsp;&nbsp;<b>[4]</b>'%('abcdefgh'[i-1],fx(q['q'])),QS)]
-            if key: b+= [Paragraph('<b>Solution.</b> '+fx(q['a']).replace('\n','<br/>'),ANS),Paragraph('<font color="#5b6b8a">[%s]</font>'%fx(q['src']),ANS)]
-            else: b.append(Spacer(1,20))
+        S+=[Spacer(1,4),bar('Q.2  Long Questions – attempt any %d out of %d'%(tl,len(pairs)),'%d × 8 = %d'%(tl,ml)),Spacer(1,5)]
+        for i,pr in enumerate(pairs):
+            b=[Paragraph('<b>Q.2 (%s)</b>&nbsp;&nbsp;<font color="#6b5b55">[8 marks]</font>'%'ABCD'[i],QS)]
+            for j,q in enumerate(pr):
+                b.append(Paragraph('<b>(%s)</b>&nbsp;&nbsp;%s&nbsp;&nbsp;<b>[4]</b>'%('ab'[j],fx(q['q'])),QS))
+                if key: b+= [Paragraph('<b>Solution.</b> '+fx(q['a']).replace('\n','<br/>'),ANS),Paragraph('<font color="#6b5b55">[%s]</font>'%fx(q['src']),ANS)]
+                else: b.append(Spacer(1,16))
             b.append(Spacer(1,6)); S.append(KeepTogether(b))
         S.append(Paragraph('<b>Good Luck!</b>',P('e',fontSize=9,alignment=TA_CENTER,textColor=GREY)))
         return S

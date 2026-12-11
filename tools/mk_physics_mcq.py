@@ -10,10 +10,10 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pdf_fonts
-NAVY=colors.HexColor('#0a2259'); BLUE=colors.HexColor('#1478f0')
+NAVY=colors.HexColor('#190A05'); BLUE=colors.HexColor('#870000')
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC=ROOT+'/docs/mcqs/'; OUT=ROOT+'/assets/papers/9-physics/'
-LOGO=ROOT+'/assets/img/logo-full.png'
+LOGO=ROOT+'/assets/img/logo-full-brown.png'
 def fx(s):
     s=s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
     s=''.join(('<font name="SYM">%s</font>'%c) if (ord(c)>127 and ord(c) not in pdf_fonts.BASE and ord(c) in pdf_fonts.SYMSET) else c for c in s)
@@ -27,9 +27,11 @@ S=st('s',fontSize=10,leading=13,alignment=TA_CENTER,textColor=colors.HexColor('#
 N=st('n',fontSize=9,leading=11.5,textColor=colors.HexColor('#444444'))
 def footer(title):
     def f(c,d):
+        pdf_fonts.watermark(c,A4[0],A4[1],'AB')
         c.saveState(); c.setFont('A',8); c.setFillColor(colors.grey)
         c.drawString(15*mm,9*mm,'Prepify – Prepare Smarter. Perform Better.  |  '+title)
-        c.drawRightString(A4[0]-15*mm,9*mm,'Page %d'%d.page); c.restoreState()
+        c.drawRightString(A4[0]-15*mm,9*mm,'Page %d'%d.page)
+        c.setFont('AB',8); c.setFillColor(NAVY); c.drawString(15*mm,5.2*mm,'Prepared By: Inam Malik'); c.restoreState()
     return f
 def head(title,sub,meta,key=False):
     from reportlab.platypus import Image
@@ -61,7 +63,7 @@ def key(fn,title,sub,qs,tag,total):
     L='ABCD'; cols=5; rows=[]; cells=[Paragraph('<b>%d</b> – %s'%(i,L[q['a']]),O) for i,q in enumerate(qs,1)]
     while len(cells)%cols: cells.append('')
     for r in range(0,len(cells),cols): rows.append(cells[r:r+cols])
-    t=Table(rows,colWidths=[35*mm]*cols); t.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.5,colors.HexColor('#c9d6ee')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#f3f7fd')),('TOPPADDING',(0,0),(-1,-1),5),('BOTTOMPADDING',(0,0),(-1,-1),5)]))
+    t=Table(rows,colWidths=[35*mm]*cols); t.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.5,colors.HexColor('#e4d5cf')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#faf5f3')),('TOPPADDING',(0,0),(-1,-1),5),('BOTTOMPADDING',(0,0),(-1,-1),5)]))
     el.append(t); el.append(Spacer(1,10)); el.append(Paragraph('<b>Explanations</b>',st('x',fontSize=11,fontName='AB',textColor=NAVY,spaceAfter=4)))
     for i,q in enumerate(qs,1):
         el.append(Paragraph('<b>%d. (%s)</b> %s'%(i,L[q['a']],fx(q.get('why',''))),st('e',fontSize=9,leading=11.5,spaceAfter=3,leftIndent=16,firstLineIndent=-16)))

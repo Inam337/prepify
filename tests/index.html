@@ -15,8 +15,18 @@
 
 <section class="section">
   <div class="container">
-    <div class="tabs" id="classTabs"></div>
-    <div class="tabs" id="subjTabs"></div>
+    <div id="filters" class="filter-bar relative z-20 mb-8 grid gap-4 rounded-3xl border border-white/70 bg-white/75 p-4 shadow-pop backdrop-blur-md md:grid-cols-2 md:items-end" hidden>
+      <div class="combo relative" data-key="class">
+        <label class="mb-1.5 block text-[11px] font-extrabold uppercase tracking-[.16em] text-navy/60" for="f-class">🎓 Class</label>
+        <div class="relative"><input id="f-class" type="text" role="combobox" aria-expanded="false" aria-controls="l-class" aria-autocomplete="list" autocomplete="off" placeholder="Search class… e.g. 9th" class="w-full rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 pr-11 font-semibold text-navy outline-none transition focus:border-brand focus:ring-4 focus:ring-brand/20"><span class="chev pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400">▾</span></div>
+        <ul id="l-class" role="listbox" hidden class="list absolute left-0 right-0 z-30 mt-2 max-h-64 overflow-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-pop"></ul>
+      </div>
+      <div class="combo relative" data-key="subject">
+        <label class="mb-1.5 block text-[11px] font-extrabold uppercase tracking-[.16em] text-navy/60" for="f-subject">📚 Subject</label>
+        <div class="relative"><input id="f-subject" type="text" role="combobox" aria-expanded="false" aria-controls="l-subject" aria-autocomplete="list" autocomplete="off" placeholder="Search subject… e.g. maths" class="w-full rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 pr-11 font-semibold text-navy outline-none transition focus:border-brand focus:ring-4 focus:ring-brand/20"><span class="chev pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400">▾</span></div>
+        <ul id="l-subject" role="listbox" hidden class="list absolute left-0 right-0 z-30 mt-2 max-h-64 overflow-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-pop"></ul>
+      </div>
+    </div>
     <div id="out"></div>
   </div>
 </section>
@@ -69,28 +79,95 @@
     if (!PREPIFY.classes.some(function (x) { return x.id === curC; })) curC = "9";
     function klass() { return PREPIFY.classes.filter(function (k) { return k.id === curC; })[0]; }
     function subj() { return klass().subjects.filter(function (s) { return s.id === curS; })[0] || klass().subjects[0]; }
+    function items(c) {
+      var a = [];
+      if (c.subj) a.push(["📄", "Subjective paper (PDF)", "../" + c.subj]);
+      a.push(["📝", "MCQ paper (PDF)", "../" + c.paper], ["🔑", "MCQ key (PDF)", "../" + c.key]);
+      if (c.subjKey) a.push(["✅", "Marking scheme (PDF)", "../" + c.subjKey]);
+      return a;
+    }
+    function menuHtml(c, i) {
+      return '<div class="kebab"><button type="button" class="kb" aria-haspopup="true" aria-expanded="false" aria-label="Actions for chapter ' + c.n + '" data-i="' + i + '">⋮</button></div>';
+    }
+    var curSub = null;
+    function closeMenu() { var m = document.getElementById("kmenu"); if (m) m.remove(); document.querySelectorAll(".kb[aria-expanded=true]").forEach(function (b) { b.setAttribute("aria-expanded", "false"); }); }
+    function openMenu(btn) {
+      closeMenu();
+      var c = curSub.chapters[+btn.dataset.i], m = document.createElement("div");
+      m.id = "kmenu"; m.setAttribute("role", "menu");
+      m.innerHTML = items(c).map(function (x) { return '<a role="menuitem" target="_blank" rel="noopener" href="' + x[2] + '"><span>' + x[0] + "</span>" + x[1] + "</a>"; }).join("") +
+        '<hr><a role="menuitem" target="_blank" rel="noopener" href="' + c.form + '"><span>🔗</span>Open online form</a><button type="button" role="menuitem" class="kcopy" data-u="' + App.esc(c.form) + '"><span>📋</span>Copy form link</button>';
+      document.body.appendChild(m);
+      var r = btn.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight;
+      m.style.left = Math.max(8, Math.min(r.right - w, innerWidth - w - 8)) + "px";
+      m.style.top = (r.bottom + h + 12 > innerHeight && r.top > h + 12 ? r.top - h - 6 : r.bottom + 6) + "px";
+      btn.setAttribute("aria-expanded", "true");
+    }
+    var CLS = PREPIFY.classes.map(function (k) { return { v: k.id, t: k.name, alias: k.short + " " + k.id + " class" }; });
+    function subjOpts() { return klass().subjects.map(function (s) { return { v: s.id, t: s.icon + " " + s.name + (s.status === "live" ? "" : " (soon)"), alias: s.id + " " + s.name }; }); }
+    function combo(el, getOpts, getV, setV) {
+      var inp = el.querySelector("input"), list = el.querySelector(".list"), cur = -1, vis = [];
+      function lab() { var o = getOpts().filter(function (x) { return x.v === getV(); })[0]; return o ? o.t.replace(/ \(soon\)$/, "") : ""; }
+      function close() { list.hidden = true; inp.setAttribute("aria-expanded", "false"); cur = -1; }
+      function draw(q) {
+        q = (q || "").trim().toLowerCase();
+        vis = getOpts().filter(function (o) { return !q || (o.t + " " + (o.alias || "")).toLowerCase().indexOf(q) > -1; });
+        list.innerHTML = vis.map(function (o, i) {
+          var soon = / \(soon\)$/.test(o.t);
+          return '<li role="option" data-i="' + i + '" class="flex cursor-pointer items-center justify-between rounded-xl px-3 py-2.5 font-semibold text-navy transition ' + (o.v === getV() ? "bg-slate-100 " : "") + 'hover:bg-slate-100"><span>' + o.t.replace(/ \(soon\)$/, "") + "</span>" +
+            (soon ? '<span class="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-bold text-slate-500">soon</span>' : (o.v === getV() ? "<span>✓</span>" : "")) + "</li>";
+        }).join("") || '<li class="px-3 py-3 text-sm text-slate-400">No match</li>';
+        list.hidden = false; inp.setAttribute("aria-expanded", "true"); cur = -1;
+      }
+      function pick(o) { if (!o) return; setV(o.v); inp.value = lab(); close(); }
+      function hi() { [].forEach.call(list.children, function (li, i) { li.classList.toggle("bg-slate-100", i === cur); }); }
+      el._sync = function () { inp.value = lab(); };
+      inp.value = lab();
+      inp.addEventListener("focus", function () { inp.select(); draw(""); });
+      inp.addEventListener("click", function () { if (list.hidden) draw(""); });
+      inp.addEventListener("input", function () { draw(inp.value); });
+      inp.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowDown") { e.preventDefault(); if (list.hidden) draw(inp.value); cur = Math.min(cur + 1, vis.length - 1); hi(); }
+        else if (e.key === "ArrowUp") { e.preventDefault(); cur = Math.max(cur - 1, 0); hi(); }
+        else if (e.key === "Enter") { e.preventDefault(); if (cur > -1 && vis[cur]) pick(vis[cur]); else if (vis.length === 1) pick(vis[0]); }
+        else if (e.key === "Escape") { close(); inp.value = lab(); inp.blur(); }
+      });
+      list.addEventListener("mousedown", function (e) { var li = e.target.closest("li[data-i]"); if (li) { e.preventDefault(); pick(vis[+li.dataset.i]); } });
+      inp.addEventListener("blur", function () { setTimeout(function () { close(); inp.value = lab(); }, 120); });
+    }
+    var combosReady = false;
     function adminView() {
-      document.getElementById("classTabs").innerHTML = PREPIFY.classes.map(function (k) { return '<button class="tab' + (k.id === curC ? " on" : "") + '" data-c="' + k.id + '">' + k.name + "</button>"; }).join("");
-      document.getElementById("subjTabs").innerHTML = klass().subjects.map(function (s) { return '<button class="tab' + (s.id === subj().id ? " on" : "") + '" data-s="' + s.id + '">' + s.icon + " " + s.name + (s.status === "live" ? "" : " <small>(soon)</small>") + "</button>"; }).join("");
-      var k = klass(), s = subj();
+      closeMenu();
+      var fb = document.getElementById("filters"); fb.hidden = false;
+      if (!combosReady) {
+        combosReady = true;
+        combo(fb.querySelector('[data-key="class"]'), function () { return CLS; }, function () { return curC; }, function (v) { curC = v; curS = klass().subjects[0].id; fb.querySelector('[data-key="subject"]')._sync(); adminView(); });
+        combo(fb.querySelector('[data-key="subject"]'), subjOpts, function () { return subj().id; }, function (v) { curS = v; adminView(); });
+      }
+      fb.querySelectorAll(".combo").forEach(function (e) { e._sync(); });
+      try { history.replaceState(null, "", location.pathname + "?c=" + curC + "&s=" + subj().id); } catch (e) {}
+      var k = klass(), s = subj(); curSub = s;
       if (s.status !== "live") { out.innerHTML = '<div class="notice blue"><b>' + k.short + " " + s.name + "</b> is coming soon.</div>"; return; }
-      var h = '<div class="table-wrap"><table class="t"><thead><tr><th>#</th><th>Chapter</th><th>Status</th><th>Online MCQ test</th><th>PDFs</th></tr></thead><tbody>';
-      s.chapters.forEach(function (c) {
+      var h = '<div class="table-wrap"><table class="t"><thead><tr><th>#</th><th>Chapter</th><th>Status</th><th>Online MCQ test</th><th style="text-align:right">Actions</th></tr></thead><tbody>';
+      s.chapters.forEach(function (c, i) {
         h += '<tr><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td><td>" + (isCur(k, s, c) ? '<span class="tag live">Current</span>' : '<span class="tag soon">Locked</span>') + "</td>" +
           '<td><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="' + c.form + '">Open form</a></td>' +
-          '<td class="acts">' + pdfBtns(c, true) + (c.subj ? "" : '<span class="tag soon">Subjective: soon</span>') + "</td></tr>";
+          '<td style="text-align:right">' + menuHtml(c, i) + "</td></tr>";
       });
       h += '</tbody></table></div><h2 style="margin:34px 0 8px;color:var(--navy)">Model papers (Objective)</h2><div class="grid c3">';
-      s.modelPapers.forEach(function (m) { h += '<div class="card"><h3>Set ' + m.set + "</h3><p>" + App.esc(m.title) + '</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-gold btn-sm" href="../' + m.paper + '" target="_blank">Paper</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" target="_blank">Key</a></div></div>'; });
+      (s.modelPapers || []).forEach(function (m) { h += '<div class="card"><h3>Set ' + m.set + "</h3><p>" + App.esc(m.title) + '</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-gold btn-sm" href="../' + m.paper + '" target="_blank">Paper</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" target="_blank">Key</a></div></div>'; });
       out.innerHTML = h + '</div><p class="notice" style="margin-top:24px">To change which test students see, use the <a href="../admin/">Admin</a> page.</p>';
     }
 
     document.addEventListener("click", function (e) {
-      var t = e.target.closest(".tab"); if (!t || !admin) return;
-      if (t.dataset.c) { curC = t.dataset.c; curS = klass().subjects[0].id; }
-      if (t.dataset.s) curS = t.dataset.s;
-      adminView();
+      var kb = e.target.closest(".kb");
+      if (kb) { var was = kb.getAttribute("aria-expanded") === "true"; closeMenu(); if (!was) openMenu(kb); return; }
+      var cp = e.target.closest(".kcopy");
+      if (cp) { var u = cp.dataset.u; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { cp.lastChild.textContent = "Copied ✓"; setTimeout(closeMenu, 700); }, function () { window.prompt("Copy:", u); closeMenu(); }); return; }
+      if (!e.target.closest("#kmenu")) closeMenu();
     });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
+    window.addEventListener("scroll", closeMenu, { passive: true }); window.addEventListener("resize", closeMenu);
     document.addEventListener("change", function (e) {
       if (e.target.classList.contains("done-box")) { App.Progress.toggle(e.target.dataset.id); student(); }
     });

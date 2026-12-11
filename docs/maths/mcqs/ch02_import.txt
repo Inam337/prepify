@@ -152,11 +152,11 @@ C. exponent
 D. antilogarithm
 Answer: D
 
-23. The product law of logarithms states that log_b (xy) =
-A. log_b x − log_b y
-B. log_b x + log_b y
-C. log_b x × log_b y
-D. y log_b x
+23. The value of log₂ 16 is:
+A. 2
+B. 4
+C. 8
+D. 16
 Answer: B
 
 24. The standard form of 5.2 × 10⁶ is:

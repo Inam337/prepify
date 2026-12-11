@@ -28,8 +28,8 @@
     [9, "Nature of Science", 1]
   ];
   // 9th Maths – chapters built so far (30 MCQs + 20 short / 8 long subjective each)
-  var MFORMS = { 1: "https://forms.cloud.microsoft/r/hMqUyPpVxv", 2: "https://forms.cloud.microsoft/r/BgVPMnuQjd", 3: "https://forms.cloud.microsoft/r/4jEC4tiuQJ" };
-  var MATH9 = [[1, "Real Numbers"], [2, "Logarithms"], [3, "Sets"]];
+  var MFORMS = { 1: "https://forms.cloud.microsoft/r/hMqUyPpVxv", 2: "https://forms.cloud.microsoft/r/BgVPMnuQjd", 3: "https://forms.cloud.microsoft/r/4jEC4tiuQJ", 4: "https://forms.cloud.microsoft/r/sJQ5FZqbHC" };
+  var MATH9 = [[1, "Real Numbers"], [2, "Logarithms"], [3, "Sets"], [4, "Factorization and Algebraic Manipulation"]];
   var mbase = "assets/papers/9-maths/";
   var base = "assets/papers/9-physics/";
   var SUBJ = [1, 2, 3, 4, 5, 6, 7, 8, 9]; // chapters whose subjective paper PDF is ready

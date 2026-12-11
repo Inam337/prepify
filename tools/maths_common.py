@@ -10,8 +10,8 @@ def write(n,title,M,short,long_,mcq_count=30):
         k=POS[(i+i//4)%4]; o=list(w); o.insert(k,c); qs.append({"q":q,"o":o,"a":k,"src":src,"why":why})
     os.makedirs("docs/maths/mcqs",exist_ok=True); os.makedirs("docs/maths/subjective",exist_ok=True)
     json.dump({"chapter":n,"title":title,"questions":qs},open("docs/maths/mcqs/ch%02d.json"%n,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
-    json.dump({"chapter":n,"title":title,"time":"1 Hour 30 Minutes","take_short":12,"take_long":4,
-      "short":[{"q":q,"a":a} for q,a in short],
+    json.dump({"chapter":n,"title":title,"time":"1 Hour 30 Minutes","take_short":12,"take_long":2,
+      "short":[{"q":t[0],"a":t[1],"src":(t[2] if len(t)>2 else "")} for t in short],
       "long":[{"q":q,"a":a,"m":4,"src":s} for q,a,s in long_]},open("docs/maths/subjective/ch%02d.json"%n,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
     with open("docs/maths/mcqs/ch%02d_import.txt"%n,"w",encoding="utf-8") as f:
         for i,q in enumerate(qs,1):

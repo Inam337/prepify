@@ -3,87 +3,107 @@
  "title": "Logarithms",
  "time": "1 Hour 30 Minutes",
  "take_short": 12,
- "take_long": 4,
+ "take_long": 2,
  "short": [
   {
    "q": "Define scientific notation. Write its general form.",
-   "a": "A method of writing very large or very small numbers in a manageable form. A number in scientific notation is written as a × 10ⁿ, where 1 ≤ a < 10 and n is an integer."
+   "a": "A way of writing very large or very small numbers compactly. A number in scientific notation is written as a × 10ⁿ, where 1 ≤ a < 10 and n is an integer.",
+   "src": "Section 2.1"
   },
   {
-   "q": "Express in scientific notation: (i) 2000000  (ii) 48900  (iii) 0.0042",
-   "a": "(i) 2 × 10⁶\n(ii) 4.89 × 10⁴\n(iii) 4.2 × 10⁻³"
+   "q": "Express 0.0000009 in scientific notation.",
+   "a": "0.0000009 = 9 × 10⁻⁷",
+   "src": "Exercise 2.1, Q1"
   },
   {
-   "q": "Express in scientific notation: (i) 0.0000009  (ii) 73 × 10³  (iii) 0.65 × 10²",
-   "a": "(i) 9 × 10⁻⁷\n(ii) 73 × 10³ = 7.3 × 10⁴\n(iii) 0.65 × 10² = 6.5 × 10¹"
+   "q": "Express 1.77 × 10⁷ in ordinary notation.",
+   "a": "1.77 × 10⁷ = 17,700,000",
+   "src": "Exercise 2.1, Q2"
   },
   {
-   "q": "Express in ordinary notation: (i) 8.04 × 10²  (ii) 3 × 10⁵  (iii) 1.5 × 10⁻²",
-   "a": "(i) 804\n(ii) 300,000\n(iii) 0.015"
+   "q": "The circumference of the Earth at the equator is about 40075000 m. Express it in scientific notation.",
+   "a": "40075000 m = 4.0075 × 10⁷ m.",
+   "src": "Exercise 2.1, Q4"
   },
   {
-   "q": "Express in ordinary notation: (i) 1.77 × 10⁷  (ii) 5.5 × 10⁻⁶  (iii) 4 × 10⁻⁵",
-   "a": "(i) 17,700,000\n(ii) 0.0000055\n(iii) 0.00004"
+   "q": "The diameter of Mars is 6.779 × 10³ km. Write it in standard form.",
+   "a": "6.779 × 10³ = 6779 km.",
+   "src": "Exercise 2.1, Q5"
   },
   {
-   "q": "(i) Express the circumference of the Earth, 40075000 m, in scientific notation.  (ii) The diameter of Mars is 6.779 × 10³ km; write it in standard form.",
-   "a": "(i) 40075000 = 4.0075 × 10⁷ m.\n(ii) 6.779 × 10³ = 6779 km."
+   "q": "Define logarithm. State the conditions on the base and the number.",
+   "a": "The logarithm of x to the base b is the power y to which b must be raised to get x: log_b x = y ⇔ b^y = x, where b > 0, b ≠ 1 and x > 0.",
+   "src": "Section 2.2"
   },
   {
-   "q": "Define logarithm. What are the conditions on the base and the number?",
-   "a": "The logarithm of a number x to the base b is the power y to which b must be raised to get x: log_b x = y ⇔ b^y = x, where b > 0, b ≠ 1 and x > 0."
+   "q": "Express 20² = 400 in logarithmic form.",
+   "a": "log₂₀ 400 = 2",
+   "src": "Exercise 2.2, Q1"
   },
   {
-   "q": "Convert (i) log₂ 8 = 3 to exponential form  (ii) 3⁴ = 81 to logarithmic form.",
-   "a": "(i) 2³ = 8.\n(ii) log₃ 81 = 4."
+   "q": "Express log₂ 16 = 4 in exponential form.",
+   "a": "2⁴ = 16",
+   "src": "Exercise 2.2, Q2"
   },
   {
-   "q": "Express in logarithmic form: (i) 10³ = 1000  (ii) 2⁸ = 256  (iii) 3⁻³ = 1/27",
-   "a": "(i) log₁₀ 1000 = 3\n(ii) log₂ 256 = 8\n(iii) log₃ (1/27) = −3"
+   "q": "Find the value of x: log_x 64 = 3",
+   "a": "x³ = 64 = 4³, so x = 4.",
+   "src": "Exercise 2.2, Q3"
   },
   {
-   "q": "Express in logarithmic form: (i) 20² = 400  (ii) 11² = 121  (iii) 16^(1/4) = 2",
-   "a": "(i) log₂₀ 400 = 2\n(ii) log₁₁ 121 = 2\n(iii) log₁₆ 2 = 1/4"
+   "q": "What is a common logarithm?",
+   "a": "A logarithm to the base 10 is called a common logarithm; it is written log₁₀ x or simply log x. Example: log 100 = 2.",
+   "src": "Section 2.3"
   },
   {
-   "q": "Express in exponential form: (i) log₅ 125 = 3  (ii) log₂ 16 = 4  (iii) log₇ 1 = 0",
-   "a": "(i) 5³ = 125\n(ii) 2⁴ = 16\n(iii) 7⁰ = 1"
+   "q": "Find the characteristic of log 0.000049.",
+   "a": "The number is less than 1 with 4 zeros after the decimal point, so the characteristic = −(4 + 1) = −5.",
+   "src": "Exercise 2.3, Q1"
   },
   {
-   "q": "Find the value of x: (i) log_x 64 = 3  (ii) log₅ 1 = x  (iii) log₁₀ x = −3",
-   "a": "(i) x³ = 64, so x = 4.\n(ii) 5ˣ = 1 = 5⁰, so x = 0.\n(iii) x = 10⁻³ = 0.001."
+   "q": "Find log 579 using the log table.",
+   "a": "Characteristic = 3 − 1 = 2; mantissa from the table (for 5.79) = 0.7627. So log 579 = 2.7627.",
+   "src": "Exercise 2.3, Q2"
   },
   {
-   "q": "Find the value of x: (i) log₂ 1024 = x  (ii) log₃ 81 = x  (iii) log₂ x = 6",
-   "a": "(i) 2ˣ = 1024 = 2¹⁰, so x = 10.\n(ii) 3ˣ = 81 = 3⁴, so x = 4.\n(iii) x = 2⁶ = 64."
+   "q": "If log 3.177 = 0.5019, find log 3177.",
+   "a": "3177 = 3.177 × 10³, so the mantissa stays 0.5019 and the characteristic is 3: log 3177 = 3.5019.",
+   "src": "Exercise 2.3, Q3"
   },
   {
-   "q": "State the product law, quotient law and power law of logarithms.",
-   "a": "Product law: log_b (xy) = log_b x + log_b y.\nQuotient law: log_b (x/y) = log_b x − log_b y.\nPower law: log_b xⁿ = n log_b x."
+   "q": "If log x = 1.192, find x using the antilog table.",
+   "a": "Characteristic 1 and mantissa 0.192; antilog of 0.192 = 1.556. So x = 1.556 × 10¹ = 15.56.",
+   "src": "Exercise 2.3, Q4"
   },
   {
-   "q": "What is a common logarithm? Write the values of log 100 and log 0.001.",
-   "a": "A logarithm with base 10 is called a common logarithm; it is written log₁₀ x or simply log x.\nlog 100 = 2 (since 10² = 100) and log 0.001 = −3 (since 10⁻³ = 0.001)."
+   "q": "What is a natural logarithm?",
+   "a": "A logarithm to the base e (e ≈ 2.71828) is called a natural logarithm and is written ln x. Example: ln e² = 2.",
+   "src": "Section 2.3.4"
   },
   {
-   "q": "What is a natural logarithm? Write one difference between common and natural logarithms.",
-   "a": "A logarithm with base e (e ≈ 2.71828) is called a natural logarithm and is written ln x, e.g. ln e² = 2.\nDifference: the base of a common logarithm is 10, whereas the base of a natural logarithm is e."
+   "q": "Express 0.000567 in scientific notation.",
+   "a": "Moving the decimal point 4 places to the right: 0.000567 = 5.67 × 10⁻⁴.",
+   "src": "Review Exercise 2, Q2"
   },
   {
-   "q": "Define characteristic and mantissa of a logarithm. Find the characteristic of log 725 and log 0.00045.",
-   "a": "Characteristic is the integral part of the logarithm; mantissa is its decimal part and is always positive. log (number) = characteristic + mantissa.\nlog 725: 3 − 1 = 2.\nlog 0.00045: −(3 + 1) = −4."
+   "q": "Express 8.794 × 10⁻⁴ in ordinary notation.",
+   "a": "Moving the decimal point 4 places to the left: 8.794 × 10⁻⁴ = 0.0008794.",
+   "src": "Review Exercise 2, Q3"
   },
   {
-   "q": "Find the characteristic of: (i) 5287  (ii) 59.28  (iii) 0.0567",
-   "a": "(i) 4 − 1 = 3\n(ii) 2 − 1 = 1\n(iii) −(1 + 1) = −2"
+   "q": "Express 3⁷ = 2187 in logarithmic form.",
+   "a": "log₃ 2187 = 7",
+   "src": "Review Exercise 2, Q4"
   },
   {
-   "q": "Find the characteristic of: (i) 234.7  (ii) 0.000049  (iii) 145000",
-   "a": "(i) 3 − 1 = 2\n(ii) −(4 + 1) = −5\n(iii) 6 − 1 = 5"
+   "q": "Express log₄ 1024 = 5 in exponential form.",
+   "a": "4⁵ = 1024",
+   "src": "Review Exercise 2, Q5"
   },
   {
-   "q": "If log 3.177 = 0.5019, find (i) log 3177  (ii) log 31.77  (iii) log 0.03177",
-   "a": "The mantissa stays 0.5019; only the characteristic changes.\n(i) 3177 = 3.177 × 10³, so log 3177 = 3.5019.\n(ii) 31.77 = 3.177 × 10¹, so log 31.77 = 1.5019.\n(iii) 0.03177 = 3.177 × 10⁻², so log 0.03177 = −2 + 0.5019 = −1.4981."
+   "q": "Find the value of x: log₄ x = 0.5",
+   "a": "x = 4^0.5 = 4^(1/2) = 2.",
+   "src": "Review Exercise 2, Q6"
   }
  ],
  "long": [
@@ -130,10 +150,10 @@
    "src": "Exercise 2.3, Q4"
   },
   {
-   "q": "Prove that: (i) log_b (xy) = log_b x + log_b y  (ii) log_b (x/y) = log_b x − log_b y",
-   "a": "Let m = log_b x and n = log_b y, so x = bᵐ and y = bⁿ.\n(i) xy = bᵐ · bⁿ = bᵐ⁺ⁿ ⇒ log_b (xy) = m + n = log_b x + log_b y.\n(ii) x/y = bᵐ / bⁿ = bᵐ⁻ⁿ ⇒ log_b (x/y) = m − n = log_b x − log_b y.",
+   "q": "Find the characteristic of: (i) 5287  (ii) 59.28  (iii) 0.0567  (iv) 234.7  (v) 0.000049  (vi) 145000",
+   "a": "(i) 4 − 1 = 3\n(ii) 2 − 1 = 1\n(iii) −(1 + 1) = −2\n(iv) 3 − 1 = 2\n(v) −(4 + 1) = −5\n(vi) 6 − 1 = 5",
    "m": 4,
-   "src": "Section 2.4 (laws of logarithm)"
+   "src": "Exercise 2.3, Q1"
   }
  ]
 }

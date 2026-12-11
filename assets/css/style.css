@@ -731,3 +731,35 @@ body{background:#fafafa;color:var(--ink)}
 .brand img,.auth-card .logo{mix-blend-mode:normal}
 .ft-logo{background:transparent;padding:0;border-radius:0}
 .ft-logo img{height:48px}
+
+/* ---- theme v7: kebab actions menu, black/brown/red hero ---- */
+.kebab{display:inline-block}
+.kb{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:#111;font-size:20px;font-weight:800;line-height:1;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.kb:hover,.kb[aria-expanded=true]{background:#1e130c;background:linear-gradient(to right,#9a8478,#1e130c);color:#fff;border-color:#1e130c}
+.kb:focus-visible{outline:3px solid rgba(135,0,0,.35);outline-offset:2px}
+#kmenu{position:fixed;z-index:200;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 18px 40px rgba(25,10,5,.25);animation:kpop .14s ease-out}
+#kmenu a,#kmenu button{display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;padding:10px 12px;border:0;background:none;border-radius:10px;color:#111;font:inherit;font-weight:600;font-size:.92rem;text-align:left;text-decoration:none;cursor:pointer}
+#kmenu a:hover,#kmenu button:hover,#kmenu a:focus-visible,#kmenu button:focus-visible{background:#f4ece8;outline:none}
+#kmenu hr{border:0;border-top:1px solid var(--line);margin:5px 4px}
+@keyframes kpop{from{opacity:0;transform:translateY(-4px) scale(.98)}to{opacity:1;transform:none}}
+.filter-bar[hidden]{display:none}
+.filter-bar input:focus{border-color:#870000;box-shadow:0 0 0 4px rgba(135,0,0,.15)}
+
+/* hero: black -> deep red */
+.hero{background:#870000;background:-webkit-linear-gradient(to bottom,#190A05,#870000);background:linear-gradient(to bottom,#190A05,#870000);position:relative}
+.hero::before{display:block!important;content:"";position:absolute;width:560px;height:560px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(154,132,120,.40),transparent 68%);animation:drift 12s ease-in-out infinite}
+.hero::after{display:block!important;content:"";position:absolute;width:420px;height:420px;left:-140px;bottom:-220px;border-radius:50%;background:radial-gradient(circle at 60% 40%,rgba(255,255,255,.10),transparent 70%);animation:drift 15s ease-in-out infinite reverse}
+.hero h1 .rot{display:inline-block;background:linear-gradient(90deg,#fff,#e8cfc4,#fff);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-decoration:none;border-bottom:4px solid rgba(255,255,255,.45);animation:shine 5s linear infinite}
+.hero h1 em{text-decoration:none;color:#f1d9ce;-webkit-text-fill-color:#f1d9ce}
+.hero .tag{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
+.hero .btn-gold{background:#fff;color:#190A05!important;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero .btn-gold:hover{background:linear-gradient(to right,#9a8478,#1e130c)!important;color:#fff!important}
+.hero .pill{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);color:#fff;transition:transform .25s,background .25s,box-shadow .25s}
+.hero .pill:hover{transform:translateY(-6px);background:rgba(255,255,255,.16);box-shadow:0 18px 36px rgba(0,0,0,.35)}
+.hero .pill b{color:#fff}.hero .pill span{color:rgba(255,255,255,.7)}
+.hero .pill .ico{background:rgba(255,255,255,.14)}
+.hero .pill:nth-child(odd){animation:floaty 6s ease-in-out infinite}
+.hero .pill:nth-child(even){animation:floaty 7s ease-in-out infinite reverse}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.band{background:linear-gradient(to right,#190A05,#870000,#190A05);color:#fff}
+@media (prefers-reduced-motion:reduce){.hero .pill,.hero::before,.hero::after,#kmenu{animation:none!important}}

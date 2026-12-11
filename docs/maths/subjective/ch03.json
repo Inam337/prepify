@@ -3,87 +3,107 @@
  "title": "Sets",
  "time": "1 Hour 30 Minutes",
  "take_short": 12,
- "take_long": 4,
+ "take_long": 2,
  "short": [
   {
-   "q": "Define a set. Name the three ways of describing a set.",
-   "a": "A set is a well-defined collection of distinct objects, numbers or elements.\nThe three ways are: the descriptive form, the tabular (roster) form, and the set-builder form."
+   "q": "Write {6, 12, 18, …, 120} in set-builder notation.",
+   "a": "{x | x = 6n, n ∈ N ∧ n ≤ 20}",
+   "src": "Exercise 3.1, Q1"
   },
   {
-   "q": "Define a singleton set and the empty set, with one example of each.",
-   "a": "A set with only one element is a singleton set, e.g. {3}.\nA set with no elements is the empty (null or void) set, written ∅ or { }. Note that {0} is a singleton set, not the empty set."
+   "q": "Write {x | x ∈ P ∧ x < 12} in tabular form, where P is the set of prime numbers.",
+   "a": "{2, 3, 5, 7, 11}",
+   "src": "Exercise 3.1, Q2"
   },
   {
-   "q": "Define equal sets and equivalent sets, with an example.",
-   "a": "Equal sets have exactly the same elements, e.g. {1, 2, 3} = {2, 1, 3}.\nEquivalent sets have the same number of elements, e.g. A = {a, b, c} and B = {1, 2, 3}, written A ~ B."
+   "q": "Write two proper subsets of {a, b, c}.",
+   "a": "{a} and {a, b} (any two proper subsets, e.g. {b, c}, {c}).",
+   "src": "Exercise 3.1, Q3"
   },
   {
-   "q": "Define subset, proper subset and improper subset.",
-   "a": "If every element of A is an element of B, then A is a subset of B (A ⊆ B).\nIf A ⊆ B and B has at least one element not in A, then A is a proper subset of B (A ⊂ B).\nA ⊆ A, and A is an improper subset of itself."
+   "q": "Is there any set which has no proper subset? If so, name it.",
+   "a": "Yes, the empty set ∅ has no proper subset.",
+   "src": "Exercise 3.1, Q4"
   },
   {
-   "q": "Define the universal set and the power set. What is n(P(S)) if n(S) = m?",
-   "a": "The universal set U contains all objects under consideration.\nThe power set P(S) is the set of all subsets of S. If n(S) = m, then n(P(S)) = 2^m."
+   "q": "What is the difference between {a, b} and {{a, b}}?",
+   "a": "{a, b} has two elements, a and b. {{a, b}} has only one element, namely the set {a, b}.",
+   "src": "Exercise 3.1, Q5"
   },
   {
-   "q": "Write in set-builder notation: (i) {1, 4, 9, 16, …, 484}  (ii) {2, 4, 8, 16, …, 256}  (iii) {0, ±1, ±2, …, ±1000}",
-   "a": "(i) {x | x = n², n ∈ N ∧ n ≤ 22}\n(ii) {x | x = 2^n, n ∈ N ∧ n ≤ 8}\n(iii) {x | x ∈ Z ∧ −1000 ≤ x ≤ 1000}"
+   "q": "Find the number of elements of the power set of {1, 2, 3, 4, 5, 6, 7}.",
+   "a": "The set has 7 elements, so n(P(S)) = 2⁷ = 128.",
+   "src": "Exercise 3.1, Q6"
   },
   {
-   "q": "Write in set-builder notation: (i) {6, 12, 18, …, 120}  (ii) {100, 102, 104, …, 400}  (iii) {1, 3, 9, 27, 81, …}",
-   "a": "(i) {x | x = 6n, n ∈ N ∧ n ≤ 20}\n(ii) {x | x is an even integer ∧ 100 ≤ x ≤ 400}\n(iii) {x | x = 3ⁿ, n ∈ W}"
+   "q": "Write down the power set of {9, 11}.",
+   "a": "P({9, 11}) = {∅, {9}, {11}, {9, 11}}",
+   "src": "Exercise 3.1, Q7"
   },
   {
-   "q": "Write in tabular form: (i) {x | x is a multiple of 3 ∧ x ≤ 36}  (ii) {x | x ∈ R ∧ 2x + 1 = 0}  (iii) {x | x ∈ P ∧ x < 12}",
-   "a": "(i) {3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36}\n(ii) {−1/2}\n(iii) {2, 3, 5, 7, 11}"
+   "q": "If U = {x | x is a multiple of 2 and 0 < x ≤ 30}, list the elements of B = {x | x is a multiple of 8} in tabular form.",
+   "a": "B = {8, 16, 24}",
+   "src": "Exercise 3.2, Q1"
   },
   {
-   "q": "Write in tabular form: (i) {x | x is a divisor of 128}  (ii) {x | x = 2^n, n ∈ N ∧ n < 8}  (iii) {x | x ∈ N ∧ x + 4 = 0}",
-   "a": "(i) {1, 2, 4, 8, 16, 32, 64, 128}\n(ii) {2, 4, 8, 16, 32, 64, 128}\n(iii) ∅ (no natural number satisfies x + 4 = 0)"
+   "q": "Let U = {x | x is an integer and 0 < x ≤ 150}, G = {x | x = 2m, m an integer} and H = {x | x is a square}. Find G ∩ H.",
+   "a": "H = {1, 4, 9, …, 144}; G ∩ H consists of the even squares: {4, 16, 36, 64, 100, 144}.",
+   "src": "Exercise 3.2, Q2"
   },
   {
-   "q": "Write two proper subsets of each set: (i) {a, b, c}  (ii) {0, 1}  (iii) N  (iv) Z",
-   "a": "(i) {a}, {a, b}\n(ii) {0}, {1}\n(iii) {1, 2, 3}, the set of even natural numbers\n(iv) N, W"
+   "q": "Let P = {x | x is a prime number and 0 < x ≤ 20} and Q = {x | x is a divisor of 210 and 0 < x ≤ 20}. Find P ∩ Q.",
+   "a": "P = {2, 3, 5, 7, 11, 13, 17, 19}; Q = {1, 2, 3, 5, 6, 7, 10, 14, 15}. P ∩ Q = {2, 3, 5, 7}.",
+   "src": "Exercise 3.2, Q3"
   },
   {
-   "q": "Is there any set which has no proper subset? What is the difference between {a, b} and {{a, b}}?",
-   "a": "Yes, the empty set ∅ has no proper subset.\n{a, b} has two elements, a and b, whereas {{a, b}} has only one element, namely the set {a, b}."
+   "q": "If U = {a, b, c, d, e, f, g, h, i, j}, A = {a, b, c, d, g, h} and B = {c, d, e, f, j}, find (A ∪ B)′ and A′ ∩ B′.",
+   "a": "A ∪ B = {a, b, c, d, e, f, g, h, j}, so (A ∪ B)′ = {i}. A′ = {e, f, i, j}, B′ = {a, b, g, h, i}, so A′ ∩ B′ = {i}. Both are equal (De Morgan's law).",
+   "src": "Exercise 3.2, Q5"
   },
   {
-   "q": "Find the number of elements of the power set of: (i) { }  (ii) {0, 1}  (iii) {1, 2, 3, 4, 5, 6, 7}  (iv) {a, {b, c}}",
-   "a": "(i) 2⁰ = 1\n(ii) 2² = 4\n(iii) 2⁷ = 128\n(iv) the set has 2 elements, so 2² = 4"
+   "q": "If U = {1, 2, 3, …, 20} and A = {1, 3, 5, …, 19}, verify that A ∩ A′ = ∅.",
+   "a": "A′ = {2, 4, 6, …, 20}. A and A′ have no common element, so A ∩ A′ = ∅.",
+   "src": "Exercise 3.2, Q6"
   },
   {
-   "q": "Write down the power set of: (i) {9, 11}  (ii) {0}  (iii) {a, {b, c}}",
-   "a": "(i) {∅, {9}, {11}, {9, 11}}\n(ii) {∅, {0}}\n(iii) {∅, {a}, {{b, c}}, {a, {b, c}}}"
+   "q": "In a class of 55 students, 34 like cricket and 30 like hockey. Each student likes at least one game. How many like both?",
+   "a": "n(C ∪ H) = n(C) + n(H) − n(C ∩ H), so 55 = 34 + 30 − n(C ∩ H), giving n(C ∩ H) = 9.",
+   "src": "Exercise 3.2, Q7"
   },
   {
-   "q": "Define the union and the intersection of two sets symbolically. If A = {1, 2, 3} and B = {2, 3, 4, 5}, find A ∪ B and A ∩ B.",
-   "a": "A ∪ B = {x | x ∈ A ∨ x ∈ B} and A ∩ B = {x | x ∈ A ∧ x ∈ B}.\nA ∪ B = {1, 2, 3, 4, 5} and A ∩ B = {2, 3}."
+   "q": "Write {x | x ∈ E ∧ 4 < x < 6} in tabular form, where E is the set of even numbers.",
+   "a": "No even number lies between 4 and 6, so the set is ∅.",
+   "src": "Review Exercise 3, Q2"
   },
   {
-   "q": "Define disjoint sets and overlapping sets with one example of each.",
-   "a": "Disjoint sets have an empty intersection, e.g. the odd and even natural numbers.\nOverlapping sets have a non-empty intersection but neither is a subset of the other, e.g. L = {2, 3, 4, 5, 6} and M = {5, 6, 7, 8, 9, 10}."
+   "q": "If U = {1, 2, …, 10}, A = {2, 4, 6, 8, 10} and C = {1, 3, 5, 7, 9}, list the members of A′ ∪ C′.",
+   "a": "A′ = {1, 3, 5, 7, 9} and C′ = {2, 4, 6, 8, 10}, so A′ ∪ C′ = {1, 2, 3, …, 10} = U.",
+   "src": "Review Exercise 3, Q3"
   },
   {
-   "q": "Define the difference and the complement of sets. If A = {1, 2, 3, 4, 5} and B = {4, 5, 6, 7, 8, 9, 10}, find A − B and B − A.",
-   "a": "A − B = {x | x ∈ A ∧ x ∉ B}; the complement of A is A′ = U − A.\nA − B = {1, 2, 3} and B − A = {6, 7, 8, 9, 10}."
+   "q": "Find the single set equal to A ∩ U.",
+   "a": "A ∩ U = A, because every element of A is in U.",
+   "src": "Review Exercise 3, Q4"
   },
   {
-   "q": "State De Morgan's laws.",
-   "a": "(A ∪ B)′ = A′ ∩ B′\n(A ∩ B)′ = A′ ∪ B′"
+   "q": "Use a Venn diagram to show that A − B = A ∩ B′.",
+   "a": "Shade the part of A outside B. This region is A − B and it is also the region common to A and B′ (outside B), so A − B = A ∩ B′.",
+   "src": "Review Exercise 3, Q5"
   },
   {
-   "q": "State the commutative, associative and distributive properties of union and intersection.",
-   "a": "Commutative: A ∪ B = B ∪ A, A ∩ B = B ∩ A.\nAssociative: A ∪ (B ∪ C) = (A ∪ B) ∪ C, A ∩ (B ∩ C) = (A ∩ B) ∩ C.\nDistributive: A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C), A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)."
+   "q": "If A = {1, 2, 3, 4}, B = {3, 4, 5, 6, 7, 8} and C = {5, 6, 7, 9, 10}, verify A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).",
+   "a": "B ∩ C = {5, 6, 7}, so A ∪ (B ∩ C) = {1, 2, 3, 4, 5, 6, 7}.\nA ∪ B = {1, 2, …, 8}, A ∪ C = {1, 2, 3, 4, 5, 6, 7, 9, 10}, and their intersection is {1, 2, 3, 4, 5, 6, 7}. Hence both sides are equal.",
+   "src": "Review Exercise 3, Q6"
   },
   {
-   "q": "If U = {1, 2, 3, …, 20} and A = {1, 3, 5, …, 19}, verify: (i) A ∪ A′ = U  (ii) A ∪ ∅ = A  (iii) A ∩ A′ = ∅",
-   "a": "A′ = {2, 4, 6, …, 20}.\n(i) A ∪ A′ = {1, 2, 3, …, 20} = U.\n(ii) A ∪ ∅ = A, since ∅ has no elements.\n(iii) A and A′ have no common element, so A ∩ A′ = ∅."
+   "q": "If P = {x | x = 5m, m ∈ N} and Q = {x | x = 2m, m ∈ N}, find P ∩ Q.",
+   "a": "P ∩ Q is the set of common multiples of 5 and 2, i.e. multiples of 10: {x | x = 10m, m ∈ N}.",
+   "src": "Review Exercise 3, Q8"
   },
   {
-   "q": "If U = {1, 2, …, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}, list the members of (i) A′  (ii) A ∪ B  (iii) A − B  (iv) A ∩ C",
-   "a": "(i) A′ = {1, 3, 5, 7, 9}\n(ii) A ∪ B = {1, 2, 3, 4, 5, 6, 8, 10}\n(iii) A − B = {6, 8, 10}\n(iv) A ∩ C = ∅"
+   "q": "Deduce that A ∩ (A ∪ B) = A ∪ (A ∩ B).",
+   "a": "Both sides equal A: A ∩ (A ∪ B) = A (A is contained in A ∪ B), and A ∪ (A ∩ B) = A (A ∩ B is contained in A).",
+   "src": "Review Exercise 3, Q9"
   }
  ],
  "long": [
@@ -118,16 +138,16 @@
    "src": "Review Exercise 3, Q6(a)"
   },
   {
-   "q": "Out of 180 students, 120 passed the maths test, 90 passed the science test and 60 passed both. How many (a) passed either test, (b) passed neither, (c) passed science but not maths, (d) failed science?",
-   "a": "Let M = passed maths, S = passed science. n(M) = 120, n(S) = 90, n(M ∩ S) = 60.\n(a) n(M ∪ S) = 120 + 90 − 60 = 150.\n(b) Neither = 180 − 150 = 30.\n(c) Science but not maths = 90 − 60 = 30.\n(d) Failed science = 180 − 90 = 90.",
+   "q": "Verify the commutative properties of union and intersection for A = {1, 2, 3, 4, 5} and B = {4, 6, 8, 10}.",
+   "a": "A ∪ B = {1, 2, 3, 4, 5, 6, 8, 10} = B ∪ A.\nA ∩ B = {4} = B ∩ A.\nHence union and intersection are commutative.",
    "m": 4,
-   "src": "Review Exercise 3, Q15"
+   "src": "Exercise 3.2, Q4(i)"
   },
   {
-   "q": "Of 300 software developers, 150 like Python, 130 like Java, 120 like PHP, 70 like Python and Java, 60 like Python and PHP, 50 like Java and PHP, and 40 like all three. Find how many (a) like at least one language, (b) like only one, (c) like none, (d) like only PHP.",
-   "a": "(a) n(P ∪ J ∪ H) = 150 + 130 + 120 − 70 − 60 − 50 + 40 = 230.\n(b) Only Python = 150 − 70 − 60 + 40 = 60; only Java = 130 − 70 − 50 + 40 = 50; only PHP = 120 − 60 − 50 + 40 = 50. Total = 60 + 50 + 50 = 160.\n(c) None = 300 − 230 = 70.\n(d) Only PHP = 50.",
+   "q": "Verify De Morgan's laws for U = {1, 2, 3, …, 20}, A = {2, 4, 6, …, 20} and B = {1, 3, 5, …, 19}.",
+   "a": "A ∪ B = U, so (A ∪ B)′ = ∅; A′ = B and B′ = A, so A′ ∩ B′ = B ∩ A = ∅. Hence (A ∪ B)′ = A′ ∩ B′.\nA ∩ B = ∅, so (A ∩ B)′ = U; A′ ∪ B′ = B ∪ A = U. Hence (A ∩ B)′ = A′ ∪ B′.",
    "m": 4,
-   "src": "Review Exercise 3, Q16"
+   "src": "Review Exercise 3, Q7"
   },
   {
    "q": "State the principle of inclusion and exclusion for two and three sets. In a class of 55 students, 34 like cricket and 30 like hockey; every student likes at least one game. How many like both?",
