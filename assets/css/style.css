@@ -799,3 +799,54 @@ details.acc>summary .tag{background:rgba(255,255,255,.16);color:#fff;border-colo
 details.acc>summary .btn{background:#fff;color:#190A05;border-color:#fff}
 details.acc .acc-b{padding:6px 16px 16px}
 details.acc .acc-b h3{margin-top:18px}
+
+/* ---- theme v9: animated brown wave, dark brown bar, animated hero illustration ---- */
+.hero .hero-wave{position:relative;z-index:1;height:64px;margin:-30px 0 -1px;background:none;-webkit-mask:none;mask:none;overflow:hidden;pointer-events:none}
+.hero-wave .w{position:absolute;left:0;bottom:0;width:200%;height:100%;display:block}
+.hero-wave .w1{fill:rgba(74,42,28,.65);animation:waveL 14s linear infinite}
+.hero-wave .w2{fill:#190A05;animation:waveR 9s linear infinite}
+@keyframes waveL{to{transform:translateX(-50%)}}
+@keyframes waveR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.band{background:linear-gradient(to right,#190A05,#3a1a10,#190A05);color:#fff;font-weight:700;margin-top:-1px;box-shadow:none;border-bottom:3px solid #870000}
+.band i{color:#d9b8a8}
+.hero-art{display:flex;justify-content:center;align-items:center}
+.hero-art svg{width:100%;max-width:470px;height:auto;overflow:visible;filter:drop-shadow(0 18px 30px rgba(0,0,0,.28))}
+.hero-art .ha-book{animation:haFloat 6s ease-in-out infinite}
+.hero-art .ha-cap{animation:haFloat 5s ease-in-out -1.2s infinite}
+.hero-art .ha-pencil{animation:haWrite 4s ease-in-out infinite;transform-origin:0 0}
+.hero-art .ha-badge{animation:haFloat 5.5s ease-in-out -2s infinite}
+.hero-art .ha-tick{stroke-dasharray:60;stroke-dashoffset:60;animation:haTick 3.6s ease-in-out infinite}
+.hero-art .ha-bars rect{transform-box:fill-box;transform-origin:bottom;animation:haBar 3s ease-in-out infinite}
+.hero-art .ha-bars rect:nth-child(2){animation-delay:.25s}.hero-art .ha-bars rect:nth-child(3){animation-delay:.5s}
+.hero-art .ha-orbit{transform-origin:230px 215px;animation:haSpin 16s linear infinite}
+.hero-art .ha-orbit.o2{animation-duration:11s;animation-direction:reverse}
+.hero-art .ha-ring.r1{transform-origin:230px 215px;animation:haSpin 60s linear infinite}
+.hero-art .ha-chip{animation:haFloat 4.6s ease-in-out infinite}
+.hero-art .ha-chip.c2{animation-delay:-1.5s}.hero-art .ha-chip.c3{animation-delay:-3s}
+.hero-art .ha-dots circle{animation:haTwinkle 2.6s ease-in-out infinite}
+.hero-art .ha-dots circle:nth-child(even){animation-delay:-1.3s}
+@keyframes haFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes haWrite{0%,100%{transform:translate(372px,150px) rotate(28deg)}50%{transform:translate(364px,158px) rotate(22deg)}}
+@keyframes haTick{0%,15%{stroke-dashoffset:60}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:60}}
+@keyframes haBar{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.55)}}
+@keyframes haSpin{to{transform:rotate(360deg)}}
+@keyframes haTwinkle{0%,100%{opacity:.25}50%{opacity:1}}
+@media (max-width:991px){.hero-art svg{max-width:340px}}
+@media (prefers-reduced-motion:reduce){.hero-wave .w,.hero-art *{animation:none!important}}
+/* hero: black gradient (was red) */
+.hero{background:#000;background:linear-gradient(160deg,#000 0%,#0f0705 55%,#2a120a 100%)}
+.hero-wave .w1{fill:rgba(135,0,0,.5)}
+.hero{background:linear-gradient(160deg,#000 0%,#1a0a05 50%,#3a1a10 100%)}
+.hero-wave .w{max-width:none!important}
+.band{background:#190A05}
+
+/* Fluent System Icons (MIT, Microsoft) */
+.fi{width:20px;height:20px;flex:none;display:inline-block;vertical-align:middle}
+.lbl-i{display:inline-flex;vertical-align:middle;margin-right:6px;color:#870000}
+.lbl-i .fi{width:18px;height:18px}
+.combo .chev{display:inline-flex;color:#870000}
+.combo .chev .fi{width:18px;height:18px;transition:transform .2s}
+.combo input[aria-expanded=true]+.chev .fi{transform:rotate(180deg)}
+.p-caret{display:inline-flex;font-size:inherit;opacity:.85}
+.p-caret .fi{transition:transform .2s}
+.p-caret .fi{width:16px;height:16px}

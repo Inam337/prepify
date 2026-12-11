@@ -96,7 +96,7 @@
     if (u) {
       var nm = u.name || u.email || "User", ini = nm.trim().split(/\s+/).map(function (w) { return w[0]; }).slice(0, 2).join("").toUpperCase() || "U";
       profile = '<div class="profile" id="profile"><button class="profile-btn" id="pbtn" type="button" aria-haspopup="true" aria-expanded="false">' +
-        '<span class="avatar" aria-hidden="true">' + esc(ini) + '</span><span class="p-name">' + esc(nm.split(" ")[0]) + '</span><span class="p-caret" aria-hidden="true">▾</span></button>' +
+        '<span class="avatar" aria-hidden="true">' + esc(ini) + '</span><span class="p-name">' + esc(nm.split(" ")[0]) + '</span><span class="p-caret" aria-hidden="true"><svg class="fi" viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M15.8537 7.64582C16.0493 7.84073 16.0499 8.15731 15.855 8.35292L10.39 13.8374C10.1751 14.0531 9.82574 14.0531 9.6108 13.8374L4.14582 8.35292C3.9509 8.15731 3.95147 7.84073 4.14708 7.64582C4.34269 7.4509 4.65927 7.45147 4.85418 7.64708L10.0004 12.8117L15.1466 7.64708C15.3415 7.45147 15.6581 7.4509 15.8537 7.64582Z"/></svg></span></button>' +
         '<div class="profile-menu" id="pmenu" role="menu"><div class="pm-head"><span class="avatar lg" aria-hidden="true">' + esc(ini) + '</span><div><b>' + esc(nm) + '</b>' +
         '<small>' + esc(u.email || "") + '</small><span class="tag ' + (admin ? "gold" : "") + '">' + (admin ? "Admin" : esc(u.klass ? "Class " + u.klass : "Student")) + '</span></div></div>' +
         (u.school ? '<div class="pm-row">🏫 ' + esc(u.school) + '</div>' : "") +
