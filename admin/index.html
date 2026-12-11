@@ -45,11 +45,17 @@
       var h = "";
       liveSubjects.forEach(function (x) {
         var k = x[0], s = x[1], key = k.id + "-" + s.id, list = cur[key] || [];
-        h += '<h3 style="margin:22px 0 10px;color:var(--navy)">' + k.name + " – " + s.name + '</h3><div class="table-wrap"><table class="t"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Subjective paper</th></tr></thead><tbody>';
+        h += '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 10px"><h3 style="margin:0;color:var(--navy)">' + k.name + " – " + s.name + '</h3><button type="button" class="btn btn-outline btn-sm copyall" data-k="' + key + '">Copy all form links</button></div>' +
+          '<div class="table-wrap"><table class="t"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Microsoft Form link</th><th>PDFs – download</th></tr></thead><tbody>';
         s.chapters.forEach(function (c) {
-          h += '<tr><td><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td><td>" + (c.subj ? '<span class="tag live">Ready</span>' : '<span class="tag soon">Not made yet</span>') + "</td></tr>";
+          var pdf = function (href, label, cls) { return '<a class="btn ' + cls + ' btn-sm" href="../' + href + '" download>⬇ ' + label + "</a>"; };
+          h += '<tr><td><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td>" +
+            '<td><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form) + '</a><div style="margin-top:6px"><button type="button" class="btn btn-outline btn-sm copy" data-u="' + App.esc(c.form) + '">Copy link</button></div></td>' +
+            '<td class="acts">' + pdf(c.paper, "MCQ paper", "btn-outline") + pdf(c.key, "MCQ key", "btn-outline") + (c.subj ? pdf(c.subj, "Subjective paper", "btn-gold") + pdf(c.subjKey, "Marking scheme", "btn-gold") : '<span class="tag soon">Subjective: not made</span>') + "</td></tr>";
         });
         h += "</tbody></table></div>";
+        h += '<h3 style="margin:22px 0 10px;color:var(--navy)">Model papers (objective)</h3><div class="table-wrap"><table class="t"><tbody>' + (s.modelPapers || []).map(function (m) {
+          return "<tr><td><b>Set " + m.set + "</b> – " + App.esc(m.title) + '</td><td class="acts"><a class="btn btn-outline btn-sm" href="../' + m.paper + '" download>⬇ Paper</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" download>⬇ Key</a></td></tr>'; }).join("") + "</tbody></table></div>";
       });
       document.getElementById("pub").innerHTML = h;
       var js = "  current: " + JSON.stringify(cur).replace(/"([^"]+)":/g, '"$1": ').replace(/,"/g, ', "') + "\n";
@@ -61,6 +67,15 @@
       if (e.target.checked && i < 0) l.push(n); if (!e.target.checked && i > -1) l.splice(i, 1);
       l.sort(function (a, b) { return a - b; }); cur[key] = l;
       localStorage.setItem("prepify_admin_draft", JSON.stringify(cur)); render();
+    });
+    function copyText(t, btn) {
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { var o = btn.textContent; btn.textContent = "Copied ✓"; setTimeout(function () { btn.textContent = o; }, 1500); }, function () { window.prompt("Copy:", t); });
+    }
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest(".copy"); if (b) return copyText(b.dataset.u, b);
+      b = e.target.closest(".copyall"); if (!b) return;
+      var x = liveSubjects.filter(function (y) { return y[0].id + "-" + y[1].id === b.dataset.k; })[0];
+      copyText(x[1].chapters.map(function (c) { return "Chapter " + c.n + " – " + c.title + "\n" + c.form; }).join("\n\n"), b);
     });
     document.getElementById("copy").onclick = function () { var t = document.getElementById("code"); t.select(); document.execCommand("copy"); this.textContent = "Copied"; };
     render();
