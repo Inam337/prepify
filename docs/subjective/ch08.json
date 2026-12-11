@@ -1,0 +1,105 @@
+{
+ "chapter": 8,
+ "title": "Magnetism",
+ "time": "90 Minutes",
+ "short": [
+  {
+   "q": "What are temporary and permanent magnets?",
+   "a": "A temporary magnet keeps its magnetism only while it is in a magnetic field or carries current, e.g. soft iron, an electromagnet. A permanent magnet keeps its magnetism for a long time, e.g. steel or alnico magnets."
+  },
+  {
+   "q": "Define magnetic field of a magnet.",
+   "a": "The region around a magnet in which another magnet or a magnetic material experiences a force."
+  },
+  {
+   "q": "What are magnetic lines of force?",
+   "a": "Imaginary lines that show the direction of the magnetic field. Outside the magnet they run from the N-pole to the S-pole; the tangent to a line at a point gives the direction of the field there."
+  },
+  {
+   "q": "Which type of magnetic field is formed by a current-carrying long coil?",
+   "a": "A long current-carrying coil (solenoid) produces a field like that of a bar magnet: strong and nearly uniform inside the coil, directed along its axis."
+  },
+  {
+   "q": "Electric current produces a magnetic field. Is the reverse process true? Give an example.",
+   "a": "Yes. A changing magnetic field can produce an e.m.f./current (electromagnetic induction). Example: moving a bar magnet in and out of a coil connected to a galvanometer makes the needle deflect; this is the principle of the generator."
+  },
+  {
+   "q": "What is meant by induced magnetism?",
+   "a": "The temporary magnetism produced in a magnetic material (e.g. an iron nail) when it is placed near or touches a magnet."
+  },
+  {
+   "q": "State the law of magnetic poles.",
+   "a": "Like poles repel each other and unlike poles attract each other."
+  },
+  {
+   "q": "What is an electromagnet? Name two uses.",
+   "a": "An electromagnet is a temporary magnet made by passing current through an insulated coil wound on a soft-iron core. Uses: electric bell and cranes for lifting iron scrap."
+  },
+  {
+   "q": "How is the direction of the magnetic field at a point determined?",
+   "a": "The direction of the field at a point is the direction of the force on a free N-pole placed there (the direction in which the N-pole of a small compass needle points)."
+  },
+  {
+   "q": "How is the relative strength of a magnetic field represented by field lines?",
+   "a": "By the spacing of the lines: where the lines are crowded together (near the poles) the field is strong; where they are far apart the field is weak."
+  },
+  {
+   "q": "Name three ferromagnetic materials.",
+   "a": "Iron, cobalt and nickel (and alloys such as steel); they are strongly attracted by magnets and can be magnetised."
+  },
+  {
+   "q": "What is a solenoid?",
+   "a": "A long cylindrical coil of many turns of insulated wire. When current flows through it, it behaves like a bar magnet."
+  },
+  {
+   "q": "Why does a freely suspended bar magnet always come to rest pointing north-south?",
+   "a": "The Earth behaves like a huge magnet. Its magnetic field exerts a turning force on the suspended magnet, so its N-pole settles towards geographic north."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe the strength of a magnetic field in terms of magnetic lines of force.",
+     "m": 4,
+     "a": "The strength of a magnetic field is shown by how close the field lines are drawn: crowded lines mean a strong field, widely spaced lines a weak field. Lines leave the N-pole and enter the S-pole, form closed loops, never cross each other, and are most crowded at the poles."
+    },
+    {
+     "q": "Explain it by drawing a few diagrams for the fields as examples.",
+     "m": 4,
+     "a": "(i) Bar magnet: lines leave the N-pole, curve round and enter the S-pole; densest near the poles. (ii) Unlike poles facing each other: lines pass straight from N to S across the gap, giving a strong, nearly uniform field. (iii) Like poles facing each other: lines push apart and there is a neutral point (zero field) between them. (Student must draw the three diagrams.)"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What is a circuit breaker?",
+     "m": 4,
+     "a": "A circuit breaker is an automatic switch that opens (trips) an electric circuit when the current rises above a safe value because of overload or a short circuit. Unlike a fuse it can be reset and used again."
+    },
+    {
+     "q": "Describe its working with the help of a diagram.",
+     "m": 4,
+     "a": "The current flows through a coil (electromagnet) in series with the circuit. When the current exceeds the safe value the electromagnet becomes strong enough to pull a soft-iron armature, which releases a spring-loaded contact and breaks the circuit. After the fault is removed the switch is reset by hand to close the circuit again. (Diagram: contacts, coil, soft-iron armature, spring, reset button.)"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "How can you identify whether an object is a magnet or a magnetic material?",
+     "m": 4,
+     "a": "Bring one pole of a known magnet near the ends of the object. If one end is repelled (and the other attracted) the object is a magnet. If both ends are only attracted the object is just a magnetic material such as iron. Repulsion is the sure test of magnetism."
+    },
+    {
+     "q": "Explain the statement: a magnet attracts only a magnet.",
+     "m": 4,
+     "a": "The statement means that only repulsion proves that an object is a magnet. A magnet attracts both another magnet (unlike poles) and unmagnetised magnetic materials (by induced magnetism), but it repels only another magnet (like poles)."
+    }
+   ]
+  }
+ ],
+ "numerical": [],
+ "take": 12
+}

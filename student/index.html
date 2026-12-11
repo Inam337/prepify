@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Page – Prepify</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<section class="page-head"><div class="container"><h1 id="hi">Welcome</h1><p id="who"></p></div></section>
+<section class="section">
+  <div class="container">
+    <div class="prog-row" id="prog"></div>
+    <h2 style="margin:0 0 6px;color:var(--navy)">⚛️ Physics – Current Test</h2>
+    <p class="sub" id="sub">The test your teacher has opened for you right now.</p>
+    <div id="out"></div>
+    <p class="notice blue" style="margin-top:26px">More subjects will appear here as your teacher opens them.</p>
+  </div>
+</section>
+<footer id="site-footer"></footer>
+
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" data-root="../"></script>
+<script>
+  if (App.require()) {
+    if (App.Auth.isAdmin()) { location.replace("../admin/"); }
+    else {
+      var user = App.Auth.user();
+      App.header("student"); App.footer();
+      document.getElementById("hi").textContent = "Welcome, " + user.name.split(" ")[0] + "!";
+      document.getElementById("who").textContent = user.klass + " Class · " + user.school;
+      var CUR = PREPIFY_CONFIG.current || {};
+      var k = PREPIFY.classes.filter(function (x) { return x.short === user.klass; })[0] || PREPIFY.classes[0];
+      var s = k.subjects.filter(function (x) { return x.id === "physics"; })[0];
+      var out = document.getElementById("out");
+      function render() {
+        var open = (s.status === "live") ? s.chapters.filter(function (c) { return (CUR[k.id + "-" + s.id] || []).indexOf(c.n) > -1; }) : [];
+        var prog = App.Progress.all(), done = open.filter(function (c) { return prog[k.id + "-" + s.id + "-" + c.n]; }).length;
+        document.getElementById("prog").innerHTML = open.length ? "<b>" + done + " / " + open.length + ' test done</b><div class="progress"><i style="width:' + Math.round(done / open.length * 100) + '%"></i></div>' : "";
+        if (!open.length) { out.innerHTML = '<div class="notice blue"><b>No physics test is open right now.</b> Your teacher will publish the next one here.</div>'; return; }
+        out.innerHTML = open.map(function (c) {
+          var id = k.id + "-" + s.id + "-" + c.n;
+          return '<div class="card live chap"><div class="chap-head"><span class="chap-no">Chapter ' + c.n + '</span><h3>' + App.esc(c.title) + '</h3><span class="tag live">Open now</span></div>' +
+            '<div class="chap-row"><div><b>Part 1 – ' + c.mcqs + ' MCQs (online)</b><div class="meta" style="margin:2px 0 0">Microsoft Forms link:</div><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form) + '</a></div>' +
+            '<div class="acts"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="' + c.form + '">Start test</a><button type="button" class="btn btn-outline btn-sm copy" data-u="' + App.esc(c.form) + '">Copy link</button></div></div>' +
+            '<div class="chap-row"><div><b>MCQ paper – PDF</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · printable</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + c.paper + '" target="_blank">Open PDF</a></div></div>' +
+            (c.subj ? '<div class="chap-row"><div><b>Part 2 – Subjective paper (40 marks)</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · short, long and numerical</div></div><div class="acts"><a class="btn btn-gold btn-sm" href="../' + c.subj + '" target="_blank">Open PDF</a></div></div>' : "") +
+            '<label style="display:flex;gap:8px;align-items:center;margin-top:14px;color:var(--muted);font-size:.9rem"><input class="done-box" type="checkbox" data-id="' + id + '"' + (prog[id] ? " checked" : "") + "> I have finished this test</label></div>";
+        }).join("") + '<p class="notice" style="margin-top:22px">Answer all 40 MCQs, fill Candidate Name, Roll No and School at the end, then submit. Your teacher will share your marks.</p>';
+      }
+      document.addEventListener("click", function (e) {
+        var b = e.target.closest(".copy"); if (!b) return;
+        (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.u) : Promise.reject()).then(function () { b.textContent = "Copied"; }, function () { window.prompt("Copy this link:", b.dataset.u); });
+      });
+      document.addEventListener("change", function (e) { if (e.target.classList.contains("done-box")) { App.Progress.toggle(e.target.dataset.id); render(); } });
+      render();
+    }
+  }
+</script>
+</body>
+</html>

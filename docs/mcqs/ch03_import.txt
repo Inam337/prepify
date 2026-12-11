@@ -1,0 +1,280 @@
+1. When we kick a stone, we get hurt. This is due to:
+A. inertia
+B. velocity
+C. momentum
+D. reaction
+Answer: D
+
+2. Which of the following is a non-contact force?
+A. Friction
+B. Air resistance
+C. Electrostatic force
+D. Tension in a string
+Answer: C
+
+3. Conservation of linear momentum is equivalent to:
+A. Newton's first law of motion
+B. Newton's third law of motion
+C. Newton's second law of motion
+D. none of these
+Answer: B
+
+4. A lubricant reduces friction between moving parts because it:
+A. decreases the temperature only
+B. acts as ball bearings
+C. provides rolling friction
+D. prevents direct contact of the surfaces
+Answer: D
+
+5. Two identical balls collide head-on, the second ball being initially at rest. After the collision:
+A. both balls stop
+B. the striking ball stops and the other moves with the same speed
+C. the striking ball keeps its speed
+D. the second ball stays at rest
+Answer: B
+
+6. A force is defined as a push or pull that:
+A. only stops a body
+B. only starts a body moving
+C. starts, stops or changes the magnitude and direction of velocity of a body
+D. only changes the mass of a body
+Answer: C
+
+7. Which one of the following is a contact force?
+A. Gravitational force
+B. Magnetic force
+C. Electrostatic force
+D. Friction
+Answer: D
+
+8. The value of the constant of gravitation G is:
+A. 6.67 x 10⁻¹¹ N m² kg⁻²
+B. 6.67 x 10¹¹ N m² kg⁻²
+C. 9.8 N kg⁻¹
+D. 10 m s⁻²
+Answer: A
+
+9. According to Newton's law of gravitation, the force between two masses m1 and m2 at distance r is:
+A. F = G m1 m2 r
+B. F = G m1 m2 / r²
+C. F = G r² / (m1 m2)
+D. F = m1 m2 / G r
+Answer: B
+
+10. Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:
+A. it is heavy
+B. it is acted upon by some external force
+C. it is moving fast
+D. its mass is large
+Answer: B
+
+11. The property of a body to maintain its state of rest or of uniform motion in a straight line is called:
+A. momentum
+B. weight
+C. inertia
+D. friction
+Answer: C
+
+12. When a fast-moving bus stops suddenly, the passengers tend to bend forward because of:
+A. friction
+B. inertia
+C. reaction force of seat
+D. gravity
+Answer: B
+
+13. According to Newton's second law, the acceleration produced in a body is:
+A. directly proportional to force and inversely proportional to mass
+B. directly proportional to mass and force
+C. inversely proportional to force and mass
+D. independent of force
+Answer: A
+
+14. The mathematical form of Newton's second law of motion is:
+A. F = m / a
+B. F = ma
+C. F = a / m
+D. F = m + a
+Answer: B
+
+15. One newton is equal to:
+A. 1 kg m
+B. 1 kg m/s
+C. 1 kg m/s²
+D. 1 kg/s²
+Answer: C
+
+16. A 10 kg block on a smooth horizontal surface is acted on by a horizontal force of 5 N. Its acceleration is:
+A. 50 m/s²
+B. 2 m/s²
+C. 0.5 m/s²
+D. 5 m/s²
+Answer: C
+
+17. What force is required to increase the velocity of an 800 kg car from 10 m/s to 30 m/s in 10 seconds?
+A. 800 N
+B. 1600 N
+C. 3200 N
+D. 16 000 N
+Answer: B
+
+18. Newton's third law of motion states that for every action there is always:
+A. a greater reaction
+B. an equal and opposite reaction
+C. a smaller reaction
+D. a reaction in the same direction
+Answer: B
+
+19. Action and reaction forces never balance each other because they:
+A. are unequal
+B. act on two different bodies
+C. act on the same body
+D. act in the same direction
+Answer: B
+
+20. The mass of a body is a measure of the:
+A. force of gravity on it
+B. quantity of matter in it
+C. pull of the Earth
+D. volume of the body
+Answer: B
+
+21. The weight of a body is given by:
+A. w = m / g
+B. w = g / m
+C. w = mg
+D. w = m + g
+Answer: C
+
+22. A person has a mass of 80 kg. His weight on the Earth (g = 10 m/s²) is:
+A. 8 N
+B. 80 N
+C. 800 N
+D. 128 N
+Answer: C
+
+23. The same 80 kg person on the Moon (g = 1.6 m/s²) has a weight of:
+A. 128 N
+B. 800 N
+C. 80 N
+D. 12.8 N
+Answer: A
+
+24. Which quantity does NOT change from place to place?
+A. weight
+B. mass
+C. gravitational field strength
+D. force of gravity
+Answer: B
+
+25. The force that opposes the relative motion of two surfaces in contact is called:
+A. thrust
+B. friction
+C. tension
+D. weight
+Answer: B
+
+26. The maximum value of static friction (just before the body starts sliding) is called:
+A. rolling friction
+B. limiting friction
+C. kinetic friction
+D. drag
+Answer: B
+
+27. Rolling friction is about ____ times smaller than sliding friction.
+A. ten
+B. one hundred
+C. one thousand
+D. two
+Answer: B
+
+28. Which of the following is a method to reduce friction?
+A. Making surfaces rough
+B. Using oil or grease between moving parts
+C. Increasing contact area
+D. Removing wheels
+Answer: B
+
+29. The constant velocity reached by a freely falling object when air resistance balances its weight is called:
+A. terminal velocity
+B. instantaneous velocity
+C. uniform acceleration
+D. escape velocity
+Answer: A
+
+30. The momentum of a moving body is the product of its:
+A. mass and acceleration
+B. force and time
+C. mass and velocity
+D. weight and distance
+Answer: C
+
+31. The SI unit of momentum is:
+A. kg m/s
+B. kg m/s²
+C. N m
+D. N/s
+Answer: A
+
+32. The impulse of a force is equal to the:
+A. change in momentum
+B. change in mass
+C. change in weight
+D. total distance
+Answer: A
+
+33. Newton's second law in terms of momentum states that force is equal to the:
+A. momentum x time
+B. rate of change of momentum
+C. mass x velocity²
+D. change of mass
+Answer: B
+
+34. A 15 g bullet is fired with a velocity of 150 m/s. Its momentum is:
+A. 2250 kg m/s
+B. 22.5 kg m/s
+C. 2.25 kg m/s
+D. 0.225 kg m/s
+Answer: C
+
+35. A cricketer draws his hands backward while catching a fast ball. This increases the ____ and decreases the ____ on the hands.
+A. force, time
+B. time, force
+C. mass, velocity
+D. velocity, mass
+Answer: B
+
+36. The principle of conservation of momentum states that for an isolated system, the total momentum:
+A. increases with time
+B. decreases with time
+C. remains constant if no external force acts
+D. is always zero
+Answer: C
+
+37. A 3 kg ball moving at 5 m/s collides with a stationary 2 kg ball and they move together. Their common velocity is:
+A. 3 m/s
+B. 5 m/s
+C. 1.5 m/s
+D. 7.5 m/s
+Answer: A
+
+38. A 5 g bullet is fired at 300 m/s from a gun of mass 10 kg. The recoil speed of the gun is:
+A. 1.5 m/s
+B. 0.15 m/s
+C. 15 m/s
+D. 0.015 m/s
+Answer: B
+
+39. A cyclist and bicycle have a total mass of 60 kg. Starting from rest, a force of 90 N acts for 8 s, and then the cyclist moves at constant speed for another 8 s. The total distance is:
+A. 48 m
+B. 96 m
+C. 144 m
+D. 192 m
+Answer: C
+
+40. Two skaters of 60 kg and 80 kg push off each other on frictionless ice. If the 60 kg skater gains 4 m/s, the 80 kg skater moves at:
+A. 3 m/s in the same direction
+B. 3 m/s in the opposite direction
+C. 4 m/s in the opposite direction
+D. 5.3 m/s in the same direction
+Answer: B
+

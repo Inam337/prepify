@@ -1,0 +1,486 @@
+{
+ "chapter": 6,
+ "title": "Mechanical Properties of Matter",
+ "questions": [
+  {
+   "q": "A force that changes the size or shape of an object is called a:",
+   "o": [
+    "restoring force",
+    "deforming force",
+    "balanced force",
+    "frictional force"
+   ],
+   "a": 1,
+   "src": "Chapter - 6.1",
+   "why": "A deforming force produces change in size or shape."
+  },
+  {
+   "q": "An object is said to be elastic if, after removal of the deforming force, it:",
+   "o": [
+    "remains permanently deformed",
+    "breaks into pieces",
+    "becomes harder",
+    "restores its original size and shape"
+   ],
+   "a": 3,
+   "src": "Short Question 6.5",
+   "why": "This property is elasticity."
+  },
+  {
+   "q": "Beyond the elastic limit, a stretched spring:",
+   "o": [
+    "does not regain its original length",
+    "always regains its length",
+    "obeys Hooke's law more closely",
+    "becomes shorter"
+   ],
+   "a": 0,
+   "src": "Chapter - 6.1",
+   "why": "Permanent deformation occurs beyond the elastic limit."
+  },
+  {
+   "q": "Hooke's law states that within the elastic limit, the extension of a spring is directly proportional to the:",
+   "o": [
+    "mass of the spring",
+    "length of the spring",
+    "applied force",
+    "density of the spring"
+   ],
+   "a": 2,
+   "src": "Chapter - 6.2",
+   "why": "F is proportional to x."
+  },
+  {
+   "q": "The mathematical form of Hooke's law is:",
+   "o": [
+    "F = k / x",
+    "F = k x^2",
+    "F = x / k",
+    "F = k x"
+   ],
+   "a": 3,
+   "src": "Chapter - 6.2",
+   "why": "k is the spring constant."
+  },
+  {
+   "q": "The spring constant is a measure of the spring's stiffness and its SI unit is:",
+   "o": [
+    "N m",
+    "N m^-1",
+    "N",
+    "kg m^-1"
+   ],
+   "a": 1,
+   "src": "Chapter - 6.2",
+   "why": "k = F / x."
+  },
+  {
+   "q": "The force-extension graph of a spring within its elastic limit is:",
+   "o": [
+    "a straight line through the origin",
+    "a curve through the origin",
+    "a horizontal line",
+    "a circle"
+   ],
+   "a": 0,
+   "src": "Chapter - 6.2",
+   "why": "F = kx gives a straight line; its slope is k."
+  },
+  {
+   "q": "The slope of the force-extension graph of a spring gives its:",
+   "o": [
+    "weight",
+    "density",
+    "spring constant",
+    "extension"
+   ],
+   "a": 2,
+   "src": "Chapter - 6.2",
+   "why": "Slope = F / x = k."
+  },
+  {
+   "q": "A spring is stretched by 20 mm by a load of 40 N. The spring constant is:",
+   "o": [
+    "200 N/m",
+    "2000 N/m",
+    "0.5 N/m",
+    "800 N/m"
+   ],
+   "a": 1,
+   "src": "Numerical Problem 6.1",
+   "why": "k = 40 / 0.020 = 2000 N/m."
+  },
+  {
+   "q": "For the same spring (k = 2000 N/m), an object causes an extension of 16 mm. Its weight is:",
+   "o": [
+    "320 N",
+    "3.2 N",
+    "125 N",
+    "32 N"
+   ],
+   "a": 3,
+   "src": "Numerical Problem 6.1",
+   "why": "F = kx = 2000 x 0.016 = 32 N."
+  },
+  {
+   "q": "A wire is stretched by a weight w. If the diameter of the wire is reduced to half, the extension becomes:",
+   "o": [
+    "four times",
+    "one half",
+    "double",
+    "one fourth"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 6.1",
+   "why": "Area becomes one fourth, so extension becomes four times."
+  },
+  {
+   "q": "When a spring is compressed, it possesses:",
+   "o": [
+    "kinetic energy",
+    "internal energy only",
+    "potential energy",
+    "heat energy"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 6.7",
+   "why": "Elastic potential energy is stored in it."
+  },
+  {
+   "q": "Density of a substance is defined as its:",
+   "o": [
+    "volume per unit mass",
+    "weight per unit area",
+    "force per unit area",
+    "mass per unit volume"
+   ],
+   "a": 3,
+   "src": "Chapter - 6.3",
+   "why": "Density = mass / volume."
+  },
+  {
+   "q": "The SI unit of density is:",
+   "o": [
+    "kg m^-3",
+    "g cm^-3 only",
+    "N m^-2",
+    "kg m^-2"
+   ],
+   "a": 0,
+   "src": "Chapter - 6.3",
+   "why": "Density = kg / m^3."
+  },
+  {
+   "q": "The mass of 5 litres of milk is 4.5 kg. Its density in SI units is:",
+   "o": [
+    "9 kg m^-3",
+    "900 kg m^-3",
+    "0.9 kg m^-3",
+    "22.5 kg m^-3"
+   ],
+   "a": 1,
+   "src": "Numerical Problem 6.2",
+   "why": "5 L = 0.005 m^3, density = 4.5 / 0.005 = 900 kg/m^3."
+  },
+  {
+   "q": "A block of density 8000 kg m^-3 has a volume of 60 cm^3. Its mass is:",
+   "o": [
+    "4.8 kg",
+    "48 kg",
+    "0.48 kg",
+    "0.048 kg"
+   ],
+   "a": 2,
+   "src": "Numerical Problem 6.4",
+   "why": "m = 8000 x 60 x 10^-6 = 0.48 kg."
+  },
+  {
+   "q": "An iron block 3 cm x 2 cm x 2 cm has a mass of 94 g. The density of iron is:",
+   "o": [
+    "7800 kg m^-3",
+    "780 kg m^-3",
+    "7.8 kg m^-3",
+    "78 000 kg m^-3"
+   ],
+   "a": 0,
+   "src": "Chapter - Example 6.1",
+   "why": "94 g / 12 cm^3 = 7.8 g/cm^3 = 7800 kg/m^3."
+  },
+  {
+   "q": "The volume of an irregular solid that does not dissolve in water can be found by:",
+   "o": [
+    "measuring its length only",
+    "weighing it in air",
+    "measuring its temperature",
+    "the rise in water level in a measuring cylinder"
+   ],
+   "a": 3,
+   "src": "Chapter - 6.3",
+   "why": "The rise in level equals the volume of the solid."
+  },
+  {
+   "q": "Pressure is defined as the force acting normally on a:",
+   "o": [
+    "unit volume",
+    "unit area of a surface",
+    "unit length",
+    "unit mass"
+   ],
+   "a": 1,
+   "src": "Chapter - 6.4",
+   "why": "P = F / A."
+  },
+  {
+   "q": "The SI unit of pressure is the:",
+   "o": [
+    "newton",
+    "joule",
+    "pascal (N m^-2)",
+    "watt"
+   ],
+   "a": 2,
+   "src": "Chapter - 6.4",
+   "why": "1 Pa = 1 N/m^2."
+  },
+  {
+   "q": "A sharp knife cuts easily because its edge has a:",
+   "o": [
+    "very large area, giving high pressure",
+    "large mass",
+    "very low density",
+    "very small area, giving high pressure"
+   ],
+   "a": 3,
+   "src": "Chapter - 6.4",
+   "why": "Small contact area gives large pressure for the same force."
+  },
+  {
+   "q": "An elephant has thick legs with large flat feet so that the pressure on the ground is:",
+   "o": [
+    "more, because of the large contact area",
+    "less, because of the large contact area",
+    "zero",
+    "unchanged by the area"
+   ],
+   "a": 1,
+   "src": "Short Question 6.1",
+   "why": "P = F / A, so larger area means smaller pressure."
+  },
+  {
+   "q": "A brick of mass 5 kg measures 5 cm x 10 cm x 20 cm (g = 10 m/s^2). The maximum pressure it can exert on a horizontal surface is:",
+   "o": [
+    "1 x 10^4 Pa",
+    "2.5 x 10^3 Pa",
+    "1 x 10^3 Pa",
+    "5 x 10^3 Pa"
+   ],
+   "a": 0,
+   "src": "Numerical Problem 6.5",
+   "why": "Smallest face 50 cm^2: P = 50 N / 0.005 m^2 = 10 000 Pa."
+  },
+  {
+   "q": "Liquids exert pressure:",
+   "o": [
+    "only downward",
+    "only upward",
+    "in all directions, increasing with depth",
+    "only on the sides"
+   ],
+   "a": 2,
+   "src": "Chapter - 6.5",
+   "why": "Liquid pressure acts in all directions and increases with depth."
+  },
+  {
+   "q": "The pressure at depth h in a liquid of density rho is given by:",
+   "o": [
+    "P = rho h / g",
+    "P = rho g h",
+    "P = g h / rho",
+    "P = rho g / h"
+   ],
+   "a": 1,
+   "src": "Chapter - 6.5",
+   "why": "P = rho g h."
+  },
+  {
+   "q": "Two metal plates of areas 2 m^2 and 3 m^2 are placed in a liquid at the same depth. The ratio of the pressures on them is:",
+   "o": [
+    "1 : 1",
+    "2 : 3",
+    "3 : 2",
+    "4 : 9"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 6.3",
+   "why": "Pressure depends on depth and density, not on area."
+  },
+  {
+   "q": "A water tank 2 m deep stands on top of a 20 m high building (rho = 1000 kg/m^3, g = 10 m/s^2). The water pressure at ground level when the tank is full is:",
+   "o": [
+    "2.0 x 10^5 Pa",
+    "2.2 x 10^4 Pa",
+    "2.2 x 10^6 Pa",
+    "2.2 x 10^5 Pa"
+   ],
+   "a": 3,
+   "src": "Chapter - Example 6.3",
+   "why": "P = 22 x 1000 x 10 = 220 000 Pa."
+  },
+  {
+   "q": "The pressure of a 76 cm column of mercury (density 13.6 x 10^3 kg/m^3, g = 10 m/s^2) is about:",
+   "o": [
+    "1.03 x 10^3 Pa",
+    "1.03 x 10^7 Pa",
+    "1.03 x 10^5 Pa",
+    "7.6 x 10^4 Pa"
+   ],
+   "a": 2,
+   "src": "Chapter - Example 6.2",
+   "why": "P = 13 600 x 10 x 0.76 = 1.034 x 10^5 Pa."
+  },
+  {
+   "q": "Water spurts from a hole in the side of a container at right angles to the surface. This shows that liquid pressure produces force:",
+   "o": [
+    "at right angles to the surface",
+    "parallel to the surface",
+    "only upward",
+    "only along the surface"
+   ],
+   "a": 0,
+   "src": "Chapter - 6.5",
+   "why": "Pressure acts normal to the surface."
+  },
+  {
+   "q": "The lowest hole in a water-filled container sprays water farthest because the pressure there is:",
+   "o": [
+    "least, as pressure decreases with depth",
+    "greatest, as pressure increases with depth",
+    "zero",
+    "the same as at the top"
+   ],
+   "a": 1,
+   "src": "Chapter - Activity 6.3",
+   "why": "Liquid pressure increases with depth."
+  },
+  {
+   "q": "The Earth is surrounded by a layer of air that exerts a pressure called:",
+   "o": [
+    "liquid pressure",
+    "gauge pressure",
+    "hydraulic pressure",
+    "atmospheric pressure"
+   ],
+   "a": 3,
+   "src": "Chapter - 6.6",
+   "why": "Air molecules collide with everything and exert force."
+  },
+  {
+   "q": "The standard atmospheric pressure at sea level is about:",
+   "o": [
+    "1.013 x 10^3 Pa",
+    "1.013 x 10^7 Pa",
+    "1.013 x 10^5 Pa",
+    "76 Pa"
+   ],
+   "a": 2,
+   "src": "Chapter - 6.6",
+   "why": "About 101 kPa."
+  },
+  {
+   "q": "As we go higher above sea level, the atmospheric pressure:",
+   "o": [
+    "increases",
+    "decreases",
+    "stays the same",
+    "becomes infinite"
+   ],
+   "a": 1,
+   "src": "Chapter - 6.6",
+   "why": "Air becomes less dense with altitude."
+  },
+  {
+   "q": "The force exerted by the atmosphere on a rectangular surface 50 cm x 40 cm, when the atmospheric pressure is 100 kPa, is:",
+   "o": [
+    "20 kN",
+    "100 kN",
+    "200 kN",
+    "500 kN"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 6.8",
+   "why": "F = PA = 100 000 x 0.2 = 20 000 N."
+  },
+  {
+   "q": "Pascal's law states that pressure applied at one point of an enclosed fluid is:",
+   "o": [
+    "decreased as it travels",
+    "transmitted only downward",
+    "transmitted equally to all parts of the fluid without loss",
+    "absorbed by the container"
+   ],
+   "a": 2,
+   "src": "Chapter - 6.9",
+   "why": "Statement of Pascal's law."
+  },
+  {
+   "q": "The principle of a hydraulic press is based on:",
+   "o": [
+    "Hooke's law",
+    "conservation of energy",
+    "conservation of momentum",
+    "Pascal's law"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 6.6",
+   "why": "Hydraulic systems use Pascal's law."
+  },
+  {
+   "q": "In a hydraulic press, a small force on the small piston produces a larger force on the large piston because the pressure is the same and the large piston has:",
+   "o": [
+    "a smaller area",
+    "a larger area",
+    "a smaller mass",
+    "no area"
+   ],
+   "a": 1,
+   "src": "Chapter - 6.9",
+   "why": "F2 = F1 x (A2 / A1)."
+  },
+  {
+   "q": "The areas of the small and large pistons of a hydraulic press are 10 cm^2 and 100 cm^2. The force needed on the small piston to lift a car of weight 4000 N is:",
+   "o": [
+    "400 N",
+    "40 N",
+    "4000 N",
+    "40 000 N"
+   ],
+   "a": 0,
+   "src": "Numerical Problem 6.9",
+   "why": "F1 = 4000 x 10 / 100 = 400 N."
+  },
+  {
+   "q": "In a hydraulic brake system, a force of 500 N acts on a piston of area 5 cm^2. The pressure transferred to the brake oil is:",
+   "o": [
+    "1.0 x 10^4 N m^-2",
+    "2.5 x 10^3 N m^-2",
+    "1.0 x 10^5 N m^-2",
+    "1.0 x 10^6 N m^-2"
+   ],
+   "a": 3,
+   "src": "Numerical Problem 6.7",
+   "why": "P = 500 / (5 x 10^-4) = 10^6 Pa."
+  },
+  {
+   "q": "In the same brake system, the force on a second piston of area 20 cm^2 is:",
+   "o": [
+    "125 N",
+    "500 N",
+    "2000 N",
+    "10 000 N"
+   ],
+   "a": 2,
+   "src": "Numerical Problem 6.7",
+   "why": "F2 = P x A2 = 10^6 x 20 x 10^-4 = 2000 N."
+  }
+ ]
+}

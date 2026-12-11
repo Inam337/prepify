@@ -1,0 +1,167 @@
+"""Build subjective chapter paper + marking scheme PDFs.
+Usage: python tools/mk_subjective.py 1   (reads docs/subjective/ch01.json)"""
+import json, re, sys, os
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.units import mm
+from reportlab.lib import colors
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.lib.enums import TA_CENTER, TA_RIGHT
+from reportlab.platypus import NextPageTemplate, BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, Table, TableStyle, KeepTogether, Image
+from reportlab.pdfgen import canvas as cv
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+F='C:/Windows/Fonts/'
+for n,f in (('A','arial'),('AB','arialbd'),('AI','ariali'),('ABI','arialbi')): pdfmetrics.registerFont(TTFont(n,F+f+'.ttf'))
+pdfmetrics.registerFontFamily('A',normal='A',bold='AB',italic='AI',boldItalic='ABI')
+NAVY=colors.HexColor('#0a2259'); BLUE=colors.HexColor('#1478f0'); GOLD=colors.HexColor('#f5a623'); GREY=colors.HexColor('#5b6b8a')
+LOGO=ROOT+'/assets/img/logo-full.png'
+W,H=A4; M=15*mm; HEAD=26*mm; FOOT=18*mm
+
+def fx(s):
+    s=s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
+    return re.sub(r'\^(-?\d+)',lambda m:'<super>'+m.group(1)+'</super>',s)
+def P(n,**k): return ParagraphStyle(n,fontName=k.pop('fontName','A'),**k)
+Q=P('q',fontSize=10.5,leading=13.6)
+QS=P('qs',fontSize=10.5,leading=13.6,leftIndent=26,firstLineIndent=-26)
+SUB=P('sub',fontSize=10.5,leading=13.6,leftIndent=44,firstLineIndent=-18)
+SEC=P('sec',fontName='AB',fontSize=11,leading=14,textColor=colors.white)
+NOTE=P('note',fontSize=9.2,leading=12,textColor=colors.HexColor('#333333'))
+ANS=P('ans',fontSize=9.4,leading=12.4,leftIndent=26,textColor=colors.HexColor('#12365f'))
+
+class NumCanvas(cv.Canvas):
+    def __init__(s,*a,**k): super().__init__(*a,**k); s._p=[]
+    def showPage(s): s._p.append(dict(s.__dict__)); s._startPage()
+    def save(s):
+        n=len(s._p)
+        for st in s._p: s.__dict__.update(st); s.drawFooter(n); super().showPage()
+        super().save()
+    def drawFooter(s,n):
+        s.setStrokeColor(NAVY); s.setLineWidth(1); s.line(M,FOOT-1*mm,W-M,FOOT-1*mm)
+        s.setStrokeColor(GOLD); s.setLineWidth(2); s.line(M,FOOT-1.8*mm,M+40*mm,FOOT-1.8*mm)
+        s.setFillColor(NAVY); s.setFont('AB',7.5)
+        s.drawString(M,FOOT-6*mm,'© 2026 Prepify. All rights reserved.')
+        s.setFont('A',7); s.setFillColor(GREY)
+        s.drawString(M,FOOT-9.6*mm,'Practice paper prepared on the BISE Rawalpindi paper pattern. Not an official board publication; the board is not')
+        s.drawString(M,FOOT-12.6*mm,'affiliated with Prepify. Reproduction or redistribution without written permission is prohibited.')
+        s.setFont('AB',8); s.setFillColor(NAVY); s.drawRightString(W-M,FOOT-6*mm,'Page %d of %d'%(s._pageNumber,n))
+        s.setFont('A',7); s.setFillColor(GREY); s.drawRightString(W-M,FOOT-9.6*mm,'prepify  |  Prepare Smarter. Perform Better.')
+
+def page_deco(title_l,title_r):
+    def f(c,d):
+        c.saveState()
+        c.drawImage(LOGO,M,H-HEAD+2*mm,width=34*mm,height=34*mm*430/1360,mask='auto')
+        c.setFillColor(NAVY); c.setFont('AB',11); c.drawRightString(W-M,H-11*mm,title_l)
+        c.setFont('A',9); c.setFillColor(GREY); c.drawRightString(W-M,H-16*mm,title_r)
+        c.setStrokeColor(NAVY); c.setLineWidth(1.2); c.line(M,H-HEAD+1*mm,W-M,H-HEAD+1*mm)
+        c.setStrokeColor(GOLD); c.setLineWidth(2.4); c.line(M,H-HEAD+0.2*mm,M+40*mm,H-HEAD+0.2*mm)
+        c.restoreState()
+    return f
+
+HEAD1=44*mm
+def first_deco(kind):
+    def f(c,d):
+        c.saveState()
+        c.setFillColor(NAVY); c.rect(0,H-9*mm,W,9*mm,stroke=0,fill=1)
+        c.setFillColor(GOLD); c.rect(0,H-10.2*mm,W,1.2*mm,stroke=0,fill=1)
+        c.setFillColor(colors.white); c.setFont('AB',8.5)
+        c.drawCentredString(W/2,H-5.65*mm,'P R A C T I C E   P A P E R   ·   B I S E   R A W A L P I N D I   P A T T E R N   ·   A N N U A L   2 0 2 6')
+        c.drawImage(LOGO,W/2-18*mm,H-29*mm,width=36*mm,height=36*mm*430/1360,mask='auto')
+        c.setFillColor(NAVY); c.setFont('AB',17); c.drawCentredString(W/2,H-35*mm,'PHYSICS  (CLASS 9th)')
+        c.setFont('A',10); c.setFillColor(GREY); c.drawCentredString(W/2,H-40.5*mm,kind)
+        c.restoreState()
+    return f
+def build(path,title,sub_right,story,kind='Subjective Paper'):
+    d=BaseDocTemplate(path,pagesize=A4,title=title,author='Prepify',leftMargin=M,rightMargin=M)
+    fr=Frame(M,FOOT+2*mm,W-2*M,H-HEAD-FOOT-5*mm,leftPadding=0,rightPadding=0,topPadding=4,bottomPadding=0)
+    fr1=Frame(M,FOOT+2*mm,W-2*M,H-HEAD1-FOOT-3*mm,leftPadding=0,rightPadding=0,topPadding=2,bottomPadding=0)
+    d.addPageTemplates([PageTemplate(id='first',frames=[fr1],onPage=first_deco(kind),autoNextPageTemplate='later'),PageTemplate(id='later',frames=[fr],onPage=page_deco(title,sub_right))])
+    d.build(story,canvasmaker=NumCanvas)
+
+def bar(text,right=''):
+    t=Table([[Paragraph(text,SEC),Paragraph(right,P('r',fontName='AB',fontSize=10,leading=13,textColor=colors.white,alignment=TA_RIGHT))]],colWidths=[130*mm,50*mm])
+    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,-1),NAVY),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),4),('LEFTPADDING',(0,0),(-1,-1),7),('RIGHTPADDING',(0,0),(-1,-1),7)]))
+    return t
+
+def lines(txt,style): return [Paragraph(fx(l),style) for l in txt.split('\n')]
+
+ROM='i ii iii iv v vi vii viii ix x xi xii xiii xiv xv'.split()
+BASE={}
+def scale(k):
+    for st in (Q,QS,SUB,NOTE,ANS):
+        if st not in BASE: BASE[st]=(st.fontSize,st.leading,st.leftIndent,st.firstLineIndent)
+        fs,ld,li,fi=BASE[st]; st.fontSize=fs*k; st.leading=ld*k
+    return lambda x:x*k
+
+def make(n):
+    for k in (1.0,.97,.94,.91,.88,.85,.82,.79):
+        pages=_make(n,k)
+        if pages==1: break
+    print('ch%02d ok, paper pages %d (scale %.2f)'%(n,pages,k))
+
+def _make(n,k):
+    sp=scale(k)
+    d=json.load(open('%s/docs/subjective/ch%02d.json'%(ROOT,n),encoding='utf-8'))
+    out=ROOT+'/assets/papers/9-physics/'
+    ttl='Physics Class 9 - Chapter %d: %s'%(n,d['title'])
+    short,long_,num=d['short'],d['long'],d.get('numerical',[])
+    ns=len(short); take_s=d.get('take',6 if ns==8 else ns)
+    marks_s=2*take_s; marks_l=sum(p['m'] for p in long_[0]['parts'])*2; marks_n=sum(x['m'] for x in num)
+    total=marks_s+marks_l+marks_n
+    qno=2
+    def hdr(key):
+        L9=P('l9',fontName='AB',fontSize=7.5,leading=9,textColor=GREY); V9=P('v9',fontName='AB',fontSize=10.5,leading=13,textColor=NAVY)
+        cell=lambda l,v:[Paragraph(l,L9),Paragraph(v,V9)]
+        ch=Paragraph('<b>Chapter %d:</b> %s'%(n,fx(d['title'])),P('ch',fontSize=11,leading=14,textColor=NAVY,alignment=TA_CENTER))
+        kinds='Short · Long · Numerical' if num else 'Short · Long'
+        info=Table([[cell('TIME ALLOWED',d['time']),cell('MAXIMUM MARKS',str(total)),cell('PAPER',('Marking Scheme' if key else kinds)),cell('SESSION','2026')]],colWidths=[40*mm,36*mm,64*mm,40*mm])
+        info.setStyle(TableStyle([('BOX',(0,0),(-1,-1),1,NAVY),('INNERGRID',(0,0),(-1,-1),.5,colors.HexColor('#b9c6e0')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#f3f7fd')),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),5),('LEFTPADDING',(0,0),(-1,-1),7)]))
+        el=[ch,Spacer(1,5),info]
+        if not key:
+            el.append(Spacer(1,sp(6)))
+            rb=Table([['']*8],colWidths=[6.2*mm]*8,rowHeights=[6.5*mm]); rb.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.7,NAVY)]))
+            left=[Paragraph('Candidate Name: ______________________________',P('c',fontSize=9.5,leading=15)),Paragraph('School: __________________________________',P('c',fontSize=9.5,leading=15))]
+            right=[Paragraph('<b>Roll No.</b>',P('r',fontSize=8.5,leading=10,textColor=NAVY)),rb]
+            box=Table([[left,right]],colWidths=[120*mm,60*mm]); box.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),0)]))
+            el+=[box,Spacer(1,4),Paragraph('<b>Instructions:</b> Write your answers on separate answer sheets. Attempt all questions as directed. Write correct SI units with every numerical answer and show all steps. Marks are shown against each question.',NOTE)]
+        return el+[Spacer(1,sp(6))]
+    def long_block(i,L,key):
+        blk=[Paragraph('<b>Q.2 (%s)</b>'%'ABC'[i],Q)]
+        for j,p in enumerate(L['parts']):
+            lab='' if len(L['parts'])==1 else '<b>(%s)</b>&nbsp;&nbsp;'%'ab'[j]
+            blk.append(Paragraph('%s%s&nbsp;&nbsp;<b>[%d]</b>'%(lab,fx(p['q']),p['m']),SUB))
+            if key: blk+= [Paragraph('<b>Ans.</b> '+fx(p['a']),ANS),Spacer(1,3)]
+        blk.append(Spacer(1,sp(5) if not key else 5)); return KeepTogether(blk)
+    # ---------- question paper
+    S=hdr(False)
+    S.append(bar('Q.1  Short Questions – attempt any %d out of %d'%(take_s,ns),'%d × 2 = %d'%(take_s,marks_s))); S.append(Spacer(1,sp(5)))
+    for i,q in enumerate(short,1): S.append(Paragraph('<b>(%s)</b>&nbsp;&nbsp;%s'%(ROM[i-1],fx(q['q'])),QS)); S.append(Spacer(1,sp(3)))
+    S.append(Spacer(1,sp(4))); S.append(bar('Q.2  Long Questions – attempt any 2 out of %d'%len(long_),'2 × %d = %d'%(marks_l//2,marks_l))); S.append(Spacer(1,sp(5)))
+    for i,L in enumerate(long_): S.append(long_block(i,L,False))
+    if num:
+        uni=len(set(x['m'] for x in num))==1
+        S.append(Spacer(1,sp(3))); S.append(bar('Q.3  Numerical Problems – attempt ALL',('%d × %d = %d'%(len(num),num[0]['m'],marks_n)) if uni else str(marks_n))); S.append(Spacer(1,sp(5)))
+        for i,x in enumerate(num,1):
+            L=x['q'].split('\n'); blk=[Paragraph('<b>(%s)</b>&nbsp;&nbsp;%s&nbsp;&nbsp;<b>[%d]</b>'%(ROM[i-1],fx(L[0]),x['m']),QS)]
+            for l in L[1:]: blk.append(Paragraph(fx(l),ParagraphStyle('np',parent=Q,leftIndent=44)))
+            blk.append(Spacer(1,sp(5))); S.append(KeepTogether(blk))
+    S.append(Spacer(1,sp(5))); S.append(Paragraph('<b>Good Luck!</b>',P('e',fontSize=9,alignment=TA_CENTER,textColor=GREY)))
+    build(out+'ch%02d-subjective.pdf'%n,ttl,'Subjective Test · Paper',S,'Subjective Paper')
+    import pymupdf; pages=len(pymupdf.open(out+'ch%02d-subjective.pdf'%n))
+    # ---------- marking scheme
+    K=hdr(True)
+    K.append(bar('Q.1  Short Questions (any %d)'%take_s,'2 marks each')); K.append(Spacer(1,5))
+    for i,q in enumerate(short,1):
+        K.append(KeepTogether([Paragraph('<b>(%d)</b>&nbsp;&nbsp;%s'%(i,fx(q['q'])),QS),Paragraph('<b>Ans.</b> '+fx(q['a']),ANS),Spacer(1,6)]))
+    K.append(bar('Q.2  Long Questions (any 2)','%d marks each'%(marks_l//2))); K.append(Spacer(1,5))
+    for i,L in enumerate(long_): K.append(long_block(i,L,True))
+    if num:
+        K.append(bar('Q.3  Numerical Problems (all) – solutions','%d marks'%marks_n)); K.append(Spacer(1,5))
+        for i,x in enumerate(num,1):
+            L=x['q'].split('\n'); blk=[Paragraph('<b>(%d)</b>&nbsp;&nbsp;%s <font color="#5b6b8a">[%s · %d marks]</font>'%(i,fx(L[0]),x['src'],x['m']),QS)]
+            for l in L[1:]: blk.append(Paragraph(fx(l),ParagraphStyle('np',parent=Q,leftIndent=44)))
+            blk.append(Paragraph('<b>Solution.</b>',ANS)); blk+= lines(x['a'],ANS); blk.append(Spacer(1,7)); K.append(KeepTogether(blk))
+    build(out+'ch%02d-subjective-key.pdf'%n,ttl,'Marking Scheme · Teacher copy',K,'Marking Scheme · Teacher copy')
+    return pages
+if __name__=='__main__':
+    for a in sys.argv[1:]: make(int(a))

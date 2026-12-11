@@ -1,0 +1,79 @@
+/* Prepify catalogue.
+ * To add a new subject later: copy the "physics" block under the right class,
+ * change id/name/icon, fill `chapters`, and set status:"live".
+ * Files live under assets/books/ and assets/papers/<class>-<subject>/.
+ */
+(function () {
+  var FORMS = {
+    1: "https://forms.cloud.microsoft/r/d4mEpmKJTp",
+    2: "https://forms.cloud.microsoft/r/sMkjxqm7bM",
+    3: "https://forms.cloud.microsoft/r/VM0msnzwr9",
+    4: "https://forms.cloud.microsoft/r/5sSe7dCi8z",
+    5: "https://forms.cloud.microsoft/r/gt426MMPRw",
+    6: "https://forms.cloud.microsoft/r/RCM0EUxMba",
+    7: "https://forms.cloud.microsoft/r/nQd1a91H7X",
+    8: "https://forms.cloud.microsoft/r/ngRVwGUqUU",
+    9: "https://forms.cloud.microsoft/r/bgpdeBbfGg"
+  };
+  // [chapter no, title, BISERWP paper MCQs from this chapter]
+  var PHY9 = [
+    [1, "Physical Quantities and Measurements", 1],
+    [2, "Kinematics", 1],
+    [3, "Dynamics", 2],
+    [4, "Turning Effects of Forces", 2],
+    [5, "Work, Energy and Power", 1],
+    [6, "Mechanical Properties of Matter", 2],
+    [7, "Thermal Properties of Matter", 1],
+    [8, "Magnetism", 1],
+    [9, "Nature of Science", 1]
+  ];
+  var base = "assets/papers/9-physics/";
+  var SUBJ = [1, 2, 3, 4, 5, 6, 7, 8, 9]; // chapters whose subjective paper PDF is ready
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+
+  window.PREPIFY = {
+    board: "BISE Rawalpindi",
+    classes: [
+      {
+        id: "9", name: "9th Class", short: "9th", subjects: [
+          {
+            id: "physics", name: "Physics", icon: "⚛️", status: "live",
+            book: { title: "Physics 9", publisher: "Punjab Textbook Board (EM, 2025-26)", file: "assets/books/9-physics.pdf", size: "36 MB" },
+            chapters: PHY9.map(function (c) {
+              return {
+                n: c[0], title: c[1], mcqs: 40, boardMcqs: c[2],
+                form: FORMS[c[0]],
+                paper: base + "ch" + pad(c[0]) + "-test.pdf",
+                key: base + "ch" + pad(c[0]) + "-key.pdf",
+                subj: SUBJ.indexOf(c[0]) > -1 ? base + "ch" + pad(c[0]) + "-subjective.pdf" : null,
+                subjKey: SUBJ.indexOf(c[0]) > -1 ? base + "ch" + pad(c[0]) + "-subjective-key.pdf" : null
+              };
+            }),
+            modelPapers: ["A", "B", "C"].map(function (s) {
+              return {
+                set: s, title: "Model Paper – Set " + s + " (Objective, 12 MCQs)",
+                paper: base + "model-set-" + s.toLowerCase() + ".pdf",
+                key: base + "model-set-" + s.toLowerCase() + "-key.pdf"
+              };
+            })
+          },
+          { id: "chemistry", name: "Chemistry", icon: "🧪", status: "soon", chapters: [] },
+          { id: "biology", name: "Biology", icon: "🧬", status: "soon", chapters: [] },
+          { id: "maths", name: "Mathematics", icon: "📐", status: "soon", chapters: [] },
+          { id: "computer", name: "Computer Science", icon: "💻", status: "soon", chapters: [] },
+          { id: "english", name: "English", icon: "📖", status: "soon", chapters: [] }
+        ]
+      },
+      {
+        id: "10", name: "10th Class", short: "10th", subjects: [
+          { id: "physics", name: "Physics", icon: "⚛️", status: "soon", chapters: [] },
+          { id: "chemistry", name: "Chemistry", icon: "🧪", status: "soon", chapters: [] },
+          { id: "biology", name: "Biology", icon: "🧬", status: "soon", chapters: [] },
+          { id: "maths", name: "Mathematics", icon: "📐", status: "soon", chapters: [] },
+          { id: "computer", name: "Computer Science", icon: "💻", status: "soon", chapters: [] },
+          { id: "english", name: "English", icon: "📖", status: "soon", chapters: [] }
+        ]
+      }
+    ]
+  };
+})();

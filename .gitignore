@@ -1,0 +1,7 @@
+.claude/
+docs/books/
+docs/work/
+node_modules/
+__pycache__/
+*.pyc
+Thumbs.db

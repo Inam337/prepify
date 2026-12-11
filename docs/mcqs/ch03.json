@@ -1,0 +1,486 @@
+{
+ "chapter": 3,
+ "title": "Dynamics",
+ "questions": [
+  {
+   "q": "When we kick a stone, we get hurt. This is due to:",
+   "o": [
+    "inertia",
+    "velocity",
+    "momentum",
+    "reaction"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 3.1",
+   "why": "The stone exerts an equal and opposite reaction force on our foot (Newton's third law)."
+  },
+  {
+   "q": "Which of the following is a non-contact force?",
+   "o": [
+    "Friction",
+    "Air resistance",
+    "Electrostatic force",
+    "Tension in a string"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 3.3",
+   "why": "Electrostatic force acts without physical contact, like gravitational and magnetic forces."
+  },
+  {
+   "q": "Conservation of linear momentum is equivalent to:",
+   "o": [
+    "Newton's first law of motion",
+    "Newton's third law of motion",
+    "Newton's second law of motion",
+    "none of these"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 3.6",
+   "why": "Equal and opposite action-reaction forces give equal and opposite changes in momentum."
+  },
+  {
+   "q": "A lubricant reduces friction between moving parts because it:",
+   "o": [
+    "decreases the temperature only",
+    "acts as ball bearings",
+    "provides rolling friction",
+    "prevents direct contact of the surfaces"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 3.9",
+   "why": "A liquid layer separates the surfaces, and friction of liquids is less than that of solids."
+  },
+  {
+   "q": "Two identical balls collide head-on, the second ball being initially at rest. After the collision:",
+   "o": [
+    "both balls stop",
+    "the striking ball stops and the other moves with the same speed",
+    "the striking ball keeps its speed",
+    "the second ball stays at rest"
+   ],
+   "a": 1,
+   "src": "Chapter - Conservation of momentum",
+   "why": "There is a total transfer of momentum from the first ball to the second."
+  },
+  {
+   "q": "A force is defined as a push or pull that:",
+   "o": [
+    "only stops a body",
+    "only starts a body moving",
+    "starts, stops or changes the magnitude and direction of velocity of a body",
+    "only changes the mass of a body"
+   ],
+   "a": 2,
+   "src": "Chapter - Concept of force",
+   "why": "Force can start, stop or change the speed or direction of a body."
+  },
+  {
+   "q": "Which one of the following is a contact force?",
+   "o": [
+    "Gravitational force",
+    "Magnetic force",
+    "Electrostatic force",
+    "Friction"
+   ],
+   "a": 3,
+   "src": "Exercise Short Q 3.2",
+   "why": "Friction acts at the point of contact between two surfaces."
+  },
+  {
+   "q": "The value of the constant of gravitation G is:",
+   "o": [
+    "6.67 x 10⁻¹¹ N m² kg⁻²",
+    "6.67 x 10¹¹ N m² kg⁻²",
+    "9.8 N kg⁻¹",
+    "10 m s⁻²"
+   ],
+   "a": 0,
+   "src": "Chapter - Gravitational force",
+   "why": "In F = G m1 m2 / r², G = 6.67 x 10⁻¹¹ N m² kg⁻²."
+  },
+  {
+   "q": "According to Newton's law of gravitation, the force between two masses m1 and m2 at distance r is:",
+   "o": [
+    "F = G m1 m2 r",
+    "F = G m1 m2 / r²",
+    "F = G r² / (m1 m2)",
+    "F = m1 m2 / G r"
+   ],
+   "a": 1,
+   "src": "Chapter - Gravitational force",
+   "why": "F = G m1 m2 / r²."
+  },
+  {
+   "q": "Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:",
+   "o": [
+    "it is heavy",
+    "it is acted upon by some external force",
+    "it is moving fast",
+    "its mass is large"
+   ],
+   "a": 1,
+   "src": "Exercise Comprehensive Q 3.2",
+   "why": "Statement of the first law."
+  },
+  {
+   "q": "The property of a body to maintain its state of rest or of uniform motion in a straight line is called:",
+   "o": [
+    "momentum",
+    "weight",
+    "inertia",
+    "friction"
+   ],
+   "a": 2,
+   "src": "Chapter - Inertia",
+   "why": "This is the definition of inertia."
+  },
+  {
+   "q": "When a fast-moving bus stops suddenly, the passengers tend to bend forward because of:",
+   "o": [
+    "friction",
+    "inertia",
+    "reaction force of seat",
+    "gravity"
+   ],
+   "a": 1,
+   "src": "Chapter - Newton's first law",
+   "why": "Passengers want to continue their state of motion."
+  },
+  {
+   "q": "According to Newton's second law, the acceleration produced in a body is:",
+   "o": [
+    "directly proportional to force and inversely proportional to mass",
+    "directly proportional to mass and force",
+    "inversely proportional to force and mass",
+    "independent of force"
+   ],
+   "a": 0,
+   "src": "Chapter - Newton's second law",
+   "why": "a = F / m."
+  },
+  {
+   "q": "The mathematical form of Newton's second law of motion is:",
+   "o": [
+    "F = m / a",
+    "F = ma",
+    "F = a / m",
+    "F = m + a"
+   ],
+   "a": 1,
+   "src": "Chapter - Newton's second law",
+   "why": "F = ma."
+  },
+  {
+   "q": "One newton is equal to:",
+   "o": [
+    "1 kg m",
+    "1 kg m/s",
+    "1 kg m/s²",
+    "1 kg/s²"
+   ],
+   "a": 2,
+   "src": "Chapter - Newton's second law",
+   "why": "1 N is the force that gives 1 kg an acceleration of 1 m/s²."
+  },
+  {
+   "q": "A 10 kg block on a smooth horizontal surface is acted on by a horizontal force of 5 N. Its acceleration is:",
+   "o": [
+    "50 m/s²",
+    "2 m/s²",
+    "0.5 m/s²",
+    "5 m/s²"
+   ],
+   "a": 2,
+   "src": "Exercise Numerical 3.1",
+   "why": "a = F / m = 5 / 10 = 0.5 m/s²."
+  },
+  {
+   "q": "What force is required to increase the velocity of an 800 kg car from 10 m/s to 30 m/s in 10 seconds?",
+   "o": [
+    "800 N",
+    "1600 N",
+    "3200 N",
+    "16 000 N"
+   ],
+   "a": 1,
+   "src": "Exercise Numerical 3.3",
+   "why": "a = 20/10 = 2 m/s²; F = 800 x 2 = 1600 N."
+  },
+  {
+   "q": "Newton's third law of motion states that for every action there is always:",
+   "o": [
+    "a greater reaction",
+    "an equal and opposite reaction",
+    "a smaller reaction",
+    "a reaction in the same direction"
+   ],
+   "a": 1,
+   "src": "Chapter - Newton's third law",
+   "why": "Action and reaction are equal in magnitude and opposite in direction."
+  },
+  {
+   "q": "Action and reaction forces never balance each other because they:",
+   "o": [
+    "are unequal",
+    "act on two different bodies",
+    "act on the same body",
+    "act in the same direction"
+   ],
+   "a": 1,
+   "src": "Exercise CRQ 3.3 / Chapter",
+   "why": "Forces cancel only if they act on the same body."
+  },
+  {
+   "q": "The mass of a body is a measure of the:",
+   "o": [
+    "force of gravity on it",
+    "quantity of matter in it",
+    "pull of the Earth",
+    "volume of the body"
+   ],
+   "a": 1,
+   "src": "Chapter - Mass and weight",
+   "why": "Mass is the quantity of matter in a body; it is a scalar and does not change with place."
+  },
+  {
+   "q": "The weight of a body is given by:",
+   "o": [
+    "w = m / g",
+    "w = g / m",
+    "w = mg",
+    "w = m + g"
+   ],
+   "a": 2,
+   "src": "Chapter - Mass and weight",
+   "why": "Weight is the gravitational force: w = mg."
+  },
+  {
+   "q": "A person has a mass of 80 kg. His weight on the Earth (g = 10 m/s²) is:",
+   "o": [
+    "8 N",
+    "80 N",
+    "800 N",
+    "128 N"
+   ],
+   "a": 2,
+   "src": "Exercise Numerical 3.2",
+   "why": "w = mg = 80 x 10 = 800 N."
+  },
+  {
+   "q": "The same 80 kg person on the Moon (g = 1.6 m/s²) has a weight of:",
+   "o": [
+    "128 N",
+    "800 N",
+    "80 N",
+    "12.8 N"
+   ],
+   "a": 0,
+   "src": "Exercise Numerical 3.2",
+   "why": "w = 80 x 1.6 = 128 N."
+  },
+  {
+   "q": "Which quantity does NOT change from place to place?",
+   "o": [
+    "weight",
+    "mass",
+    "gravitational field strength",
+    "force of gravity"
+   ],
+   "a": 1,
+   "src": "Chapter - Mass and weight",
+   "why": "Weight varies with g, but mass remains the same everywhere."
+  },
+  {
+   "q": "The force that opposes the relative motion of two surfaces in contact is called:",
+   "o": [
+    "thrust",
+    "friction",
+    "tension",
+    "weight"
+   ],
+   "a": 1,
+   "src": "Chapter - Friction",
+   "why": "Friction resists motion between surfaces in contact."
+  },
+  {
+   "q": "The maximum value of static friction (just before the body starts sliding) is called:",
+   "o": [
+    "rolling friction",
+    "limiting friction",
+    "kinetic friction",
+    "drag"
+   ],
+   "a": 1,
+   "src": "Chapter - Static friction / Key points",
+   "why": "Limiting friction is the maximum static friction."
+  },
+  {
+   "q": "Rolling friction is about ____ times smaller than sliding friction.",
+   "o": [
+    "ten",
+    "one hundred",
+    "one thousand",
+    "two"
+   ],
+   "a": 1,
+   "src": "Chapter - Rolling friction",
+   "why": "The book states rolling friction is about one hundred times smaller."
+  },
+  {
+   "q": "Which of the following is a method to reduce friction?",
+   "o": [
+    "Making surfaces rough",
+    "Using oil or grease between moving parts",
+    "Increasing contact area",
+    "Removing wheels"
+   ],
+   "a": 1,
+   "src": "Chapter - Methods to reduce friction",
+   "why": "Oil, grease, polishing, ball bearings and streamlining reduce friction."
+  },
+  {
+   "q": "The constant velocity reached by a freely falling object when air resistance balances its weight is called:",
+   "o": [
+    "terminal velocity",
+    "instantaneous velocity",
+    "uniform acceleration",
+    "escape velocity"
+   ],
+   "a": 0,
+   "src": "Exercise Short Q 3.9",
+   "why": "Terminal velocity is attained when upward air resistance equals the downward force of gravity."
+  },
+  {
+   "q": "The momentum of a moving body is the product of its:",
+   "o": [
+    "mass and acceleration",
+    "force and time",
+    "mass and velocity",
+    "weight and distance"
+   ],
+   "a": 2,
+   "src": "Exercise Comprehensive Q 3.3",
+   "why": "p = mv."
+  },
+  {
+   "q": "The SI unit of momentum is:",
+   "o": [
+    "kg m/s",
+    "kg m/s²",
+    "N m",
+    "N/s"
+   ],
+   "a": 0,
+   "src": "Chapter - Momentum",
+   "why": "p = mv, so the unit is kg m/s (equivalent to N s)."
+  },
+  {
+   "q": "The impulse of a force is equal to the:",
+   "o": [
+    "change in momentum",
+    "change in mass",
+    "change in weight",
+    "total distance"
+   ],
+   "a": 0,
+   "src": "Exercise Short Q 3.4",
+   "why": "Impulse = F x Δt = m(vf - vi) = change in momentum."
+  },
+  {
+   "q": "Newton's second law in terms of momentum states that force is equal to the:",
+   "o": [
+    "momentum x time",
+    "rate of change of momentum",
+    "mass x velocity²",
+    "change of mass"
+   ],
+   "a": 1,
+   "src": "Exercise Comprehensive Q 3.3",
+   "why": "F = Δp / Δt."
+  },
+  {
+   "q": "A 15 g bullet is fired with a velocity of 150 m/s. Its momentum is:",
+   "o": [
+    "2250 kg m/s",
+    "22.5 kg m/s",
+    "2.25 kg m/s",
+    "0.225 kg m/s"
+   ],
+   "a": 2,
+   "src": "Chapter - Example 3.3",
+   "why": "p = 0.015 x 150 = 2.25 kg m/s."
+  },
+  {
+   "q": "A cricketer draws his hands backward while catching a fast ball. This increases the ____ and decreases the ____ on the hands.",
+   "o": [
+    "force, time",
+    "time, force",
+    "mass, velocity",
+    "velocity, mass"
+   ],
+   "a": 1,
+   "src": "Exercise CRQ 3.4",
+   "why": "A longer stopping time makes the force smaller for the same change in momentum."
+  },
+  {
+   "q": "The principle of conservation of momentum states that for an isolated system, the total momentum:",
+   "o": [
+    "increases with time",
+    "decreases with time",
+    "remains constant if no external force acts",
+    "is always zero"
+   ],
+   "a": 2,
+   "src": "Exercise Comprehensive Q 3.4",
+   "why": "Total momentum before collision equals total momentum after collision."
+  },
+  {
+   "q": "A 3 kg ball moving at 5 m/s collides with a stationary 2 kg ball and they move together. Their common velocity is:",
+   "o": [
+    "3 m/s",
+    "5 m/s",
+    "1.5 m/s",
+    "7.5 m/s"
+   ],
+   "a": 0,
+   "src": "Chapter - Example 3.6",
+   "why": "3 x 5 = (3 + 2) v, so v = 3 m/s."
+  },
+  {
+   "q": "A 5 g bullet is fired at 300 m/s from a gun of mass 10 kg. The recoil speed of the gun is:",
+   "o": [
+    "1.5 m/s",
+    "0.15 m/s",
+    "15 m/s",
+    "0.015 m/s"
+   ],
+   "a": 1,
+   "src": "Exercise Numerical 3.4",
+   "why": "0.005 x 300 = 10 x v, so v = 0.15 m/s (opposite to the bullet)."
+  },
+  {
+   "q": "A cyclist and bicycle have a total mass of 60 kg. Starting from rest, a force of 90 N acts for 8 s, and then the cyclist moves at constant speed for another 8 s. The total distance is:",
+   "o": [
+    "48 m",
+    "96 m",
+    "144 m",
+    "192 m"
+   ],
+   "a": 2,
+   "src": "Exercise Numerical 3.7",
+   "why": "a = 1.5 m/s²; first 8 s: 48 m, v = 12 m/s; next 8 s: 96 m; total 144 m."
+  },
+  {
+   "q": "Two skaters of 60 kg and 80 kg push off each other on frictionless ice. If the 60 kg skater gains 4 m/s, the 80 kg skater moves at:",
+   "o": [
+    "3 m/s in the same direction",
+    "3 m/s in the opposite direction",
+    "4 m/s in the opposite direction",
+    "5.3 m/s in the same direction"
+   ],
+   "a": 1,
+   "src": "Exercise CRQ 3.1",
+   "why": "Momentum is conserved: 60 x 4 = 80 x v, so v = 3 m/s in the opposite direction."
+  }
+ ]
+}

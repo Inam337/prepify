@@ -1,0 +1,486 @@
+{
+ "chapter": 9,
+ "title": "Nature of Science",
+ "questions": [
+  {
+   "q": "Science is best described as:",
+   "o": [
+    "belief without evidence",
+    "knowledge about machines only",
+    "collective knowledge about natural phenomena, processes and events",
+    "only the study of living things"
+   ],
+   "a": 2,
+   "src": "Chapter - Intro / Short Question 9.1",
+   "why": "Science is organised knowledge of nature."
+  },
+  {
+   "q": "The study of nature was originally known as:",
+   "o": [
+    "Natural Philosophy",
+    "Technology",
+    "Engineering",
+    "Astrology"
+   ],
+   "a": 0,
+   "src": "Chapter - Intro",
+   "why": "Natural Philosophy later became science."
+  },
+  {
+   "q": "The two main disciplines of science are:",
+   "o": [
+    "technology and engineering",
+    "mathematics and art",
+    "history and geography",
+    "biological sciences and physical sciences"
+   ],
+   "a": 3,
+   "src": "Chapter - Intro / Short Question 9.1",
+   "why": "Living things versus non-living things."
+  },
+  {
+   "q": "Biological sciences deal with the study of:",
+   "o": [
+    "non-living things only",
+    "living things",
+    "machines only",
+    "stars only"
+   ],
+   "a": 1,
+   "src": "Chapter - Intro",
+   "why": "Biology belongs to biological sciences."
+  },
+  {
+   "q": "Physical sciences are concerned with the study of:",
+   "o": [
+    "non-living things",
+    "living things",
+    "plants only",
+    "animals only"
+   ],
+   "a": 0,
+   "src": "Chapter - Intro",
+   "why": "Physics, chemistry and geology are physical sciences."
+  },
+  {
+   "q": "Physics is a branch of:",
+   "o": [
+    "social science",
+    "life science",
+    "physical science",
+    "biological science"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 9.1",
+   "why": "Physics studies non-living nature."
+  },
+  {
+   "q": "Physics is the fundamental science that deals with:",
+   "o": [
+    "only living organisms",
+    "matter, energy, space, time and their mutual interactions",
+    "only chemical reactions",
+    "only the history of science"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.1",
+   "why": "Scope of physics."
+  },
+  {
+   "q": "Physics strives to understand the universe, from:",
+   "o": [
+    "only atoms",
+    "only galaxies",
+    "only machines",
+    "the smallest subatomic particles to the largest stars and galaxies"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.1",
+   "why": "Scope of physics."
+  },
+  {
+   "q": "Which science plays a vital role in technology and engineering?",
+   "o": [
+    "Biology",
+    "Chemistry",
+    "Physics",
+    "Geology"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 9.2",
+   "why": "Physics is the core of inventions."
+  },
+  {
+   "q": "In physics, time is considered the:",
+   "o": [
+    "fourth dimension",
+    "first dimension",
+    "second dimension",
+    "zeroth dimension"
+   ],
+   "a": 0,
+   "src": "Chapter - 9.1",
+   "why": "Space has three dimensions."
+  },
+  {
+   "q": "Space is the:",
+   "o": [
+    "measure of the duration of events",
+    "study of light",
+    "study of sound",
+    "three-dimensional extent in which all objects and events occur"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.1",
+   "why": "Space provides a framework to define positions."
+  },
+  {
+   "q": "Time measures the:",
+   "o": [
+    "size of an object",
+    "sequence and duration of events",
+    "mass of an object",
+    "temperature of an object"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.1",
+   "why": "Definition of time."
+  },
+  {
+   "q": "The branch of physics that studies motion and the effects that influence it is:",
+   "o": [
+    "mechanics",
+    "optics",
+    "acoustics",
+    "nuclear physics"
+   ],
+   "a": 0,
+   "src": "Chapter - 9.2",
+   "why": "Based on Newton's laws; also called classical mechanics."
+  },
+  {
+   "q": "Mechanics is based on:",
+   "o": [
+    "Einstein's laws only",
+    "Ohm's law",
+    "Newton's laws of motion and gravitation",
+    "Pascal's law only"
+   ],
+   "a": 2,
+   "src": "Chapter - 9.2",
+   "why": "Often called classical mechanics."
+  },
+  {
+   "q": "The branch of physics that deals with thermal energy and its flow from one body to another is:",
+   "o": [
+    "acoustics",
+    "heat and thermodynamics",
+    "optics",
+    "particle physics"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.2",
+   "why": "A heat engine is an example."
+  },
+  {
+   "q": "Acoustics deals with:",
+   "o": [
+    "visible light",
+    "heat flow",
+    "nuclei of atoms",
+    "the nature and physical aspects of audible sound"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.2",
+   "why": "Sound energy."
+  },
+  {
+   "q": "Optics deals with the physical aspects of:",
+   "o": [
+    "sound",
+    "heat",
+    "visible light",
+    "magnetism only"
+   ],
+   "a": 2,
+   "src": "Chapter - 9.2",
+   "why": "Dispersion of light is an example."
+  },
+  {
+   "q": "The study of electromagnetic phenomena and the relationship between electric current and magnetic field is:",
+   "o": [
+    "electromagnetism",
+    "optics",
+    "acoustics",
+    "cosmology"
+   ],
+   "a": 0,
+   "src": "Chapter - 9.2",
+   "why": "Current is produced in a coil rotated in a magnetic field."
+  },
+  {
+   "q": "The branch of physics that explains the behaviour of particles at the atomic and subatomic level is:",
+   "o": [
+    "classical mechanics",
+    "quantum mechanics",
+    "acoustics",
+    "astronomy"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.2",
+   "why": "Excited states of atoms are an example."
+  },
+  {
+   "q": "The branch that explains that space and time are related to the observer and influenced by gravity and speed is:",
+   "o": [
+    "optics",
+    "acoustics",
+    "solid state physics",
+    "relativistic mechanics"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.2",
+   "why": "Einstein's view of gravity as space-time curvature."
+  },
+  {
+   "q": "Nuclear physics is the study of:",
+   "o": [
+    "the properties of the nuclei of atoms",
+    "sound",
+    "light",
+    "heat engines"
+   ],
+   "a": 0,
+   "src": "Chapter - 9.2",
+   "why": "Nuclear physics deals with nuclei."
+  },
+  {
+   "q": "Particle physics is the study of:",
+   "o": [
+    "stars and galaxies",
+    "audible sound",
+    "subatomic and elementary particles, the basic building blocks of matter",
+    "heat engines"
+   ],
+   "a": 2,
+   "src": "Chapter - 9.2",
+   "why": "Quarks form a neutron."
+  },
+  {
+   "q": "The study of the distribution of celestial bodies such as planets, stars and galaxies is called:",
+   "o": [
+    "acoustics",
+    "optics",
+    "mechanics",
+    "astronomy"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.2",
+   "why": "Astronomy studies celestial bodies."
+  },
+  {
+   "q": "The branch of physics that explores the large structure and evolution of the universe is:",
+   "o": [
+    "optics",
+    "cosmology",
+    "acoustics",
+    "nuclear physics"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.2",
+   "why": "Cosmology studies the universe as a whole."
+  },
+  {
+   "q": "Solid state physics is the study of:",
+   "o": [
+    "liquids only",
+    "sound only",
+    "some specific properties of matter in solid form",
+    "stars only"
+   ],
+   "a": 2,
+   "src": "Chapter - 9.2",
+   "why": "Electrical bonding of solids is an example."
+  },
+  {
+   "q": "The application of physical principles to develop techniques for health diagnosis and treatment, such as X-rays and MRI, is:",
+   "o": [
+    "geophysics",
+    "medical physics",
+    "climate physics",
+    "astrophysics"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.3",
+   "why": "Interdisciplinary nature of physics."
+  },
+  {
+   "q": "The use of physics principles to describe biological systems and processes is called:",
+   "o": [
+    "biophysics",
+    "geophysics",
+    "astrophysics",
+    "acoustics"
+   ],
+   "a": 0,
+   "src": "Chapter - 9.3",
+   "why": "Interdisciplinary field of physics."
+  },
+  {
+   "q": "Geophysics applies physical principles to the study of:",
+   "o": [
+    "stars only",
+    "sound only",
+    "living cells",
+    "the internal structure of the Earth, earthquakes and volcanoes"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.3",
+   "why": "It also covers the Earth's magnetic and gravitational fields."
+  },
+  {
+   "q": "Astrophysics deals with the:",
+   "o": [
+    "structure of the Earth",
+    "physical properties and processes of celestial bodies",
+    "weather",
+    "DNA structure"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.3",
+   "why": "Interdisciplinary field."
+  },
+  {
+   "q": "Climate physics includes the study of:",
+   "o": [
+    "DNA structure",
+    "the nucleus",
+    "atmospheric dynamics, climate change and weather conditions",
+    "gears only"
+   ],
+   "a": 2,
+   "src": "Chapter - 9.3",
+   "why": "Physical processes in the environment."
+  },
+  {
+   "q": "Computational physics is about:",
+   "o": [
+    "using computational techniques and methods to solve complex physical problems",
+    "measuring sound only",
+    "studying plants",
+    "studying rocks only"
+   ],
+   "a": 0,
+   "src": "Chapter - 9.3",
+   "why": "Computer graphics is an example."
+  },
+  {
+   "q": "The scientific method is a:",
+   "o": [
+    "random guess",
+    "belief system",
+    "set of rumours",
+    "systematic approach used to search for the truth of an issue"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.5",
+   "why": "Steps lead from observation to law."
+  },
+  {
+   "q": "In the scientific method, a proposed explanation or educated guess is called a:",
+   "o": [
+    "theory",
+    "hypothesis",
+    "law",
+    "prediction only"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.5",
+   "why": "Step 3 of the scientific method."
+  },
+  {
+   "q": "A hypothesis is tested by:",
+   "o": [
+    "performing an experiment or collecting evidence",
+    "ignoring data",
+    "voting",
+    "guessing again"
+   ],
+   "a": 0,
+   "src": "Chapter - 9.5",
+   "why": "Experiments test the truth of a hypothesis."
+  },
+  {
+   "q": "A graph of organised data is an example of:",
+   "o": [
+    "collecting data",
+    "forming a hypothesis",
+    "analysing data",
+    "asking a question"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 9.10",
+   "why": "Data is organised, plotted and interpreted."
+  },
+  {
+   "q": "A hypothesis that is successfully verified through careful experimentation becomes a:",
+   "o": [
+    "law",
+    "problem",
+    "guess",
+    "theory"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.5",
+   "why": "Verification leads to theory."
+  },
+  {
+   "q": "A theory that has been tested many times and generally accepted as true is called a:",
+   "o": [
+    "hypothesis",
+    "law",
+    "observation",
+    "prediction"
+   ],
+   "a": 1,
+   "src": "Chapter - 9.5",
+   "why": "A law explains observations and predicts other aspects."
+  },
+  {
+   "q": "What is the ultimate truth of the scientific method?",
+   "o": [
+    "Law",
+    "Hypothesis",
+    "Experimentation",
+    "Theory"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 9.6",
+   "why": "Law is the final stage in the sequence."
+  },
+  {
+   "q": "The first step of the scientific method is to:",
+   "o": [
+    "state a law",
+    "perform a prediction test",
+    "identify a problem or issue and make observations",
+    "reject the theory"
+   ],
+   "a": 2,
+   "src": "Chapter - 9.5",
+   "why": "Observation of natural processes starts the method."
+  },
+  {
+   "q": "An experiment with four cardboards, each with a hole, placed in a straight line in front of a torch shows that light:",
+   "o": [
+    "bends around corners",
+    "cannot pass through holes",
+    "travels only in curves",
+    "travels in a straight line"
+   ],
+   "a": 3,
+   "src": "Chapter - 9.5 (Experiment)",
+   "why": "Displacing any card stops the light from being seen."
+  }
+ ]
+}

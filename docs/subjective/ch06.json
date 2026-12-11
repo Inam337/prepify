@@ -1,0 +1,121 @@
+{
+ "chapter": 6,
+ "title": "Mechanical Properties of Matter",
+ "time": "90 Minutes",
+ "short": [
+  {
+   "q": "Why do heavy animals like an elephant have a large area of the foot?",
+   "a": "Pressure = force ÷ area. A large foot area spreads the heavy weight and reduces the pressure on the ground, so the elephant does not sink into soft ground."
+  },
+  {
+   "q": "Why is it painful to walk barefooted on pebbles?",
+   "a": "Pebbles have a small contact area, so the pressure on the feet (P = F ÷ A) is large, which causes pain."
+  },
+  {
+   "q": "State Pascal's law. Give an application of Pascal's law.",
+   "a": "Pascal's law: pressure applied at any point of a confined (enclosed) fluid is transmitted equally and undiminished in all directions throughout the fluid. Application: hydraulic press / hydraulic brakes / hydraulic jack."
+  },
+  {
+   "q": "State what you mean by elasticity of a solid.",
+   "a": "Elasticity is the property of a solid body by which it regains its original shape and size when the deforming force is removed."
+  },
+  {
+   "q": "What is Hooke's law? Does an object remain elastic beyond the elastic limit? Give reason.",
+   "a": "Hooke's law: within the elastic limit, the extension produced in a body is directly proportional to the applied force (F = k x). No: beyond the elastic limit the body does not return to its original size and shape because of permanent deformation."
+  },
+  {
+   "q": "Distinguish between force and pressure.",
+   "a": "Force is a push or pull; it is a vector with SI unit newton (N). Pressure is the force acting normally per unit area, P = F ÷ A; it is a scalar with SI unit pascal (Pa = N m^-2)."
+  },
+  {
+   "q": "What is the relationship between liquid pressure and the depth of the liquid?",
+   "a": "P = ρ g h. The pressure in a liquid is directly proportional to the depth h (and to the density ρ of the liquid)."
+  },
+  {
+   "q": "State the basic principle used in the hydraulic brake system of automobiles.",
+   "a": "Pascal's law: the pressure applied at the brake pedal is transmitted equally through the brake oil to the wheel cylinders, where it produces a larger force on the larger piston."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe Pascal's law.",
+     "m": 4,
+     "a": "Pascal's law states that the pressure applied to a confined fluid is transmitted equally and undiminished to every part of the fluid and to the walls of the container. For a hydraulic press, the pressure on the small piston F1 ÷ A1 equals the pressure on the large piston F2 ÷ A2, so F2 = F1 (A2 ÷ A1): a small force on the small piston produces a large force on the large piston."
+    },
+    {
+     "q": "State the applications of Pascal's law with examples.",
+     "m": 4,
+     "a": "Hydraulic press / lift: a small force lifts a heavy load, e.g. lifting a car. Hydraulic brakes: pressure on the pedal is transmitted through brake oil to all four wheels. Hydraulic jack and hydraulic crane in workshops use the same principle."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "On what factors does the pressure of a liquid in a container depend?",
+     "m": 4,
+     "a": "It depends on the depth h below the surface, the density ρ of the liquid and the acceleration due to gravity g. It does not depend on the shape or the base area of the container."
+    },
+    {
+     "q": "How is the pressure of a liquid determined?",
+     "m": 4,
+     "a": "Consider a liquid column of height h and base area A. Weight of liquid F = m g = ρ A h g. Pressure P = F ÷ A = ρ A h g ÷ A = ρ g h."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Explain that the atmosphere exerts pressure.",
+     "m": 4,
+     "a": "Air has weight, so the column of air above any surface presses on it. At sea level this pressure is about 1.01 × 10^5 Pa (101 kPa). It can be shown by a nearly empty tin can that crumples when cooled (outside air pressure is greater), or by the fact that water stays in an inverted full glass covered with card."
+    },
+    {
+     "q": "What are its applications? Give at least three examples.",
+     "m": 4,
+     "a": "Drinking through a straw, a medicine dropper / syringe, a rubber suction cup (sucker), and a vacuum cleaner or siphon all work because of atmospheric pressure."
+    }
+   ]
+  }
+ ],
+ "numerical": [
+  {
+   "q": "The mass of 5 litres of milk is 4.5 kg. Find its density in SI units.",
+   "m": 2,
+   "src": "Numerical 6.2",
+   "a": "V = 5 L = 5 × 10^-3 m^3.\nDensity = m ÷ V = 4.5 ÷ (5 × 10^-3) = 900 kg m^-3 = 0.9 × 10^3 kg m^-3."
+  },
+  {
+   "q": "A block of density 8 × 10^3 kg m^-3 has a volume 60 cm^3. Find its mass.",
+   "m": 2,
+   "src": "Numerical 6.4",
+   "a": "V = 60 cm^3 = 60 × 10^-6 m^3.\nm = ρ V = 8 × 10^3 × 60 × 10^-6 = 0.48 kg."
+  },
+  {
+   "q": "The force exerted normally on the hydraulic brake system of a car, with its piston of cross-sectional area 5 cm^2 is 500 N. What will be the: (a) pressure transferred to the brake oil? (b) force on the brake piston of area of cross-section 20 cm^2?",
+   "m": 2,
+   "src": "Numerical 6.12",
+   "a": "A1 = 5 cm^2 = 5 × 10^-4 m^2, A2 = 20 cm^2 = 20 × 10^-4 m^2.\n(a) P = F ÷ A1 = 500 ÷ (5 × 10^-4) = 1.0 × 10^6 N m^-2.\n(b) F2 = P × A2 = 1.0 × 10^6 × 20 × 10^-4 = 2000 N."
+  },
+  {
+   "q": "What will be the height of the column in a barometer at sea level if mercury is replaced by water of density 1000 kg m^-3, where density of mercury is 13.6 × 10^3 kg m^-3?",
+   "m": 2,
+   "src": "Numerical 6.6",
+   "a": "The same atmospheric pressure supports both columns: ρ_w h_w = ρ_Hg h_Hg with h_Hg = 0.76 m.\nh_w = (13.6 × 10^3 × 0.76) ÷ 1000 = 10.3 m."
+  },
+  {
+   "q": "A cylindrical water tank 2 m deep has been built on the top of a building 20 m high. What will be the pressure of water at the ground floor when the tank is full? Density of water is 1000 kg m^-3. Take g = 10 m s^-2.",
+   "m": 2,
+   "src": "Example 6.3",
+   "a": "Total height of water above the ground floor h = 20 + 2 = 22 m.\nP = ρ g h = 1000 × 10 × 22 = 2.2 × 10^5 Pa."
+  },
+  {
+   "q": "The length, breadth and thickness of an iron block are 3 cm, 2 cm and 2 cm respectively. Calculate the density of iron if the mass of the block is 94 g.",
+   "m": 2,
+   "src": "Example 6.1",
+   "a": "Volume = 3 × 2 × 2 = 12 cm^3.\nDensity = 94 g ÷ 12 cm^3 = 7.8 g cm^-3 = 7800 kg m^-3."
+  }
+ ]
+}

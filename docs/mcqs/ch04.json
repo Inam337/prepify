@@ -1,0 +1,486 @@
+{
+ "chapter": 4,
+ "title": "Turning Effects of Forces",
+ "questions": [
+  {
+   "q": "Parallel forces acting in the same direction are called:",
+   "o": [
+    "unlike parallel forces",
+    "like parallel forces",
+    "concurrent forces",
+    "balanced forces"
+   ],
+   "a": 1,
+   "src": "Chapter - 4.1",
+   "why": "Same-direction parallel forces are like parallel forces."
+  },
+  {
+   "q": "Parallel forces acting in opposite directions are called:",
+   "o": [
+    "like parallel forces",
+    "coplanar forces",
+    "resultant forces",
+    "unlike parallel forces"
+   ],
+   "a": 3,
+   "src": "Chapter - 4.1",
+   "why": "Opposite-direction parallel forces are unlike parallel forces."
+  },
+  {
+   "q": "A particle is simultaneously acted upon by two forces of 4 N and 3 N. The net force on the particle is:",
+   "o": [
+    "between 1 N and 7 N",
+    "1 N",
+    "5 N",
+    "7 N"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 4.1",
+   "why": "The net force depends on the angle between the forces: minimum 1 N, maximum 7 N."
+  },
+  {
+   "q": "A force that must always act perpendicular to the velocity to keep a body moving in a circle with uniform speed is the:",
+   "o": [
+    "frictional force",
+    "gravitational force only",
+    "centripetal force",
+    "tangential force"
+   ],
+   "a": 2,
+   "src": "Chapter - 4.13",
+   "why": "A force perpendicular to velocity changes only the direction, not the speed."
+  },
+  {
+   "q": "The turning effect of a force depends on the:",
+   "o": [
+    "magnitude of force only",
+    "mass of the body only",
+    "direction of the body's velocity",
+    "magnitude of force and its perpendicular distance from the axis"
+   ],
+   "a": 3,
+   "src": "Chapter - 4.3",
+   "why": "Greater force and larger moment arm give greater turning effect."
+  },
+  {
+   "q": "The perpendicular distance of the line of action of a force from the axis of rotation is called:",
+   "o": [
+    "moment arm",
+    "couple arm",
+    "torque",
+    "displacement"
+   ],
+   "a": 0,
+   "src": "Chapter - 4.3",
+   "why": "This distance is the moment arm."
+  },
+  {
+   "q": "The line along which a force acts is called its:",
+   "o": [
+    "moment arm",
+    "axis of rotation",
+    "line of action",
+    "resultant"
+   ],
+   "a": 2,
+   "src": "Short Question 4.3",
+   "why": "Definition of line of action."
+  },
+  {
+   "q": "Moment of a force is defined as the product of the force and the:",
+   "o": [
+    "mass",
+    "moment arm",
+    "velocity",
+    "time"
+   ],
+   "a": 1,
+   "src": "Chapter - 4.3",
+   "why": "Torque = F x moment arm."
+  },
+  {
+   "q": "Moment of force is also called:",
+   "o": [
+    "torque",
+    "moment arm",
+    "couple",
+    "couple arm"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 4.3",
+   "why": "Moment of force and torque are the same."
+  },
+  {
+   "q": "The SI unit of torque is:",
+   "o": [
+    "newton (N)",
+    "joule per second",
+    "newton metre (N m)",
+    "kg m/s"
+   ],
+   "a": 2,
+   "src": "Chapter - 4.3",
+   "why": "Torque = force x distance, so N m."
+  },
+  {
+   "q": "A stone of mass 150 g is whirled in a horizontal circle of radius 1.2 m at a constant speed of 8 m/s. The centripetal force is:",
+   "o": [
+    "0.8 N",
+    "8 N",
+    "80 N",
+    "12 N"
+   ],
+   "a": 1,
+   "src": "Chapter - Example 4.5",
+   "why": "F = mv^2/r = 0.15 x 64 / 1.2 = 8 N."
+  },
+  {
+   "q": "Door handles are fixed far from the hinges because this:",
+   "o": [
+    "gives a smaller moment",
+    "saves material",
+    "reduces friction in the hinge",
+    "gives a larger moment with less force"
+   ],
+   "a": 3,
+   "src": "Chapter - 4.3",
+   "why": "Larger moment arm gives larger torque for the same force."
+  },
+  {
+   "q": "The torque of a force is zero when its line of action:",
+   "o": [
+    "is perpendicular to the moment arm",
+    "is parallel to the axis only",
+    "passes through the axis of rotation",
+    "is very long"
+   ],
+   "a": 2,
+   "src": "Chapter - 4.3",
+   "why": "The moment arm becomes zero."
+  },
+  {
+   "q": "A spanner 25 cm long is used to turn a nut with a force of 400 N at its end. The torque is:",
+   "o": [
+    "100 N m",
+    "10 N m",
+    "1600 N m",
+    "160 N m"
+   ],
+   "a": 0,
+   "src": "Chapter - Example 4.2",
+   "why": "torque = 400 N x 0.25 m = 100 N m."
+  },
+  {
+   "q": "A couple consists of two forces that are:",
+   "o": [
+    "equal and in the same direction",
+    "unequal and opposite",
+    "equal, opposite and along the same line",
+    "equal, opposite and parallel with different lines of action"
+   ],
+   "a": 3,
+   "src": "Chapter - 4.3",
+   "why": "Two equal, opposite, parallel forces at different points form a couple."
+  },
+  {
+   "q": "In a stone whirled in a circle by a string, the centripetal force is provided by the:",
+   "o": [
+    "weight of the stone",
+    "tension in the string",
+    "air resistance",
+    "mass of the stone"
+   ],
+   "a": 1,
+   "src": "Chapter - 4.13",
+   "why": "The string tension acts towards the centre."
+  },
+  {
+   "q": "Perpendicular components of a vector are also called its:",
+   "o": [
+    "resultant components",
+    "parallel components",
+    "rectangular components",
+    "scalar components"
+   ],
+   "a": 2,
+   "src": "Short Question 4.2",
+   "why": "Perpendicular components are rectangular components."
+  },
+  {
+   "q": "The x-component of a force F making an angle theta with the x-axis is:",
+   "o": [
+    "F cos theta",
+    "F sin theta",
+    "F tan theta",
+    "F / cos theta"
+   ],
+   "a": 0,
+   "src": "Chapter - 4.4",
+   "why": "Fx = F cos theta."
+  },
+  {
+   "q": "A force F makes an angle of 60 degrees with the x-axis. Its y-component is equal to:",
+   "o": [
+    "F cos 60",
+    "F sin 60",
+    "F tan 60",
+    "F"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 4.2",
+   "why": "Fy = F sin theta."
+  },
+  {
+   "q": "A force of 160 N acts at 60 degrees to the horizontal. Its x-component is:",
+   "o": [
+    "138.6 N",
+    "160 N",
+    "40 N",
+    "80 N"
+   ],
+   "a": 3,
+   "src": "Chapter - Example 4.3",
+   "why": "Fx = 160 x cos 60 = 80 N."
+  },
+  {
+   "q": "If the perpendicular components of a force are Fx and Fy, its magnitude is:",
+   "o": [
+    "Fx + Fy",
+    "Fx x Fy",
+    "square root of (Fx^2 + Fy^2)",
+    "Fx - Fy"
+   ],
+   "a": 2,
+   "src": "Chapter - 4.5",
+   "why": "Use Pythagoras' theorem."
+  },
+  {
+   "q": "The principle of moments states that for a body in balance, the sum of clockwise moments about any point equals the:",
+   "o": [
+    "sum of all forces",
+    "weight of the body",
+    "sum of the moment arms",
+    "sum of anticlockwise moments about that point"
+   ],
+   "a": 3,
+   "src": "Chapter - 4.6",
+   "why": "Total clockwise moments = total anticlockwise moments."
+  },
+  {
+   "q": "A torque is taken as positive when the force tends to produce:",
+   "o": [
+    "a clockwise rotation about the axis",
+    "an anticlockwise rotation about the axis",
+    "no rotation",
+    "a straight-line motion only"
+   ],
+   "a": 1,
+   "src": "Chapter - 4.3",
+   "why": "Anticlockwise torque is positive; clockwise torque is negative."
+  },
+  {
+   "q": "A force of 200 N acts on a cart at 30 degrees to the horizontal. Its x- and y-components are:",
+   "o": [
+    "173.2 N and 100 N",
+    "100 N and 173.2 N",
+    "200 N and 0 N",
+    "86.6 N and 100 N"
+   ],
+   "a": 0,
+   "src": "Numerical Problem 4.1",
+   "why": "Fx = 200 cos 30 = 173.2 N; Fy = 200 sin 30 = 100 N."
+  },
+  {
+   "q": "A metre rule is balanced at its centre of gravity with a 4 N weight 30 cm on one side and an unknown weight w 40 cm on the other side. The weight w is:",
+   "o": [
+    "4 N",
+    "5.3 N",
+    "3 N",
+    "1.2 N"
+   ],
+   "a": 2,
+   "src": "Numerical Problem 4.3",
+   "why": "w x 40 = 4 x 30, so w = 3 N."
+  },
+  {
+   "q": "The Moon moves round the Earth in a nearly circular path because the centripetal force is provided by the:",
+   "o": [
+    "gravitational pull of the Earth",
+    "tension in a string",
+    "friction of air",
+    "magnetic force"
+   ],
+   "a": 0,
+   "src": "Chapter - 4.13",
+   "why": "Gravity of the Earth supplies the centripetal force."
+  },
+  {
+   "q": "A signboard of weight 200 N hangs from two vertical wires equally spaced from its centre. The tension in each wire is:",
+   "o": [
+    "200 N",
+    "400 N",
+    "50 N",
+    "100 N"
+   ],
+   "a": 3,
+   "src": "Numerical Problem 4.8",
+   "why": "T1 + T2 = 200 N with equal sharing gives 100 N each."
+  },
+  {
+   "q": "A body is said to be in equilibrium if it has no:",
+   "o": [
+    "mass",
+    "acceleration",
+    "weight",
+    "velocity"
+   ],
+   "a": 1,
+   "src": "Chapter - 4.8",
+   "why": "Equilibrium means zero acceleration."
+  },
+  {
+   "q": "The velocity of an object moving along a circular path at any point is directed along the:",
+   "o": [
+    "radius towards the centre",
+    "radius away from the centre",
+    "tangent at that point",
+    "normal to the tangent"
+   ],
+   "a": 2,
+   "src": "Chapter - 4.13",
+   "why": "Velocity in circular motion is tangential."
+  },
+  {
+   "q": "A book lying on a table is an example of:",
+   "o": [
+    "static equilibrium",
+    "dynamic equilibrium",
+    "unstable equilibrium",
+    "no equilibrium"
+   ],
+   "a": 0,
+   "src": "Chapter - 4.8",
+   "why": "A body at rest with zero net force is in static equilibrium."
+  },
+  {
+   "q": "A paratrooper descending with uniform velocity is an example of:",
+   "o": [
+    "static equilibrium",
+    "unstable equilibrium",
+    "neutral equilibrium only",
+    "dynamic equilibrium"
+   ],
+   "a": 3,
+   "src": "Chapter - 4.8",
+   "why": "Uniform velocity with balanced forces is dynamic equilibrium."
+  },
+  {
+   "q": "A body that is accelerating cannot be in equilibrium because:",
+   "o": [
+    "its mass is changing",
+    "the net force on it is not zero",
+    "its weight is zero",
+    "it has no torque"
+   ],
+   "a": 1,
+   "src": "Constructed Response 4.4",
+   "why": "Equilibrium requires zero acceleration, so zero net force."
+  },
+  {
+   "q": "The first condition of equilibrium states that the vector sum of all the external forces acting on a body is:",
+   "o": [
+    "zero",
+    "maximum",
+    "equal to its weight",
+    "equal to its mass"
+   ],
+   "a": 0,
+   "src": "Chapter - 4.9",
+   "why": "Sum F = 0."
+  },
+  {
+   "q": "The second condition of equilibrium states that the vector sum of all the torques about any point must be:",
+   "o": [
+    "equal to the force",
+    "equal to the weight",
+    "zero",
+    "unity"
+   ],
+   "a": 2,
+   "src": "Chapter - 4.9",
+   "why": "Sum of torques = 0."
+  },
+  {
+   "q": "While solving equilibrium problems, forces that are not parallel to the x- or y-axis are first:",
+   "o": [
+    "ignored",
+    "resolved into rectangular components",
+    "added to the weight",
+    "converted into torques only"
+   ],
+   "a": 1,
+   "src": "Chapter - 4.9",
+   "why": "Resolve into components, then apply sum Fx = 0 and sum Fy = 0."
+  },
+  {
+   "q": "A body is in stable equilibrium if after a slight tilt it:",
+   "o": [
+    "moves further away",
+    "stays in the new position",
+    "starts to rotate continuously",
+    "comes back to its original position"
+   ],
+   "a": 3,
+   "src": "Chapter - 4.10",
+   "why": "Definition of stable equilibrium."
+  },
+  {
+   "q": "A cone balanced on its tip is in:",
+   "o": [
+    "unstable equilibrium",
+    "stable equilibrium",
+    "neutral equilibrium",
+    "dynamic equilibrium"
+   ],
+   "a": 0,
+   "src": "Chapter - 4.10",
+   "why": "After a slight tilt it falls further from its original position."
+  },
+  {
+   "q": "A ball rolling on a horizontal surface is in:",
+   "o": [
+    "stable equilibrium",
+    "unstable equilibrium",
+    "neutral equilibrium",
+    "no equilibrium"
+   ],
+   "a": 2,
+   "src": "Chapter - 4.10",
+   "why": "It rests in the new position after a disturbance."
+  },
+  {
+   "q": "A cylinder resting on its circular base is in:",
+   "o": [
+    "unstable equilibrium",
+    "stable equilibrium",
+    "neutral equilibrium",
+    "none of these"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 4.9",
+   "why": "Its weight and reaction lie along the same line and it returns after tilting."
+  },
+  {
+   "q": "The centripetal force acting on a body of mass m moving with speed v in a circle of radius r is given by:",
+   "o": [
+    "mv / r",
+    "m v r",
+    "m r / v^2",
+    "mv^2 / r"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 4.10",
+   "why": "F = mv^2/r."
+  }
+ ]
+}

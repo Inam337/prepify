@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin – Prepify</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<section class="page-head"><div class="container"><h1>Admin Dashboard</h1><p>Choose which tests are open for students.</p></div></section>
+<section class="section">
+  <div class="container">
+    <div class="grid c3" id="stats" style="margin-bottom:28px"></div>
+    <h2 style="color:var(--navy);margin:0 0 6px">Publish tests</h2>
+    <p class="sub">Tick the chapters students should see as their current test, then copy the new settings into <code>assets/js/config.js</code> and upload the site again. Students see changes only after that.</p>
+    <div id="pub"></div>
+    <div id="exp" style="margin-top:22px" hidden>
+      <h3 style="color:var(--navy);margin:0 0 8px">New settings – replace the <code>current:</code> line in config.js</h3>
+      <textarea id="code" readonly style="width:100%;height:90px;font:13px Consolas,monospace;padding:12px;border:2px solid var(--line);border-radius:12px"></textarea>
+      <button class="btn btn-primary btn-sm" id="copy" style="margin-top:8px">Copy</button>
+    </div>
+    <div class="notice" style="margin-top:28px"><b>Security note:</b> this is a static site. Login only controls what each page shows in the browser; the PDF and form links themselves are not password-protected. Change the admin password with <code>python tools/set_admin.py &lt;new-password&gt;</code>.</div>
+  </div>
+</section>
+<footer id="site-footer"></footer>
+
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" data-root="../"></script>
+<script>
+  if (App.require("admin")) {
+    App.header("admin"); App.footer();
+    var cur = JSON.parse(JSON.stringify(PREPIFY_CONFIG.current || {}));
+    var saved = localStorage.getItem("prepify_admin_draft"); if (saved) try { cur = JSON.parse(saved); } catch (e) {}
+    var liveSubjects = [];
+    PREPIFY.classes.forEach(function (k) { k.subjects.forEach(function (s) { if (s.status === "live") liveSubjects.push([k, s]); }); });
+    var totalCh = liveSubjects.reduce(function (a, x) { return a + x[1].chapters.length; }, 0);
+    var open = Object.keys(cur).reduce(function (a, k) { return a + cur[k].length; }, 0);
+    document.getElementById("stats").innerHTML =
+      [["Live subjects", liveSubjects.length], ["Chapters with tests", totalCh], ["Open for students", open]].map(function (x) {
+        return '<div class="card"><h3 style="font-size:2rem;margin:0">' + x[1] + "</h3><p style='margin:0'>" + x[0] + "</p></div>"; }).join("");
+    function render() {
+      var h = "";
+      liveSubjects.forEach(function (x) {
+        var k = x[0], s = x[1], key = k.id + "-" + s.id, list = cur[key] || [];
+        h += '<h3 style="margin:22px 0 10px;color:var(--navy)">' + k.name + " – " + s.name + '</h3><div class="table-wrap"><table class="t"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Subjective paper</th></tr></thead><tbody>';
+        s.chapters.forEach(function (c) {
+          h += '<tr><td><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td><td>" + (c.subj ? '<span class="tag live">Ready</span>' : '<span class="tag soon">Not made yet</span>') + "</td></tr>";
+        });
+        h += "</tbody></table></div>";
+      });
+      document.getElementById("pub").innerHTML = h;
+      var js = "  current: " + JSON.stringify(cur).replace(/"([^"]+)":/g, '"$1": ').replace(/,"/g, ', "') + "\n";
+      document.getElementById("code").value = js; document.getElementById("exp").hidden = false;
+    }
+    document.addEventListener("change", function (e) {
+      if (!e.target.classList.contains("pub")) return;
+      var key = e.target.dataset.k, n = +e.target.dataset.n, l = cur[key] || [], i = l.indexOf(n);
+      if (e.target.checked && i < 0) l.push(n); if (!e.target.checked && i > -1) l.splice(i, 1);
+      l.sort(function (a, b) { return a - b; }); cur[key] = l;
+      localStorage.setItem("prepify_admin_draft", JSON.stringify(cur)); render();
+    });
+    document.getElementById("copy").onclick = function () { var t = document.getElementById("code"); t.select(); document.execCommand("copy"); this.textContent = "Copied"; };
+    render();
+  }
+</script>
+</body>
+</html>

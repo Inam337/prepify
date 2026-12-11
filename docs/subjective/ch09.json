@@ -1,0 +1,105 @@
+{
+ "chapter": 9,
+ "title": "Nature of Science",
+ "time": "90 Minutes",
+ "short": [
+  {
+   "q": "State in your own words, what is science? Write its two main groups.",
+   "a": "Science is the organised study of nature through observation and experiment to gain knowledge. Its two main groups are physical sciences (physics, chemistry, astronomy, earth science) and biological sciences (life sciences)."
+  },
+  {
+   "q": "What is Physics all about? Name some of its branches.",
+   "a": "Physics is the study of matter, energy, space, time and their interactions. Branches: mechanics, heat and thermodynamics, optics, sound (acoustics), electricity and magnetism, atomic and nuclear physics."
+  },
+  {
+   "q": "List the main steps of scientific method.",
+   "a": "Observation, identifying the problem, forming a hypothesis, testing it by experiment, analysing the data, drawing a conclusion and communicating the results."
+  },
+  {
+   "q": "What is a hypothesis? Give an example.",
+   "a": "A hypothesis is a tentative, testable explanation or prediction for an observation. Example: \"Plants grow faster in sunlight than in shade.\""
+  },
+  {
+   "q": "Distinguish between a theory and a law of Physics.",
+   "a": "A law is a concise statement (often a mathematical relation) describing what always happens, e.g. Newton's law of gravitation. A theory is a well-tested explanation of why it happens, e.g. the particle theory of matter; a theory may be modified."
+  },
+  {
+   "q": "What is falsifiability concept? How is it important?",
+   "a": "A scientific statement must be capable of being proved false by some experiment or observation. It is important because it separates science from non-science: an idea that nothing can disprove cannot be tested."
+  },
+  {
+   "q": "Is the theory of science an ultimate truth? Describe briefly.",
+   "a": "No. A theory is the best explanation based on the evidence available. If new evidence contradicts it, it is modified or replaced, e.g. Newton's ideas were refined by Einstein."
+  },
+  {
+   "q": "Do you think that the existing laws of nature may need a change in future? Describe briefly.",
+   "a": "Yes, possibly. Laws are based on observation and experiment; if new, more precise experiments disagree, laws are refined, e.g. Newton's laws fail at very high speeds and very small sizes."
+  },
+  {
+   "q": "Describe when a theory is rejected or needs its modification.",
+   "a": "A theory is rejected when experiments contradict its predictions or a better theory explains more facts. It is modified when it explains most observations but fails in a few cases."
+  },
+  {
+   "q": "Comment on the statement: \"A theory capable of being proved right but not being proved wrong is not a scientific theory.\"",
+   "a": "A scientific theory must be falsifiable. If no possible observation could ever show it wrong, it cannot be tested and so it is not scientific."
+  },
+  {
+   "q": "If a hypothesis is not testable, is the hypothesis wrong? Explain.",
+   "a": "Not necessarily. An untestable hypothesis is not wrong; it simply cannot be judged by science until a way of testing it exists."
+  },
+  {
+   "q": "Explain how a small amount of data cannot prove that a prediction is always correct but can prove it is not always correct.",
+   "a": "Many agreeing results never prove that a prediction is always right, since a later case may fail; but a single contradicting result is enough to show that the prediction is not always correct (e.g. one black swan disproves \"all swans are white\")."
+  },
+  {
+   "q": "What is the relationship between an experiment and a hypothesis?",
+   "a": "An experiment is designed to test a hypothesis. Its results support or reject the hypothesis, and the hypothesis tells what to measure in the experiment."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "What are the main branches of Physics? Name them.",
+     "m": 4,
+     "a": "Mechanics, heat and thermodynamics, optics, acoustics (sound), electricity and magnetism, atomic physics, nuclear physics, astrophysics and condensed-matter (solid-state) physics."
+    },
+    {
+     "q": "State each branch briefly.",
+     "m": 4,
+     "a": "Mechanics: motion and forces. Heat/thermodynamics: temperature, heat and energy transfer. Optics: light, reflection, refraction. Acoustics: sound waves. Electricity and magnetism: charges, currents and magnetic fields. Atomic and nuclear physics: structure of atoms and nuclei. Astrophysics: stars, galaxies and the universe."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What is scientific method?",
+     "m": 4,
+     "a": "The scientific method is a systematic, step-by-step approach used by scientists to search for the truth of a question or problem by observation, hypothesis and experiment."
+    },
+    {
+     "q": "Describe its main steps with examples.",
+     "m": 4,
+     "a": "1. Observation (the plant near the window grows taller). 2. Problem (does light affect growth?). 3. Hypothesis (plants grow faster in more light). 4. Experiment (grow identical plants in light and in shade, measure heights). 5. Analysis of data. 6. Conclusion (accept, modify or reject the hypothesis). 7. Communication of results."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What is the scope of Physics in everyday life? Explain.",
+     "m": 4,
+     "a": "Physics helps us understand and use natural phenomena in daily life: motion and forces in transport, heat in cooking and refrigeration, light in vision and optical devices, electricity in appliances, magnetism in motors and generators, and waves in communication."
+    },
+    {
+     "q": "Give some examples.",
+     "m": 4,
+     "a": "Levers and pulleys make work easier; a refrigerator and a pressure cooker use heat; spectacles and cameras use lenses; mobile phones, radio and television use electromagnetic waves; X-rays and ultrasound are used in medicine; electric fans and washing machines use electromagnetism."
+    }
+   ]
+  }
+ ],
+ "numerical": [],
+ "take": 12
+}

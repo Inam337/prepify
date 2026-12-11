@@ -1,0 +1,280 @@
+1. Science is best described as:
+A. belief without evidence
+B. knowledge about machines only
+C. collective knowledge about natural phenomena, processes and events
+D. only the study of living things
+Answer: C
+
+2. The study of nature was originally known as:
+A. Natural Philosophy
+B. Technology
+C. Engineering
+D. Astrology
+Answer: A
+
+3. The two main disciplines of science are:
+A. technology and engineering
+B. mathematics and art
+C. history and geography
+D. biological sciences and physical sciences
+Answer: D
+
+4. Biological sciences deal with the study of:
+A. non-living things only
+B. living things
+C. machines only
+D. stars only
+Answer: B
+
+5. Physical sciences are concerned with the study of:
+A. non-living things
+B. living things
+C. plants only
+D. animals only
+Answer: A
+
+6. Physics is a branch of:
+A. social science
+B. life science
+C. physical science
+D. biological science
+Answer: C
+
+7. Physics is the fundamental science that deals with:
+A. only living organisms
+B. matter, energy, space, time and their mutual interactions
+C. only chemical reactions
+D. only the history of science
+Answer: B
+
+8. Physics strives to understand the universe, from:
+A. only atoms
+B. only galaxies
+C. only machines
+D. the smallest subatomic particles to the largest stars and galaxies
+Answer: D
+
+9. Which science plays a vital role in technology and engineering?
+A. Biology
+B. Chemistry
+C. Physics
+D. Geology
+Answer: C
+
+10. In physics, time is considered the:
+A. fourth dimension
+B. first dimension
+C. second dimension
+D. zeroth dimension
+Answer: A
+
+11. Space is the:
+A. measure of the duration of events
+B. study of light
+C. study of sound
+D. three-dimensional extent in which all objects and events occur
+Answer: D
+
+12. Time measures the:
+A. size of an object
+B. sequence and duration of events
+C. mass of an object
+D. temperature of an object
+Answer: B
+
+13. The branch of physics that studies motion and the effects that influence it is:
+A. mechanics
+B. optics
+C. acoustics
+D. nuclear physics
+Answer: A
+
+14. Mechanics is based on:
+A. Einstein's laws only
+B. Ohm's law
+C. Newton's laws of motion and gravitation
+D. Pascal's law only
+Answer: C
+
+15. The branch of physics that deals with thermal energy and its flow from one body to another is:
+A. acoustics
+B. heat and thermodynamics
+C. optics
+D. particle physics
+Answer: B
+
+16. Acoustics deals with:
+A. visible light
+B. heat flow
+C. nuclei of atoms
+D. the nature and physical aspects of audible sound
+Answer: D
+
+17. Optics deals with the physical aspects of:
+A. sound
+B. heat
+C. visible light
+D. magnetism only
+Answer: C
+
+18. The study of electromagnetic phenomena and the relationship between electric current and magnetic field is:
+A. electromagnetism
+B. optics
+C. acoustics
+D. cosmology
+Answer: A
+
+19. The branch of physics that explains the behaviour of particles at the atomic and subatomic level is:
+A. classical mechanics
+B. quantum mechanics
+C. acoustics
+D. astronomy
+Answer: B
+
+20. The branch that explains that space and time are related to the observer and influenced by gravity and speed is:
+A. optics
+B. acoustics
+C. solid state physics
+D. relativistic mechanics
+Answer: D
+
+21. Nuclear physics is the study of:
+A. the properties of the nuclei of atoms
+B. sound
+C. light
+D. heat engines
+Answer: A
+
+22. Particle physics is the study of:
+A. stars and galaxies
+B. audible sound
+C. subatomic and elementary particles, the basic building blocks of matter
+D. heat engines
+Answer: C
+
+23. The study of the distribution of celestial bodies such as planets, stars and galaxies is called:
+A. acoustics
+B. optics
+C. mechanics
+D. astronomy
+Answer: D
+
+24. The branch of physics that explores the large structure and evolution of the universe is:
+A. optics
+B. cosmology
+C. acoustics
+D. nuclear physics
+Answer: B
+
+25. Solid state physics is the study of:
+A. liquids only
+B. sound only
+C. some specific properties of matter in solid form
+D. stars only
+Answer: C
+
+26. The application of physical principles to develop techniques for health diagnosis and treatment, such as X-rays and MRI, is:
+A. geophysics
+B. medical physics
+C. climate physics
+D. astrophysics
+Answer: B
+
+27. The use of physics principles to describe biological systems and processes is called:
+A. biophysics
+B. geophysics
+C. astrophysics
+D. acoustics
+Answer: A
+
+28. Geophysics applies physical principles to the study of:
+A. stars only
+B. sound only
+C. living cells
+D. the internal structure of the Earth, earthquakes and volcanoes
+Answer: D
+
+29. Astrophysics deals with the:
+A. structure of the Earth
+B. physical properties and processes of celestial bodies
+C. weather
+D. DNA structure
+Answer: B
+
+30. Climate physics includes the study of:
+A. DNA structure
+B. the nucleus
+C. atmospheric dynamics, climate change and weather conditions
+D. gears only
+Answer: C
+
+31. Computational physics is about:
+A. using computational techniques and methods to solve complex physical problems
+B. measuring sound only
+C. studying plants
+D. studying rocks only
+Answer: A
+
+32. The scientific method is a:
+A. random guess
+B. belief system
+C. set of rumours
+D. systematic approach used to search for the truth of an issue
+Answer: D
+
+33. In the scientific method, a proposed explanation or educated guess is called a:
+A. theory
+B. hypothesis
+C. law
+D. prediction only
+Answer: B
+
+34. A hypothesis is tested by:
+A. performing an experiment or collecting evidence
+B. ignoring data
+C. voting
+D. guessing again
+Answer: A
+
+35. A graph of organised data is an example of:
+A. collecting data
+B. forming a hypothesis
+C. analysing data
+D. asking a question
+Answer: C
+
+36. A hypothesis that is successfully verified through careful experimentation becomes a:
+A. law
+B. problem
+C. guess
+D. theory
+Answer: D
+
+37. A theory that has been tested many times and generally accepted as true is called a:
+A. hypothesis
+B. law
+C. observation
+D. prediction
+Answer: B
+
+38. What is the ultimate truth of the scientific method?
+A. Law
+B. Hypothesis
+C. Experimentation
+D. Theory
+Answer: A
+
+39. The first step of the scientific method is to:
+A. state a law
+B. perform a prediction test
+C. identify a problem or issue and make observations
+D. reject the theory
+Answer: C
+
+40. An experiment with four cardboards, each with a hole, placed in a straight line in front of a torch shows that light:
+A. bends around corners
+B. cannot pass through holes
+C. travels only in curves
+D. travels in a straight line
+Answer: D
+

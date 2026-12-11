@@ -1,0 +1,486 @@
+{
+ "chapter": 2,
+ "title": "Kinematics",
+ "questions": [
+  {
+   "q": "The numerical ratio of displacement to distance is:",
+   "o": [
+    "always less than one",
+    "always equal to one",
+    "always greater than one",
+    "equal to or less than one"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 2.1",
+   "why": "Displacement (shortest path) can never exceed distance (actual path), so the ratio is 1 or less."
+  },
+  {
+   "q": "If a body does not change its position with respect to some fixed point, it will be in a state of:",
+   "o": [
+    "motion",
+    "rest",
+    "uniform motion",
+    "variable motion"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 2.2",
+   "why": "No change of position with respect to surroundings means rest."
+  },
+  {
+   "q": "A ball is dropped from the top of a tower. Taking g = 10 m/s², the distance covered by it in the first second is:",
+   "o": [
+    "10 m",
+    "50 m",
+    "100 m",
+    "5 m"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 2.3",
+   "why": "S = ½gt² = ½ x 10 x 1² = 5 m."
+  },
+  {
+   "q": "A body accelerates from rest to a velocity of 144 km/h in 20 seconds. The distance covered by it is:",
+   "o": [
+    "100 m",
+    "400 m",
+    "1400 m",
+    "1440 m"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 2.4",
+   "why": "144 km/h = 40 m/s; a = 2 m/s²; S = ½at² = ½ x 2 x 400 = 400 m."
+  },
+  {
+   "q": "The area under the speed-time graph is numerically equal to the:",
+   "o": [
+    "velocity",
+    "acceleration",
+    "distance covered",
+    "uniform velocity"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 2.7",
+   "why": "Area = speed x time = distance covered."
+  },
+  {
+   "q": "Which of the following is a scalar quantity?",
+   "o": [
+    "Velocity",
+    "Force",
+    "Weight",
+    "Speed"
+   ],
+   "a": 3,
+   "src": "Chapter - Scalars and vectors",
+   "why": "Speed has magnitude only; velocity, force and weight are vectors."
+  },
+  {
+   "q": "Which one of the following is a vector quantity?",
+   "o": [
+    "Distance",
+    "Time",
+    "Displacement",
+    "Temperature"
+   ],
+   "a": 2,
+   "src": "Chapter - Scalars and vectors",
+   "why": "Displacement needs both magnitude and direction."
+  },
+  {
+   "q": "A physical quantity that is described completely by its magnitude only is called a:",
+   "o": [
+    "vector",
+    "scalar",
+    "resultant",
+    "displacement"
+   ],
+   "a": 1,
+   "src": "Exercise Short Q 2.1",
+   "why": "Definition of a scalar."
+  },
+  {
+   "q": "A physical quantity that needs both magnitude and direction to describe it completely is called a:",
+   "o": [
+    "scalar",
+    "base quantity",
+    "vector",
+    "constant"
+   ],
+   "a": 2,
+   "src": "Exercise Short Q 2.1",
+   "why": "Definition of a vector."
+  },
+  {
+   "q": "Which rule is used to add vectors graphically?",
+   "o": [
+    "Tail-to-tail rule",
+    "Head-to-head rule",
+    "Head-to-tail rule",
+    "Parallel rule"
+   ],
+   "a": 2,
+   "src": "Exercise Short Q 2.3",
+   "why": "Redraw vectors so that the head of one meets the tail of the next."
+  },
+  {
+   "q": "In the head-to-tail method, the resultant vector is directed from the:",
+   "o": [
+    "head of the first vector to the tail of the last",
+    "tail of the first vector to the head of the last",
+    "head of the first vector to the head of the last",
+    "tail of the last vector to the tail of the first"
+   ],
+   "a": 1,
+   "src": "Chapter - Resultant vector",
+   "why": "The resultant goes from the tail of the first to the head of the last vector."
+  },
+  {
+   "q": "The magnitude of the displacement of a body is equal to the:",
+   "o": [
+    "length of the actual path",
+    "shortest distance between initial and final positions",
+    "total time of the motion",
+    "average speed"
+   ],
+   "a": 1,
+   "src": "Exercise Comprehensive Q 2.4",
+   "why": "Displacement is the straight-line change in position."
+  },
+  {
+   "q": "A car travels from Lahore to Multan along a winding road and its speedometer shows 320 km. This reading is the:",
+   "o": [
+    "displacement",
+    "velocity",
+    "distance",
+    "acceleration"
+   ],
+   "a": 2,
+   "src": "Chapter - Distance and displacement",
+   "why": "Distance is the length of the actual path."
+  },
+  {
+   "q": "The speed shown by the speedometer of a vehicle at any instant is called its:",
+   "o": [
+    "average speed",
+    "uniform velocity",
+    "instantaneous speed",
+    "displacement"
+   ],
+   "a": 2,
+   "src": "Chapter - Speed and velocity",
+   "why": "Speedometer shows the speed at a particular instant."
+  },
+  {
+   "q": "Average speed is equal to:",
+   "o": [
+    "total time / total distance",
+    "total distance / total time",
+    "displacement x time",
+    "change in velocity / time"
+   ],
+   "a": 1,
+   "src": "Chapter - Speed and velocity",
+   "why": "v_av = total distance covered / total time taken."
+  },
+  {
+   "q": "An eagle dives to the ground along a 300 m path with an average speed of 60 m/s. The time taken is:",
+   "o": [
+    "5 s",
+    "0.2 s",
+    "18 s",
+    "50 s"
+   ],
+   "a": 0,
+   "src": "Chapter - Example 2.3",
+   "why": "t = S / v = 300 / 60 = 5 s."
+  },
+  {
+   "q": "Velocity is defined as the time rate of:",
+   "o": [
+    "change of distance",
+    "change of speed",
+    "displacement",
+    "change of acceleration"
+   ],
+   "a": 2,
+   "src": "Exercise Comprehensive Q 2.2",
+   "why": "Velocity = net displacement per unit time; it is a vector."
+  },
+  {
+   "q": "A car moving on a circular road with constant speed has a changing velocity because its:",
+   "o": [
+    "mass changes",
+    "direction changes at every instant",
+    "distance is zero",
+    "acceleration is zero"
+   ],
+   "a": 1,
+   "src": "Chapter - Brain teaser",
+   "why": "Velocity depends on direction as well as speed."
+  },
+  {
+   "q": "The velocity of a body is said to be uniform when its:",
+   "o": [
+    "speed only is constant",
+    "direction only is constant",
+    "speed and direction are both constant",
+    "acceleration is changing"
+   ],
+   "a": 2,
+   "src": "Chapter - Uniform velocity",
+   "why": "Uniform velocity needs constant speed and constant direction."
+  },
+  {
+   "q": "Acceleration is defined as the time rate of change of:",
+   "o": [
+    "displacement",
+    "velocity",
+    "distance",
+    "speed only"
+   ],
+   "a": 1,
+   "src": "Chapter - Acceleration",
+   "why": "a = (v_f - v_i) / t."
+  },
+  {
+   "q": "Negative acceleration is also called:",
+   "o": [
+    "velocity",
+    "momentum",
+    "deceleration (retardation)",
+    "displacement"
+   ],
+   "a": 2,
+   "src": "Chapter - Acceleration",
+   "why": "Decreasing velocity gives negative acceleration, i.e. deceleration or retardation."
+  },
+  {
+   "q": "The SI unit of acceleration is:",
+   "o": [
+    "m/s",
+    "m/s²",
+    "m²/s",
+    "km/h"
+   ],
+   "a": 1,
+   "src": "Chapter - Acceleration",
+   "why": "a = change in velocity / time = (m/s) / s = m/s²."
+  },
+  {
+   "q": "A plane starting from rest attains a velocity of 70 m/s in 20 s. Its average acceleration is:",
+   "o": [
+    "3.5 m/s²",
+    "35 m/s²",
+    "0.35 m/s²",
+    "1400 m/s²"
+   ],
+   "a": 0,
+   "src": "Chapter - Example 2.4",
+   "why": "a = (70 - 0) / 20 = 3.5 m/s²."
+  },
+  {
+   "q": "A truck starts from rest and reaches a velocity of 90 km/h in 50 seconds. Its average acceleration is:",
+   "o": [
+    "1.8 m/s²",
+    "0.5 m/s²",
+    "5 m/s²",
+    "2 m/s²"
+   ],
+   "a": 1,
+   "src": "Exercise Numerical 2.3",
+   "why": "90 km/h = 25 m/s; a = 25 / 50 = 0.5 m/s²."
+  },
+  {
+   "q": "A car is moving with an average speed of 72 km/h. The time it takes to cover 360 km is:",
+   "o": [
+    "0.2 h",
+    "50 h",
+    "5 h",
+    "432 h"
+   ],
+   "a": 2,
+   "src": "Exercise Numerical 2.2",
+   "why": "t = 360 / 72 = 5 h."
+  },
+  {
+   "q": "A car moving at 5 m/s accelerates at 1.5 m/s² for 5 seconds. Its velocity after 5 seconds is:",
+   "o": [
+    "7.5 m/s",
+    "12.5 m/s",
+    "2.5 m/s",
+    "37.5 m/s"
+   ],
+   "a": 1,
+   "src": "Exercise Numerical 2.4",
+   "why": "v_f = v_i + at = 5 + 1.5 x 5 = 12.5 m/s."
+  },
+  {
+   "q": "A wagon moving at 54 km/h is stopped by brakes in a distance of 25 m. Its acceleration is:",
+   "o": [
+    "4.5 m/s²",
+    "-0.45 m/s²",
+    "-45 m/s²",
+    "-4.5 m/s²"
+   ],
+   "a": 3,
+   "src": "Exercise Numerical 2.6",
+   "why": "v_i = 15 m/s; 2aS = v_f² - v_i² gives a = -225/50 = -4.5 m/s²."
+  },
+  {
+   "q": "A stone is dropped from a height of 45 m. The time it takes to reach the ground (g = 10 m/s²) is:",
+   "o": [
+    "3 s",
+    "4.5 s",
+    "9 s",
+    "2 s"
+   ],
+   "a": 0,
+   "src": "Exercise Numerical 2.7",
+   "why": "S = ½gt² gives 45 = 5t², so t = 3 s."
+  },
+  {
+   "q": "A ball dropped from the top of a tower reaches the ground in 5 s. The height of the tower (g = 10 m/s²) is:",
+   "o": [
+    "50 m",
+    "250 m",
+    "125 m",
+    "25 m"
+   ],
+   "a": 2,
+   "src": "Exercise Numerical 2.9",
+   "why": "h = ½gt² = ½ x 10 x 25 = 125 m."
+  },
+  {
+   "q": "A straight-line distance-time graph shows that the body is moving with:",
+   "o": [
+    "uniform speed",
+    "increasing speed",
+    "decreasing speed",
+    "zero velocity"
+   ],
+   "a": 0,
+   "src": "Exercise Short Q 2.4 / Chapter 2.7",
+   "why": "Equal distances in equal intervals of time means uniform speed."
+  },
+  {
+   "q": "A horizontal line on a distance-time graph shows that the body is:",
+   "o": [
+    "moving with uniform acceleration",
+    "moving with constant speed",
+    "at rest",
+    "decelerating"
+   ],
+   "a": 2,
+   "src": "Chapter - Distance-time graph",
+   "why": "Distance does not change with time, so the body is at rest."
+  },
+  {
+   "q": "A horizontal straight line on a speed-time graph represents motion with:",
+   "o": [
+    "uniform acceleration",
+    "constant speed",
+    "deceleration",
+    "rest only"
+   ],
+   "a": 1,
+   "src": "Chapter - Speed-time graph",
+   "why": "Speed does not change with time."
+  },
+  {
+   "q": "A straight line rising upward on a speed-time graph represents:",
+   "o": [
+    "a body at rest",
+    "constant speed",
+    "uniform acceleration",
+    "non-uniform velocity only"
+   ],
+   "a": 2,
+   "src": "Chapter - Speed-time graph",
+   "why": "Speed increases by equal amounts in equal intervals of time."
+  },
+  {
+   "q": "A body starts from rest and its speed increases uniformly to v in time t. The distance covered is:",
+   "o": [
+    "v x t",
+    "½ v t",
+    "2 v t",
+    "v / t"
+   ],
+   "a": 1,
+   "src": "Chapter - Area under speed-time graph",
+   "why": "Area of the right-angled triangle = ½ x base x height = ½ v t."
+  },
+  {
+   "q": "The first equation of motion is:",
+   "o": [
+    "S = v_i t + ½at²",
+    "2aS = v_f² - v_i²",
+    "v_f = v_i + at",
+    "v_f = v_i - ½at²"
+   ],
+   "a": 2,
+   "src": "Chapter - Equations of motion",
+   "why": "v_f = v_i + at."
+  },
+  {
+   "q": "For a freely falling body, the value of g used in this book is:",
+   "o": [
+    "10 m/s², downward",
+    "10 m/s², upward",
+    "9.8 m/s, downward",
+    "100 m/s², downward"
+   ],
+   "a": 0,
+   "src": "Chapter - Free fall acceleration",
+   "why": "Free fall acceleration g is taken as 10 m/s², always directed downward."
+  },
+  {
+   "q": "A ball thrown vertically upward has a final velocity at its highest point equal to:",
+   "o": [
+    "10 m/s",
+    "its initial velocity",
+    "zero",
+    "-10 m/s"
+   ],
+   "a": 2,
+   "src": "Chapter - Free fall acceleration",
+   "why": "The body momentarily stops at the highest point, so v_f = 0."
+  },
+  {
+   "q": "An arrow is shot vertically upward at 30 m/s (g = 10 m/s²). The maximum height reached is:",
+   "o": [
+    "90 m",
+    "30 m",
+    "15 m",
+    "45 m"
+   ],
+   "a": 3,
+   "src": "Chapter - Example 2.6",
+   "why": "v_f² - v_i² = -2gh gives h = 900 / 20 = 45 m."
+  },
+  {
+   "q": "When light and heavy objects fall in a vacuum, they:",
+   "o": [
+    "heavier one falls faster",
+    "lighter one falls faster",
+    "move side by side with the same acceleration",
+    "do not fall at all"
+   ],
+   "a": 2,
+   "src": "Exercise Short Q 2.5",
+   "why": "All freely falling bodies have the same acceleration g, regardless of mass."
+  },
+  {
+   "q": "A cricket ball thrown vertically upward is momentarily at rest at the top. At that instant its velocity is zero but its acceleration is:",
+   "o": [
+    "zero",
+    "10 m/s² downward",
+    "10 m/s² upward",
+    "infinite"
+   ],
+   "a": 1,
+   "src": "Exercise CRQ 2.6",
+   "why": "Gravity keeps acting, so acceleration remains g downward."
+  }
+ ]
+}

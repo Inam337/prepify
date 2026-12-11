@@ -1,0 +1,486 @@
+{
+ "chapter": 8,
+ "title": "Magnetism",
+ "questions": [
+  {
+   "q": "Magnetism is a force that acts at a distance upon:",
+   "o": [
+    "all materials equally",
+    "magnetic materials",
+    "plastics only",
+    "glass only"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.1",
+   "why": "Magnetic materials are attracted to magnets."
+  },
+  {
+   "q": "Which of the following is NOT a magnetic material?",
+   "o": [
+    "Cobalt",
+    "Iron",
+    "Nickel",
+    "Aluminium"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 8.1",
+   "why": "Iron, nickel and cobalt are magnetic."
+  },
+  {
+   "q": "Which group contains only magnetic materials?",
+   "o": [
+    "Iron, nickel and cobalt",
+    "Copper, wood and glass",
+    "Brass, plastic and paper",
+    "Glass, iron and rubber"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.1 / Activity 1",
+   "why": "Brass, copper, wood, glass and plastic are non-magnetic."
+  },
+  {
+   "q": "A magnet can attract iron filings even without touching them. This shows that magnetic force:",
+   "o": [
+    "acts only on contact",
+    "acts only in water",
+    "acts at a distance",
+    "does not exist"
+   ],
+   "a": 2,
+   "src": "Chapter - Activity 2",
+   "why": "Iron filings move when a magnet moves beneath the card."
+  },
+  {
+   "q": "A freely suspended bar magnet comes to rest pointing in the:",
+   "o": [
+    "east-west direction",
+    "vertical direction only",
+    "any direction",
+    "north-south direction"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.2",
+   "why": "This is the basis of the compass."
+  },
+  {
+   "q": "The end of a freely suspended magnet that points north is called the:",
+   "o": [
+    "south pole",
+    "north pole",
+    "neutral point",
+    "domain"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.2",
+   "why": "N-pole is north-seeking."
+  },
+  {
+   "q": "Like magnetic poles:",
+   "o": [
+    "attract each other",
+    "neither attract nor repel",
+    "repel each other",
+    "cancel each other"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.2",
+   "why": "Like poles repel, unlike poles attract."
+  },
+  {
+   "q": "Unlike magnetic poles:",
+   "o": [
+    "attract each other",
+    "repel each other",
+    "have no force between them",
+    "destroy each other"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.2",
+   "why": "N attracts S."
+  },
+  {
+   "q": "The surest test to identify whether an object is a magnet is:",
+   "o": [
+    "attraction",
+    "colour",
+    "weight",
+    "repulsion"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.2",
+   "why": "Repulsion happens only between two magnets."
+  },
+  {
+   "q": "If a bar magnet is broken into two pieces, then:",
+   "o": [
+    "one piece has only an N-pole and the other only an S-pole",
+    "each piece is a complete magnet with N and S poles",
+    "both pieces lose their magnetism",
+    "both pieces become non-magnetic"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.2",
+   "why": "An isolated magnetic pole is not possible."
+  },
+  {
+   "q": "An isolated magnetic pole:",
+   "o": [
+    "cannot be obtained",
+    "is easily obtained by cutting a magnet",
+    "exists in every bar magnet",
+    "exists only in steel"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.2",
+   "why": "Every piece of a magnet has two poles."
+  },
+  {
+   "q": "Making a magnetic material such as iron into a magnet by placing it near a magnet is called:",
+   "o": [
+    "demagnetisation",
+    "gravity",
+    "induced magnetism",
+    "conduction"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.3",
+   "why": "Magnetism is induced in the iron."
+  },
+  {
+   "q": "When the S-pole of a bar magnet touches an iron nail, the end of the nail near the magnet becomes:",
+   "o": [
+    "an S-pole",
+    "an N-pole",
+    "neutral",
+    "non-magnetic"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.3",
+   "why": "The near end gets the opposite pole."
+  },
+  {
+   "q": "When the magnet that induced magnetism in an iron nail is removed, the nail's magnetism:",
+   "o": [
+    "becomes permanent",
+    "doubles",
+    "stays forever",
+    "vanishes"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.3",
+   "why": "Induced magnetism in soft iron is temporary."
+  },
+  {
+   "q": "Temporary magnets are usually made of:",
+   "o": [
+    "soft iron",
+    "steel",
+    "alnico",
+    "ferrite"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.4",
+   "why": "Soft iron loses magnetism easily."
+  },
+  {
+   "q": "Which of the following is a temporary magnet?",
+   "o": [
+    "A steel bar magnet",
+    "A compass needle",
+    "An electromagnet",
+    "An alnico magnet"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.4",
+   "why": "Electromagnets work only while current flows."
+  },
+  {
+   "q": "Permanent magnets are made from materials such as:",
+   "o": [
+    "soft iron only",
+    "steel, cobalt, alnico and ferrite",
+    "wood and plastic",
+    "copper and glass"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.4",
+   "why": "These materials retain magnetism."
+  },
+  {
+   "q": "A chain of iron nails hanging from a magnet collapses when the top nail is pulled away because the magnetism in iron nails is:",
+   "o": [
+    "temporary",
+    "permanent",
+    "very strong",
+    "caused by gravity"
+   ],
+   "a": 0,
+   "src": "Chapter - Activity 4",
+   "why": "Steel nails stay attached for some time."
+  },
+  {
+   "q": "A magnetic field is the region around a magnet in which:",
+   "o": [
+    "no force acts",
+    "only gravity acts",
+    "only electric charges move",
+    "another magnetic object experiences a force"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.5",
+   "why": "Definition of a magnetic field."
+  },
+  {
+   "q": "The direction of the magnetic field at a point is the direction in which the:",
+   "o": [
+    "S-pole of a compass needle points",
+    "iron filings stay still",
+    "N-pole of a compass needle placed there points",
+    "magnet's weight acts"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.5",
+   "why": "Field direction follows the N-pole of a compass."
+  },
+  {
+   "q": "The pattern of iron filings around a bar magnet shows the:",
+   "o": [
+    "magnetic lines of force",
+    "electric field",
+    "gravitational field",
+    "sound waves"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.5",
+   "why": "Filings become tiny magnets and trace the field lines."
+  },
+  {
+   "q": "Outside a bar magnet, magnetic lines of force appear to:",
+   "o": [
+    "start from the south pole and end at the north pole",
+    "cross each other",
+    "form straight lines only",
+    "start from the north pole and end at the south pole"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.5",
+   "why": "Field lines emerge from N and enter S."
+  },
+  {
+   "q": "Magnetic lines of force:",
+   "o": [
+    "cross at the poles",
+    "never cross one another",
+    "are always straight",
+    "start in the middle of the magnet"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 8.2 (concept)",
+   "why": "They do not intersect."
+  },
+  {
+   "q": "The magnetic field is strongest where the lines of force are:",
+   "o": [
+    "farthest apart",
+    "absent",
+    "closest together",
+    "straight"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.5",
+   "why": "Crowded lines indicate a stronger field."
+  },
+  {
+   "q": "The magnetic field around a bar magnet is strongest near its:",
+   "o": [
+    "middle",
+    "sides far from the poles",
+    "centre only",
+    "poles"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.5",
+   "why": "Lines are closest near the poles."
+  },
+  {
+   "q": "A point where the magnetic fields of two magnets cancel and the net field is zero is called a:",
+   "o": [
+    "neutral point",
+    "north point",
+    "pole",
+    "domain"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.5",
+   "why": "Described with Fig. 8.11."
+  },
+  {
+   "q": "Between the poles of a horse-shoe magnet, the magnetic field is almost:",
+   "o": [
+    "zero",
+    "weakest",
+    "uniform",
+    "non-existent"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.5",
+   "why": "The field is uniform except near the edges."
+  },
+  {
+   "q": "Permanent magnets are commonly used in:",
+   "o": [
+    "electric fuses",
+    "door catchers and refrigerator door strips",
+    "water pipes",
+    "wooden furniture legs"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.6",
+   "why": "Magnetic strips keep refrigerator doors closed."
+  },
+  {
+   "q": "Flour mills use permanent magnets to:",
+   "o": [
+    "grind the grains",
+    "clean the water",
+    "remove iron nails from the grains",
+    "heat the flour"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.6",
+   "why": "Magnets separate iron objects from mixtures."
+  },
+  {
+   "q": "In the medical field, permanent magnets are used to:",
+   "o": [
+    "cure fever",
+    "remove iron splinters from the eye",
+    "measure blood pressure",
+    "produce X-rays"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.6",
+   "why": "Magnets attract the iron splinters."
+  },
+  {
+   "q": "An iron nail wound with a coil of insulated wire becomes an electromagnet when:",
+   "o": [
+    "the coil is cooled",
+    "the wire is removed",
+    "the nail is painted",
+    "an electric current passes through the coil"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.7 / Activity 5",
+   "why": "Current in the coil magnetises the nail."
+  },
+  {
+   "q": "The strength of an electromagnet can be increased by:",
+   "o": [
+    "increasing the number of turns of the coil or the current",
+    "reducing the number of turns",
+    "removing the iron core",
+    "reducing the current"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.7",
+   "why": "More turns or more cells give a stronger field."
+  },
+  {
+   "q": "An electromagnet loses its magnetism when:",
+   "o": [
+    "the current is switched on",
+    "the current is switched off",
+    "the number of turns is increased",
+    "the battery is charged"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.7",
+   "why": "Its magnetism is temporary."
+  },
+  {
+   "q": "Electromagnets are used in all of the following EXCEPT:",
+   "o": [
+    "an electric bell",
+    "a circuit breaker",
+    "a crane at a scrapyard",
+    "a wooden ruler"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.7",
+   "why": "Uses of electromagnets."
+  },
+  {
+   "q": "A circuit breaker protects electric appliances by:",
+   "o": [
+    "increasing the current",
+    "storing charge",
+    "switching OFF the circuit when the current is excessive",
+    "producing light"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.7",
+   "why": "Electromagnet attracts the armature, which breaks the circuit."
+  },
+  {
+   "q": "A maglev train floats a few centimetres above its guideway using:",
+   "o": [
+    "forces of electromagnets",
+    "wheels and an engine",
+    "wings",
+    "air jets"
+   ],
+   "a": 0,
+   "src": "Chapter - For Your Information (Maglev)",
+   "why": "It faces no friction because it has no wheels."
+  },
+  {
+   "q": "A steel bar is stroked from one end to the other with the N-pole of a magnet in the same direction each time. This method of magnetisation is called:",
+   "o": [
+    "the double-touch method",
+    "heating",
+    "the single-touch method",
+    "hammering"
+   ],
+   "a": 2,
+   "src": "Chapter - 8.9",
+   "why": "Same pole, same direction."
+  },
+  {
+   "q": "A magnet can be demagnetised by:",
+   "o": [
+    "keeping it near a battery",
+    "heating, hammering or an A.C. in a solenoid",
+    "painting it",
+    "keeping it in water"
+   ],
+   "a": 1,
+   "src": "Chapter - 8.9",
+   "why": "These methods disturb the order of the domains."
+  },
+  {
+   "q": "In the double-touch method of magnetising a steel bar, the stroking is done:",
+   "o": [
+    "with a single pole from end to end only",
+    "with like poles of two magnets",
+    "by heating the bar",
+    "from the centre outwards with the unlike poles of two permanent magnets"
+   ],
+   "a": 3,
+   "src": "Chapter - 8.9",
+   "why": "It is more efficient than the single-touch method."
+  },
+  {
+   "q": "A steel bar placed inside a solenoid becomes a magnet when:",
+   "o": [
+    "direct current is passed through the solenoid",
+    "the solenoid is cooled",
+    "no current flows",
+    "the bar is hammered"
+   ],
+   "a": 0,
+   "src": "Chapter - 8.9",
+   "why": "The steel bar is magnetised by the magnetic field of the solenoid."
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "chapter": 7,
+ "title": "Thermal Properties of Matter",
+ "questions": [
+  {
+   "q": "Plasma, the fourth state of matter, is a gas in which most atoms are:",
+   "o": [
+    "neutral and at rest",
+    "frozen into a lattice",
+    "ionized, giving positive ions and free electrons",
+    "converted into liquid droplets"
+   ],
+   "a": 2,
+   "src": "Chapter - Plasma",
+   "why": "Plasma contains positive ions and electrons."
+  },
+  {
+   "q": "Which of the following is in the plasma state?",
+   "o": [
+    "The Sun and most other stars",
+    "Ice cubes",
+    "Mercury in a thermometer",
+    "Air in a room"
+   ],
+   "a": 0,
+   "src": "Chapter - Plasma",
+   "why": "Stars are mostly plasma."
+  },
+  {
+   "q": "Plasma is a good conductor of electricity because it contains:",
+   "o": [
+    "only neutral atoms",
+    "only molecules at rest",
+    "only negative ions fixed in place",
+    "free electrons and positive ions"
+   ],
+   "a": 3,
+   "src": "Chapter - Plasma",
+   "why": "Free charges allow current to pass."
+  },
+  {
+   "q": "Temperature of a body is defined as its:",
+   "o": [
+    "total amount of heat in it",
+    "degree of hotness or coldness",
+    "number of molecules in it",
+    "mass"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 7.3",
+   "why": "Temperature measures hotness or coldness."
+  },
+  {
+   "q": "Temperature is the physical quantity that determines the:",
+   "o": [
+    "mass of an object",
+    "volume of an object",
+    "direction of flow of thermal energy",
+    "colour of an object"
+   ],
+   "a": 2,
+   "src": "Chapter - 7.2",
+   "why": "Heat flows from higher to lower temperature."
+  },
+  {
+   "q": "Heat is best described as:",
+   "o": [
+    "energy in transit due to a temperature difference",
+    "total kinetic energy of molecules",
+    "the internal energy of a body",
+    "work done by the molecules"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 7.4",
+   "why": "Heat is energy in transit."
+  },
+  {
+   "q": "Heat flows from one body to another because of a difference in their:",
+   "o": [
+    "masses",
+    "temperatures",
+    "volumes",
+    "densities"
+   ],
+   "a": 1,
+   "src": "Chapter - 7.2",
+   "why": "A temperature difference drives heat flow."
+  },
+  {
+   "q": "The sum of the kinetic and potential energies of all the molecules of an object is its:",
+   "o": [
+    "heat",
+    "temperature",
+    "power",
+    "internal energy"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.2",
+   "why": "Definition of internal energy."
+  },
+  {
+   "q": "When the temperature of an object increases, its internal energy:",
+   "o": [
+    "increases",
+    "decreases",
+    "remains zero",
+    "becomes negative"
+   ],
+   "a": 0,
+   "src": "Chapter - 7.2",
+   "why": "Molecular motion becomes more vigorous."
+  },
+  {
+   "q": "Which statement is correct?",
+   "o": [
+    "A body contains heat but no internal energy",
+    "Heat and internal energy are identical",
+    "A body contains internal energy, not heat",
+    "Cold flows from ice to the hand"
+   ],
+   "a": 2,
+   "src": "Chapter - 7.2",
+   "why": "Heat is only energy in transit."
+  },
+  {
+   "q": "An instrument used for the exact measurement of hotness of a substance is called a:",
+   "o": [
+    "barometer",
+    "manometer",
+    "galvanometer",
+    "thermometer"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.3",
+   "why": "Touch gives only a rough idea."
+  },
+  {
+   "q": "A thermometer works by using a property of a substance that:",
+   "o": [
+    "never changes",
+    "changes appreciably with temperature",
+    "depends only on mass",
+    "depends only on colour"
+   ],
+   "a": 1,
+   "src": "Chapter - 7.3",
+   "why": "This is the thermometric property."
+  },
+  {
+   "q": "Which of the following is a thermometric property?",
+   "o": [
+    "Expansion of a liquid on heating",
+    "Colour of a liquid",
+    "Mass of a liquid",
+    "Smell of a liquid"
+   ],
+   "a": 0,
+   "src": "Chapter - 7.3",
+   "why": "Liquid expansion is used in liquid-in-glass thermometers."
+  },
+  {
+   "q": "The electrical resistance of a platinum wire is used for measuring temperature because it:",
+   "o": [
+    "decreases with temperature",
+    "stays constant",
+    "increases with the increase in temperature",
+    "becomes zero at room temperature"
+   ],
+   "a": 2,
+   "src": "Chapter - 7.3 (For Your Information)",
+   "why": "Resistance depends on temperature."
+  },
+  {
+   "q": "A liquid used in a thermometer should:",
+   "o": [
+    "wet the glass",
+    "expand uniformly and not wet the glass",
+    "have a low boiling point",
+    "be a bad conductor of heat"
+   ],
+   "a": 1,
+   "src": "Chapter - 7.3",
+   "why": "Thermometric liquid properties."
+  },
+  {
+   "q": "Mercury is a good thermometric liquid because it:",
+   "o": [
+    "wets glass",
+    "is colourless",
+    "freezes at 0 deg C",
+    "is opaque, shiny and a good conductor of heat"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.3",
+   "why": "It is easily seen and responds quickly."
+  },
+  {
+   "q": "Alcohol, if used as a thermometric liquid, must be coloured because it:",
+   "o": [
+    "is opaque and silvery",
+    "boils at a very high temperature",
+    "is colourless and would otherwise be hard to see",
+    "does not expand on heating"
+   ],
+   "a": 2,
+   "src": "Chapter - 7.3",
+   "why": "Mercury is visible by its silvery colour; alcohol is not."
+  },
+  {
+   "q": "One disadvantage of using alcohol in a liquid-in-glass thermometer is that it:",
+   "o": [
+    "wets the glass tube",
+    "has a large expansivity",
+    "has a low freezing point",
+    "expands linearly"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 7.8",
+   "why": "Alcohol wets glass and must be coloured."
+  },
+  {
+   "q": "Water is not used as a thermometric liquid mainly because it:",
+   "o": [
+    "is colourless only",
+    "has non-linear expansion",
+    "is a bad conductor of heat only",
+    "boils at 100 deg C"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 7.9",
+   "why": "Water's expansion is non-linear."
+  },
+  {
+   "q": "To construct a temperature scale, we need how many fixed points?",
+   "o": [
+    "One",
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.3",
+   "why": "Upper and lower fixed points."
+  },
+  {
+   "q": "The upper fixed point of a temperature scale is the:",
+   "o": [
+    "steam point",
+    "ice point",
+    "absolute zero",
+    "melting point of iron"
+   ],
+   "a": 0,
+   "src": "Chapter - 7.3",
+   "why": "Steam point is slightly above boiling at standard pressure."
+  },
+  {
+   "q": "The lower fixed point of a temperature scale is the:",
+   "o": [
+    "boiling point of water",
+    "steam point",
+    "melting point of pure ice",
+    "absolute zero only"
+   ],
+   "a": 2,
+   "src": "Chapter - 7.3",
+   "why": "It is called the ice point."
+  },
+  {
+   "q": "On the Celsius scale, the lower and upper fixed points are assigned the values:",
+   "o": [
+    "32 and 212",
+    "273 and 373",
+    "-273 and 0",
+    "0 and 100"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.3",
+   "why": "The interval is divided into 100 parts."
+  },
+  {
+   "q": "On the Fahrenheit scale, the lower and upper fixed points are:",
+   "o": [
+    "0 and 100",
+    "32 and 212",
+    "273 and 373",
+    "0 and 180"
+   ],
+   "a": 1,
+   "src": "Chapter - 7.3",
+   "why": "The interval is divided into 180 equal parts."
+  },
+  {
+   "q": "In the Kelvin scale, the temperature corresponding to the melting point of ice is:",
+   "o": [
+    "0 K",
+    "32 K",
+    "273 K",
+    "-273 K"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 7.5",
+   "why": "T = Tc + 273 gives 273 K."
+  },
+  {
+   "q": "The Kelvin scale is also called the:",
+   "o": [
+    "Fahrenheit scale",
+    "absolute temperature scale",
+    "centigrade scale",
+    "ice scale"
+   ],
+   "a": 1,
+   "src": "Chapter - 7.3",
+   "why": "It is used in scientific measurements."
+  },
+  {
+   "q": "Absolute zero, the lowest possible temperature, is about:",
+   "o": [
+    "-273 deg C",
+    "0 deg C",
+    "-100 deg C",
+    "+273 deg C"
+   ],
+   "a": 0,
+   "src": "Chapter - 7.3",
+   "why": "Molecular kinetic energy is least there."
+  },
+  {
+   "q": "At absolute zero (0 K), the average kinetic energy of the molecules becomes:",
+   "o": [
+    "maximum",
+    "infinite",
+    "equal to potential energy",
+    "zero"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.3",
+   "why": "Molecules cease to move."
+  },
+  {
+   "q": "The temperature that has the same value on the Celsius and Fahrenheit scales is:",
+   "o": [
+    "+40",
+    "-40",
+    "+45",
+    "-45"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 7.6",
+   "why": "Numerical Problem 7.2: -40 deg."
+  },
+  {
+   "q": "The relation between the Celsius and Kelvin scales is:",
+   "o": [
+    "T(K) = T(C) - 273",
+    "T(K) = T(C) x 273",
+    "T(K) = T(C) + 273",
+    "T(K) = T(C) / 273"
+   ],
+   "a": 2,
+   "src": "Chapter - 7.3",
+   "why": "Equation 7.3."
+  },
+  {
+   "q": "The formula to convert Celsius to Fahrenheit is:",
+   "o": [
+    "TF = (9/5) TC + 32",
+    "TF = (5/9) TC + 32",
+    "TF = (9/5)(TC - 32)",
+    "TF = TC + 273"
+   ],
+   "a": 0,
+   "src": "Chapter - 7.3",
+   "why": "Equation 7.1."
+  },
+  {
+   "q": "The formula to convert Fahrenheit to Celsius is:",
+   "o": [
+    "TC = (9/5)(TF - 32)",
+    "TC = (5/9) TF + 32",
+    "TC = TF - 273",
+    "TC = (5/9)(TF - 32)"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.3",
+   "why": "Equation 7.2."
+  },
+  {
+   "q": "30 deg C on the Fahrenheit scale is:",
+   "o": [
+    "54 deg F",
+    "86 deg F",
+    "30 deg F",
+    "98 deg F"
+   ],
+   "a": 1,
+   "src": "Chapter - Example 7.1",
+   "why": "9/5 x 30 + 32 = 86."
+  },
+  {
+   "q": "A normal human body temperature of 98.6 deg F, on the Celsius scale, is:",
+   "o": [
+    "32 deg C",
+    "40 deg C",
+    "37 deg C",
+    "98.6 deg C"
+   ],
+   "a": 2,
+   "src": "Numerical Problem 7.1",
+   "why": "(5/9)(98.6 - 32) = 37 deg C."
+  },
+  {
+   "q": "A normal human body temperature of 98.6 deg F, on the Kelvin scale, is:",
+   "o": [
+    "310 K",
+    "37 K",
+    "273 K",
+    "371 K"
+   ],
+   "a": 0,
+   "src": "Numerical Problem 7.1",
+   "why": "37 + 273 = 310 K."
+  },
+  {
+   "q": "5 deg F is equal to:",
+   "o": [
+    "15 deg C",
+    "-27 deg C",
+    "-5 deg C",
+    "-15 deg C"
+   ],
+   "a": 3,
+   "src": "Numerical Problem 7.3",
+   "why": "(5/9)(5 - 32) = -15 deg C."
+  },
+  {
+   "q": "25 deg C on the Fahrenheit scale is:",
+   "o": [
+    "57 deg F",
+    "45 deg F",
+    "77 deg F",
+    "98 deg F"
+   ],
+   "a": 2,
+   "src": "Numerical Problem 7.4",
+   "why": "9/5 x 25 + 32 = 77."
+  },
+  {
+   "q": "25 deg C on the Kelvin scale is:",
+   "o": [
+    "248 K",
+    "298 K",
+    "25 K",
+    "373 K"
+   ],
+   "a": 1,
+   "src": "Numerical Problem 7.4",
+   "why": "25 + 273 = 298 K."
+  },
+  {
+   "q": "A thermocouple thermometer consists of:",
+   "o": [
+    "two wires of different metals joined to form two junctions",
+    "a glass bulb of mercury",
+    "a single copper wire",
+    "a coiled bimetallic strip"
+   ],
+   "a": 0,
+   "src": "Chapter - 7.3",
+   "why": "Copper and iron are an example."
+  },
+  {
+   "q": "In a thermocouple, a current flows when:",
+   "o": [
+    "both junctions are at the same temperature",
+    "the wires are of the same metal",
+    "the wires are cooled to absolute zero",
+    "the two junctions are at different temperatures"
+   ],
+   "a": 3,
+   "src": "Chapter - 7.3",
+   "why": "A potential difference is produced."
+  }
+ ]
+}

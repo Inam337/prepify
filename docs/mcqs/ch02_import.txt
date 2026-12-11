@@ -1,0 +1,280 @@
+1. The numerical ratio of displacement to distance is:
+A. always less than one
+B. always equal to one
+C. always greater than one
+D. equal to or less than one
+Answer: D
+
+2. If a body does not change its position with respect to some fixed point, it will be in a state of:
+A. motion
+B. rest
+C. uniform motion
+D. variable motion
+Answer: B
+
+3. A ball is dropped from the top of a tower. Taking g = 10 m/s², the distance covered by it in the first second is:
+A. 10 m
+B. 50 m
+C. 100 m
+D. 5 m
+Answer: D
+
+4. A body accelerates from rest to a velocity of 144 km/h in 20 seconds. The distance covered by it is:
+A. 100 m
+B. 400 m
+C. 1400 m
+D. 1440 m
+Answer: B
+
+5. The area under the speed-time graph is numerically equal to the:
+A. velocity
+B. acceleration
+C. distance covered
+D. uniform velocity
+Answer: C
+
+6. Which of the following is a scalar quantity?
+A. Velocity
+B. Force
+C. Weight
+D. Speed
+Answer: D
+
+7. Which one of the following is a vector quantity?
+A. Distance
+B. Time
+C. Displacement
+D. Temperature
+Answer: C
+
+8. A physical quantity that is described completely by its magnitude only is called a:
+A. vector
+B. scalar
+C. resultant
+D. displacement
+Answer: B
+
+9. A physical quantity that needs both magnitude and direction to describe it completely is called a:
+A. scalar
+B. base quantity
+C. vector
+D. constant
+Answer: C
+
+10. Which rule is used to add vectors graphically?
+A. Tail-to-tail rule
+B. Head-to-head rule
+C. Head-to-tail rule
+D. Parallel rule
+Answer: C
+
+11. In the head-to-tail method, the resultant vector is directed from the:
+A. head of the first vector to the tail of the last
+B. tail of the first vector to the head of the last
+C. head of the first vector to the head of the last
+D. tail of the last vector to the tail of the first
+Answer: B
+
+12. The magnitude of the displacement of a body is equal to the:
+A. length of the actual path
+B. shortest distance between initial and final positions
+C. total time of the motion
+D. average speed
+Answer: B
+
+13. A car travels from Lahore to Multan along a winding road and its speedometer shows 320 km. This reading is the:
+A. displacement
+B. velocity
+C. distance
+D. acceleration
+Answer: C
+
+14. The speed shown by the speedometer of a vehicle at any instant is called its:
+A. average speed
+B. uniform velocity
+C. instantaneous speed
+D. displacement
+Answer: C
+
+15. Average speed is equal to:
+A. total time / total distance
+B. total distance / total time
+C. displacement x time
+D. change in velocity / time
+Answer: B
+
+16. An eagle dives to the ground along a 300 m path with an average speed of 60 m/s. The time taken is:
+A. 5 s
+B. 0.2 s
+C. 18 s
+D. 50 s
+Answer: A
+
+17. Velocity is defined as the time rate of:
+A. change of distance
+B. change of speed
+C. displacement
+D. change of acceleration
+Answer: C
+
+18. A car moving on a circular road with constant speed has a changing velocity because its:
+A. mass changes
+B. direction changes at every instant
+C. distance is zero
+D. acceleration is zero
+Answer: B
+
+19. The velocity of a body is said to be uniform when its:
+A. speed only is constant
+B. direction only is constant
+C. speed and direction are both constant
+D. acceleration is changing
+Answer: C
+
+20. Acceleration is defined as the time rate of change of:
+A. displacement
+B. velocity
+C. distance
+D. speed only
+Answer: B
+
+21. Negative acceleration is also called:
+A. velocity
+B. momentum
+C. deceleration (retardation)
+D. displacement
+Answer: C
+
+22. The SI unit of acceleration is:
+A. m/s
+B. m/s²
+C. m²/s
+D. km/h
+Answer: B
+
+23. A plane starting from rest attains a velocity of 70 m/s in 20 s. Its average acceleration is:
+A. 3.5 m/s²
+B. 35 m/s²
+C. 0.35 m/s²
+D. 1400 m/s²
+Answer: A
+
+24. A truck starts from rest and reaches a velocity of 90 km/h in 50 seconds. Its average acceleration is:
+A. 1.8 m/s²
+B. 0.5 m/s²
+C. 5 m/s²
+D. 2 m/s²
+Answer: B
+
+25. A car is moving with an average speed of 72 km/h. The time it takes to cover 360 km is:
+A. 0.2 h
+B. 50 h
+C. 5 h
+D. 432 h
+Answer: C
+
+26. A car moving at 5 m/s accelerates at 1.5 m/s² for 5 seconds. Its velocity after 5 seconds is:
+A. 7.5 m/s
+B. 12.5 m/s
+C. 2.5 m/s
+D. 37.5 m/s
+Answer: B
+
+27. A wagon moving at 54 km/h is stopped by brakes in a distance of 25 m. Its acceleration is:
+A. 4.5 m/s²
+B. -0.45 m/s²
+C. -45 m/s²
+D. -4.5 m/s²
+Answer: D
+
+28. A stone is dropped from a height of 45 m. The time it takes to reach the ground (g = 10 m/s²) is:
+A. 3 s
+B. 4.5 s
+C. 9 s
+D. 2 s
+Answer: A
+
+29. A ball dropped from the top of a tower reaches the ground in 5 s. The height of the tower (g = 10 m/s²) is:
+A. 50 m
+B. 250 m
+C. 125 m
+D. 25 m
+Answer: C
+
+30. A straight-line distance-time graph shows that the body is moving with:
+A. uniform speed
+B. increasing speed
+C. decreasing speed
+D. zero velocity
+Answer: A
+
+31. A horizontal line on a distance-time graph shows that the body is:
+A. moving with uniform acceleration
+B. moving with constant speed
+C. at rest
+D. decelerating
+Answer: C
+
+32. A horizontal straight line on a speed-time graph represents motion with:
+A. uniform acceleration
+B. constant speed
+C. deceleration
+D. rest only
+Answer: B
+
+33. A straight line rising upward on a speed-time graph represents:
+A. a body at rest
+B. constant speed
+C. uniform acceleration
+D. non-uniform velocity only
+Answer: C
+
+34. A body starts from rest and its speed increases uniformly to v in time t. The distance covered is:
+A. v x t
+B. ½ v t
+C. 2 v t
+D. v / t
+Answer: B
+
+35. The first equation of motion is:
+A. S = v_i t + ½at²
+B. 2aS = v_f² - v_i²
+C. v_f = v_i + at
+D. v_f = v_i - ½at²
+Answer: C
+
+36. For a freely falling body, the value of g used in this book is:
+A. 10 m/s², downward
+B. 10 m/s², upward
+C. 9.8 m/s, downward
+D. 100 m/s², downward
+Answer: A
+
+37. A ball thrown vertically upward has a final velocity at its highest point equal to:
+A. 10 m/s
+B. its initial velocity
+C. zero
+D. -10 m/s
+Answer: C
+
+38. An arrow is shot vertically upward at 30 m/s (g = 10 m/s²). The maximum height reached is:
+A. 90 m
+B. 30 m
+C. 15 m
+D. 45 m
+Answer: D
+
+39. When light and heavy objects fall in a vacuum, they:
+A. heavier one falls faster
+B. lighter one falls faster
+C. move side by side with the same acceleration
+D. do not fall at all
+Answer: C
+
+40. A cricket ball thrown vertically upward is momentarily at rest at the top. At that instant its velocity is zero but its acceleration is:
+A. zero
+B. 10 m/s² downward
+C. 10 m/s² upward
+D. infinite
+Answer: B
+

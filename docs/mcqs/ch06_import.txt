@@ -1,0 +1,280 @@
+1. A force that changes the size or shape of an object is called a:
+A. restoring force
+B. deforming force
+C. balanced force
+D. frictional force
+Answer: B
+
+2. An object is said to be elastic if, after removal of the deforming force, it:
+A. remains permanently deformed
+B. breaks into pieces
+C. becomes harder
+D. restores its original size and shape
+Answer: D
+
+3. Beyond the elastic limit, a stretched spring:
+A. does not regain its original length
+B. always regains its length
+C. obeys Hooke's law more closely
+D. becomes shorter
+Answer: A
+
+4. Hooke's law states that within the elastic limit, the extension of a spring is directly proportional to the:
+A. mass of the spring
+B. length of the spring
+C. applied force
+D. density of the spring
+Answer: C
+
+5. The mathematical form of Hooke's law is:
+A. F = k / x
+B. F = k x^2
+C. F = x / k
+D. F = k x
+Answer: D
+
+6. The spring constant is a measure of the spring's stiffness and its SI unit is:
+A. N m
+B. N m^-1
+C. N
+D. kg m^-1
+Answer: B
+
+7. The force-extension graph of a spring within its elastic limit is:
+A. a straight line through the origin
+B. a curve through the origin
+C. a horizontal line
+D. a circle
+Answer: A
+
+8. The slope of the force-extension graph of a spring gives its:
+A. weight
+B. density
+C. spring constant
+D. extension
+Answer: C
+
+9. A spring is stretched by 20 mm by a load of 40 N. The spring constant is:
+A. 200 N/m
+B. 2000 N/m
+C. 0.5 N/m
+D. 800 N/m
+Answer: B
+
+10. For the same spring (k = 2000 N/m), an object causes an extension of 16 mm. Its weight is:
+A. 320 N
+B. 3.2 N
+C. 125 N
+D. 32 N
+Answer: D
+
+11. A wire is stretched by a weight w. If the diameter of the wire is reduced to half, the extension becomes:
+A. four times
+B. one half
+C. double
+D. one fourth
+Answer: A
+
+12. When a spring is compressed, it possesses:
+A. kinetic energy
+B. internal energy only
+C. potential energy
+D. heat energy
+Answer: C
+
+13. Density of a substance is defined as its:
+A. volume per unit mass
+B. weight per unit area
+C. force per unit area
+D. mass per unit volume
+Answer: D
+
+14. The SI unit of density is:
+A. kg m^-3
+B. g cm^-3 only
+C. N m^-2
+D. kg m^-2
+Answer: A
+
+15. The mass of 5 litres of milk is 4.5 kg. Its density in SI units is:
+A. 9 kg m^-3
+B. 900 kg m^-3
+C. 0.9 kg m^-3
+D. 22.5 kg m^-3
+Answer: B
+
+16. A block of density 8000 kg m^-3 has a volume of 60 cm^3. Its mass is:
+A. 4.8 kg
+B. 48 kg
+C. 0.48 kg
+D. 0.048 kg
+Answer: C
+
+17. An iron block 3 cm x 2 cm x 2 cm has a mass of 94 g. The density of iron is:
+A. 7800 kg m^-3
+B. 780 kg m^-3
+C. 7.8 kg m^-3
+D. 78 000 kg m^-3
+Answer: A
+
+18. The volume of an irregular solid that does not dissolve in water can be found by:
+A. measuring its length only
+B. weighing it in air
+C. measuring its temperature
+D. the rise in water level in a measuring cylinder
+Answer: D
+
+19. Pressure is defined as the force acting normally on a:
+A. unit volume
+B. unit area of a surface
+C. unit length
+D. unit mass
+Answer: B
+
+20. The SI unit of pressure is the:
+A. newton
+B. joule
+C. pascal (N m^-2)
+D. watt
+Answer: C
+
+21. A sharp knife cuts easily because its edge has a:
+A. very large area, giving high pressure
+B. large mass
+C. very low density
+D. very small area, giving high pressure
+Answer: D
+
+22. An elephant has thick legs with large flat feet so that the pressure on the ground is:
+A. more, because of the large contact area
+B. less, because of the large contact area
+C. zero
+D. unchanged by the area
+Answer: B
+
+23. A brick of mass 5 kg measures 5 cm x 10 cm x 20 cm (g = 10 m/s^2). The maximum pressure it can exert on a horizontal surface is:
+A. 1 x 10^4 Pa
+B. 2.5 x 10^3 Pa
+C. 1 x 10^3 Pa
+D. 5 x 10^3 Pa
+Answer: A
+
+24. Liquids exert pressure:
+A. only downward
+B. only upward
+C. in all directions, increasing with depth
+D. only on the sides
+Answer: C
+
+25. The pressure at depth h in a liquid of density rho is given by:
+A. P = rho h / g
+B. P = rho g h
+C. P = g h / rho
+D. P = rho g / h
+Answer: B
+
+26. Two metal plates of areas 2 m^2 and 3 m^2 are placed in a liquid at the same depth. The ratio of the pressures on them is:
+A. 1 : 1
+B. 2 : 3
+C. 3 : 2
+D. 4 : 9
+Answer: A
+
+27. A water tank 2 m deep stands on top of a 20 m high building (rho = 1000 kg/m^3, g = 10 m/s^2). The water pressure at ground level when the tank is full is:
+A. 2.0 x 10^5 Pa
+B. 2.2 x 10^4 Pa
+C. 2.2 x 10^6 Pa
+D. 2.2 x 10^5 Pa
+Answer: D
+
+28. The pressure of a 76 cm column of mercury (density 13.6 x 10^3 kg/m^3, g = 10 m/s^2) is about:
+A. 1.03 x 10^3 Pa
+B. 1.03 x 10^7 Pa
+C. 1.03 x 10^5 Pa
+D. 7.6 x 10^4 Pa
+Answer: C
+
+29. Water spurts from a hole in the side of a container at right angles to the surface. This shows that liquid pressure produces force:
+A. at right angles to the surface
+B. parallel to the surface
+C. only upward
+D. only along the surface
+Answer: A
+
+30. The lowest hole in a water-filled container sprays water farthest because the pressure there is:
+A. least, as pressure decreases with depth
+B. greatest, as pressure increases with depth
+C. zero
+D. the same as at the top
+Answer: B
+
+31. The Earth is surrounded by a layer of air that exerts a pressure called:
+A. liquid pressure
+B. gauge pressure
+C. hydraulic pressure
+D. atmospheric pressure
+Answer: D
+
+32. The standard atmospheric pressure at sea level is about:
+A. 1.013 x 10^3 Pa
+B. 1.013 x 10^7 Pa
+C. 1.013 x 10^5 Pa
+D. 76 Pa
+Answer: C
+
+33. As we go higher above sea level, the atmospheric pressure:
+A. increases
+B. decreases
+C. stays the same
+D. becomes infinite
+Answer: B
+
+34. The force exerted by the atmosphere on a rectangular surface 50 cm x 40 cm, when the atmospheric pressure is 100 kPa, is:
+A. 20 kN
+B. 100 kN
+C. 200 kN
+D. 500 kN
+Answer: A
+
+35. Pascal's law states that pressure applied at one point of an enclosed fluid is:
+A. decreased as it travels
+B. transmitted only downward
+C. transmitted equally to all parts of the fluid without loss
+D. absorbed by the container
+Answer: C
+
+36. The principle of a hydraulic press is based on:
+A. Hooke's law
+B. conservation of energy
+C. conservation of momentum
+D. Pascal's law
+Answer: D
+
+37. In a hydraulic press, a small force on the small piston produces a larger force on the large piston because the pressure is the same and the large piston has:
+A. a smaller area
+B. a larger area
+C. a smaller mass
+D. no area
+Answer: B
+
+38. The areas of the small and large pistons of a hydraulic press are 10 cm^2 and 100 cm^2. The force needed on the small piston to lift a car of weight 4000 N is:
+A. 400 N
+B. 40 N
+C. 4000 N
+D. 40 000 N
+Answer: A
+
+39. In a hydraulic brake system, a force of 500 N acts on a piston of area 5 cm^2. The pressure transferred to the brake oil is:
+A. 1.0 x 10^4 N m^-2
+B. 2.5 x 10^3 N m^-2
+C. 1.0 x 10^5 N m^-2
+D. 1.0 x 10^6 N m^-2
+Answer: D
+
+40. In the same brake system, the force on a second piston of area 20 cm^2 is:
+A. 125 N
+B. 500 N
+C. 2000 N
+D. 10 000 N
+Answer: C
+

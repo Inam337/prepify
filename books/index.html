@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Books – Prepify</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<section class="page-head"><div class="container"><h1>Books</h1><p>Download textbooks for 9th and 10th class.</p></div></section>
+<section class="section">
+  <div class="container">
+    <div class="tabs" id="classTabs"></div>
+    <div class="grid c2" id="out"></div>
+  </div>
+</section>
+<footer id="site-footer"></footer>
+
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" data-root="../"></script>
+<script>
+  if (App.require()) {
+    App.header("books"); App.footer();
+    var user = App.Auth.user(), cur = user && user.klass === "10th" ? "10" : "9";
+    function render() {
+      document.getElementById("classTabs").innerHTML = PREPIFY.classes.map(function (k) {
+        return '<button class="tab' + (k.id === cur ? " on" : "") + '" data-c="' + k.id + '">' + k.name + "</button>";
+      }).join("");
+      var k = PREPIFY.classes.filter(function (x) { return x.id === cur; })[0], h = "";
+      k.subjects.forEach(function (s) {
+        var b = s.book;
+        h += '<div class="card book' + (b ? "" : " soon") + '"><div class="cover"><div>' + s.name + "<small>" + k.short + '</small></div></div><div>' +
+          '<span class="tag ' + (b ? "live" : "soon") + '">' + (b ? "Available" : "Coming soon") + "</span>" +
+          '<h3 style="margin-top:8px">' + (b ? App.esc(b.title) : k.short + " " + s.name) + "</h3>" +
+          '<p class="meta">' + (b ? App.esc(b.publisher) + " · PDF · " + b.size : "Will be added soon") + "</p>" +
+          (b ? '<a class="btn btn-primary btn-sm" href="../' + b.file + '" download>Download PDF</a> <a class="btn btn-outline btn-sm" href="../' + b.file + '" target="_blank">Read online</a>'
+             : '<span class="btn btn-outline btn-sm disabled">Not yet available</span>') + "</div></div>";
+      });
+      document.getElementById("out").innerHTML = h;
+    }
+    document.addEventListener("click", function (e) {
+      var t = e.target.closest(".tab"); if (t) { cur = t.dataset.c; render(); }
+    });
+    render();
+  }
+</script>
+</body>
+</html>

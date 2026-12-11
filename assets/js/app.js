@@ -1,0 +1,120 @@
+/* Prepify shared: auth (browser-only), header/footer, helpers.
+ * NOTE: static site, so accounts live in this browser's localStorage.
+ * It gates the pages for students but is NOT real server security. */
+(function () {
+  var USERS = "prepify_users", SESSION = "prepify_session";
+  var ROOT = (document.currentScript && document.currentScript.getAttribute("data-root")) || "./";
+
+  function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
+  function save(k, v) { localStorage.setItem(k, JSON.stringify(v)); }
+  function sha(str) { // SHA-256 (pure JS), salted
+    str = "prepify:" + str;
+    var m = unescape(encodeURIComponent(str)), K = [], H = [1779033703, 3144134277, 1013904242, 2773480762, 1359893119, 2600822924, 528734635, 1541459225], i, j, p = 2;
+    for (i = 0; K.length < 64; p++) { for (j = 2; j * j <= p; j++) if (p % j == 0) break; if (j * j > p) K.push((Math.pow(p, 1 / 3) % 1) * 4294967296 | 0); }
+    var b = [], l = m.length * 8; for (i = 0; i < m.length; i++) b[i >> 2] |= m.charCodeAt(i) << (24 - (i % 4) * 8);
+    b[l >> 5] |= 128 << (24 - l % 32); var nb = (((l + 64) >> 9) << 4) + 16; for (i = 0; i < nb; i++) b[i] = b[i] | 0; b[nb - 1] = l;
+    for (i = 0; i < b.length; i += 16) {
+      var w = b.slice(i, i + 16), a = H.slice(0);
+      for (j = 16; j < 64; j++) { var x = w[j - 15], y = w[j - 2]; w[j] = (w[j - 16] + (((x >>> 7) | (x << 25)) ^ ((x >>> 18) | (x << 14)) ^ (x >>> 3)) + w[j - 7] + (((y >>> 17) | (y << 15)) ^ ((y >>> 19) | (y << 13)) ^ (y >>> 10))) | 0; }
+      for (j = 0; j < 64; j++) {
+        var e = a[4], t1 = (a[7] + (((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7))) + ((e & a[5]) ^ (~e & a[6])) + K[j] + (w[j] || 0)) | 0;
+        var q = a[0], t2 = ((((q >>> 2) | (q << 30)) ^ ((q >>> 13) | (q << 19)) ^ ((q >>> 22) | (q << 10))) + ((q & a[1]) ^ (q & a[2]) ^ (a[1] & a[2]))) | 0;
+        a = [(t1 + t2) | 0, a[0], a[1], a[2], (a[3] + t1) | 0, a[4], a[5], a[6]];
+      }
+      for (j = 0; j < 8; j++) H[j] = (H[j] + a[j]) | 0;
+    }
+    return H.map(function (v) { return ("00000000" + (v >>> 0).toString(16)).slice(-8); }).join("");
+  }
+
+  var Auth = {
+    user: function () { return load(SESSION, null); },
+    register: function (u) {
+      var users = load(USERS, {});
+      var key = u.email.trim().toLowerCase();
+      if (users[key]) return "An account with this email already exists. Please log in.";
+      var cfg = window.PREPIFY_CONFIG;
+      if (cfg && ((cfg.admin && cfg.admin.email.toLowerCase() === key) || (cfg.students || []).some(function (x) { return x.email.toLowerCase() === key; }))) return "This email is reserved. Please use a different email.";
+      users[key] = { name: u.name.trim(), email: key, school: u.school.trim(), klass: u.klass, pass: sha(u.pass) };
+      save(USERS, users);
+      save(SESSION, { name: u.name.trim(), email: key, school: u.school.trim(), klass: u.klass, role: "student" });
+      return null;
+    },
+    login: function (email, pass) {
+      var key = email.trim().toLowerCase(), cfg = window.PREPIFY_CONFIG;
+      if (cfg && cfg.admin && cfg.admin.email.toLowerCase() === key) {
+        if (sha(pass) !== cfg.admin.hash) return "Wrong email or password.";
+        save(SESSION, { name: cfg.admin.name, email: key, school: "Prepify", klass: "all", role: "admin" });
+        return null;
+      }
+      var builtin = ((cfg && cfg.students) || []).filter(function (x) { return x.email.toLowerCase() === key; })[0];
+      if (builtin) {
+        if (sha(pass) !== builtin.hash) return "Wrong email or password.";
+        save(SESSION, { name: builtin.name, email: key, school: builtin.school, klass: builtin.klass, role: "student" });
+        return null;
+      }
+      var users = load(USERS, {}), u = users[key];
+      if (!u || u.pass !== sha(pass)) return "Wrong email or password.";
+      save(SESSION, { name: u.name, email: u.email, school: u.school, klass: u.klass, role: "student" });
+      return null;
+    },
+    isAdmin: function () { var u = this.user(); return !!u && u.role === "admin"; },
+    logout: function () { localStorage.removeItem(SESSION); }
+  };
+
+  var Progress = {
+    key: function () { var u = Auth.user(); return "prepify_done_" + (u ? u.email : "guest"); },
+    all: function () { return load(this.key(), {}); },
+    toggle: function (id) { var a = this.all(); a[id] = !a[id]; if (!a[id]) delete a[id]; save(this.key(), a); return !!a[id]; }
+  };
+
+  function nextParam() {
+    var m = location.search.match(/[?&]next=([^&]+)/);
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+
+  function require(role) {
+    if (Auth.user() && role === "admin" && !Auth.isAdmin()) { location.replace(ROOT + "tests/"); return false; }
+    if (!Auth.user() && role === "admin") { location.replace(ROOT + "admin/login/"); return false; }
+    if (!Auth.user()) {
+      var here = location.pathname.replace(/\/index\.html$/, "/");
+      location.replace(ROOT + "login/?next=" + encodeURIComponent(here));
+      return false;
+    }
+    return true;
+  }
+
+  function header(active) {
+    var u = Auth.user();
+    var admin = Auth.isAdmin();
+    var links = [["home", "", "Home"], (admin ? ["tests", "tests/", "All Tests"] : ["student", "student/", "My Page"]), ["books", "books/", "Books"]];
+    if (admin) links.push(["admin", "admin/", "Admin"]);
+    if (!u) links = [["home", "", "Home"]];
+    var nav = links.map(function (l) {
+      return '<a href="' + ROOT + l[1] + '"' + (active === l[0] ? ' class="active"' : "") + ">" + l[2] + "</a>";
+    }).join("");
+    nav += u
+      ? '<span class="user-chip">' + (admin ? '<span class="tag gold">Admin</span>' : "Hi,") + ' <b>' + esc(u.name.split(" ")[0]) + '</b></span><a href="#" id="logout" class="btn btn-outline btn-sm">Log out</a>'
+      : '<a href="' + ROOT + 'login/" class="btn btn-primary btn-sm">Log in</a>';
+    var h = document.getElementById("site-header");
+    if (!h) return;
+    h.className = "site-header";
+    h.innerHTML = '<div class="container"><a class="brand" href="' + ROOT + '"><img src="' + ROOT + 'assets/img/logo-full.png" alt="Prepify"></a>' +
+      '<button class="menu-toggle" aria-label="Menu" id="mt">☰</button><nav class="nav" id="nav">' + nav + "</nav></div>";
+    document.getElementById("mt").onclick = function () { document.getElementById("nav").classList.toggle("open"); };
+    var lo = document.getElementById("logout");
+    if (lo) lo.onclick = function (e) { e.preventDefault(); Auth.logout(); location.href = ROOT; };
+  }
+
+  function footer() {
+    var f = document.getElementById("site-footer");
+    if (!f) return;
+    f.className = "site-footer";
+    f.innerHTML = '<div class="container"><div><b style="color:#fff">Prepify</b><br>Prepare Smarter. Perform Better.</div>' +
+      '<div><a href="' + ROOT + '">Home</a><a href="' + ROOT + 'tests/">Tests</a><a href="' + ROOT + 'books/">Books</a><a href="' + ROOT + 'login/">Login</a></div>' +
+      "<small>Practice material prepared on the BISE Rawalpindi paper pattern. Not an official board publication.</small></div>";
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+  window.App = { Auth: Auth, Progress: Progress, require: require, header: header, footer: footer, esc: esc, next: nextParam, root: ROOT };
+})();

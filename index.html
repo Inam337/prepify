@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prepify – Prepare Smarter. Perform Better.</title>
+<meta name="description" content="Chapter-wise MCQ tests, printable PDF papers and books for 9th and 10th class, on the BISE Rawalpindi pattern.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<section class="hero">
+  <span class="star" style="left:6%;top:18%;font-size:26px">★</span><span class="star" style="left:46%;top:10%;font-size:18px;animation-delay:.8s">★</span><span class="star" style="right:8%;bottom:14%;font-size:30px;animation-delay:1.5s">★</span><span class="star" style="left:30%;bottom:8%;font-size:16px;animation-delay:2.2s">★</span>
+  <div class="container">
+    <div>
+      <span class="tag gold">BISE Rawalpindi pattern · 2026</span>
+      <h1 style="margin-top:12px">Prepare <em>Smarter.</em><br>Perform <span class="rot" id="rot">Better.</span></h1>
+      <p class="lead">Chapter-wise MCQ tests, printable board-style papers with answer keys, and textbooks – all in one place for 9th and 10th class.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" id="cta-main" href="login/">Student Login</a>
+        <a class="btn btn-outline" id="cta-sign" href="login/#signup">Sign up</a>
+      </div>
+      <div class="stats">
+        <div><b data-n="360">0</b><span>MCQs</span></div>
+        <div><b data-n="9">0</b><span>Chapters</span></div>
+        <div><b data-n="24">0</b><span>PDF papers</span></div>
+      </div>
+    </div>
+    <div class="pill-grid">
+      <div class="pill"><div class="ico">📘</div><div><b>9th Class</b><span>Preparation</span></div></div>
+      <div class="pill"><div class="ico">🏆</div><div><b>10th Class</b><span>Preparation</span></div></div>
+      <div class="pill"><div class="ico">✅</div><div><b>MCQs &amp; Tests</b><span>40 per chapter</span></div></div>
+      <div class="pill"><div class="ico">📊</div><div><b>Track Progress</b><span>Tick chapters done</span></div></div>
+    </div>
+  </div>
+</section>
+<div class="band">Learn <i>•</i> Practice <i>•</i> Excel</div>
+
+<section class="section">
+  <div class="container">
+    <h2>What you get</h2>
+    <p class="sub">Everything follows the Rawalpindi Board paper scheme – 12 objective marks, 15 minutes, with deleted topics left out.</p>
+    <div class="grid c3">
+      <div class="card"><div class="icon">📝</div><h3>Online MCQ tests</h3><p>40 questions for every chapter. Attempt all questions, submit, and your teacher sees the marks.</p><a class="btn btn-primary btn-sm" href="tests/">Open test series</a></div>
+      <div class="card"><div class="icon">🖨️</div><h3>Printable PDF papers</h3><p>Board-style objective papers with name, roll no and school lines, plus a separate answer key for each chapter and full model papers.</p><a class="btn btn-primary btn-sm" href="tests/">Get PDFs</a></div>
+      <div class="card"><div class="icon">📚</div><h3>Books library</h3><p>Download the textbook for each subject and class, ready to read offline.</p><a class="btn btn-primary btn-sm" href="books/">Browse books</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>Subjects</h2>
+    <p class="sub">Physics (9th) is live now. More subjects and 10th class are being added with the same pattern.</p>
+    <div id="subjects"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>How it works</h2>
+    <div class="grid c3 steps" style="margin-top:26px">
+      <div class="card"><h3>Create an account</h3><p>Sign up once with your name, class and school.</p></div>
+      <div class="card"><h3>Pick class &amp; chapter</h3><p>Choose your subject and work chapter by chapter.</p></div>
+      <div class="card"><h3>Test, print, improve</h3><p>Take the online quiz or print the PDF paper and check with the key.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js" data-root="./"></script>
+<script>
+  App.header("home"); App.footer();
+  if (App.Auth.user()) {
+    var c = document.getElementById("cta-main"); c.textContent = App.Auth.isAdmin() ? "Admin dashboard" : "My page"; c.href = App.Auth.isAdmin() ? "admin/" : "student/";
+    document.getElementById("cta-sign").outerHTML = '<a class="btn btn-outline" href="books/">Books</a>';
+  }
+  var box = document.getElementById("subjects");
+  var cardNo = 0;
+  PREPIFY.classes.forEach(function (k) {
+    var live = k.subjects.filter(function (s) { return s.status === "live"; }).length;
+    box.insertAdjacentHTML("beforeend",
+      '<div class="class-head"><h3>' + k.name + '</h3><span class="tag ' + (live ? "live" : "soon") + '">' + live + " of " + k.subjects.length + " subjects live</span></div>");
+    var g = document.createElement("div"); g.className = "grid c3 subj-grid"; box.appendChild(g);
+    k.subjects.forEach(function (s) {
+      var on = s.status === "live", n = s.chapters.length;
+      g.insertAdjacentHTML("beforeend",
+        '<div class="card subj k' + (cardNo % 12) + ' p' + (cardNo++ % 12) + ' ' + (on ? "live" : "soon") + '">' +
+        (on ? "" : '<span class="ribbon">Coming soon</span>') +
+        '<div class="icon">' + s.icon + '</div>' +
+        '<small class="cls">' + k.name + '</small><h3>' + s.name + '</h3>' +
+        (on ? '<div class="mini"><div><b>' + n + '</b><span>Chapters</span></div><div><b>' + n * 40 + '</b><span>MCQs</span></div><div><b>' + (n * 2 + 6) + '</b><span>PDFs</span></div></div>' +
+              '<p>Chapter-wise online tests, printable papers and answer keys.</p>' +
+              '<div class="acts"><a class="btn btn-primary btn-sm" href="' + (App.Auth.isAdmin() ? "tests/?c=" + k.id + "&s=" + s.id : App.Auth.user() ? "student/" : "login/") + '">' + (App.Auth.user() ? "Open tests" : "Log in to start") + '</a>' +
+              (s.book ? '<a class="btn btn-outline btn-sm" href="books/">Book</a>' : "") + '</div>'
+            : '<p>Same pattern as Physics: 40 MCQs per chapter, PDF papers and keys.</p><span class="btn btn-outline btn-sm disabled">Notify me soon</span>') +
+        '</div>');
+    });
+  });
+  box.style.maxHeight = "none";
+  // rotating word
+  var words = ["Better.", "Faster.", "Higher.", "Confidently."], wi = 0, ci = words[0].length, del = true, r = document.getElementById("rot");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) (function tick() {
+    var w = words[wi];
+    if (del) { ci--; if (ci <= 0) { del = false; wi = (wi + 1) % words.length; } }
+    else { ci++; if (ci >= words[wi].length) { del = true; setTimeout(tick, 1600); r.textContent = words[wi]; return; } }
+    r.textContent = words[wi].slice(0, Math.max(ci, 0)) || "\u200b";
+    setTimeout(tick, del ? 55 : 90);
+  })();
+  // count-up
+  document.querySelectorAll(".stats b").forEach(function (b) {
+    var n = +b.dataset.n, t0 = performance.now();
+    (function f(t) { var p = Math.min((t - t0) / 1400, 1); b.textContent = Math.round(n * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(f); })(t0);
+  });
+</script>
+</body>
+</html>

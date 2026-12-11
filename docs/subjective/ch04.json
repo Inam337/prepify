@@ -1,0 +1,103 @@
+{
+ "chapter": 4,
+ "title": "Turning Effects of Forces",
+ "time": "90 Minutes",
+ "short": [
+  {
+   "q": "Define like and unlike parallel forces.",
+   "a": "Like parallel forces are parallel forces acting in the same direction; unlike parallel forces are parallel forces acting in opposite directions."
+  },
+  {
+   "q": "What are rectangular components of a vector and their values?",
+   "a": "They are two mutually perpendicular components of a vector along the x- and y-axes. For a force F at angle θ with the x-axis: F_x = F cos θ and F_y = F sin θ."
+  },
+  {
+   "q": "What is the line of action of a force?",
+   "a": "The straight line along which a force acts, passing through its point of application in the direction of the force."
+  },
+  {
+   "q": "With the help of a diagram, show that the resultant force is zero but the resultant torque is not zero.",
+   "a": "Take two equal and opposite parallel forces F acting along different lines of action a distance d apart (a couple). Resultant force = F − F = 0, but the torque = F × d ≠ 0, e.g. turning a steering wheel."
+  },
+  {
+   "q": "Give an example of the body which is moving yet in equilibrium.",
+   "a": "A car moving along a straight road with constant velocity (or a ball rolling with uniform speed): net force and net torque are zero, so it is in equilibrium."
+  },
+  {
+   "q": "How can you prove that the centripetal force always acts perpendicular to velocity?",
+   "a": "In circular motion the velocity is along the tangent while the centripetal force acts along the radius towards the centre. A tangent is perpendicular to the radius, so the force is perpendicular to the velocity; it changes only the direction, not the speed."
+  },
+  {
+   "q": "A car travels at the same speed around two curves with different radii. For which radius does the car experience more centripetal force? Prove your answer.",
+   "a": "F_c = m v^2 ÷ r. For the same m and v the force is inversely proportional to r, so the curve with the smaller radius gives the larger centripetal force."
+  },
+  {
+   "q": "Why can an accelerated body not be considered in equilibrium?",
+   "a": "For equilibrium the net force must be zero. An accelerated body has a net force (F = m a ≠ 0), so the first condition of equilibrium is not satisfied."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "State the principle of moments.",
+     "m": 4,
+     "a": "When a body is in balance (equilibrium), the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about that point."
+    },
+    {
+     "q": "Explain the principle of moments with an example.",
+     "m": 4,
+     "a": "Balance a metre rule on a wedge at its centre of gravity. Hang weights w1 and w2 at distances ℓ1 and ℓ2 on one side and w3 at distance ℓ3 on the other side until the rule is balanced. Then w1 ℓ1 + w2 ℓ2 = w3 ℓ3, i.e. total anticlockwise moment = total clockwise moment (moment = force × perpendicular distance)."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "State the first condition of equilibrium.",
+     "m": 4,
+     "a": "The first condition: the resultant (vector sum) of all forces acting on the body must be zero, ΣF = 0, i.e. ΣF_x = 0 and ΣF_y = 0. This ensures there is no translational acceleration."
+    },
+    {
+     "q": "State and explain the second condition of equilibrium.",
+     "m": 4,
+     "a": "The second condition: the resultant torque about any point must be zero, Στ = 0; the sum of clockwise torques equals the sum of anticlockwise torques. This ensures there is no rotational acceleration. Both conditions must hold together, e.g. a picture hanging from two strings."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Define moment of force (torque) and state its SI unit.",
+     "m": 4,
+     "a": "The moment of a force (torque) is the turning effect of the force about a point or axis: τ = r × F, in magnitude τ = r F sin θ, where r is the distance from the pivot and θ is the angle between r and F. SI unit: newton metre (N m)."
+    },
+    {
+     "q": "Prove that τ = r F sin θ, where θ is the angle between r and F.",
+     "m": 4,
+     "a": "Resolve the force F into two components: F cos θ along r and F sin θ perpendicular to r. The component along r passes through the pivot and has no turning effect. Only F sin θ, acting at distance r, turns the body: τ = r × (F sin θ) = r F sin θ."
+    }
+   ]
+  }
+ ],
+ "numerical": [
+  {
+   "q": "A force of 200 N is acting on a cart at an angle of 30° with the horizontal direction. Find the x and y components of the force.",
+   "m": 4,
+   "src": "Numerical 4.1",
+   "a": "F_x = F cos θ = 200 × cos 30° = 200 × 0.866 = 173.2 N.\nF_y = F sin θ = 200 × sin 30° = 200 × 0.5 = 100 N."
+  },
+  {
+   "q": "A force of 160 N is acting on a wooden box at an angle of 60° with the horizontal direction. Determine the values of its x and y components.",
+   "m": 4,
+   "src": "Example 4.3",
+   "a": "F_x = F cos 60° = 160 × 0.5 = 80 N.\nF_y = F sin 60° = 160 × 0.866 = 138.6 N."
+  },
+  {
+   "q": "A picture is suspended by two vertical strings at its ends A and B, 40 cm apart. The weight of the picture is 5 N and acts at its centre of gravity, 20 cm from each end. Find the tensions T1 and T2 in the two strings.",
+   "m": 4,
+   "src": "Example 4.5",
+   "a": "ΣF_y = 0: T1 + T2 − 5 = 0, so T1 + T2 = 5 N.\nTake torques about B (Στ = 0): T1 × 40 cm = 5 N × 20 cm, so T1 = 100 ÷ 40 = 2.5 N.\nT2 = 5 − 2.5 = 2.5 N."
+  }
+ ]
+}

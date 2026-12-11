@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test Series – Prepify</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<section class="page-head"><div class="container"><h1 id="ph">Tests</h1><p id="pp"></p></div></section>
+
+<section class="section">
+  <div class="container">
+    <div class="tabs" id="classTabs"></div>
+    <div class="tabs" id="subjTabs"></div>
+    <div id="out"></div>
+  </div>
+</section>
+<footer id="site-footer"></footer>
+
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" data-root="../"></script>
+<script>
+  if (App.require() && (App.Auth.isAdmin() || (location.replace("../student/"), false))) {
+    var user = App.Auth.user(), admin = App.Auth.isAdmin();
+    App.header("tests"); App.footer();
+    var CUR = (window.PREPIFY_CONFIG && PREPIFY_CONFIG.current) || {};
+    function isCur(k, s, c) { return (CUR[k.id + "-" + s.id] || []).indexOf(c.n) > -1; }
+    var out = document.getElementById("out");
+    document.getElementById("ph").textContent = admin ? "All Tests" : "My Current Test";
+    document.getElementById("pp").textContent = admin ? "Every test, paper and marking scheme – admin view." : "The test your teacher has opened for you right now.";
+
+    function pdfBtns(c, withKeys) {
+      var h = "";
+      if (!withKeys) h += '<a class="btn btn-outline btn-sm" href="../' + c.paper + '" target="_blank">MCQ paper (PDF)</a>';
+      if (c.subj) h += '<a class="btn btn-gold btn-sm" href="../' + c.subj + '" target="_blank">Subjective paper (PDF)</a>';
+      if (withKeys) {
+        h += '<a class="btn btn-outline btn-sm" href="../' + c.paper + '" target="_blank">MCQ PDF</a><a class="btn btn-outline btn-sm" href="../' + c.key + '" target="_blank">MCQ key</a>';
+        if (c.subjKey) h += '<a class="btn btn-outline btn-sm" href="../' + c.subjKey + '" target="_blank">Marking scheme</a>';
+      }
+      return h;
+    }
+
+    /* ---------- student: only current tests ---------- */
+    function student() {
+      var k = PREPIFY.classes.filter(function (x) { return x.short === user.klass; })[0] || PREPIFY.classes[0];
+      var prog = App.Progress.all(), cards = "";
+      k.subjects.forEach(function (s) {
+        s.chapters.filter(function (c) { return isCur(k, s, c); }).forEach(function (c) {
+          var id = k.id + "-" + s.id + "-" + c.n;
+          cards += '<div class="card live"><span class="tag live">Open now</span><h3 style="margin-top:8px">' + k.short + " " + s.name + " – Chapter " + c.n + "</h3><p>" + App.esc(c.title) + "</p>" +
+            '<div class="meta">Part 1: ' + c.mcqs + " MCQs (online) &nbsp;·&nbsp; Part 2: subjective paper (40 marks)</div>" +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-primary" target="_blank" rel="noopener" href="' + c.form + '">Start online MCQ test</a>' + pdfBtns(c, false) + "</div>" +
+            '<label style="display:flex;gap:8px;align-items:center;margin-top:14px;color:var(--muted);font-size:.9rem"><input class="done-box" type="checkbox" data-id="' + id + '"' + (prog[id] ? " checked" : "") + "> I have finished this test</label></div>";
+        });
+      });
+      out.innerHTML = cards
+        ? '<div class="grid c2">' + cards + '</div><p class="notice" style="margin-top:24px">Answer all 40 MCQs, fill Candidate Name, Roll No and School at the end, then submit. Your teacher will share your marks.</p>'
+        : '<div class="notice blue"><b>No test is open right now.</b> Your teacher will publish the next test here. Come back later.</div>';
+    }
+
+    /* ---------- admin: everything ---------- */
+    var qs = new URLSearchParams(location.search), curC = qs.get("c") || "9", curS = qs.get("s") || "physics";
+    if (!PREPIFY.classes.some(function (x) { return x.id === curC; })) curC = "9";
+    function klass() { return PREPIFY.classes.filter(function (k) { return k.id === curC; })[0]; }
+    function subj() { return klass().subjects.filter(function (s) { return s.id === curS; })[0] || klass().subjects[0]; }
+    function adminView() {
+      document.getElementById("classTabs").innerHTML = PREPIFY.classes.map(function (k) { return '<button class="tab' + (k.id === curC ? " on" : "") + '" data-c="' + k.id + '">' + k.name + "</button>"; }).join("");
+      document.getElementById("subjTabs").innerHTML = klass().subjects.map(function (s) { return '<button class="tab' + (s.id === subj().id ? " on" : "") + '" data-s="' + s.id + '">' + s.icon + " " + s.name + (s.status === "live" ? "" : " <small>(soon)</small>") + "</button>"; }).join("");
+      var k = klass(), s = subj();
+      if (s.status !== "live") { out.innerHTML = '<div class="notice blue"><b>' + k.short + " " + s.name + "</b> is coming soon.</div>"; return; }
+      var h = '<div class="table-wrap"><table class="t"><thead><tr><th>#</th><th>Chapter</th><th>Status</th><th>Online MCQ test</th><th>PDFs</th></tr></thead><tbody>';
+      s.chapters.forEach(function (c) {
+        h += '<tr><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td><td>" + (isCur(k, s, c) ? '<span class="tag live">Current</span>' : '<span class="tag soon">Locked</span>') + "</td>" +
+          '<td><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="' + c.form + '">Open form</a></td>' +
+          '<td class="acts">' + pdfBtns(c, true) + (c.subj ? "" : '<span class="tag soon">Subjective: soon</span>') + "</td></tr>";
+      });
+      h += '</tbody></table></div><h2 style="margin:34px 0 8px;color:var(--navy)">Model papers (Objective)</h2><div class="grid c3">';
+      s.modelPapers.forEach(function (m) { h += '<div class="card"><h3>Set ' + m.set + "</h3><p>" + App.esc(m.title) + '</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-gold btn-sm" href="../' + m.paper + '" target="_blank">Paper</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" target="_blank">Key</a></div></div>'; });
+      out.innerHTML = h + '</div><p class="notice" style="margin-top:24px">To change which test students see, use the <a href="../admin/">Admin</a> page.</p>';
+    }
+
+    document.addEventListener("click", function (e) {
+      var t = e.target.closest(".tab"); if (!t || !admin) return;
+      if (t.dataset.c) { curC = t.dataset.c; curS = klass().subjects[0].id; }
+      if (t.dataset.s) curS = t.dataset.s;
+      adminView();
+    });
+    document.addEventListener("change", function (e) {
+      if (e.target.classList.contains("done-box")) { App.Progress.toggle(e.target.dataset.id); student(); }
+    });
+    admin ? adminView() : student();
+  }
+</script>
+</body>
+</html>

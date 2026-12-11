@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login – Prepify</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="auth-wrap">
+  <div class="auth-card">
+    <img class="logo" src="../assets/img/logo-full.png" alt="Prepify">
+    <div class="auth-tabs"><button id="t-in" class="on" type="button">Log in</button><button id="t-up" type="button">Sign up</button></div>
+    <div id="msg" class="msg"></div>
+
+    <form id="f-in">
+      <div class="field"><label>Email</label><input type="email" id="in-email" required autocomplete="username"></div>
+      <div class="field"><label>Password</label><input type="password" id="in-pass" required autocomplete="current-password"></div>
+      <button class="btn btn-primary" style="width:100%" type="submit">Log in</button>
+    </form>
+
+    <form id="f-up" hidden>
+      <div class="field"><label>Full name</label><input id="up-name" required></div>
+      <div class="row2">
+        <div class="field"><label>Class</label><select id="up-class"><option>9th</option><option>10th</option></select></div>
+        <div class="field"><label>School</label><input id="up-school" required></div>
+      </div>
+      <div class="field"><label>Email</label><input type="email" id="up-email" required autocomplete="username"></div>
+      <div class="field"><label>Password (min 6)</label><input type="password" id="up-pass" minlength="6" required autocomplete="new-password"></div>
+      <button class="btn btn-gold" style="width:100%" type="submit">Create account</button>
+    </form>
+    <div id="demo" class="demo" hidden></div>
+    <p class="hint">Students: sign up once, then log in.<br>Student accounts are saved in this browser only.</p>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" data-root="../"></script>
+<script>
+  App.header(""); App.footer();
+  var $ = function (i) { return document.getElementById(i); };
+  function go() {
+    var n = App.next(), safe = n && n.charAt(0) === "/" && n.charAt(1) !== "/";
+    if (App.Auth.isAdmin()) location.href = safe ? n : "../admin/";
+    else location.href = safe && !/\/admin\//.test(n) ? n : "../student/";
+  }
+  var D = window.PREPIFY_CONFIG && PREPIFY_CONFIG.demo;
+  if (D && D.show) {
+    var box = $("demo"); box.hidden = false;
+    box.innerHTML = '<b>Login details</b>' + [["Student", D.student]].map(function (r) {
+      return '<div class="demo-row"><span class="tag ' + (r[0] === "Admin" ? "gold" : "live") + '">' + r[0] + '</span><dl><dt>Username</dt><dd><code>' + App.esc(r[1].email) + '</code></dd><dt>Password</dt><dd><code>' + App.esc(r[1].password) + '</code></dd></dl><button type="button" class="btn btn-outline btn-sm" data-u="' + App.esc(r[1].email) + '" data-p="' + App.esc(r[1].password) + '">Use</button></div>';
+    }).join("");
+    box.onclick = function (e) { var b = e.target.closest("button"); if (!b) return; show(false); $("in-email").value = b.dataset.u; $("in-pass").value = b.dataset.p; };
+  }
+  if (App.Auth.user()) go();
+  if (location.hash === "#signup") show(true);
+  function show(up) {
+    $("f-in").hidden = up; $("f-up").hidden = !up;
+    $("t-in").classList.toggle("on", !up); $("t-up").classList.toggle("on", up);
+    $("msg").className = "msg";
+  }
+  $("t-in").onclick = function () { show(false); }; $("t-up").onclick = function () { show(true); };
+  function err(t) { var m = $("msg"); m.textContent = t; m.className = "msg err"; }
+  $("f-in").onsubmit = function (e) {
+    e.preventDefault();
+    var r = App.Auth.login($("in-email").value, $("in-pass").value);
+    if (!r && App.Auth.isAdmin()) { App.Auth.logout(); r = "Wrong email or password."; }
+    r ? err(r) : go();
+  };
+  $("f-up").onsubmit = function (e) {
+    e.preventDefault();
+    var r = App.Auth.register({ name: $("up-name").value, email: $("up-email").value, pass: $("up-pass").value, school: $("up-school").value, klass: $("up-class").value });
+    r ? err(r) : go();
+  };
+</script>
+</body>
+</html>

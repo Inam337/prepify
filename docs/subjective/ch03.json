@@ -1,0 +1,103 @@
+{
+ "chapter": 3,
+ "title": "Dynamics",
+ "time": "90 Minutes",
+ "short": [
+  {
+   "q": "What kind of changes in motion may be produced by a force?",
+   "a": "A force can start a body moving, stop it, increase or decrease its speed, change its direction of motion, and change its shape or size."
+  },
+  {
+   "q": "Give 5 examples of contact forces.",
+   "a": "Friction, tension in a string, normal reaction (push of a surface), air resistance (drag), and an applied push or pull; also the elastic force of a spring."
+  },
+  {
+   "q": "Define impulse of force.",
+   "a": "Impulse is the product of a force and the time for which it acts: I = F × Δt. It equals the change in momentum (m Δv). Its SI unit is N s."
+  },
+  {
+   "q": "When sitting in a car which suddenly accelerates from rest, you are pushed back into the seat. Why?",
+   "a": "Because of inertia: your body tends to stay at rest while the car and seat move forward, so you are pushed back relative to the seat."
+  },
+  {
+   "q": "The force expressed in Newton's second law is a net force. Why is it so?",
+   "a": "Several forces (weight, friction, applied force etc.) can act on a body together. Its acceleration depends on their resultant (net) force, so F = m a refers to the net force."
+  },
+  {
+   "q": "How can you show that rolling friction is lesser than the sliding friction?",
+   "a": "Pull a loaded block along a table with a spring balance and note the force. Now place the block on rollers or wheels and pull again. The force needed is smaller, so rolling friction is less than sliding friction."
+  },
+  {
+   "q": "Define terminal velocity of an object.",
+   "a": "The constant maximum velocity reached by a body falling through a fluid when the drag (and upthrust) becomes equal to its weight, so the net force and acceleration are zero."
+  },
+  {
+   "q": "An astronaut walking in space wants to return to his spaceship by firing a hand rocket. In what direction does he fire the rocket?",
+   "a": "He fires it in the direction away from the spaceship. By Newton's third law the reaction force pushes him towards the spaceship."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "State Newton's first and second laws of motion.",
+     "m": 4,
+     "a": "First law: a body at rest stays at rest and a body in motion continues with constant velocity in a straight line unless an external net force acts on it (law of inertia). Second law: the acceleration produced by a net force is directly proportional to the force and inversely proportional to the mass, in the direction of the force: a = F/m or F = m a. 1 N = 1 kg m s^-2."
+    },
+    {
+     "q": "State Newton's third law and explain it with examples.",
+     "m": 4,
+     "a": "To every action there is an equal and opposite reaction. The two forces are equal in magnitude, opposite in direction and act on different bodies. Examples: a gun recoils when it fires a bullet; a rocket moves forward as gases are pushed backward; a swimmer pushes water backward and the water pushes the swimmer forward."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Define momentum and express Newton's second law in terms of change of momentum.",
+     "m": 4,
+     "a": "Momentum is the product of mass and velocity, p = m v; it is a vector, SI unit kg m s^-1. From F = m a = m (v_f − v_i)/t we get F = (m v_f − m v_i)/t = Δp/t: the net force equals the rate of change of momentum."
+    },
+    {
+     "q": "State and explain the principle of conservation of momentum.",
+     "m": 4,
+     "a": "In an isolated system (no external force) the total momentum before an interaction equals the total momentum after it: m1 v1 + m2 v2 = m1 v1' + m2 v2'. When two bodies collide, the forces they exert on each other are equal and opposite and act for the same time, so the momentum lost by one equals the momentum gained by the other. Example: recoil of a gun, collision of two balls."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the motion of a block on a table taking into account the friction between the two surfaces.",
+     "m": 4,
+     "a": "When a small horizontal force is applied the block does not move because static friction equals the applied force. As the force increases, static friction increases up to a maximum (limiting) value. When the applied force exceeds this, the block starts to slide and a smaller, nearly constant kinetic friction acts; the net force (F − f) gives it acceleration."
+    },
+    {
+     "q": "What are static friction and kinetic friction?",
+     "m": 4,
+     "a": "Static friction is the force that opposes the start of motion between surfaces at rest; it adjusts itself to the applied force up to a limiting value. Kinetic friction is the force opposing relative sliding motion between surfaces; it is less than the limiting static friction and is nearly constant, f = μ N."
+    }
+   ]
+  }
+ ],
+ "numerical": [
+  {
+   "q": "What force is required to increase the velocity of an 800 kg car from 10 m s^-1 to 30 m s^-1 in 10 seconds?",
+   "m": 4,
+   "src": "Numerical 3.3",
+   "a": "a = (v_f − v_i) ÷ t = (30 − 10) ÷ 10 = 2 m s^-2.\nF = m a = 800 × 2 = 1600 N."
+  },
+  {
+   "q": "A 5 g bullet is fired by a gun. The bullet moves with a velocity of 300 m s^-1. If the mass of the gun is 10 kg, find the recoil speed of the gun.",
+   "m": 4,
+   "src": "Numerical 3.4",
+   "a": "m = 5 g = 0.005 kg, v = 300 m s^-1, M = 10 kg. Momentum before = 0, so m v + M V = 0.\nV = − m v ÷ M = −(0.005 × 300) ÷ 10 = −0.15 m s^-1. The gun recoils at 0.15 m s^-1 opposite to the bullet."
+  },
+  {
+   "q": "A cricket ball of mass 160 g is hit by a bat. The ball leaves the bat with a velocity of 52 m s^-1. If the ball strikes the bat with a velocity of −28 m s^-1 (opposite direction) before hitting, find the average force exerted on the ball by the bat. The ball remains in contact with the bat for 4 × 10^-3 s.",
+   "m": 4,
+   "src": "Example 3.4",
+   "a": "m = 0.16 kg, v_i = −28 m s^-1, v_f = 52 m s^-1, t = 4 × 10^-3 s.\nF = m (v_f − v_i) ÷ t = 0.16 × [52 − (−28)] ÷ (4 × 10^-3) = 0.16 × 80 ÷ 0.004 = 3200 N."
+  }
+ ]
+}

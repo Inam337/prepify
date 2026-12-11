@@ -1,0 +1,486 @@
+{
+ "chapter": 5,
+ "title": "Work, Energy and Power",
+ "questions": [
+  {
+   "q": "In physics, work is defined as the product of the magnitude of force and the:",
+   "o": [
+    "time taken",
+    "mass of the body",
+    "distance covered in the direction of the force",
+    "speed of the body"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.1",
+   "why": "W = F x S in the direction of force."
+  },
+  {
+   "q": "The SI unit of work is:",
+   "o": [
+    "joule",
+    "watt",
+    "newton",
+    "kilogram"
+   ],
+   "a": 0,
+   "src": "Chapter - 5.1",
+   "why": "Work is measured in joule (J)."
+  },
+  {
+   "q": "Which of the following is NOT a renewable source of energy?",
+   "o": [
+    "Hydroelectric energy",
+    "Wind energy",
+    "Solar energy",
+    "Fossil fuels"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 5.9",
+   "why": "Fossil fuels are used up and take millions of years to form."
+  },
+  {
+   "q": "A man pushes hard against a wall but the wall does not move. The work done by the man is:",
+   "o": [
+    "maximum",
+    "zero",
+    "equal to his weight",
+    "equal to the force applied"
+   ],
+   "a": 1,
+   "src": "Chapter - 5.1",
+   "why": "No displacement means no work."
+  },
+  {
+   "q": "Work done is maximum when the angle between the force F and the displacement d is:",
+   "o": [
+    "30 degrees",
+    "60 degrees",
+    "0 degrees",
+    "90 degrees"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 5.1",
+   "why": "W = Fd cos(theta), maximum when cos(theta) = 1."
+  },
+  {
+   "q": "A person carries a bag along a level road. The work done by the upward supporting force on the bag is zero because the force is:",
+   "o": [
+    "perpendicular to the displacement",
+    "parallel to the displacement",
+    "too small",
+    "equal to the weight"
+   ],
+   "a": 0,
+   "src": "Chapter - 5.1",
+   "why": "cos 90 = 0."
+  },
+  {
+   "q": "The work done by a force F acting at an angle theta to the displacement S is given by:",
+   "o": [
+    "W = F S sin theta",
+    "W = F S cos theta",
+    "W = F S tan theta",
+    "W = F / S"
+   ],
+   "a": 1,
+   "src": "Chapter - 5.1",
+   "why": "Only the component F cos(theta) does work."
+  },
+  {
+   "q": "Work is a:",
+   "o": [
+    "vector quantity",
+    "unit of power",
+    "force",
+    "scalar quantity"
+   ],
+   "a": 3,
+   "src": "Chapter - 5.1",
+   "why": "Work has no direction."
+  },
+  {
+   "q": "The area under a force-distance graph represents the:",
+   "o": [
+    "power",
+    "kinetic energy only",
+    "work done",
+    "acceleration"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.1",
+   "why": "Area = F x S."
+  },
+  {
+   "q": "A person does 200 J of work in pushing a carton through 5 m. The force applied is:",
+   "o": [
+    "40 N",
+    "1000 N",
+    "205 N",
+    "4 N"
+   ],
+   "a": 0,
+   "src": "Chapter - Example 5.1",
+   "why": "F = W / S = 200 / 5 = 40 N."
+  },
+  {
+   "q": "A force of 20 N acting at 60 degrees to the horizontal pulls a box through 3 m across a floor. The work done is:",
+   "o": [
+    "60 J",
+    "52 J",
+    "20 J",
+    "30 J"
+   ],
+   "a": 3,
+   "src": "Numerical Problem 5.1",
+   "why": "W = 20 x 3 x cos 60 = 30 J."
+  },
+  {
+   "q": "A 65 N force pulls a suitcase 20 m at 30 degrees to the horizontal. The work done is about:",
+   "o": [
+    "1300 J",
+    "1126 J",
+    "650 J",
+    "563 J"
+   ],
+   "a": 1,
+   "src": "Chapter - Example 5.2",
+   "why": "W = 65 x 20 x 0.866 = 1125.8 J."
+  },
+  {
+   "q": "A force of 8 N moves a body 5 m in its own direction. The work done is:",
+   "o": [
+    "40 J",
+    "13 J",
+    "1.6 J",
+    "3 J"
+   ],
+   "a": 0,
+   "src": "Chapter - 5.1",
+   "why": "W = F x S = 8 x 5 = 40 J."
+  },
+  {
+   "q": "Energy is defined as the:",
+   "o": [
+    "rate of doing work",
+    "product of force and time",
+    "ability of a body to do work",
+    "force per unit area"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.2",
+   "why": "Definition of energy."
+  },
+  {
+   "q": "A 10 kg box is pushed up a 15 m ramp with an 80 N force and rises through 5 m (g = 10 m/s^2). The efficiency of the system is about:",
+   "o": [
+    "62.5%",
+    "41.7%",
+    "25%",
+    "83%"
+   ],
+   "a": 1,
+   "src": "Numerical Problem 5.10",
+   "why": "Output = mgh = 500 J, input = 80 x 15 = 1200 J, so 500/1200 = 41.7%."
+  },
+  {
+   "q": "The two basic forms of mechanical energy are:",
+   "o": [
+    "heat and light",
+    "chemical and nuclear",
+    "electrical and sound",
+    "kinetic energy and potential energy"
+   ],
+   "a": 3,
+   "src": "Chapter - 5.2",
+   "why": "Their sum is mechanical energy."
+  },
+  {
+   "q": "The energy possessed by a body by virtue of its motion is called:",
+   "o": [
+    "kinetic energy",
+    "potential energy",
+    "chemical energy",
+    "elastic energy"
+   ],
+   "a": 0,
+   "src": "Chapter - 5.2",
+   "why": "Definition of kinetic energy."
+  },
+  {
+   "q": "The kinetic energy of a body of mass m moving with velocity v is:",
+   "o": [
+    "m v^2",
+    "1/2 m v",
+    "1/2 m v^2",
+    "m g v"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.2",
+   "why": "KE = 1/2 m v^2."
+  },
+  {
+   "q": "A truck of mass 3000 kg moves at 54 km/h (15 m/s). Its kinetic energy is:",
+   "o": [
+    "45 kJ",
+    "675 kJ",
+    "33.75 kJ",
+    "337.5 kJ"
+   ],
+   "a": 3,
+   "src": "Chapter - Example 5.3",
+   "why": "KE = 1/2 x 3000 x 225 = 337 500 J."
+  },
+  {
+   "q": "If a car doubles its speed, its kinetic energy becomes:",
+   "o": [
+    "double",
+    "four times",
+    "the same",
+    "three times"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 5.6",
+   "why": "KE is proportional to v^2."
+  },
+  {
+   "q": "A bullet of mass 0.05 kg has a speed of 300 m/s. Its kinetic energy is:",
+   "o": [
+    "2250 J",
+    "4500 J",
+    "1500 J",
+    "1125 J"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 5.5",
+   "why": "KE = 1/2 x 0.05 x 90000 = 2250 J."
+  },
+  {
+   "q": "Potential energy is the energy a body possesses by virtue of its:",
+   "o": [
+    "motion",
+    "mass only",
+    "temperature",
+    "position or deformation"
+   ],
+   "a": 3,
+   "src": "Chapter - 5.2",
+   "why": "Definition of potential energy."
+  },
+  {
+   "q": "The gravitational potential energy of a body of mass m at height h is:",
+   "o": [
+    "1/2 mgh",
+    "mg / h",
+    "mgh",
+    "m h / g"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.2",
+   "why": "E = mgh."
+  },
+  {
+   "q": "A 0.18 kg ball is thrown vertically upward to a height of 12 m (g = 10 m/s^2). The potential energy gained is:",
+   "o": [
+    "2.16 J",
+    "21.6 J",
+    "216 J",
+    "15 J"
+   ],
+   "a": 1,
+   "src": "Chapter - Example 5.4",
+   "why": "E = 0.18 x 10 x 12 = 21.6 J."
+  },
+  {
+   "q": "The energy stored in a compressed or stretched spring is called:",
+   "o": [
+    "kinetic energy",
+    "nuclear energy",
+    "chemical energy",
+    "elastic potential energy"
+   ],
+   "a": 3,
+   "src": "Chapter - 5.2",
+   "why": "Elastic (strain) potential energy."
+  },
+  {
+   "q": "A 0.14 kg ball is thrown vertically upward at 35 m/s (g = 10 m/s^2). The maximum height reached is:",
+   "o": [
+    "61.25 m",
+    "122.5 m",
+    "35 m",
+    "6.1 m"
+   ],
+   "a": 0,
+   "src": "Numerical Problem 5.6",
+   "why": "h = v^2 / 2g = 1225 / 20 = 61.25 m."
+  },
+  {
+   "q": "The principle of conservation of energy states that energy:",
+   "o": [
+    "can be created from nothing",
+    "is always destroyed as heat",
+    "cannot be created or destroyed but can change from one form to another",
+    "exists only as kinetic energy"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.3",
+   "why": "The total amount of energy never changes."
+  },
+  {
+   "q": "For a freely falling body, the loss of potential energy appears as an equal gain in:",
+   "o": [
+    "mass",
+    "kinetic energy",
+    "height",
+    "weight"
+   ],
+   "a": 1,
+   "src": "Chapter - 5.3",
+   "why": "Total mechanical energy mgh stays the same."
+  },
+  {
+   "q": "A body of mass m falls from rest from height h. Just before hitting the ground, its kinetic energy is:",
+   "o": [
+    "mgh",
+    "zero",
+    "mg",
+    "1/2 mgh"
+   ],
+   "a": 0,
+   "src": "Chapter - 5.3",
+   "why": "All potential energy has changed into kinetic energy."
+  },
+  {
+   "q": "In energy transfers, the apparent loss of energy is mainly due to work done against:",
+   "o": [
+    "gravity, appearing as light",
+    "mass, appearing as sound",
+    "inertia, appearing as force",
+    "friction, appearing as heat"
+   ],
+   "a": 3,
+   "src": "Chapter - 5.3",
+   "why": "Waste energy appears as heat."
+  },
+  {
+   "q": "A body of mass 20 kg at rest is acted upon by a 40 N force for 5 s. Its kinetic energy at the end is:",
+   "o": [
+    "500 J",
+    "1000 J",
+    "200 J",
+    "4000 J"
+   ],
+   "a": 1,
+   "src": "Numerical Problem 5.4",
+   "why": "a = 2 m/s^2, v = 10 m/s, KE = 1/2 x 20 x 100 = 1000 J."
+  },
+  {
+   "q": "Power is defined as the:",
+   "o": [
+    "product of force and time",
+    "work done per unit distance",
+    "time rate of doing work",
+    "force per unit area"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.7",
+   "why": "P = W/t."
+  },
+  {
+   "q": "The mathematical formula for power is:",
+   "o": [
+    "P = W t",
+    "P = t / W",
+    "P = F / t",
+    "P = W / t"
+   ],
+   "a": 3,
+   "src": "Chapter - 5.7",
+   "why": "Power = work / time."
+  },
+  {
+   "q": "The SI unit of power is the:",
+   "o": [
+    "watt",
+    "joule",
+    "newton",
+    "second"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 5.3",
+   "why": "1 watt = 1 joule per second."
+  },
+  {
+   "q": "One watt is the power when work is done at the rate of:",
+   "o": [
+    "one newton per second",
+    "one joule per metre",
+    "one joule per second",
+    "one kilogram per second"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.7",
+   "why": "1 W = 1 J/s."
+  },
+  {
+   "q": "One horse-power (hp) is equal to:",
+   "o": [
+    "100 W",
+    "746 W",
+    "1000 W",
+    "550 W"
+   ],
+   "a": 1,
+   "src": "Chapter - 5.7",
+   "why": "1 hp = 746 W."
+  },
+  {
+   "q": "A force of 600 N pushes a box 5 m in 15 s. The power developed is:",
+   "o": [
+    "3000 W",
+    "40 W",
+    "9000 W",
+    "200 W"
+   ],
+   "a": 3,
+   "src": "Numerical Problem 5.11",
+   "why": "P = 600 x 5 / 15 = 200 W."
+  },
+  {
+   "q": "An engine raises 100 kg of water through 80 m in 25 s (g = 10 m/s^2). Its power is:",
+   "o": [
+    "3200 W",
+    "8000 W",
+    "320 W",
+    "2000 W"
+   ],
+   "a": 0,
+   "src": "Numerical Problem 5.3",
+   "why": "P = mgh / t = 100 x 10 x 80 / 25 = 3200 W."
+  },
+  {
+   "q": "The efficiency of a working system is the ratio of:",
+   "o": [
+    "input energy to output energy",
+    "useful output energy to total input energy",
+    "work to force",
+    "power to time"
+   ],
+   "a": 1,
+   "src": "Chapter - 5.8",
+   "why": "Efficiency = useful output / total input."
+  },
+  {
+   "q": "A machine cannot have an efficiency of 100% because:",
+   "o": [
+    "its mass is too large",
+    "its power is zero",
+    "some energy is always lost as heat",
+    "energy is created inside it"
+   ],
+   "a": 2,
+   "src": "Chapter - 5.8",
+   "why": "Energy losses are unavoidable, so a perpetual machine cannot exist."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "chapter": 7,
+ "title": "Thermal Properties of Matter",
+ "time": "90 Minutes",
+ "short": [
+  {
+   "q": "What is the effect of raising the temperature of a liquid?",
+   "a": "The molecules gain energy and move faster, the spacing between them increases and the liquid expands; on further heating it boils and changes to vapour."
+  },
+  {
+   "q": "What is meant by temperature of a body?",
+   "a": "Temperature is the degree of hotness or coldness of a body. It determines the direction of heat flow and depends on the average kinetic energy of its molecules."
+  },
+  {
+   "q": "What is meant by thermometric property of a substance? Enlist some thermometric properties.",
+   "a": "A thermometric property is a physical property that changes regularly with temperature and can be used to measure it. Examples: length of a liquid column, volume or pressure of a gas, electrical resistance, e.m.f. of a thermocouple."
+  },
+  {
+   "q": "State the main scales used for the measurement of temperature.",
+   "a": "Celsius scale (ice point 0 °C, steam point 100 °C), Fahrenheit scale (32 °F and 212 °F) and Kelvin scale (273 K and 373 K)."
+  },
+  {
+   "q": "What does determine the direction of heat flow?",
+   "a": "The temperature difference: heat flows from the body at higher temperature to the body at lower temperature, whatever the amount of internal energy of each."
+  },
+  {
+   "q": "Why are there no negative numbers on the Kelvin scale?",
+   "a": "The Kelvin scale starts at absolute zero (0 K = −273 °C), the lowest possible temperature, where molecular motion is minimum. Nothing can be colder, so no negative temperature exists."
+  },
+  {
+   "q": "Comment on the statement: \"A thermometer measures its own temperature.\"",
+   "a": "When a thermometer is placed in contact with a body, heat flows until thermal equilibrium is reached. The thermometer then shows its own temperature, which is equal to that of the body."
+  },
+  {
+   "q": "Which is greater: an increase in temperature of 1 °C or one 1 °F?",
+   "a": "An increase of 1 °C is greater: the Celsius interval 0–100 is divided into 100 parts and the Fahrenheit interval 32–212 into 180 parts, so 1 °C = 1.8 °F."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Name the three scales used for measuring temperature and give their fixed points.",
+     "m": 4,
+     "a": "Celsius scale: ice point 0 °C, steam point 100 °C. Fahrenheit scale: ice point 32 °F, steam point 212 °F. Kelvin scale: ice point 273 K, steam point 373 K (absolute zero is 0 K)."
+    },
+    {
+     "q": "Compare the three scales and give the relations for converting temperature from one scale to another.",
+     "m": 4,
+     "a": "Number of divisions between fixed points: Celsius 100, Fahrenheit 180, Kelvin 100; 1 K = 1 °C in size. Conversions: °C ÷ 5 = (°F − 32) ÷ 9, i.e. °C = 5/9 (°F − 32); K = °C + 273."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What is temperature?",
+     "m": 4,
+     "a": "Temperature is the degree of hotness or coldness of a body. It determines the direction of heat flow between bodies in contact and is related to the average kinetic energy of the molecules."
+    },
+    {
+     "q": "How is temperature measured?",
+     "m": 4,
+     "a": "Temperature is measured with a thermometer, which uses a thermometric property (such as the expansion of mercury in a glass tube). The thermometer is calibrated by marking the ice point and the steam point and dividing the interval into equal degrees; it is put in contact with the body and the reading is taken when thermal equilibrium is reached."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Define heat as energy in transit and state its SI unit.",
+     "m": 4,
+     "a": "Heat is the energy that is transferred from one body to another because of a temperature difference. It is energy in transit; its SI unit is the joule (J)."
+    },
+    {
+     "q": "Distinguish between heat and internal energy.",
+     "m": 4,
+     "a": "Internal energy is the total kinetic and potential energy of the molecules of a body; a body possesses it. Heat is energy in transit that flows between bodies; a body does not contain heat. When a body absorbs heat its internal energy increases."
+    }
+   ]
+  }
+ ],
+ "numerical": [
+  {
+   "q": "At what temperature would the Celsius and Fahrenheit thermometer readings be the same?",
+   "m": 4,
+   "src": "Numerical 7.2",
+   "a": "Let the common reading be x. Then F = 9/5 C + 32 gives x = 9/5 x + 32, so x − 1.8 x = 32, −0.8 x = 32, x = −40.\nThe readings are equal at −40° (−40 °C = −40 °F)."
+  },
+  {
+   "q": "Convert 5 °F to Celsius and Kelvin scale.",
+   "m": 4,
+   "src": "Numerical 7.3",
+   "a": "C = 5/9 (F − 32) = 5/9 × (5 − 32) = 5/9 × (−27) = −15 °C.\nK = C + 273 = −15 + 273 = 258 K."
+  },
+  {
+   "q": "The ice and steam points on an ungraduated thermometer are found to be 192 mm apart. What temperature will be on Celsius scale if the length of the mercury thread is at 67.2 mm above the ice point mark?",
+   "m": 4,
+   "src": "Numerical 7.5",
+   "a": "192 mm corresponds to 100 °C.\nTemperature = (67.2 ÷ 192) × 100 = 35 °C."
+  }
+ ]
+}

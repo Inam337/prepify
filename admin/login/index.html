@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Login – Prepify</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/img/favicon.png">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="auth-wrap">
+  <div class="auth-card">
+    <img class="logo" src="../../assets/img/logo-full.png" alt="Prepify">
+    <h2 style="text-align:center;margin:0 0 16px;color:var(--navy)">Admin Login</h2>
+    <div id="msg" class="msg"></div>
+    <form id="f">
+      <div class="field"><label>Admin email</label><input type="email" id="em" required autocomplete="username"></div>
+      <div class="field"><label>Password</label><input type="password" id="pw" required autocomplete="current-password"></div>
+      <button class="btn btn-primary" style="width:100%" type="submit">Log in as admin</button>
+    </form>
+    <div id="demo" class="demo" hidden></div>
+    <p class="hint">For teachers only. Students log in at <a href="../../login/">/login</a>.</p>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../../assets/js/config.js"></script>
+<script src="../../assets/js/app.js" data-root="../../"></script>
+<script>
+  App.header(""); App.footer();
+  var $ = function (i) { return document.getElementById(i); };
+  if (App.Auth.isAdmin()) location.replace("../");
+  var D = window.PREPIFY_CONFIG && PREPIFY_CONFIG.demo;
+  if (D && D.show && D.admin) {
+    var box = $("demo"); box.hidden = false;
+    box.innerHTML = '<b>Admin login details</b><div class="demo-row"><span class="tag gold">Admin</span><dl><dt>Username</dt><dd><code>' + App.esc(D.admin.email) + '</code></dd><dt>Password</dt><dd><code>' + App.esc(D.admin.password) + '</code></dd></dl><button type="button" class="btn btn-outline btn-sm" id="use">Use</button></div>';
+    $("use").onclick = function () { $("em").value = D.admin.email; $("pw").value = D.admin.password; };
+  }
+  $("f").onsubmit = function (e) {
+    e.preventDefault();
+    var r = App.Auth.login($("em").value, $("pw").value);
+    if (!r && !App.Auth.isAdmin()) { App.Auth.logout(); r = "This page is for the admin only."; }
+    if (r) { var m = $("msg"); m.textContent = r; m.className = "msg err"; } else location.href = "../";
+  };
+</script>
+</body>
+</html>
