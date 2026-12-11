@@ -1,0 +1,159 @@
+{
+ "chapter": 13,
+ "title": "Probability",
+ "time": "1 Hour 30 Minutes",
+ "take_short": 12,
+ "take_long": 2,
+ "short": [
+  {
+   "q": "Define sample space and write the sample space for rolling a dice.",
+   "a": "The set of all possible outcomes of an experiment is the sample space S. For a dice S = {1, 2, 3, 4, 5, 6}.",
+   "src": "Section 13"
+  },
+  {
+   "q": "Define an event and a certain event.",
+   "a": "A set of results of an experiment is an event, e.g. A = {2, 4, 6} on a dice. A certain event is sure to occur and has probability 1.",
+   "src": "Section 13"
+  },
+  {
+   "q": "What is the range of probability of an event? Give the probability of an impossible event.",
+   "a": "0 ≤ P(A) ≤ 1; the probability of an impossible event is 0.",
+   "src": "Section 13.1"
+  },
+  {
+   "q": "A fair dice is rolled. Find the probability of a number divisible by 3.",
+   "a": "S = {1, 2, 3, 4, 5, 6}, A = {3, 6}, P(A) = 2/6 = 1/3.",
+   "src": "Example 1"
+  },
+  {
+   "q": "Two fair dice are rolled. Find the probability of an even number on both dice.",
+   "a": "n(S) = 36, A = {(2,2), (2,4), (2,6), (4,2), (4,4), (4,6), (6,2), (6,4), (6,6)}, n(A) = 9, P(A) = 9/36 = 1/4.",
+   "src": "Example 2(i)"
+  },
+  {
+   "q": "Two fair dice are rolled. Find the probability of multiples of 3 on both dice.",
+   "a": "B = {(3,3), (3,6), (6,3), (6,6)}, P(B) = 4/36 = 1/9.",
+   "src": "Example 2(ii)"
+  },
+  {
+   "q": "Two fair dice are rolled. Find the probability of an even number on the first dice and 3 on the second.",
+   "a": "C = {(2,3), (4,3), (6,3)}, P(C) = 3/36 = 1/12.",
+   "src": "Example 2(iii)"
+  },
+  {
+   "q": "Two fair dice are rolled. Find the probability of at least 3 on the first dice and 4 on the second.",
+   "a": "D = {(3,4), (4,4), (5,4), (6,4)}, P(D) = 4/36 = 1/9.",
+   "src": "Example 2(iv)"
+  },
+  {
+   "q": "State the complement rule and use it to find the probability of not getting a head when a coin is tossed.",
+   "a": "P(A') = 1 − P(A). P(head) = 1/2, so P(not head) = 1 − 1/2 = 1/2.",
+   "src": "Section 13.2"
+  },
+  {
+   "q": "A dice is rolled. Find the probability of not getting the number 6.",
+   "a": "P(6) = 1/6, so P(not 6) = 1 − 1/6 = 5/6.",
+   "src": "Example 3"
+  },
+  {
+   "q": "Two dice are rolled. Find the probability that the sum is not 8.",
+   "a": "Sum 8: (2,6), (3,5), (4,4), (5,3), (6,2), so P = 5/36 and P(not 8) = 31/36.",
+   "src": "Example 4(ii)"
+  },
+  {
+   "q": "A missile A hits a target with probability 1/4, B with 3/7 and C with 5/9. Find the probability that each does not hit.",
+   "a": "P(A') = 1 − 1/4 = 3/4, P(B') = 1 − 3/7 = 4/7, P(C') = 1 − 5/9 = 4/9.",
+   "src": "Example 5"
+  },
+  {
+   "q": "A bag contains 5 blue and 8 green balls. Find the probability of a blue ball, a green ball and not a green ball.",
+   "a": "n(S) = 13. P(blue) = 5/13, P(green) = 8/13, P(not green) = 5/13.",
+   "src": "Example 6"
+  },
+  {
+   "q": "A card is drawn from 52 playing cards. Find the probability of a heart and of neither a spade nor a heart.",
+   "a": "P(heart) = 13/52 = 1/4. Spades or hearts: 26 cards, so P(neither) = 1 − 26/52 = 1/2.",
+   "src": "Example 7"
+  },
+  {
+   "q": "A dice has faces L, M, N, O, P, U. Find the probability that it lands on a consonant.",
+   "a": "Consonants: L, M, N, P (4 of 6), so P = 4/6 = 2/3.",
+   "src": "Exercise 13.1, Q1"
+  },
+  {
+   "q": "A dice is rolled. Find the probability of getting 3 or 4, and of not getting 3 or 4.",
+   "a": "P(3 or 4) = 2/6 = 1/3. P(not 3 or 4) = 1 − 1/3 = 2/3.",
+   "src": "Exercise 13.1, Q4"
+  },
+  {
+   "q": "A card is selected from 52 playing cards. Find the probability of a queen, and of neither a queen nor a jack.",
+   "a": "P(queen) = 4/52 = 1/13. Neither queen nor jack: 44 cards, so 44/52 = 11/13.",
+   "src": "Exercise 13.1, Q8"
+  },
+  {
+   "q": "A card is chosen from 52 playing cards. Find the probability of a jack and of no diamond.",
+   "a": "P(jack) = 4/52 = 1/13. No diamond: 39 cards, so 39/52 = 3/4.",
+   "src": "Exercise 13.1, Q9"
+  },
+  {
+   "q": "Define relative frequency and write its formula. Find the relative frequency of the value with f = 6 when the total is 43.",
+   "a": "Relative frequency tells how often an event occurs relative to the total number of trials: frequency of the event / total frequency (N). 6/43 ≈ 0.14.",
+   "src": "Section 13.4, Review Exercise 13, Q2(i)"
+  },
+  {
+   "q": "Of 80 students 23 like red. Find the relative frequency of red and write it as a percentage.",
+   "a": "23/80 ≈ 0.29, that is 29 percent of the students prefer red.",
+   "src": "Example 9"
+  }
+ ],
+ "long": [
+  {
+   "q": "Two fair dice are rolled by Shazia. Write n(S) and find the probability that (i) the sum of dots is at least 4 (ii) the difference between the two dots is 4.",
+   "a": "n(S) = 36. (i) Sums 2 and 3 are the only ones below 4: (1,1), (1,2), (2,1), so P(at least 4) = 1 − 3/36 = 33/36 = 11/12. (ii) (1,5), (5,1), (2,6), (6,2): 4 outcomes, P = 4/36 = 1/9.",
+   "m": 4,
+   "src": "Exercise 13.1, Q2"
+  },
+  {
+   "q": "Two fair dice are rolled. Find the probability of a number at least 5 on the first dice and at least 4 on the second. Also, Aslam rolls a dice: find the probability of getting 3 or 4 and of not getting 3 or 4.",
+   "a": "First dice 5 or 6 (2 ways), second dice 4, 5 or 6 (3 ways): 6 outcomes, P = 6/36 = 1/6. Dice: P(3 or 4) = 2/6 = 1/3, P(not 3 or 4) = 1 − 1/3 = 2/3.",
+   "m": 4,
+   "src": "Exercise 13.1, Q2(iv), Q4"
+  },
+  {
+   "q": "One letter is selected at random from the word MATHEMATICS. Find the probability of getting (i) a vowel (ii) a consonant (iii) an E.",
+   "a": "The word has 11 letters: M, A, T, H, E, M, A, T, I, C, S. (i) vowels A, E, A, I: 4/11. (ii) consonants: 7/11 (check 4/11 + 7/11 = 1). (iii) E occurs once: 1/11.",
+   "m": 4,
+   "src": "Exercise 13.1, Q3"
+  },
+  {
+   "q": "One letter is selected at random from the word MATHEMATICS. Find the probability of getting (i) an A (ii) not M (iii) not T.",
+   "a": "(i) A occurs twice: 2/11. (ii) M occurs twice, P(M) = 2/11, so P(not M) = 1 − 2/11 = 9/11. (iii) T occurs twice, so P(not T) = 9/11.",
+   "m": 4,
+   "src": "Exercise 13.1, Q3"
+  },
+  {
+   "q": "Taabish tosses a fair coin and rolls a fair dice once. Write n(S) and find the probability of (i) a tail on the coin and at least 4 on the dice (ii) a head and the number 2 or 3 (iii) not a tail and the number 5.",
+   "a": "n(S) = 2 × 6 = 12. (i) T with 4, 5 or 6: 3 outcomes, P = 3/12 = 1/4. (ii) H with 2 or 3: 2 outcomes, P = 2/12 = 1/6. (iii) Not tail means head: (H, 5): 1 outcome, P = 1/12.",
+   "m": 4,
+   "src": "Exercise 13.1, Q7"
+  },
+  {
+   "q": "Abdul Hadi labels cards 1 to 30 and picks one at random. Find the probability that the card shows (i) the number 25 (ii) a number at least 20 (iii) a number not 27 and not 29.",
+   "a": "n(S) = 30. (i) P = 1/30. (ii) 20, 21, …, 30 gives 11 cards, P = 11/30. (iii) Two cards (27 and 29) are excluded: 28/30 = 14/15.",
+   "m": 4,
+   "src": "Exercise 13.1, Q5"
+  },
+  {
+   "q": "The number of deaths from horse-kicks in an army were recorded: 0 deaths (60), 1 (50), 2 (87), 3 (40), 4 (32), 5 (15), 6 (10). Find the relative frequency for each. Also, of 108 students 40 like Biryani, 7 Fresh Juice, 21 Chicken, 15 Bar B.Q, 25 Sweets: find the percentage who like Biryani and Chicken and name the least and most liked food.",
+   "a": "Total = 294. Relative frequencies: 60/294 ≈ 0.20, 50/294 ≈ 0.17, 87/294 ≈ 0.30, 40/294 ≈ 0.14, 32/294 ≈ 0.11, 15/294 ≈ 0.05, 10/294 ≈ 0.03 (sum ≈ 1). Food: Biryani 40/108 ≈ 37.04 percent; Chicken 21/108 ≈ 19.44 percent; least liked Fresh Juice (7); most liked Biryani (40).",
+   "m": 4,
+   "src": "Exercise 13.2, Q1 and Q4"
+  },
+  {
+   "q": "In 750 samples the numbers of defectives per sample 0 to 8 occurred 120, 140, 94, 85, 105, 50, 40, 66, 50 times. Find the relative frequency of each. Also, a card is chosen from 52 playing cards: find the probability of a jack and of no diamond.",
+   "a": "Total = 750. Relative frequencies: 0.16, 0.19, 0.13, 0.11, 0.14, 0.07, 0.05, 0.09, 0.07 (sum ≈ 1). Cards: P(jack) = 4/52 = 1/13; P(no diamond) = 39/52 = 3/4.",
+   "m": 4,
+   "src": "Exercise 13.2, Q2 and Exercise 13.1, Q9"
+  }
+ ]
+}

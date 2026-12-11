@@ -1,0 +1,210 @@
+1. Each element of the sample space is called a:
+A. event
+B. experiment
+C. sample point
+D. outcome set
+Answer: C
+
+2. The set of all possible outcomes of an experiment is called the:
+A. sample space
+B. event
+C. favourable outcome
+D. probability
+Answer: A
+
+3. An outcome which represents how many times we expect a thing to happen is called a:
+A. sample point
+B. sample space
+C. experiment
+D. favourable outcome
+Answer: D
+
+4. The sample space when a coin is tossed is:
+A. S = {H}
+B. S = {H, T}
+C. S = {T}
+D. S = {1, 2}
+Answer: B
+
+5. The probability of an impossible event is:
+A. 0
+B. 1
+C. 0.5
+D. 2
+Answer: A
+
+6. The probability of a certain event is:
+A. 0
+B. 0.5
+C. 100
+D. 1
+Answer: D
+
+7. A probability of 50 percent corresponds to a(n):
+A. impossible event
+B. equally likely event
+C. certain event
+D. unlikely event
+Answer: B
+
+8. The chance of occurrence of a particular event is called:
+A. sample space
+B. estimated probability
+C. probability
+D. expected frequency
+Answer: C
+
+9. An event which will probably occur and has a greater chance of occurring is called a:
+A. equally likely event
+B. unlikely event
+C. certain event
+D. likely event
+Answer: D
+
+10. A fair dice is rolled. The probability of a number divisible by 3 is:
+A. 1/6
+B. 1/3
+C. 1/2
+D. 2/3
+Answer: B
+
+11. When a pair of fair dice is rolled, the number of points in the sample space is:
+A. 12
+B. 6
+C. 36
+D. 24
+Answer: C
+
+12. The total number of possible outcomes when 4 dice are rolled is:
+A. 6^4
+B. 6^2
+C. 6^3
+D. 6^6
+Answer: A
+
+13. While rolling a pair of dice, the probability of a double 2 is:
+A. 1/6
+B. 1/36
+C. 1/3
+D. 5/6
+Answer: B
+
+14. Two fair dice are rolled. The probability of even numbers on both dice is:
+A. 1/2
+B. 1/3
+C. 1/4
+D. 1/9
+Answer: C
+
+15. Two fair dice are rolled. The probability that the sum of both dice is 8 is:
+A. 5/36
+B. 1/6
+C. 6/36
+D. 4/36
+Answer: A
+
+16. If P(A) is the probability of an event A, then the probability of A not occurring is:
+A. P(A) − 1
+B. 1 + P(A)
+C. P(A)/2
+D. 1 − P(A)
+Answer: D
+
+17. A dice is rolled. The probability of not getting the number 6 is:
+A. 1/6
+B. 1/3
+C. 5/6
+D. 4/6
+Answer: C
+
+18. Two dice are rolled. The probability of not getting a double six is:
+A. 35/36
+B. 1/36
+C. 5/6
+D. 30/36
+Answer: A
+
+19. If Ayesha passes an examination with probability 0.85, the probability that she does not pass is:
+A. 0.85
+B. 0.25
+C. 1.85
+D. 0.15
+Answer: D
+
+20. A bag has 5 blue balls and 8 green balls. The probability of not selecting a green ball is:
+A. 8/13
+B. 5/13
+C. 5/8
+D. 1/13
+Answer: B
+
+21. A card is drawn from 52 playing cards. The probability of a heart is:
+A. 1/4
+B. 1/13
+C. 1/2
+D. 1/52
+Answer: A
+
+22. A card is drawn from 52 playing cards. The probability of neither a spade nor a heart is:
+A. 1/4
+B. 1/13
+C. 3/4
+D. 1/2
+Answer: D
+
+23. A card is chosen from 52 playing cards. The probability of getting no jack and no king is:
+A. 2/13
+B. 11/13
+C. 2/52
+D. 11/52
+Answer: B
+
+24. A card is drawn from 52 playing cards. The probability of a queen is:
+A. 1/4
+B. 1/52
+C. 1/13
+D. 4/13
+Answer: C
+
+25. A letter is chosen at random from the word MATHEMATICS. The probability of a vowel is:
+A. 7/11
+B. 5/11
+C. 3/11
+D. 4/11
+Answer: D
+
+26. Which tells us how often a specific event occurs relative to the total number of trials?
+A. expected frequency
+B. relative frequency
+C. sum of expected frequencies
+D. class boundaries
+Answer: B
+
+27. The estimated probability of an event occurring is also known as:
+A. expected frequency
+B. class boundaries
+C. relative frequency
+D. sample space
+Answer: C
+
+28. The sum of all relative frequencies is always equal or approximately equal to:
+A. 1
+B. 0
+C. 100
+D. the number of trials
+Answer: A
+
+29. In data with total frequency 43, a value with frequency 5 has relative frequency about:
+A. 0.05
+B. 0.12
+C. 0.43
+D. 0.21
+Answer: B
+
+30. From a box of cards numbered 1 to 30, the probability of drawing a number at least 20 is:
+A. 10/30
+B. 1/3
+C. 11/30
+D. 20/30
+Answer: C
+
