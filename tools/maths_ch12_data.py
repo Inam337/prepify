@@ -16,7 +16,6 @@ M=[
 ("In a frequency distribution, the class sizes in the table 24-28, 29-33, 34-38 … are:","5",["4","6","3"],"Each class has five values, e.g. 29 to 33.","Exercise 12.1, Q1(v)"),
 ("A histogram is a graph of:","adjacent rectangles",["a straight line","a pie chart","a circle"],"The bars are drawn without gaps over the class boundaries.","Section 12.1.2"),
 ("The class boundaries are marked on the ___ of a histogram.","x-axis",["y-axis","both axes","origin"],"Frequencies are shown on the y-axis.","Section 12.1.2"),
-("For a histogram with unequal class sizes the height of each rectangle is:","frequency divided by class size",["frequency times class size","class size divided by frequency","frequency only"],"This gives the adjusted frequency.","Section 12.1.3"),
 ("A frequency polygon is drawn by plotting the frequencies against the:","midpoints",["class limits","class boundaries only","ranges"],"The points are joined by straight lines.","Section 12.1.4"),
 ("A discrete frequency distribution is formed when the data takes:","only some specific values",["all values in an interval","only negative values","only decimals"],"For example, the number of heads in coin tosses.","Review Exercise 12, Q1(i)"),
 ("The measure of central tendency gives the:","middle or central value of a data set",["spread of the data","range of the data","largest value"],"Mean, median and mode are measures of central tendency.","Review Exercise 12, Q1(vi)"),
@@ -33,6 +32,7 @@ M=[
 ("The mode of the data 75, 76, 80, 80, 82, 82, 82, 85 is:","82",["80","85","81"],"82 occurs most often.","Example 15"),
 ("The value that occurs most often in a data set is the:","mode",["mean","median","range"],"By definition.","Review Exercise 12, Q1(ix)"),
 ("The mode of the data 2, 5, 8, 9, 0, 1, 3, 7 and 10 is:","no mode",["0","5","10"],"Every value occurs once.","Review Exercise 12, Q1(viii)"),
+("A frequency polygon is also drawn by using a:","histogram",["bar graph","set of class boundaries only","set of class limits only"],"Joining the midpoints of the tops of the rectangles of a histogram gives the frequency polygon.","Review Exercise 12, Q1(iv)"),
 ]
 short=[
 ("Define ungrouped data and grouped data.","Ungrouped (raw) data is not arranged in any systematic order. Grouped data is data arranged into classes or groups.","Section 12.1"),

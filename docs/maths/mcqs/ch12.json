@@ -159,38 +159,26 @@
    "why": "Frequencies are shown on the y-axis."
   },
   {
-   "q": "For a histogram with unequal class sizes the height of each rectangle is:",
-   "o": [
-    "frequency times class size",
-    "class size divided by frequency",
-    "frequency divided by class size",
-    "frequency only"
-   ],
-   "a": 2,
-   "src": "Section 12.1.3",
-   "why": "This gives the adjusted frequency."
-  },
-  {
    "q": "A frequency polygon is drawn by plotting the frequencies against the:",
    "o": [
-    "midpoints",
     "class limits",
     "class boundaries only",
+    "midpoints",
     "ranges"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Section 12.1.4",
    "why": "The points are joined by straight lines."
   },
   {
    "q": "A discrete frequency distribution is formed when the data takes:",
    "o": [
+    "only some specific values",
     "all values in an interval",
     "only negative values",
-    "only decimals",
-    "only some specific values"
+    "only decimals"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Review Exercise 12, Q1(i)",
    "why": "For example, the number of heads in coin tosses."
   },
@@ -199,34 +187,34 @@
    "o": [
     "spread of the data",
     "range of the data",
-    "middle or central value of a data set",
-    "largest value"
+    "largest value",
+    "middle or central value of a data set"
    ],
-   "a": 2,
+   "a": 3,
    "src": "Review Exercise 12, Q1(vi)",
    "why": "Mean, median and mode are measures of central tendency."
   },
   {
    "q": "The arithmetic mean of a set of n values is:",
    "o": [
-    "sum of the values divided by n",
     "middle value",
     "most frequent value",
+    "sum of the values divided by n",
     "largest minus smallest"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Section 12.2.1",
    "why": "X-bar = Σx / n."
   },
   {
    "q": "The arithmetic mean of 64, 75, 81, 87, 90 is:",
    "o": [
+    "79.4",
     "75",
     "81",
-    "77.4",
-    "79.4"
+    "77.4"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Example 4",
    "why": "Sum 397, 397/5 = 79.4."
   },
@@ -234,35 +222,35 @@
    "q": "The arithmetic mean of 4, 6, 10, 12, 15, 20, 25, 28, 30 is:",
    "o": [
     "15",
-    "16.67",
     "18",
-    "12"
+    "12",
+    "16.67"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Exercise 12.2, Q1(i)",
    "why": "Sum 150, 150/9 ≈ 16.67."
   },
   {
    "q": "If the mean of the five numbers 5, 7, 8, 9 and x is 7.5, then x equals:",
    "o": [
-    "8.5",
     "8",
+    "8.5",
     "10",
     "5.8"
    ],
-   "a": 0,
+   "a": 1,
    "src": "Review Exercise 12, Q1(vii)",
    "why": "The total is 5 × 7.5 = 37.5, so 5 + 7 + 8 + 9 + x = 37.5 and x = 8.5."
   },
   {
    "q": "If the arithmetic mean of 45 numbers is 80, their sum is:",
    "o": [
+    "3600",
     "125",
     "1800",
-    "80",
-    "3600"
+    "80"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Exercise 12.2, Q7",
    "why": "Sum = 45 × 80 = 3600."
   },
@@ -270,11 +258,11 @@
    "q": "The short formula for the mean of ungrouped data is X = A + ΣD/n, where D is:",
    "o": [
     "x + A",
-    "x − A",
     "A − x",
-    "x/A"
+    "x/A",
+    "x − A"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Section 12.2.1",
    "why": "D is the deviation of x from the assumed mean A."
   },
@@ -282,11 +270,11 @@
    "q": "The median is the _____ of data arranged in ascending or descending order.",
    "o": [
     "most frequent value",
-    "average of all values",
     "middle value",
+    "average of all values",
     "largest value"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Section 12.2.2",
    "why": "Median divides the data into two equal parts."
   },
@@ -295,10 +283,10 @@
    "o": [
     "12",
     "16",
-    "12.5",
-    "13"
+    "13",
+    "12.5"
    ],
-   "a": 3,
+   "a": 2,
    "src": "Example 11",
    "why": "n = 7, the 4th value is 13."
   },
@@ -306,11 +294,11 @@
    "q": "The median of the 12 heights 51, 52, 53, 54, 55, 56, 57, 58, 60, 61, 62, 63 is:",
    "o": [
     "56",
-    "56.5",
     "57",
-    "55"
+    "55",
+    "56.5"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Exercise 12.2, Q2",
    "why": "(6th + 7th)/2 = (56 + 57)/2 = 56.5."
   },
@@ -318,35 +306,35 @@
    "q": "The median of 110, 125, 122, 130, 124, 127 and 120 is:",
    "o": [
     "122",
-    "125",
     "124",
+    "125",
     "127"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 12, Q1(x)",
    "why": "Arranged: 110, 120, 122, 124, 125, 127, 130; the 4th is 124."
   },
   {
    "q": "The mode of the data 75, 76, 80, 80, 82, 82, 82, 85 is:",
    "o": [
-    "82",
     "80",
     "85",
+    "82",
     "81"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Example 15",
    "why": "82 occurs most often."
   },
   {
    "q": "The value that occurs most often in a data set is the:",
    "o": [
-    "mean",
     "mode",
+    "mean",
     "median",
     "range"
    ],
-   "a": 1,
+   "a": 0,
    "src": "Review Exercise 12, Q1(ix)",
    "why": "By definition."
   },
@@ -354,13 +342,25 @@
    "q": "The mode of the data 2, 5, 8, 9, 0, 1, 3, 7 and 10 is:",
    "o": [
     "0",
-    "5",
     "no mode",
+    "5",
     "10"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 12, Q1(viii)",
    "why": "Every value occurs once."
+  },
+  {
+   "q": "A frequency polygon is also drawn by using a:",
+   "o": [
+    "bar graph",
+    "set of class boundaries only",
+    "histogram",
+    "set of class limits only"
+   ],
+   "a": 2,
+   "src": "Review Exercise 12, Q1(iv)",
+   "why": "Joining the midpoints of the tops of the rectangles of a histogram gives the frequency polygon."
   }
  ]
 }

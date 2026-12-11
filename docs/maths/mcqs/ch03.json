@@ -135,26 +135,14 @@
    "why": "n(P(S)) = 2^m."
   },
   {
-   "q": "If D = {a}, then the power set P(D) is:",
-   "o": [
-    "{∅, {a}}",
-    "{a}",
-    "{∅}",
-    "{a, {a}}"
-   ],
-   "a": 0,
-   "src": "Section 3.1.1",
-   "why": "A one-element set has 2¹ = 2 subsets: ∅ and {a}."
-  },
-  {
    "q": "A subset of B that is not equal to B is called a:",
    "o": [
-    "improper subset of B",
     "proper subset of B",
+    "improper subset of B",
     "superset of B",
     "universal set of B"
    ],
-   "a": 1,
+   "a": 0,
    "src": "Section 3.1.1",
    "why": "If B has at least one element not in A, then A is a proper subset of B (A ⊂ B)."
   },
@@ -162,35 +150,35 @@
    "q": "Every set is a subset of itself, and this subset is called the:",
    "o": [
     "proper subset",
-    "empty subset",
     "improper subset",
+    "empty subset",
     "power subset"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Section 3.1.1",
    "why": "A ⊆ A, and A is an improper subset of itself."
   },
   {
    "q": "If A = {1, 2, 3} and B = {2, 3, 4, 5}, then A ∪ B =",
    "o": [
-    "{1, 2, 3, 4, 5}",
     "{2, 3}",
     "{1, 4, 5}",
+    "{1, 2, 3, 4, 5}",
     "{1, 2, 3, 2, 3, 4, 5}"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Section 3.2",
    "why": "The union contains all elements that belong to A or B."
   },
   {
    "q": "If A = {1, 2, 3} and B = {2, 3, 4, 5}, then A ∩ B =",
    "o": [
+    "{2, 3}",
     "{1, 2, 3, 4, 5}",
     "{1, 4, 5}",
-    "{1}",
-    "{2, 3}"
+    "{1}"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Section 3.2",
    "why": "The intersection contains the elements common to both sets."
   },
@@ -199,34 +187,34 @@
    "o": [
     "{6, 7, 8, 9, 10}",
     "{4, 5}",
-    "{1, 2, 3}",
-    "{1, 2, 3, 6, 7}"
+    "{1, 2, 3, 6, 7}",
+    "{1, 2, 3}"
    ],
-   "a": 2,
+   "a": 3,
    "src": "Section 3.2",
    "why": "A − B has the elements of A that are not in B."
   },
   {
    "q": "If U = Z (the set of integers) and E is the set of even integers, then E′ is:",
    "o": [
-    "the set of odd integers",
     "the set of even integers",
     "the empty set",
+    "the set of odd integers",
     "the set of natural numbers"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Section 3.2",
    "why": "The complement of E relative to Z is Z − E = O."
   },
   {
    "q": "According to De Morgan's law, (A ∪ B)′ =",
    "o": [
+    "A′ ∩ B′",
     "A′ ∪ B′",
     "A ∩ B",
-    "A′ − B′",
-    "A′ ∩ B′"
+    "A′ − B′"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Section 3.2.2.1",
    "why": "De Morgan's laws: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′."
   },
@@ -234,35 +222,35 @@
    "q": "For two finite sets A and B, n(A ∪ B) =",
    "o": [
     "n(A) + n(B) + n(A ∩ B)",
-    "n(A) + n(B) − n(A ∩ B)",
     "n(A) × n(B)",
-    "n(A) − n(B)"
+    "n(A) − n(B)",
+    "n(A) + n(B) − n(A ∩ B)"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Section 3.2.2",
    "why": "This is the principle of inclusion and exclusion for two sets."
   },
   {
    "q": "In a sports club of 98 students, 58 join swimming and 50 join tug-of-war, and every student joins at least one. The number joining both is:",
    "o": [
-    "10",
     "8",
+    "10",
     "48",
     "40"
    ],
-   "a": 0,
+   "a": 1,
    "src": "Example 3",
    "why": "n(A ∩ B) = 58 + 50 − 98 = 10."
   },
   {
    "q": "The property A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) is called:",
    "o": [
+    "distributivity of union over intersection",
     "distributivity of intersection over union",
     "associativity of union",
-    "commutativity of union",
-    "distributivity of union over intersection"
+    "commutativity of union"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Section 3.2.2.1",
    "why": "Union distributes over intersection."
   },
@@ -270,11 +258,11 @@
    "q": "If A = { }, then the power set P(A) is:",
    "o": [
     "∅",
-    "{∅}",
     "{1}",
-    "{0}"
+    "{0}",
+    "{∅}"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Review Exercise 3, Q1(ii)",
    "why": "The empty set has one subset, itself, so P(∅) = {∅}."
   },
@@ -282,11 +270,11 @@
    "q": "If U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4, 5}, then U − (A ∩ B) =",
    "o": [
     "{2, 3}",
-    "{1, 3, 4, 5}",
     "{1, 2, 4, 5}",
+    "{1, 3, 4, 5}",
     "{1, 2, 3}"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 3, Q1(iii)",
    "why": "A ∩ B = {3}, so U − {3} = {1, 2, 4, 5}."
   },
@@ -295,10 +283,10 @@
    "o": [
     "n(A)",
     "n(B)",
-    "n(A ∩ B)",
-    "n(A) − n(A ∩ B)"
+    "n(A) − n(A ∩ B)",
+    "n(A ∩ B)"
    ],
-   "a": 3,
+   "a": 2,
    "src": "Review Exercise 3, Q1(iv)",
    "why": "Remove the common elements from A."
   },
@@ -306,11 +294,11 @@
    "q": "If A ⊆ B and B − A ≠ ∅, then n(B − A) is equal to:",
    "o": [
     "n(A)",
-    "n(B) − n(A)",
     "n(B)",
-    "∅"
+    "∅",
+    "n(B) − n(A)"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Review Exercise 3, Q1(v)",
    "why": "The elements of B not in A number n(B) − n(A)."
   },
@@ -318,35 +306,35 @@
    "q": "If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, then n(A ∩ B) =",
    "o": [
     "9",
-    "23",
     "15",
+    "23",
     "40"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 3, Q1(vi)",
    "why": "n(A ∩ B) = 30 + 35 − 50 = 15."
   },
   {
    "q": "If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and B = {1, 2, 3, 4, 5}, then A − B =",
    "o": [
-    "{6, 8, 10}",
     "{1, 3, 5}",
     "{2, 4}",
+    "{6, 8, 10}",
     "{7, 9}"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Review Exercise 3, Q3(iv)",
    "why": "Remove from A the elements 2 and 4 that are also in B."
   },
   {
    "q": "If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and C = {1, 3, 5, 7, 9}, then A and C are:",
    "o": [
-    "overlapping sets",
     "sets having no common element",
+    "overlapping sets",
     "equal sets",
     "proper subsets"
    ],
-   "a": 1,
+   "a": 0,
    "src": "Review Exercise 3, Q3(v)",
    "why": "A ∩ C = ∅, so the sets have no common element (they are disjoint)."
   },
@@ -354,13 +342,25 @@
    "q": "The intersection of the set of all natural-number multiples of 5 and the set of all natural-number multiples of 2 is the set of:",
    "o": [
     "multiples of 7",
-    "multiples of 3",
     "multiples of 10",
+    "multiples of 3",
     "multiples of 2 only"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 3, Q8",
    "why": "Numbers that are multiples of both 5 and 2 are multiples of 10."
+  },
+  {
+   "q": "The set builder form of the set with elements 1, 1/3, 1/5, 1/7 and so on is:",
+   "o": [
+    "{x : x = 1/n, n ∈ W}",
+    "{x : x = 1/(n + 1), n ∈ W}",
+    "{x : x = 1/(2n + 1), n ∈ W}",
+    "{x : x = 2n + 1, n ∈ W}"
+   ],
+   "a": 2,
+   "src": "Review Exercise 3, Q1(i)",
+   "why": "The denominators 1, 3, 5, 7 are the odd numbers 2n + 1 for n = 0, 1, 2, 3."
   }
  ]
 }

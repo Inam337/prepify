@@ -96,115 +96,115 @@ C. 2
 D. 3
 Answer: C
 
-15. In that case, if EF = 3 cm the number of triangles is:
-A. 1
-B. 0
+15. In that case, if EF < 3 cm the number of triangles is:
+A. 0
+B. 1
 C. 2
 D. 3
 Answer: A
 
-16. In that case, if EF < 3 cm the number of triangles is:
-A. 1
-B. 2
-C. 3
-D. 0
-Answer: D
-
-17. A line that intersects a segment at 90° and divides it into two equal parts is its:
+16. A line that intersects a segment at 90° and divides it into two equal parts is its:
 A. median
 B. altitude
-C. perpendicular bisector
-D. angle bisector
-Answer: C
-
-18. A median of a triangle joins a vertex to the:
-A. midpoint of the opposite side
-B. foot of perpendicular on the opposite side
-C. opposite vertex
-D. centre of the triangle
-Answer: A
-
-19. The point where three or more lines meet is called a point of:
-A. tangency
-B. symmetry
-C. inclination
-D. concurrency
+C. angle bisector
+D. perpendicular bisector
 Answer: D
 
-20. The point of concurrency of the perpendicular bisectors of the sides of a triangle is the:
-A. centroid
-B. circumcentre
-C. incentre
-D. orthocentre
-Answer: B
+17. A median of a triangle joins a vertex to the:
+A. foot of perpendicular on the opposite side
+B. opposite vertex
+C. midpoint of the opposite side
+D. centre of the triangle
+Answer: C
 
-21. The point of concurrency of the medians of a triangle is the:
-A. centroid
-B. circumcentre
-C. incentre
-D. orthocentre
+18. The point where three or more lines meet is called a point of:
+A. concurrency
+B. tangency
+C. symmetry
+D. inclination
 Answer: A
 
-22. The point of concurrency of the angle bisectors of a triangle is the:
+19. The point of concurrency of the perpendicular bisectors of the sides of a triangle is the:
+A. centroid
+B. incentre
+C. orthocentre
+D. circumcentre
+Answer: D
+
+20. The point of concurrency of the medians of a triangle is the:
 A. circumcentre
 B. centroid
-C. orthocentre
-D. incentre
-Answer: D
+C. incentre
+D. orthocentre
+Answer: B
 
-23. The point of concurrency of the altitudes of a triangle is the:
-A. circumcentre
-B. orthocentre
+21. The point of concurrency of the angle bisectors of a triangle is the:
+A. incentre
+B. circumcentre
 C. centroid
-D. incentre
-Answer: B
-
-24. The angle bisectors of a triangle intersect at:
-A. two points
-B. three points
-C. one point
-D. no point
-Answer: C
-
-25. An altitude is drawn from a vertex:
-A. to the midpoint of the opposite side
-B. bisecting the angle
-C. parallel to the opposite side
-D. perpendicular to the opposite side
-Answer: D
-
-26. A locus is a set of points that:
-A. lie on a straight line only
-B. follow a given rule
-C. are equidistant from the origin only
-D. lie inside a triangle only
-Answer: B
-
-27. The locus of a point at a constant distance from a fixed point is a:
-A. perpendicular bisector
-B. angle bisector
-C. circle
-D. pair of parallel lines
-Answer: C
-
-28. The locus of points equidistant from two fixed points is the:
-A. perpendicular bisector of the segment joining them
-B. circle through them
-C. angle bisector
-D. line parallel to the segment
+D. orthocentre
 Answer: A
 
-29. The locus of points at a fixed distance from a fixed line consists of:
-A. a circle
-B. two parallel lines
-C. an angle bisector
-D. a perpendicular bisector
+22. The point of concurrency of the altitudes of a triangle is the:
+A. circumcentre
+B. centroid
+C. incentre
+D. orthocentre
+Answer: D
+
+23. The angle bisectors of a triangle intersect at:
+A. two points
+B. one point
+C. three points
+D. no point
 Answer: B
 
-30. The locus of points equidistant from two intersecting lines is the:
-A. circle
-B. perpendicular bisector
+24. An altitude is drawn from a vertex:
+A. to the midpoint of the opposite side
+B. bisecting the angle
+C. perpendicular to the opposite side
+D. parallel to the opposite side
+Answer: C
+
+25. A locus is a set of points that:
+A. lie on a straight line only
+B. are equidistant from the origin only
+C. lie inside a triangle only
+D. follow a given rule
+Answer: D
+
+26. The locus of a point at a constant distance from a fixed point is a:
+A. perpendicular bisector
+B. circle
 C. angle bisector
+D. pair of parallel lines
+Answer: B
+
+27. The locus of points equidistant from two fixed points is the:
+A. circle through them
+B. angle bisector
+C. perpendicular bisector of the segment joining them
+D. line parallel to the segment
+Answer: C
+
+28. The locus of points at a fixed distance from a fixed line consists of:
+A. two parallel lines
+B. a circle
+C. an angle bisector
+D. a perpendicular bisector
+Answer: A
+
+29. The locus of points equidistant from two intersecting lines is the:
+A. circle
+B. angle bisector
+C. perpendicular bisector
 D. parallel lines
+Answer: B
+
+30. The line segment joining the midpoint of a side to the opposite vertex of a triangle is called a:
+A. perpendicular bisector
+B. angle bisector
+C. median
+D. circle
 Answer: C
 

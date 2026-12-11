@@ -10,7 +10,6 @@ M=[
 ("If all three pairs of corresponding sides of two triangles are in the same ratio, the triangles are:","similar",["congruent","right-angled","isosceles"],"This is the SSS similarity criterion.","Section 9.1.1(iii)"),
 ("All equilateral triangles are:","similar to each other",["congruent to each other","right-angled","scalene"],"They all have angles 60°, 60°, 60° and proportional sides.","Section 9.1"),
 ("If AB is parallel to CD in the figure of two intersecting lines at O, then triangles OAB and ODC are:","similar",["congruent","equal in area","isosceles"],"Vertically opposite and alternate angles are equal, so all three angles correspond.","Example 1"),
-("Triangles ABC and DEF are similar with AB = 12 cm, DE = 6 cm and AC = 20 cm. Then DF is:","10 cm",["5 cm","12 cm","40 cm"],"Scale factor DE/AB = 1/2 so DF = 20 × 1/2 = 10 cm.","Exercise 9.1, Q3"),
 ("In triangles ABC and DEF the sides are 6, 9, 12 and 10.5, 15.75, 21. The ratio of corresponding sides is:","4 : 7",["2 : 3","3 : 4","1 : 2"],"6/10.5 = 9/15.75 = 12/21 = 4/7.","Exercise 9.1, Q2"),
 ("A man 1.8 m tall casts a shadow of 0.9 m. A pole casting a shadow of 3 m at the same time has height:","6 m",["1.5 m","5.4 m","4 m"],"Heights are proportional to shadows: h/3 = 1.8/0.9 so h = 6 m.","Exercise 9.1, Q6"),
 ("In a similarity the ratio of corresponding lengths is called the:","scale factor",["gradient","altitude","tangent"],"If one length is k times the other, k is the scale factor.","Section 9.2"),
@@ -24,7 +23,6 @@ M=[
 ("Each side of a larger heptagon is 1.7 times the side of a smaller similar heptagon of area 100 cm². The area of the larger heptagon is:","289 cm²",["170 cm²","17 cm²","491.3 cm²"],"100 × (1.7)² = 100 × 2.89 = 289.","Exercise 9.2, Q8"),
 ("Two polygons are similar with ratio of corresponding sides 5 : 3 and the smaller area is 54 cm². The larger area is:","150 cm²",["90 cm²","162 cm²","250 cm²"],"54 × 25/9 = 150.","Example 7"),
 ("The ratio of the volumes of two similar solids equals:","the cube of the ratio of corresponding lengths",["the square of the ratio of corresponding lengths","the ratio of corresponding lengths","the sum of corresponding lengths"],"V1/V2 = (l1/l2)³.","Section 9.3"),
-("The radii of two spheres are in the ratio 3 : 4. The ratio of their volumes is:","27 : 64",["9 : 16","3 : 4","81 : 256"],"(3/4)³ = 27/64.","Exercise 9.3, Q1"),
 ("Two regular tetrahedrons have volumes in the ratio 8 : 27. The ratio of their sides is:","2 : 3",["8 : 27","4 : 9","3 : 2"],"Cube root of 8/27 is 2/3.","Exercise 9.3, Q2"),
 ("The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their heights is:","4 : 5",["16 : 25","8 : 5","64 : 125"],"Cube root of 64/125 is 4/5.","Exercise 9.3, Q3(i)"),
 ("The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their base areas is:","16 : 25",["4 : 5","64 : 125","8 : 25"],"Base areas are in the ratio of the squares of lengths: (4/5)² = 16/25.","Exercise 9.3, Q3(ii)"),
@@ -33,6 +31,8 @@ M=[
 ("If the corresponding lengths of two similar solids are in the ratio 2 to 3, the ratio of their volumes is:","8 : 27",["2 : 3","4 : 9","6 : 9"],"(2/3)³ = 8/27.","Section 9.3"),
 ("If the volumes of two similar solids are 125 cm³ and 27 cm³, the ratio of their corresponding heights is:","5 : 3",["3 : 5","25 : 9","9 : 25"],"Cube root of 125/27 is 5/3.","Review Exercise 9, Q1(iii)"),
 ("A parallelogram of area 64 cm² is similar to one of area 144 cm². If a side of the smaller is 8 cm, the corresponding side of the larger is:","12 cm",["10 cm","16 cm","18 cm"],"Side ratio = 8/12 = 2/3, so 8 × 3/2 = 12 cm.","Review Exercise 9, Q1(v)"),
+("If two polygons are similar, then:","their corresponding angles are equal",["their areas are equal","their volumes are equal","their corresponding sides are equal"],"Similar polygons have equal corresponding angles and proportional corresponding sides.","Review Exercise 9, Q1(i)"),
+("The ratio of the areas of two similar polygons is:","equal to the square of the ratio of their corresponding sides",["equal to the ratio of their perimeters","equal to the cube of the ratio of their corresponding sides","equal to the sum of their corresponding sides"],"Area ratio = (side ratio)².","Review Exercise 9, Q1(ii)"),
 ]
 short=[
 ("Define similar polygons.","Two polygons are similar if their corresponding angles are equal and their corresponding sides are proportional.","Section 9.1"),

@@ -89,122 +89,122 @@ C. both axes
 D. origin
 Answer: B
 
-14. For a histogram with unequal class sizes the height of each rectangle is:
-A. frequency times class size
-B. class size divided by frequency
-C. frequency divided by class size
-D. frequency only
+14. A frequency polygon is drawn by plotting the frequencies against the:
+A. class limits
+B. class boundaries only
+C. midpoints
+D. ranges
 Answer: C
 
-15. A frequency polygon is drawn by plotting the frequencies against the:
-A. midpoints
-B. class limits
-C. class boundaries only
-D. ranges
+15. A discrete frequency distribution is formed when the data takes:
+A. only some specific values
+B. all values in an interval
+C. only negative values
+D. only decimals
 Answer: A
 
-16. A discrete frequency distribution is formed when the data takes:
-A. all values in an interval
-B. only negative values
-C. only decimals
-D. only some specific values
-Answer: D
-
-17. The measure of central tendency gives the:
+16. The measure of central tendency gives the:
 A. spread of the data
 B. range of the data
-C. middle or central value of a data set
-D. largest value
-Answer: C
-
-18. The arithmetic mean of a set of n values is:
-A. sum of the values divided by n
-B. middle value
-C. most frequent value
-D. largest minus smallest
-Answer: A
-
-19. The arithmetic mean of 64, 75, 81, 87, 90 is:
-A. 75
-B. 81
-C. 77.4
-D. 79.4
+C. largest value
+D. middle or central value of a data set
 Answer: D
 
-20. The arithmetic mean of 4, 6, 10, 12, 15, 20, 25, 28, 30 is:
-A. 15
-B. 16.67
-C. 18
-D. 12
-Answer: B
+17. The arithmetic mean of a set of n values is:
+A. middle value
+B. most frequent value
+C. sum of the values divided by n
+D. largest minus smallest
+Answer: C
 
-21. If the mean of the five numbers 5, 7, 8, 9 and x is 7.5, then x equals:
-A. 8.5
-B. 8
+18. The arithmetic mean of 64, 75, 81, 87, 90 is:
+A. 79.4
+B. 75
+C. 81
+D. 77.4
+Answer: A
+
+19. The arithmetic mean of 4, 6, 10, 12, 15, 20, 25, 28, 30 is:
+A. 15
+B. 18
+C. 12
+D. 16.67
+Answer: D
+
+20. If the mean of the five numbers 5, 7, 8, 9 and x is 7.5, then x equals:
+A. 8
+B. 8.5
 C. 10
 D. 5.8
-Answer: A
-
-22. If the arithmetic mean of 45 numbers is 80, their sum is:
-A. 125
-B. 1800
-C. 80
-D. 3600
-Answer: D
-
-23. The short formula for the mean of ungrouped data is X = A + ΣD/n, where D is:
-A. x + A
-B. x − A
-C. A − x
-D. x/A
 Answer: B
 
-24. The median is the _____ of data arranged in ascending or descending order.
-A. most frequent value
-B. average of all values
-C. middle value
-D. largest value
-Answer: C
+21. If the arithmetic mean of 45 numbers is 80, their sum is:
+A. 3600
+B. 125
+C. 1800
+D. 80
+Answer: A
 
-25. The median of 5, 8, 12, 13, 16, 18, 20 is:
+22. The short formula for the mean of ungrouped data is X = A + ΣD/n, where D is:
+A. x + A
+B. A − x
+C. x/A
+D. x − A
+Answer: D
+
+23. The median is the _____ of data arranged in ascending or descending order.
+A. most frequent value
+B. middle value
+C. average of all values
+D. largest value
+Answer: B
+
+24. The median of 5, 8, 12, 13, 16, 18, 20 is:
 A. 12
 B. 16
-C. 12.5
-D. 13
-Answer: D
-
-26. The median of the 12 heights 51, 52, 53, 54, 55, 56, 57, 58, 60, 61, 62, 63 is:
-A. 56
-B. 56.5
-C. 57
-D. 55
-Answer: B
-
-27. The median of 110, 125, 122, 130, 124, 127 and 120 is:
-A. 122
-B. 125
-C. 124
-D. 127
+C. 13
+D. 12.5
 Answer: C
 
-28. The mode of the data 75, 76, 80, 80, 82, 82, 82, 85 is:
-A. 82
-B. 80
-C. 85
-D. 81
-Answer: A
+25. The median of the 12 heights 51, 52, 53, 54, 55, 56, 57, 58, 60, 61, 62, 63 is:
+A. 56
+B. 57
+C. 55
+D. 56.5
+Answer: D
 
-29. The value that occurs most often in a data set is the:
-A. mean
-B. mode
-C. median
-D. range
+26. The median of 110, 125, 122, 130, 124, 127 and 120 is:
+A. 122
+B. 124
+C. 125
+D. 127
 Answer: B
 
-30. The mode of the data 2, 5, 8, 9, 0, 1, 3, 7 and 10 is:
+27. The mode of the data 75, 76, 80, 80, 82, 82, 82, 85 is:
+A. 80
+B. 85
+C. 82
+D. 81
+Answer: C
+
+28. The value that occurs most often in a data set is the:
+A. mode
+B. mean
+C. median
+D. range
+Answer: A
+
+29. The mode of the data 2, 5, 8, 9, 0, 1, 3, 7 and 10 is:
 A. 0
-B. 5
-C. no mode
+B. no mode
+C. 5
 D. 10
+Answer: B
+
+30. A frequency polygon is also drawn by using a:
+A. bar graph
+B. set of class boundaries only
+C. histogram
+D. set of class limits only
 Answer: C
 

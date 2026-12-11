@@ -14,7 +14,6 @@ M=[
 ("Two sets that have exactly the same elements are called:","equal sets",["equivalent sets","overlapping sets","proper subsets"],"For example {1, 2, 3} and {2, 1, 3} have exactly the same elements, so they are equal sets.","Section 3.1.1"),
 ("If A = {a, b, c, d, e} and B = {1, 2, 3, 4, 5}, then A and B are:","equivalent sets",["equal sets","disjoint sets","universal sets"],"Equivalent sets have the same number of elements; A ~ B.","Section 3.1.1"),
 ("If a finite set S has m elements, then the number of elements of its power set P(S) is:","2^m",["m^2","2m","m + 2"],"n(P(S)) = 2^m.","Section 3.1.1"),
-("If D = {a}, then the power set P(D) is:","{∅, {a}}",["{a}","{∅}","{a, {a}}"],"A one-element set has 2¹ = 2 subsets: ∅ and {a}.","Section 3.1.1"),
 ("A subset of B that is not equal to B is called a:","proper subset of B",["improper subset of B","superset of B","universal set of B"],"If B has at least one element not in A, then A is a proper subset of B (A ⊂ B).","Section 3.1.1"),
 ("Every set is a subset of itself, and this subset is called the:","improper subset",["proper subset","empty subset","power subset"],"A ⊆ A, and A is an improper subset of itself.","Section 3.1.1"),
 ("If A = {1, 2, 3} and B = {2, 3, 4, 5}, then A ∪ B =","{1, 2, 3, 4, 5}",["{2, 3}","{1, 4, 5}","{1, 2, 3, 2, 3, 4, 5}"],"The union contains all elements that belong to A or B.","Section 3.2"),
@@ -33,6 +32,7 @@ M=[
 ("If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and B = {1, 2, 3, 4, 5}, then A − B =","{6, 8, 10}",["{1, 3, 5}","{2, 4}","{7, 9}"],"Remove from A the elements 2 and 4 that are also in B.","Review Exercise 3, Q3(iv)"),
 ("If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and C = {1, 3, 5, 7, 9}, then A and C are:","sets having no common element",["overlapping sets","equal sets","proper subsets"],"A ∩ C = ∅, so the sets have no common element (they are disjoint).","Review Exercise 3, Q3(v)"),
 ("The intersection of the set of all natural-number multiples of 5 and the set of all natural-number multiples of 2 is the set of:","multiples of 10",["multiples of 7","multiples of 3","multiples of 2 only"],"Numbers that are multiples of both 5 and 2 are multiples of 10.","Review Exercise 3, Q8"),
+("The set builder form of the set with elements 1, 1/3, 1/5, 1/7 and so on is:","{x : x = 1/(2n + 1), n ∈ W}",["{x : x = 1/n, n ∈ W}","{x : x = 1/(n + 1), n ∈ W}","{x : x = 2n + 1, n ∈ W}"],"The denominators 1, 3, 5, 7 are the odd numbers 2n + 1 for n = 0, 1, 2, 3.","Review Exercise 3, Q1(i)"),
 ]
 short=[
 ('Write {6, 12, 18, …, 120} in set-builder notation.','{x | x = 6n, n ∈ N ∧ n ≤ 20}','Exercise 3.1, Q1'),

@@ -47,164 +47,164 @@ C. equal in area
 D. isosceles
 Answer: B
 
-8. Triangles ABC and DEF are similar with AB = 12 cm, DE = 6 cm and AC = 20 cm. Then DF is:
-A. 5 cm
-B. 12 cm
-C. 10 cm
-D. 40 cm
-Answer: C
-
-9. In triangles ABC and DEF the sides are 6, 9, 12 and 10.5, 15.75, 21. The ratio of corresponding sides is:
+8. In triangles ABC and DEF the sides are 6, 9, 12 and 10.5, 15.75, 21. The ratio of corresponding sides is:
 A. 2 : 3
 B. 3 : 4
-C. 1 : 2
-D. 4 : 7
-Answer: D
-
-10. A man 1.8 m tall casts a shadow of 0.9 m. A pole casting a shadow of 3 m at the same time has height:
-A. 1.5 m
-B. 6 m
-C. 5.4 m
-D. 4 m
-Answer: B
-
-11. In a similarity the ratio of corresponding lengths is called the:
-A. gradient
-B. altitude
-C. scale factor
-D. tangent
+C. 4 : 7
+D. 1 : 2
 Answer: C
 
-12. The ratio of the areas of two similar figures is equal to:
-A. the square of the ratio of corresponding lengths
-B. the ratio of corresponding lengths
-C. the cube of the ratio of corresponding lengths
-D. the sum of corresponding lengths
-Answer: A
+9. A man 1.8 m tall casts a shadow of 0.9 m. A pole casting a shadow of 3 m at the same time has height:
+A. 1.5 m
+B. 5.4 m
+C. 4 m
+D. 6 m
+Answer: D
 
-13. If the ratio of corresponding lengths of two similar figures is 1 : 3, the ratio of their areas is:
-A. 1 : 3
-B. 1 : 9
+10. In a similarity the ratio of corresponding lengths is called the:
+A. gradient
+B. scale factor
+C. altitude
+D. tangent
+Answer: B
+
+11. The ratio of the areas of two similar figures is equal to:
+A. the ratio of corresponding lengths
+B. the cube of the ratio of corresponding lengths
+C. the square of the ratio of corresponding lengths
+D. the sum of corresponding lengths
+Answer: C
+
+12. If the ratio of corresponding lengths of two similar figures is 1 : 3, the ratio of their areas is:
+A. 1 : 9
+B. 1 : 3
 C. 1 : 6
 D. 1 : 27
-Answer: B
-
-14. If the ratio of corresponding lengths is 3 : 4, the ratio of areas is:
-A. 3 : 4
-B. 6 : 8
-C. 9 : 16
-D. 27 : 64
-Answer: C
-
-15. If the ratio of corresponding lengths is 2 : 7, the ratio of areas is:
-A. 4 : 49
-B. 2 : 7
-C. 4 : 7
-D. 8 : 343
 Answer: A
 
-16. Two similar triangles have scale factor k = 3. If the smaller has area 50 cm², the larger has area:
-A. 150 cm²
-B. 300 cm²
-C. 1350 cm²
-D. 450 cm²
-Answer: D
+13. If the ratio of corresponding lengths is 3 : 4, the ratio of areas is:
+A. 3 : 4
+B. 9 : 16
+C. 6 : 8
+D. 27 : 64
+Answer: B
 
-17. The areas of two similar triangles are 16 cm² and 25 cm². The ratio of a pair of corresponding sides is:
+14. If the ratio of corresponding lengths is 2 : 7, the ratio of areas is:
+A. 2 : 7
+B. 4 : 7
+C. 4 : 49
+D. 8 : 343
+Answer: C
+
+15. Two similar triangles have scale factor k = 3. If the smaller has area 50 cm², the larger has area:
+A. 450 cm²
+B. 150 cm²
+C. 300 cm²
+D. 1350 cm²
+Answer: A
+
+16. The areas of two similar triangles are 16 cm² and 25 cm². The ratio of a pair of corresponding sides is:
 A. 16 : 25
 B. 2 : 3
-C. 4 : 5
-D. 5 : 4
-Answer: C
-
-18. The areas of two similar triangles are 144 cm² and 81 cm². If the base of the larger is 30 cm, the base of the smaller is:
-A. 22.5 cm
-B. 20 cm
-C. 24 cm
-D. 16.9 cm
-Answer: A
-
-19. Each side of a larger heptagon is 1.7 times the side of a smaller similar heptagon of area 100 cm². The area of the larger heptagon is:
-A. 170 cm²
-B. 17 cm²
-C. 491.3 cm²
-D. 289 cm²
+C. 5 : 4
+D. 4 : 5
 Answer: D
 
-20. Two polygons are similar with ratio of corresponding sides 5 : 3 and the smaller area is 54 cm². The larger area is:
-A. 90 cm²
-B. 150 cm²
-C. 162 cm²
-D. 250 cm²
-Answer: B
+17. The areas of two similar triangles are 144 cm² and 81 cm². If the base of the larger is 30 cm, the base of the smaller is:
+A. 20 cm
+B. 24 cm
+C. 22.5 cm
+D. 16.9 cm
+Answer: C
 
-21. The ratio of the volumes of two similar solids equals:
-A. the cube of the ratio of corresponding lengths
-B. the square of the ratio of corresponding lengths
+18. Each side of a larger heptagon is 1.7 times the side of a smaller similar heptagon of area 100 cm². The area of the larger heptagon is:
+A. 289 cm²
+B. 170 cm²
+C. 17 cm²
+D. 491.3 cm²
+Answer: A
+
+19. Two polygons are similar with ratio of corresponding sides 5 : 3 and the smaller area is 54 cm². The larger area is:
+A. 90 cm²
+B. 162 cm²
+C. 250 cm²
+D. 150 cm²
+Answer: D
+
+20. The ratio of the volumes of two similar solids equals:
+A. the square of the ratio of corresponding lengths
+B. the cube of the ratio of corresponding lengths
 C. the ratio of corresponding lengths
 D. the sum of corresponding lengths
-Answer: A
+Answer: B
 
-22. The radii of two spheres are in the ratio 3 : 4. The ratio of their volumes is:
-A. 9 : 16
-B. 3 : 4
-C. 81 : 256
-D. 27 : 64
-Answer: D
-
-23. Two regular tetrahedrons have volumes in the ratio 8 : 27. The ratio of their sides is:
-A. 8 : 27
-B. 2 : 3
+21. Two regular tetrahedrons have volumes in the ratio 8 : 27. The ratio of their sides is:
+A. 2 : 3
+B. 8 : 27
 C. 4 : 9
 D. 3 : 2
-Answer: B
-
-24. The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their heights is:
-A. 16 : 25
-B. 8 : 5
-C. 4 : 5
-D. 64 : 125
-Answer: C
-
-25. The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their base areas is:
-A. 4 : 5
-B. 64 : 125
-C. 8 : 25
-D. 16 : 25
-Answer: D
-
-26. The ratio of the masses of two similar solids of the same material equals the ratio of their:
-A. areas
-B. volumes
-C. heights
-D. surface perimeters
-Answer: B
-
-27. A sack of rice of height 60 cm has mass 50 kg. A similar sack of height 90 cm has mass:
-A. 75 kg
-B. 112.5 kg
-C. 168.75 kg
-D. 225 kg
-Answer: C
-
-28. If the corresponding lengths of two similar solids are in the ratio 2 to 3, the ratio of their volumes is:
-A. 8 : 27
-B. 2 : 3
-C. 4 : 9
-D. 6 : 9
 Answer: A
 
-29. If the volumes of two similar solids are 125 cm³ and 27 cm³, the ratio of their corresponding heights is:
-A. 3 : 5
-B. 5 : 3
-C. 25 : 9
-D. 9 : 25
+22. The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their heights is:
+A. 16 : 25
+B. 8 : 5
+C. 64 : 125
+D. 4 : 5
+Answer: D
+
+23. The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their base areas is:
+A. 4 : 5
+B. 16 : 25
+C. 64 : 125
+D. 8 : 25
 Answer: B
 
-30. A parallelogram of area 64 cm² is similar to one of area 144 cm². If a side of the smaller is 8 cm, the corresponding side of the larger is:
-A. 10 cm
-B. 16 cm
-C. 12 cm
+24. The ratio of the masses of two similar solids of the same material equals the ratio of their:
+A. areas
+B. heights
+C. volumes
+D. surface perimeters
+Answer: C
+
+25. A sack of rice of height 60 cm has mass 50 kg. A similar sack of height 90 cm has mass:
+A. 75 kg
+B. 112.5 kg
+C. 225 kg
+D. 168.75 kg
+Answer: D
+
+26. If the corresponding lengths of two similar solids are in the ratio 2 to 3, the ratio of their volumes is:
+A. 2 : 3
+B. 8 : 27
+C. 4 : 9
+D. 6 : 9
+Answer: B
+
+27. If the volumes of two similar solids are 125 cm³ and 27 cm³, the ratio of their corresponding heights is:
+A. 3 : 5
+B. 25 : 9
+C. 5 : 3
+D. 9 : 25
+Answer: C
+
+28. A parallelogram of area 64 cm² is similar to one of area 144 cm². If a side of the smaller is 8 cm, the corresponding side of the larger is:
+A. 12 cm
+B. 10 cm
+C. 16 cm
 D. 18 cm
+Answer: A
+
+29. If two polygons are similar, then:
+A. their areas are equal
+B. their corresponding angles are equal
+C. their volumes are equal
+D. their corresponding sides are equal
+Answer: B
+
+30. The ratio of the areas of two similar polygons is:
+A. equal to the ratio of their perimeters
+B. equal to the cube of the ratio of their corresponding sides
+C. equal to the square of the ratio of their corresponding sides
+D. equal to the sum of their corresponding sides
 Answer: C
 

@@ -171,26 +171,14 @@
    "why": "The arc cuts DX at two points."
   },
   {
-   "q": "In that case, if EF = 3 cm the number of triangles is:",
+   "q": "In that case, if EF < 3 cm the number of triangles is:",
    "o": [
-    "1",
     "0",
+    "1",
     "2",
     "3"
    ],
    "a": 0,
-   "src": "Example 6(a)",
-   "why": "The arc just touches DX; the triangle is right-angled at F."
-  },
-  {
-   "q": "In that case, if EF < 3 cm the number of triangles is:",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "0"
-   ],
-   "a": 3,
    "src": "Example 6(b)",
    "why": "The arc does not meet DX."
   },
@@ -199,34 +187,34 @@
    "o": [
     "median",
     "altitude",
-    "perpendicular bisector",
-    "angle bisector"
+    "angle bisector",
+    "perpendicular bisector"
    ],
-   "a": 2,
+   "a": 3,
    "src": "Section 11.2",
    "why": "This is the definition of a perpendicular bisector."
   },
   {
    "q": "A median of a triangle joins a vertex to the:",
    "o": [
-    "midpoint of the opposite side",
     "foot of perpendicular on the opposite side",
     "opposite vertex",
+    "midpoint of the opposite side",
     "centre of the triangle"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Section 11.2",
    "why": "By definition."
   },
   {
    "q": "The point where three or more lines meet is called a point of:",
    "o": [
+    "concurrency",
     "tangency",
     "symmetry",
-    "inclination",
-    "concurrency"
+    "inclination"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Section 11.2",
    "why": "Concurrent lines pass through a single point."
   },
@@ -234,7 +222,19 @@
    "q": "The point of concurrency of the perpendicular bisectors of the sides of a triangle is the:",
    "o": [
     "centroid",
+    "incentre",
+    "orthocentre",
+    "circumcentre"
+   ],
+   "a": 3,
+   "src": "Section 11.2",
+   "why": "By definition."
+  },
+  {
+   "q": "The point of concurrency of the medians of a triangle is the:",
+   "o": [
     "circumcentre",
+    "centroid",
     "incentre",
     "orthocentre"
    ],
@@ -243,26 +243,14 @@
    "why": "By definition."
   },
   {
-   "q": "The point of concurrency of the medians of a triangle is the:",
+   "q": "The point of concurrency of the angle bisectors of a triangle is the:",
    "o": [
-    "centroid",
-    "circumcentre",
     "incentre",
+    "circumcentre",
+    "centroid",
     "orthocentre"
    ],
    "a": 0,
-   "src": "Section 11.2",
-   "why": "By definition."
-  },
-  {
-   "q": "The point of concurrency of the angle bisectors of a triangle is the:",
-   "o": [
-    "circumcentre",
-    "centroid",
-    "orthocentre",
-    "incentre"
-   ],
-   "a": 3,
    "src": "Section 11.3",
    "why": "By definition."
   },
@@ -270,11 +258,11 @@
    "q": "The point of concurrency of the altitudes of a triangle is the:",
    "o": [
     "circumcentre",
-    "orthocentre",
     "centroid",
-    "incentre"
+    "incentre",
+    "orthocentre"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Section 11.4",
    "why": "By definition."
   },
@@ -282,11 +270,11 @@
    "q": "The angle bisectors of a triangle intersect at:",
    "o": [
     "two points",
-    "three points",
     "one point",
+    "three points",
     "no point"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 11, Q1(v)",
    "why": "They are concurrent."
   },
@@ -295,10 +283,10 @@
    "o": [
     "to the midpoint of the opposite side",
     "bisecting the angle",
-    "parallel to the opposite side",
-    "perpendicular to the opposite side"
+    "perpendicular to the opposite side",
+    "parallel to the opposite side"
    ],
-   "a": 3,
+   "a": 2,
    "src": "Section 11.4",
    "why": "By definition."
   },
@@ -306,11 +294,11 @@
    "q": "A locus is a set of points that:",
    "o": [
     "lie on a straight line only",
-    "follow a given rule",
     "are equidistant from the origin only",
-    "lie inside a triangle only"
+    "lie inside a triangle only",
+    "follow a given rule"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Section 11.5",
    "why": "A locus is a set of points satisfying a given rule."
   },
@@ -318,35 +306,35 @@
    "q": "The locus of a point at a constant distance from a fixed point is a:",
    "o": [
     "perpendicular bisector",
-    "angle bisector",
     "circle",
+    "angle bisector",
     "pair of parallel lines"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 11, Q1(vi)",
    "why": "The fixed point is the centre."
   },
   {
    "q": "The locus of points equidistant from two fixed points is the:",
    "o": [
-    "perpendicular bisector of the segment joining them",
     "circle through them",
     "angle bisector",
+    "perpendicular bisector of the segment joining them",
     "line parallel to the segment"
    ],
-   "a": 0,
+   "a": 2,
    "src": "Review Exercise 11, Q1(vii)",
    "why": "By definition."
   },
   {
    "q": "The locus of points at a fixed distance from a fixed line consists of:",
    "o": [
-    "a circle",
     "two parallel lines",
+    "a circle",
     "an angle bisector",
     "a perpendicular bisector"
    ],
-   "a": 1,
+   "a": 0,
    "src": "Review Exercise 11, Q1(viii)",
    "why": "One on each side of the line."
   },
@@ -354,13 +342,25 @@
    "q": "The locus of points equidistant from two intersecting lines is the:",
    "o": [
     "circle",
-    "perpendicular bisector",
     "angle bisector",
+    "perpendicular bisector",
     "parallel lines"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Review Exercise 11, Q1(ix)",
    "why": "It bisects the angle between the lines."
+  },
+  {
+   "q": "The line segment joining the midpoint of a side to the opposite vertex of a triangle is called a:",
+   "o": [
+    "perpendicular bisector",
+    "angle bisector",
+    "median",
+    "circle"
+   ],
+   "a": 2,
+   "src": "Review Exercise 11, Q1(iv)",
+   "why": "By definition, this segment is a median."
   }
  ]
 }

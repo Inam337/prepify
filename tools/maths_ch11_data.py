@@ -17,7 +17,6 @@ M=[
 ("The Ambiguous Case (SSA) occurs when two sides and the angle opposite to one of them are given and that angle is:","less than 90°",["equal to 90°","greater than 90°","exactly 180°"],"With an acute angle, two triangles may be possible.","Section 11.1(d)"),
 ("In the ambiguous case with DE = 6 cm and ∠D = 30°, the distance from E to the ray DX is:","3 cm",["6 cm","2 cm","4.5 cm"],"6 × sin 30° = 3 cm.","Example 6"),
 ("In that case (DE = 6 cm, ∠D = 30°), if EF > 3 cm (and less than 6 cm) the number of triangles is:","2",["0","1","3"],"The arc cuts DX at two points.","Example 5"),
-("In that case, if EF = 3 cm the number of triangles is:","1",["0","2","3"],"The arc just touches DX; the triangle is right-angled at F.","Example 6(a)"),
 ("In that case, if EF < 3 cm the number of triangles is:","0",["1","2","3"],"The arc does not meet DX.","Example 6(b)"),
 ("A line that intersects a segment at 90° and divides it into two equal parts is its:","perpendicular bisector",["median","altitude","angle bisector"],"This is the definition of a perpendicular bisector.","Section 11.2"),
 ("A median of a triangle joins a vertex to the:","midpoint of the opposite side",["foot of perpendicular on the opposite side","opposite vertex","centre of the triangle"],"By definition.","Section 11.2"),
@@ -33,6 +32,7 @@ M=[
 ("The locus of points equidistant from two fixed points is the:","perpendicular bisector of the segment joining them",["circle through them","angle bisector","line parallel to the segment"],"By definition.","Review Exercise 11, Q1(vii)"),
 ("The locus of points at a fixed distance from a fixed line consists of:","two parallel lines",["a circle","an angle bisector","a perpendicular bisector"],"One on each side of the line.","Review Exercise 11, Q1(viii)"),
 ("The locus of points equidistant from two intersecting lines is the:","angle bisector",["circle","perpendicular bisector","parallel lines"],"It bisects the angle between the lines.","Review Exercise 11, Q1(ix)"),
+("The line segment joining the midpoint of a side to the opposite vertex of a triangle is called a:","median",["perpendicular bisector","angle bisector","circle"],"By definition, this segment is a median.","Review Exercise 11, Q1(iv)"),
 ]
 short=[
 ("State the triangle inequality theorem.","The sum of the measures of any two sides of a triangle is always greater than the measure of the third side.","Section 11.1"),

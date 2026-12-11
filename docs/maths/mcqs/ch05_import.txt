@@ -33,178 +33,178 @@ C. 3
 D. −4
 Answer: A
 
-6. The solution of 12x + 30 = −6 is:
-A. 3
-B. −36
-C. −2
-D. −3
+6. The solution of x/3 + 6 = −12 is:
+A. −18
+B. 54
+C. −6
+D. −54
 Answer: D
 
-7. The solution of x/3 + 6 = −12 is:
-A. −18
-B. −54
-C. 54
-D. −6
+7. In the following, a linear equation is:
+A. 5x > 7
+B. 2x + 1 = 1
+C. 4x − 2 < 1
+D. 4 = 1 + 3
 Answer: B
 
-8. In the following, a linear equation is:
-A. 5x > 7
-B. 4x − 2 < 1
-C. 2x + 1 = 1
-D. 4 = 1 + 3
-Answer: C
-
-9. Which symbol means greater than or equal to?
+8. Which symbol means greater than or equal to?
 A. >
 B. ≤
-C. <
-D. ≥
-Answer: D
-
-10. Which of the following is an inequality in two variables?
-A. ax + b > c
-B. ax + by > c
-C. ax + b = 0
-D. ax² + b = 0
-Answer: B
-
-11. Multiplying both sides of an inequality by a negative number:
-A. does not change the inequality
-B. turns it into an equation
-C. reverses the order of the inequality
-D. makes both sides zero
+C. ≥
+D. <
 Answer: C
 
-12. The solution of (2/3)x − 1 < 0 is:
-A. x < 3/2
-B. x < 2/3
-C. x < −3/2
-D. x < 3
-Answer: A
+9. Which of the following is an inequality in two variables?
+A. ax + b > c
+B. ax + b = 0
+C. ax² + b = 0
+D. ax + by > c
+Answer: D
 
-13. The interval notation of x ≥ 1 is:
-A. (1, ∞)
-B. [1, ∞)
+10. Multiplying both sides of an inequality by a negative number:
+A. does not change the inequality
+B. reverses the order of the inequality
+C. turns it into an equation
+D. makes both sides zero
+Answer: B
+
+11. The solution of (2/3)x − 1 < 0 is:
+A. x < 2/3
+B. x < −3/2
+C. x < 3/2
+D. x < 3
+Answer: C
+
+12. The interval notation of x ≥ 1 is:
+A. [1, ∞)
+B. (1, ∞)
 C. (−∞, 1]
 D. (−∞, 1)
-Answer: B
-
-14. If 7x + 4 < 6x + 6, then x belongs to the interval:
-A. (2, ∞)
-B. [2, ∞)
-C. (−∞, 2)
-D. (−∞, 2]
-Answer: C
-
-15. The solution of 7 − x > 9 is:
-A. x < −2
-B. x > −2
-C. x < 2
-D. x > 2
 Answer: A
 
-16. The solution of 6(x + 10) ≤ 0 is:
-A. x ≥ −10
-B. x ≤ 10
-C. x < −10
-D. x ≤ −10
-Answer: D
+13. If 7x + 4 < 6x + 6, then x belongs to the interval:
+A. (2, ∞)
+B. (−∞, 2)
+C. [2, ∞)
+D. (−∞, 2]
+Answer: B
 
-17. The solution of 3x + 7 < 16 is:
+14. The solution of 7 − x > 9 is:
+A. x > −2
+B. x < 2
+C. x < −2
+D. x > 2
+Answer: C
+
+15. The solution of 6(x + 10) ≤ 0 is:
+A. x ≤ −10
+B. x ≥ −10
+C. x ≤ 10
+D. x < −10
+Answer: A
+
+16. The solution of 3x + 7 < 16 is:
 A. x > 3
 B. x < 23/3
-C. x < 3
-D. x < 9
-Answer: C
+C. x < 9
+D. x < 3
+Answer: D
 
-18. A solution of a linear inequality in x and y is:
-A. an ordered pair that satisfies the inequality
-B. a single real number
-C. only a point on the boundary line
-D. always the origin
-Answer: A
-
-19. The line ax + by = c divides the plane into two:
+17. The line ax + by = c divides the plane into two:
 A. quadrants
 B. triangles
-C. circles
-D. half planes
-Answer: D
-
-20. The equation obtained by replacing the inequality sign with = is called the:
-A. cubic equation
-B. associated equation
-C. quadratic equation
-D. feasible region
-Answer: B
-
-21. A vertical line divides the plane into:
-A. left and right half planes
-B. upper and lower half planes
-C. four quadrants
-D. a single region
-Answer: A
-
-22. The boundary line for the graph of x + 2y < 6 is drawn as a:
-A. solid line
-B. curve
-C. double line
-D. dashed line
-Answer: D
-
-23. The boundary line for the graph of x + 2y ≤ 6 is drawn as a:
-A. dashed line
-B. solid line
-C. dotted curve
-D. broken curve
-Answer: B
-
-24. The point usually chosen as the test point is:
-A. (1, 1)
-B. (6, 0)
-C. (0, 0)
-D. (0, 6)
+C. half planes
+D. circles
 Answer: C
 
-25. The graph of 2x ≥ −3 in the xy-plane is the line x = −3/2 together with the half plane to its:
-A. left
-B. top
-C. bottom
-D. right
+18. The equation obtained by replacing the inequality sign with = is called the:
+A. associated equation
+B. cubic equation
+C. quadratic equation
+D. feasible region
+Answer: A
+
+19. A vertical line divides the plane into:
+A. upper and lower half planes
+B. four quadrants
+C. a single region
+D. left and right half planes
 Answer: D
 
-26. The graph of y ≤ 2 consists of the line y = 2 and the half plane:
-A. above it
-B. below it
-C. to its left
-D. to its right
+20. The boundary line for the graph of x + 2y < 6 is drawn as a:
+A. solid line
+B. dashed line
+C. curve
+D. double line
 Answer: B
 
-27. The common region of the graphs of a system of inequalities is called the:
+21. The boundary line for the graph of x + 2y ≤ 6 is drawn as a:
+A. solid line
+B. dashed line
+C. dotted curve
+D. broken curve
+Answer: A
+
+22. The point usually chosen as the test point is:
+A. (1, 1)
+B. (6, 0)
+C. (0, 6)
+D. (0, 0)
+Answer: D
+
+23. The graph of 2x ≥ −3 in the xy-plane is the line x = −3/2 together with the half plane to its:
+A. left
+B. right
+C. top
+D. bottom
+Answer: B
+
+24. The common region of the graphs of a system of inequalities is called the:
 A. boundary line
 B. vertex
 C. solution region
 D. test region
 Answer: C
 
-28. The non-negative variables used in the constraints of a real-life problem are called:
-A. decision variables
-B. fixed variables
-C. imaginary variables
-D. objective constants
-Answer: A
+25. The non-negative variables used in the constraints of a real-life problem are called:
+A. fixed variables
+B. imaginary variables
+C. objective constants
+D. decision variables
+Answer: D
 
-29. Each point of the feasible region is called a:
+26. Each point of the feasible region is called a:
 A. objective function
 B. feasible solution
 C. vertex only
 D. test point
 Answer: B
 
-30. A point where two boundary lines of a solution region intersect is called a:
+27. A point where two boundary lines of a solution region intersect is called a:
 A. test point
 B. decision variable
 C. corner point (vertex)
 D. constraint
+Answer: C
+
+28. A vertical line divides the plane into:
+A. two half planes
+B. a left half plane only
+C. a right half plane only
+D. the full plane
+Answer: A
+
+29. The equation formed from a linear inequality is called the:
+A. cubic equation
+B. associated equation
+C. quadratic equation
+D. feasible region
+Answer: B
+
+30. The expression 3x + 4 < 0 is a(n):
+A. equation
+B. not an inequality
+C. inequality
+D. identity
 Answer: C
 

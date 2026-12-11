@@ -7,7 +7,6 @@ M=[
 ("In standard position, the initial side of an angle lies along the:","positive x-axis",["negative x-axis","positive y-axis","negative y-axis"],"The initial side lies along the positive x-axis.","Section 6.1"),
 ("An angle is positive if its terminal side is rotated from the initial side:","counterclockwise",["clockwise","vertically only","horizontally only"],"Counterclockwise rotation gives a positive angle and clockwise rotation a negative angle.","Section 6.1"),
 ("An obtuse angle θ satisfies:","90° < θ < 180°",["0° < θ < 90°","180° < θ < 360°","θ = 180°"],"An obtuse angle lies between 90° and 180°.","Section 6.1"),
-("Co-terminal angles differ by a multiple of:","360°",["90°","180°","45°"],"Co-terminal angles differ by a multiple of 360° (or 2π radians).","Section 6.1"),
 ("One degree is equal to:","60 minutes",["30 minutes","100 minutes","3600 minutes"],"1° = 60′ and 1′ = 60″.","Section 6.1.1"),
 ("The angle 73.12° in degrees, minutes and seconds is:","73° 7′ 12″",["73° 12′ 7″","73° 1′ 12″","73° 70′ 12″"],"0.12 × 60 = 7.2′, and 0.2 × 60 = 12″.","Example 1"),
 ("The angle 45° 45′ 45″ in decimal degrees is:","45.7625°",["45.4545°","45.075°","45.5°"],"45 + 45/60 + 45/3600 = 45 + 0.75 + 0.0125 = 45.7625.","Example 3"),
@@ -15,7 +14,6 @@ M=[
 ("One full revolution is equal to:","2π radians",["π radians","π/2 radians","4π radians"],"360° = 2π radians.","Section 6.1.4"),
 ("The angle 5π/3 radians is equal to:","300°",["150°","270°","330°"],"5π/3 × 180°/π = 300°.","Example 5(i)"),
 ("The angle 15° in radians is:","π/12",["π/6","π/15","π/18"],"15 × π/180 = π/12.","Example 6(i)"),
-("The arc length s of a sector with radius r and central angle θ (in radians) is:","s = rθ",["s = r/θ","s = ½ r²θ","s = 2πθ"],"Arc length of a sector is s = rθ.","Section 6.1.4"),
 ("The area of a sector with radius r and central angle θ (in radians) is:","½ r²θ",["rθ","r²θ","2πr"],"Area of a sector A = ½ r²θ.","Section 6.1.4"),
 ("The reciprocal of sin θ is:","cosec θ",["sec θ","cot θ","tan θ"],"cosec θ = 1/sin θ.","Section 6.2.1"),
 ("tan θ is equal to:","sin θ / cos θ",["cos θ / sin θ","sin θ × cos θ","1 / sin θ"],"tan θ = sin θ / cos θ.","Section 6.2.1"),
@@ -23,7 +21,6 @@ M=[
 ("tan(90° − θ) is equal to:","cot θ",["tan θ","cos θ","cosec θ"],"The tangent of the complement of an angle equals its cotangent.","Section 6.2.2"),
 ("The identity sin²θ + cos²θ is equal to:","1",["0","2","tan²θ"],"This is the Pythagorean identity.","Section 6.3"),
 ("1 + tan²θ is equal to:","sec²θ",["cosec²θ","cot²θ","cos²θ"],"Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ.","Section 6.3"),
-("1 + cot²θ is equal to:","cosec²θ",["sec²θ","tan²θ","sin²θ"],"Dividing sin²θ + cos²θ = 1 by sin²θ gives 1 + cot²θ = cosec²θ.","Section 6.3"),
 ("sec²θ − tan²θ =","1",["sin²θ","cos²θ","cot²θ"],"From 1 + tan²θ = sec²θ we get sec²θ − tan²θ = 1.","Review Exercise 6, Q1(iv)"),
 ("The value of sin 30° is:","1/2",["√3/2","1/√2","1"],"sin 30° = 1/2.","Section 6.4"),
 ("The value of tan 45° is:","1",["0","√3","1/√3"],"In a right isosceles triangle the perpendicular and base are equal, so tan 45° = 1.","Section 6.4"),
@@ -33,6 +30,9 @@ M=[
 ("The angle 5π/24 radians in degrees is:","37.5°",["30°","45°","52.5°"],"5π/24 × 180°/π = 37.5°.","Review Exercise 6, Q1(vi)"),
 ("The angle 292.5° in radians is:","1.625π",["1.6π","17π/6","17π/4"],"292.5 × π/180 = 1.625π.","Review Exercise 6, Q1(vii)"),
 ("In a right triangle the hypotenuse is 13 units and one angle is 30°. The length of the opposite side is:","6.5 units",["7.5 units","6 units","5 units"],"Opposite = 13 × sin 30° = 13 × 1/2 = 6.5.","Review Exercise 6, Q1(ii)"),
+("The value of tan inverse of 2 in radians is:","1.11",["π/2","3π/2","1.11π"],"tan⁻¹ 2 ≈ 63.43° and 63.43 × π/180 ≈ 1.11 rad.","Review Exercise 6, Q1(i)"),
+("Which of the following is a valid identity?","cos(π/2 − θ) = sin θ",["cos(π/2 − θ) = cos θ","cos(π/2 − θ) = sec θ","cos(π/2 − θ) = cosec θ"],"The cosine of the complement of θ equals sin θ.","Review Exercise 6, Q1(viii)"),
+("The value of cos²(100π) + sin²(100π) is:","1",["2","3","4"],"cos²θ + sin²θ = 1 for every angle θ.","Review Exercise 6, Q1(x)"),
 ]
 short=[
 ("Define an angle in standard position.","An angle is in standard position if its vertex is at the origin of the coordinate plane and its initial side lies along the positive x-axis.","Section 6.1"),

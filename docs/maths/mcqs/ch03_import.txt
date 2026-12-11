@@ -75,136 +75,136 @@ C. 2^m
 D. m + 2
 Answer: C
 
-12. If D = {a}, then the power set P(D) is:
-A. {∅, {a}}
-B. {a}
-C. {∅}
-D. {a, {a}}
-Answer: A
-
-13. A subset of B that is not equal to B is called a:
-A. improper subset of B
-B. proper subset of B
+12. A subset of B that is not equal to B is called a:
+A. proper subset of B
+B. improper subset of B
 C. superset of B
 D. universal set of B
-Answer: B
-
-14. Every set is a subset of itself, and this subset is called the:
-A. proper subset
-B. empty subset
-C. improper subset
-D. power subset
-Answer: C
-
-15. If A = {1, 2, 3} and B = {2, 3, 4, 5}, then A ∪ B =
-A. {1, 2, 3, 4, 5}
-B. {2, 3}
-C. {1, 4, 5}
-D. {1, 2, 3, 2, 3, 4, 5}
 Answer: A
 
-16. If A = {1, 2, 3} and B = {2, 3, 4, 5}, then A ∩ B =
-A. {1, 2, 3, 4, 5}
-B. {1, 4, 5}
-C. {1}
-D. {2, 3}
-Answer: D
+13. Every set is a subset of itself, and this subset is called the:
+A. proper subset
+B. improper subset
+C. empty subset
+D. power subset
+Answer: B
 
-17. If A = {1, 2, 3, 4, 5} and B = {4, 5, 6, 7, 8, 9, 10}, then A − B =
+14. If A = {1, 2, 3} and B = {2, 3, 4, 5}, then A ∪ B =
+A. {2, 3}
+B. {1, 4, 5}
+C. {1, 2, 3, 4, 5}
+D. {1, 2, 3, 2, 3, 4, 5}
+Answer: C
+
+15. If A = {1, 2, 3} and B = {2, 3, 4, 5}, then A ∩ B =
+A. {2, 3}
+B. {1, 2, 3, 4, 5}
+C. {1, 4, 5}
+D. {1}
+Answer: A
+
+16. If A = {1, 2, 3, 4, 5} and B = {4, 5, 6, 7, 8, 9, 10}, then A − B =
 A. {6, 7, 8, 9, 10}
 B. {4, 5}
-C. {1, 2, 3}
-D. {1, 2, 3, 6, 7}
-Answer: C
-
-18. If U = Z (the set of integers) and E is the set of even integers, then E′ is:
-A. the set of odd integers
-B. the set of even integers
-C. the empty set
-D. the set of natural numbers
-Answer: A
-
-19. According to De Morgan's law, (A ∪ B)′ =
-A. A′ ∪ B′
-B. A ∩ B
-C. A′ − B′
-D. A′ ∩ B′
+C. {1, 2, 3, 6, 7}
+D. {1, 2, 3}
 Answer: D
 
-20. For two finite sets A and B, n(A ∪ B) =
-A. n(A) + n(B) + n(A ∩ B)
-B. n(A) + n(B) − n(A ∩ B)
-C. n(A) × n(B)
-D. n(A) − n(B)
-Answer: B
+17. If U = Z (the set of integers) and E is the set of even integers, then E′ is:
+A. the set of even integers
+B. the empty set
+C. the set of odd integers
+D. the set of natural numbers
+Answer: C
 
-21. In a sports club of 98 students, 58 join swimming and 50 join tug-of-war, and every student joins at least one. The number joining both is:
-A. 10
-B. 8
+18. According to De Morgan's law, (A ∪ B)′ =
+A. A′ ∩ B′
+B. A′ ∪ B′
+C. A ∩ B
+D. A′ − B′
+Answer: A
+
+19. For two finite sets A and B, n(A ∪ B) =
+A. n(A) + n(B) + n(A ∩ B)
+B. n(A) × n(B)
+C. n(A) − n(B)
+D. n(A) + n(B) − n(A ∩ B)
+Answer: D
+
+20. In a sports club of 98 students, 58 join swimming and 50 join tug-of-war, and every student joins at least one. The number joining both is:
+A. 8
+B. 10
 C. 48
 D. 40
-Answer: A
-
-22. The property A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) is called:
-A. distributivity of intersection over union
-B. associativity of union
-C. commutativity of union
-D. distributivity of union over intersection
-Answer: D
-
-23. If A = { }, then the power set P(A) is:
-A. ∅
-B. {∅}
-C. {1}
-D. {0}
 Answer: B
 
-24. If U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4, 5}, then U − (A ∩ B) =
-A. {2, 3}
-B. {1, 3, 4, 5}
-C. {1, 2, 4, 5}
-D. {1, 2, 3}
-Answer: C
+21. The property A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) is called:
+A. distributivity of union over intersection
+B. distributivity of intersection over union
+C. associativity of union
+D. commutativity of union
+Answer: A
 
-25. If A and B are overlapping sets, then n(A − B) is equal to:
+22. If A = { }, then the power set P(A) is:
+A. ∅
+B. {1}
+C. {0}
+D. {∅}
+Answer: D
+
+23. If U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4, 5}, then U − (A ∩ B) =
+A. {2, 3}
+B. {1, 2, 4, 5}
+C. {1, 3, 4, 5}
+D. {1, 2, 3}
+Answer: B
+
+24. If A and B are overlapping sets, then n(A − B) is equal to:
 A. n(A)
 B. n(B)
-C. n(A ∩ B)
-D. n(A) − n(A ∩ B)
-Answer: D
-
-26. If A ⊆ B and B − A ≠ ∅, then n(B − A) is equal to:
-A. n(A)
-B. n(B) − n(A)
-C. n(B)
-D. ∅
-Answer: B
-
-27. If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, then n(A ∩ B) =
-A. 9
-B. 23
-C. 15
-D. 40
+C. n(A) − n(A ∩ B)
+D. n(A ∩ B)
 Answer: C
 
-28. If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and B = {1, 2, 3, 4, 5}, then A − B =
-A. {6, 8, 10}
-B. {1, 3, 5}
-C. {2, 4}
-D. {7, 9}
-Answer: A
+25. If A ⊆ B and B − A ≠ ∅, then n(B − A) is equal to:
+A. n(A)
+B. n(B)
+C. ∅
+D. n(B) − n(A)
+Answer: D
 
-29. If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and C = {1, 3, 5, 7, 9}, then A and C are:
-A. overlapping sets
-B. sets having no common element
-C. equal sets
-D. proper subsets
+26. If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, then n(A ∩ B) =
+A. 9
+B. 15
+C. 23
+D. 40
 Answer: B
 
-30. The intersection of the set of all natural-number multiples of 5 and the set of all natural-number multiples of 2 is the set of:
+27. If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and B = {1, 2, 3, 4, 5}, then A − B =
+A. {1, 3, 5}
+B. {2, 4}
+C. {6, 8, 10}
+D. {7, 9}
+Answer: C
+
+28. If U = {1, 2, 3, …, 10}, A = {2, 4, 6, 8, 10} and C = {1, 3, 5, 7, 9}, then A and C are:
+A. sets having no common element
+B. overlapping sets
+C. equal sets
+D. proper subsets
+Answer: A
+
+29. The intersection of the set of all natural-number multiples of 5 and the set of all natural-number multiples of 2 is the set of:
 A. multiples of 7
-B. multiples of 3
-C. multiples of 10
+B. multiples of 10
+C. multiples of 3
 D. multiples of 2 only
+Answer: B
+
+30. The set builder form of the set with elements 1, 1/3, 1/5, 1/7 and so on is:
+A. {x : x = 1/n, n ∈ W}
+B. {x : x = 1/(n + 1), n ∈ W}
+C. {x : x = 1/(2n + 1), n ∈ W}
+D. {x : x = 2n + 1, n ∈ W}
 Answer: C
 

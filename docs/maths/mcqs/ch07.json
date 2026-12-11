@@ -15,26 +15,14 @@
    "why": "The rectangular (Cartesian) coordinate system is due to the French mathematician Rene Descartes."
   },
   {
-   "q": "The x-coordinate of a point is also called its:",
-   "o": [
-    "abscissa",
-    "ordinate",
-    "origin",
-    "slope"
-   ],
-   "a": 0,
-   "src": "Section 7.1",
-   "why": "The first component of (x, y) is the abscissa and the second is the ordinate."
-  },
-  {
    "q": "The coordinate axes divide the plane into how many quadrants?",
    "o": [
+    "4",
     "2",
     "3",
-    "8",
-    "4"
+    "8"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Section 7.1",
    "why": "The axes divide the plane into four quadrants."
   },
@@ -42,47 +30,35 @@
    "q": "A point (x, y) with x < 0 and y > 0 lies in quadrant:",
    "o": [
     "I",
-    "II",
     "III",
-    "IV"
+    "IV",
+    "II"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Section 7.1",
    "why": "Quadrant II has x negative and y positive."
-  },
-  {
-   "q": "Every point on the x-axis has the form:",
-   "o": [
-    "(a, 0)",
-    "(0, b)",
-    "(a, a)",
-    "(0, 0) only"
-   ],
-   "a": 0,
-   "src": "Section 7.1",
-   "why": "Points on the x-axis have zero ordinate."
   },
   {
    "q": "The distance between A(x1, y1) and B(x2, y2) is:",
    "o": [
     "(x2 − x1) + (y2 − y1)",
+    "√((x2 − x1)² + (y2 − y1)²)",
     "√((x2 + x1)² + (y2 + y1)²)",
-    "(x2 − x1)(y2 − y1)",
-    "√((x2 − x1)² + (y2 − y1)²)"
+    "(x2 − x1)(y2 − y1)"
    ],
-   "a": 3,
+   "a": 1,
    "src": "Section 7.1.1",
    "why": "This is the distance formula obtained from Pythagoras theorem."
   },
   {
    "q": "The distance between A(5, 6) and B(5, −2) is:",
    "o": [
-    "4 units",
     "8 units",
+    "4 units",
     "6 units",
     "10 units"
    ],
-   "a": 1,
+   "a": 0,
    "src": "Example 1(i)",
    "why": "d = √(0 + (−8)²) = 8."
   },
@@ -91,24 +67,12 @@
    "o": [
     "7 units",
     "12 units",
-    "5 units",
-    "1 unit"
-   ],
-   "a": 2,
-   "src": "Section 7.1.1",
-   "why": "d = √(9 + 16) = 5."
-  },
-  {
-   "q": "The midpoint of the segment joining (x1, y1) and (x2, y2) is:",
-   "o": [
-    "(x1 − x2, y1 − y2)",
-    "((x1 + x2), (y1 + y2))",
-    "((x2 − x1)/2, (y2 − y1)/2)",
-    "((x1 + x2)/2, (y1 + y2)/2)"
+    "1 unit",
+    "5 units"
    ],
    "a": 3,
-   "src": "Section 7.1.2",
-   "why": "The midpoint has the average of the x-coordinates and of the y-coordinates."
+   "src": "Section 7.1.1",
+   "why": "d = √(9 + 16) = 5."
   },
   {
    "q": "The midpoint of the line segment joining A(2, 3) and B(8, 7) is:",
@@ -135,26 +99,14 @@
    "why": "((3−2)/2, (1−4)/2) = (1/2, −3/2)."
   },
   {
-   "q": "Which of these points is at a distance of 15 units from the origin?",
-   "o": [
-    "(√176, 7)",
-    "(10, −10)",
-    "(1, 15)",
-    "(7, 15)"
-   ],
-   "a": 0,
-   "src": "Exercise 7.1, Q4",
-   "why": "176 + 49 = 225 = 15²."
-  },
-  {
    "q": "The inclination α of a non-horizontal line is measured from the:",
    "o": [
     "positive y-axis clockwise",
-    "positive x-axis counterclockwise",
     "negative x-axis only",
-    "origin"
+    "origin",
+    "positive x-axis counterclockwise"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Section 7.2",
    "why": "Inclination is the angle from the positive x-axis, measured counterclockwise to the line."
   },
@@ -162,71 +114,47 @@
    "q": "The slope of a non-vertical line with inclination α is:",
    "o": [
     "sin α",
-    "cos α",
     "tan α",
+    "cos α",
     "cot α"
    ],
-   "a": 2,
+   "a": 1,
    "src": "Section 7.2",
    "why": "m = tan α."
-  },
-  {
-   "q": "The slope of a line parallel to the x-axis is:",
-   "o": [
-    "0",
-    "1",
-    "undefined",
-    "−1"
-   ],
-   "a": 0,
-   "src": "Section 7.2",
-   "why": "A horizontal line has α = 0° so m = tan 0° = 0."
   },
   {
    "q": "The slope of a vertical line is:",
    "o": [
     "0",
     "1",
-    "−1",
-    "undefined"
+    "undefined",
+    "−1"
    ],
-   "a": 3,
+   "a": 2,
    "src": "Section 7.2",
    "why": "For α = 90°, tan α is not defined."
   },
   {
    "q": "The slope of the line joining (x1, y1) and (x2, y2) is:",
    "o": [
+    "(y2 − y1)/(x2 − x1)",
     "(x2 − x1)/(y2 − y1)",
     "(y2 + y1)/(x2 + x1)",
-    "(y2 − y1)/(x2 − x1)",
     "(y2 − y1)(x2 − x1)"
    ],
-   "a": 2,
+   "a": 0,
    "src": "Theorem 1",
    "why": "m = rise/run = (y2 − y1)/(x2 − x1)."
-  },
-  {
-   "q": "Two non-vertical lines with slopes m1 and m2 are parallel if:",
-   "o": [
-    "m1 = m2",
-    "m1 m2 = −1",
-    "m1 + m2 = 0",
-    "m1 = 0"
-   ],
-   "a": 0,
-   "src": "Theorem 2",
-   "why": "Parallel lines have equal slopes."
   },
   {
    "q": "Two lines with slopes m1 and m2 are perpendicular if:",
    "o": [
     "m1 = m2",
+    "m1 m2 = −1",
     "m1 + m2 = 1",
-    "m1 m2 = 1",
-    "m1 m2 = −1"
+    "m1 m2 = 1"
    ],
-   "a": 3,
+   "a": 1,
    "src": "Theorem 2",
    "why": "Slopes of perpendicular lines have product −1."
   },
@@ -234,35 +162,23 @@
    "q": "The slope of the line joining (2, 4) and (5, 11) is:",
    "o": [
     "3/7",
-    "7/3",
     "7",
+    "7/3",
     "−7/3"
    ],
-   "a": 1,
+   "a": 2,
    "src": "Exercise 7.2, Q1(i)",
    "why": "m = (11 − 4)/(5 − 2) = 7/3."
   },
   {
-   "q": "The equation of a line parallel to the x-axis at a distance a from it is:",
-   "o": [
-    "y = a",
-    "x = a",
-    "y = ax",
-    "x + y = a"
-   ],
-   "a": 0,
-   "src": "Section 7.2.2",
-   "why": "Every point on it has ordinate a."
-  },
-  {
    "q": "The equation of the y-axis is:",
    "o": [
+    "x = 0",
     "y = 0",
     "x = y",
-    "y = 1",
-    "x = 0"
+    "y = 1"
    ],
-   "a": 3,
+   "a": 0,
    "src": "Section 7.2.3",
    "why": "All points on the y-axis have abscissa 0."
   },
@@ -270,11 +186,11 @@
    "q": "The slope-intercept form of the equation of a line is:",
    "o": [
     "y − y1 = m(x − x1)",
-    "y = mx + c",
     "x/a + y/b = 1",
-    "x cos α + y sin α = p"
+    "x cos α + y sin α = p",
+    "y = mx + c"
    ],
-   "a": 1,
+   "a": 3,
    "src": "Theorem 3",
    "why": "m is the slope and c the y-intercept."
   },
@@ -291,26 +207,14 @@
    "why": "The line has slope m and passes through (x1, y1)."
   },
   {
-   "q": "The two-intercept form of the equation of a line is:",
-   "o": [
-    "y = mx + c",
-    "x cos α + y sin α = p",
-    "y − y1 = m(x − x1)",
-    "x/a + y/b = 1"
-   ],
-   "a": 3,
-   "src": "Theorem 6",
-   "why": "The line cuts the axes at (a, 0) and (0, b)."
-  },
-  {
    "q": "The normal form of the equation of a line is:",
    "o": [
-    "x/a + y/b = 1",
     "x cos α + y sin α = p",
+    "x/a + y/b = 1",
     "y = mx + c",
     "y − y1 = m(x − x1)"
    ],
-   "a": 1,
+   "a": 0,
    "src": "Theorem 7",
    "why": "p is the length of the perpendicular from the origin and α its inclination."
   },
@@ -319,24 +223,12 @@
    "o": [
     "2x − y − 11 = 0",
     "x + 2y − 7 = 0",
-    "2x + y − 11 = 0",
-    "2x + y + 11 = 0"
+    "2x + y + 11 = 0",
+    "2x + y − 11 = 0"
    ],
-   "a": 2,
+   "a": 3,
    "src": "Example 8",
    "why": "y − 1 = −2(x − 5) gives 2x + y − 11 = 0."
-  },
-  {
-   "q": "The equation of the line cutting the axes at (2, 0) and (0, −4) is:",
-   "o": [
-    "2x − y − 4 = 0",
-    "2x + y − 4 = 0",
-    "x − 2y − 4 = 0",
-    "x + y − 4 = 0"
-   ],
-   "a": 0,
-   "src": "Example 10",
-   "why": "x/2 + y/(−4) = 1 gives 2x − y − 4 = 0."
   },
   {
    "q": "The slope of the line ax + by + c = 0 (b ≠ 0) is:",
@@ -353,14 +245,122 @@
   {
    "q": "The distance between P(1, 2) and Q(4, 6) is:",
    "o": [
+    "5 units",
     "6 units",
     "√13 units",
-    "5 units",
     "4 units"
    ],
-   "a": 2,
+   "a": 0,
    "src": "Review Exercise 7, Q1(iv)",
    "why": "d = √(9 + 16) = 5."
+  },
+  {
+   "q": "The equation of a straight line in the slope-intercept form is written as:",
+   "o": [
+    "y = m(x + c)",
+    "y − y1 = m(x − x1)",
+    "ax + by + c = 0",
+    "y = c + mx"
+   ],
+   "a": 3,
+   "src": "Review Exercise 7, Q1(i)",
+   "why": "y = mx + c (same as y = c + mx) where m is the gradient and c the y-intercept."
+  },
+  {
+   "q": "The gradients of two parallel lines are:",
+   "o": [
+    "zero",
+    "equal",
+    "negative reciprocals of each other",
+    "always undefined"
+   ],
+   "a": 1,
+   "src": "Review Exercise 7, Q1(ii)",
+   "why": "Parallel lines have the same slope."
+  },
+  {
+   "q": "If the product of the gradients of two lines is −1, then the lines are:",
+   "o": [
+    "parallel",
+    "collinear",
+    "perpendicular",
+    "coincident"
+   ],
+   "a": 2,
+   "src": "Review Exercise 7, Q1(iii)",
+   "why": "m1 × m2 = −1 is the condition for perpendicular lines."
+  },
+  {
+   "q": "The midpoint of the line segment with end points (−2, 4) and (6, −2) is:",
+   "o": [
+    "(4, 2)",
+    "(1, 1)",
+    "(0, 0)",
+    "(2, 1)"
+   ],
+   "a": 3,
+   "src": "Review Exercise 7, Q1(v)",
+   "why": "((−2 + 6)/2, (4 + (−2))/2) = (2, 1)."
+  },
+  {
+   "q": "The line passing through the points (1, 2) and (4, 5) is:",
+   "o": [
+    "y = 2x + 3",
+    "y = x + 1",
+    "y = 3x − 2",
+    "y = x + 2"
+   ],
+   "a": 1,
+   "src": "Review Exercise 7, Q1(vi)",
+   "why": "m = (5 − 2)/(4 − 1) = 1 and 2 = 1 + c gives c = 1."
+  },
+  {
+   "q": "The equation of a line in the point-slope form is:",
+   "o": [
+    "y = m(x + c)",
+    "y = c + mx",
+    "y − y1 = m(x − x1)",
+    "ax + by + c = 0"
+   ],
+   "a": 2,
+   "src": "Review Exercise 7, Q1(vii)",
+   "why": "Point-slope form uses a point (x1, y1) and the gradient m."
+  },
+  {
+   "q": "The line 2x + 3y − 6 = 0 in the slope-intercept form is:",
+   "o": [
+    "y = −(2/3)x + 2",
+    "y = −(2/3)x − 2",
+    "y = (2/3)x + 1",
+    "y = (2/3)x − 2"
+   ],
+   "a": 0,
+   "src": "Review Exercise 7, Q1(viii)",
+   "why": "3y = −2x + 6, so y = −(2/3)x + 2."
+  },
+  {
+   "q": "The equation of a line in the symmetric form is:",
+   "o": [
+    "x/a + y/b = 1",
+    "(x − x1)/cos α = (y − y1)/sin α = r",
+    "y − y1 = m(x − x1)",
+    "y = mx + c"
+   ],
+   "a": 1,
+   "src": "Review Exercise 7, Q1(ix)",
+   "why": "The symmetric form uses the point (x1, y1), the inclination α and the distance r."
+  },
+  {
+   "q": "The equation of a line in the normal form is:",
+   "o": [
+    "y = mx + c",
+    "x/a + y/b = 1",
+    "x cos α + y sin α = p",
+    "(x − x1)/cos α = (y − y1)/sin α"
+   ],
+   "a": 2,
+   "src": "Review Exercise 7, Q1(x)",
+   "why": "Normal form: x cos α + y sin α = p, where p is the perpendicular distance from the origin."
   }
  ]
 }

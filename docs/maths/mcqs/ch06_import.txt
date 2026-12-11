@@ -26,185 +26,185 @@ C. 180° < θ < 360°
 D. θ = 180°
 Answer: B
 
-5. Co-terminal angles differ by a multiple of:
-A. 360°
-B. 90°
-C. 180°
-D. 45°
+5. One degree is equal to:
+A. 60 minutes
+B. 30 minutes
+C. 100 minutes
+D. 3600 minutes
 Answer: A
 
-6. One degree is equal to:
-A. 30 minutes
-B. 100 minutes
-C. 3600 minutes
-D. 60 minutes
+6. The angle 73.12° in degrees, minutes and seconds is:
+A. 73° 12′ 7″
+B. 73° 1′ 12″
+C. 73° 70′ 12″
+D. 73° 7′ 12″
 Answer: D
 
-7. The angle 73.12° in degrees, minutes and seconds is:
-A. 73° 12′ 7″
-B. 73° 7′ 12″
-C. 73° 1′ 12″
-D. 73° 70′ 12″
+7. The angle 45° 45′ 45″ in decimal degrees is:
+A. 45.4545°
+B. 45.7625°
+C. 45.075°
+D. 45.5°
 Answer: B
 
-8. The angle 45° 45′ 45″ in decimal degrees is:
-A. 45.4545°
-B. 45.075°
-C. 45.7625°
-D. 45.5°
-Answer: C
-
-9. One radian is approximately equal to:
+8. One radian is approximately equal to:
 A. 180°
 B. 90°
-C. 3.14°
-D. 57.3°
+C. 57.3°
+D. 3.14°
+Answer: C
+
+9. One full revolution is equal to:
+A. π radians
+B. π/2 radians
+C. 4π radians
+D. 2π radians
 Answer: D
 
-10. One full revolution is equal to:
-A. π radians
-B. 2π radians
-C. π/2 radians
-D. 4π radians
+10. The angle 5π/3 radians is equal to:
+A. 150°
+B. 300°
+C. 270°
+D. 330°
 Answer: B
 
-11. The angle 5π/3 radians is equal to:
-A. 150°
-B. 270°
-C. 300°
-D. 330°
+11. The angle 15° in radians is:
+A. π/6
+B. π/15
+C. π/12
+D. π/18
 Answer: C
 
-12. The angle 15° in radians is:
-A. π/12
-B. π/6
-C. π/15
-D. π/18
+12. The area of a sector with radius r and central angle θ (in radians) is:
+A. ½ r²θ
+B. rθ
+C. r²θ
+D. 2πr
 Answer: A
 
-13. The arc length s of a sector with radius r and central angle θ (in radians) is:
-A. s = r/θ
-B. s = rθ
-C. s = ½ r²θ
-D. s = 2πθ
-Answer: B
-
-14. The area of a sector with radius r and central angle θ (in radians) is:
-A. rθ
-B. r²θ
-C. ½ r²θ
-D. 2πr
-Answer: C
-
-15. The reciprocal of sin θ is:
-A. cosec θ
-B. sec θ
+13. The reciprocal of sin θ is:
+A. sec θ
+B. cosec θ
 C. cot θ
 D. tan θ
-Answer: A
-
-16. tan θ is equal to:
-A. cos θ / sin θ
-B. sin θ × cos θ
-C. 1 / sin θ
-D. sin θ / cos θ
-Answer: D
-
-17. sin(90° − θ) is equal to:
-A. sin θ
-B. tan θ
-C. cos θ
-D. sec θ
-Answer: C
-
-18. tan(90° − θ) is equal to:
-A. cot θ
-B. tan θ
-C. cos θ
-D. cosec θ
-Answer: A
-
-19. The identity sin²θ + cos²θ is equal to:
-A. 0
-B. 2
-C. tan²θ
-D. 1
-Answer: D
-
-20. 1 + tan²θ is equal to:
-A. cosec²θ
-B. sec²θ
-C. cot²θ
-D. cos²θ
 Answer: B
 
-21. 1 + cot²θ is equal to:
-A. cosec²θ
-B. sec²θ
-C. tan²θ
-D. sin²θ
+14. tan θ is equal to:
+A. cos θ / sin θ
+B. sin θ × cos θ
+C. sin θ / cos θ
+D. 1 / sin θ
+Answer: C
+
+15. sin(90° − θ) is equal to:
+A. cos θ
+B. sin θ
+C. tan θ
+D. sec θ
 Answer: A
 
-22. sec²θ − tan²θ =
+16. tan(90° − θ) is equal to:
+A. tan θ
+B. cos θ
+C. cosec θ
+D. cot θ
+Answer: D
+
+17. The identity sin²θ + cos²θ is equal to:
+A. 0
+B. 2
+C. 1
+D. tan²θ
+Answer: C
+
+18. 1 + tan²θ is equal to:
+A. sec²θ
+B. cosec²θ
+C. cot²θ
+D. cos²θ
+Answer: A
+
+19. sec²θ − tan²θ =
 A. sin²θ
 B. cos²θ
 C. cot²θ
 D. 1
 Answer: D
 
-23. The value of sin 30° is:
+20. The value of sin 30° is:
 A. √3/2
 B. 1/2
 C. 1/√2
 D. 1
 Answer: B
 
-24. The value of tan 45° is:
-A. 0
-B. √3
-C. 1
+21. The value of tan 45° is:
+A. 1
+B. 0
+C. √3
 D. 1/√3
-Answer: C
+Answer: A
 
-25. sin 60° =
+22. sin 60° =
 A. 1/2
 B. 1/√2
 C. 1
 D. √3/2
 Answer: D
 
-26. Finding the measures of the remaining elements of a triangle from the given elements is called:
+23. Finding the measures of the remaining elements of a triangle from the given elements is called:
 A. construction of the triangle
 B. solution of the triangle
 C. bisection of the triangle
 D. rotation of the triangle
 Answer: B
 
-27. If sin θ = 3/5 and θ is acute, then cos²θ =
+24. If sin θ = 3/5 and θ is acute, then cos²θ =
 A. 7/25
 B. 24/25
 C. 16/25
 D. 4/25
 Answer: C
 
-28. The angle 5π/24 radians in degrees is:
-A. 37.5°
-B. 30°
-C. 45°
-D. 52.5°
-Answer: A
+25. The angle 5π/24 radians in degrees is:
+A. 30°
+B. 45°
+C. 52.5°
+D. 37.5°
+Answer: D
 
-29. The angle 292.5° in radians is:
+26. The angle 292.5° in radians is:
 A. 1.6π
 B. 1.625π
 C. 17π/6
 D. 17π/4
 Answer: B
 
-30. In a right triangle the hypotenuse is 13 units and one angle is 30°. The length of the opposite side is:
+27. In a right triangle the hypotenuse is 13 units and one angle is 30°. The length of the opposite side is:
 A. 7.5 units
 B. 6 units
 C. 6.5 units
 D. 5 units
+Answer: C
+
+28. The value of tan inverse of 2 in radians is:
+A. 1.11
+B. π/2
+C. 3π/2
+D. 1.11π
+Answer: A
+
+29. Which of the following is a valid identity?
+A. cos(π/2 − θ) = cos θ
+B. cos(π/2 − θ) = sin θ
+C. cos(π/2 − θ) = sec θ
+D. cos(π/2 − θ) = cosec θ
+Answer: B
+
+30. The value of cos²(100π) + sin²(100π) is:
+A. 2
+B. 3
+C. 1
+D. 4
 Answer: C
 
