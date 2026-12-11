@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""Maths 9, Unit 11: Loci and Construction (excluded: 11.5.2 Ex10-12, 11.6, Ex11.2 complete, Review Q1(x), Q2-8)"""
+import sys; sys.path.insert(0,'tools')
+from maths_common import write
+M=[
+("A triangle can be constructed only if the sum of any two sides is _____ the third side.","greater than",["less than","equal to","half of"],"This is the triangle inequality theorem.","Review Exercise 11, Q1(i)"),
+("Which set of lengths can be the sides of a triangle?","5 cm, 7 cm, 8 cm",["2 cm, 3 cm, 6 cm","4 cm, 4 cm, 9 cm","1 cm, 2 cm, 3 cm"],"5 + 7 > 8, 5 + 8 > 7 and 7 + 8 > 5.","Section 11.1"),
+("A triangle with all three sides of different lengths is:","scalene",["isosceles","equilateral","right-angled always"],"A scalene triangle has no two sides equal.","Section 11.1"),
+("A triangle with two sides of equal length is:","isosceles",["scalene","equilateral","obtuse always"],"This is the definition of an isosceles triangle.","Section 11.1"),
+("An equilateral triangle:","can be isosceles",["can be right-angled","can be obtuse-angled","has each angle 50°"],"All sides are equal so it also has two equal sides; each angle is 60°.","Review Exercise 11, Q1(ii)"),
+("If the sum of two angles of a triangle is less than 90°, the triangle is:","obtuse-angled",["acute-angled","right-angled","equilateral"],"The third angle is more than 90°.","Review Exercise 11, Q1(iii)"),
+("Angles such as 30°, 45°, 60° and 90° can be constructed using:","a pair of compasses",["only a protractor","only a ruler","a set square only"],"These angles are constructed with a pair of compasses.","Section 11.1"),
+("To construct a triangle when three sides are given, we draw one side and then draw two:","arcs",["parallel lines","perpendicular bisectors","tangents"],"Arcs with the other two lengths intersect at the third vertex.","Example 1"),
+("When two sides and the included angle are given, the third vertex is found using:","an angle and an arc",["two angles","two perpendiculars","a median"],"Draw the angle at one end of a side, then mark the second side's length with an arc.","Example 2"),
+("A triangle CDE has DE = 4.3 cm, ∠D = 30° and ∠E = 120°. The angle at C is:","30°",["60°","90°","120°"],"180° − 30° − 120° = 30°.","Example 3"),
+("If the given angle opposite to the given side is obtuse (SSA), the number of possible triangles is:","1",["0","2","infinite"],"Only one triangle is possible.","Example 4"),
+("The Ambiguous Case (SSA) occurs when two sides and the angle opposite to one of them are given and that angle is:","less than 90°",["equal to 90°","greater than 90°","exactly 180°"],"With an acute angle, two triangles may be possible.","Section 11.1(d)"),
+("In the ambiguous case with DE = 6 cm and ∠D = 30°, the distance from E to the ray DX is:","3 cm",["6 cm","2 cm","4.5 cm"],"6 × sin 30° = 3 cm.","Example 6"),
+("In that case (DE = 6 cm, ∠D = 30°), if EF > 3 cm (and less than 6 cm) the number of triangles is:","2",["0","1","3"],"The arc cuts DX at two points.","Example 5"),
+("In that case, if EF = 3 cm the number of triangles is:","1",["0","2","3"],"The arc just touches DX; the triangle is right-angled at F.","Example 6(a)"),
+("In that case, if EF < 3 cm the number of triangles is:","0",["1","2","3"],"The arc does not meet DX.","Example 6(b)"),
+("A line that intersects a segment at 90° and divides it into two equal parts is its:","perpendicular bisector",["median","altitude","angle bisector"],"This is the definition of a perpendicular bisector.","Section 11.2"),
+("A median of a triangle joins a vertex to the:","midpoint of the opposite side",["foot of perpendicular on the opposite side","opposite vertex","centre of the triangle"],"By definition.","Section 11.2"),
+("The point where three or more lines meet is called a point of:","concurrency",["tangency","symmetry","inclination"],"Concurrent lines pass through a single point.","Section 11.2"),
+("The point of concurrency of the perpendicular bisectors of the sides of a triangle is the:","circumcentre",["centroid","incentre","orthocentre"],"By definition.","Section 11.2"),
+("The point of concurrency of the medians of a triangle is the:","centroid",["circumcentre","incentre","orthocentre"],"By definition.","Section 11.2"),
+("The point of concurrency of the angle bisectors of a triangle is the:","incentre",["circumcentre","centroid","orthocentre"],"By definition.","Section 11.3"),
+("The point of concurrency of the altitudes of a triangle is the:","orthocentre",["circumcentre","centroid","incentre"],"By definition.","Section 11.4"),
+("The angle bisectors of a triangle intersect at:","one point",["two points","three points","no point"],"They are concurrent.","Review Exercise 11, Q1(v)"),
+("An altitude is drawn from a vertex:","perpendicular to the opposite side",["to the midpoint of the opposite side","bisecting the angle","parallel to the opposite side"],"By definition.","Section 11.4"),
+("A locus is a set of points that:","follow a given rule",["lie on a straight line only","are equidistant from the origin only","lie inside a triangle only"],"A locus is a set of points satisfying a given rule.","Section 11.5"),
+("The locus of a point at a constant distance from a fixed point is a:","circle",["perpendicular bisector","angle bisector","pair of parallel lines"],"The fixed point is the centre.","Review Exercise 11, Q1(vi)"),
+("The locus of points equidistant from two fixed points is the:","perpendicular bisector of the segment joining them",["circle through them","angle bisector","line parallel to the segment"],"By definition.","Review Exercise 11, Q1(vii)"),
+("The locus of points at a fixed distance from a fixed line consists of:","two parallel lines",["a circle","an angle bisector","a perpendicular bisector"],"One on each side of the line.","Review Exercise 11, Q1(viii)"),
+("The locus of points equidistant from two intersecting lines is the:","angle bisector",["circle","perpendicular bisector","parallel lines"],"It bisects the angle between the lines.","Review Exercise 11, Q1(ix)"),
+]
+short=[
+("State the triangle inequality theorem.","The sum of the measures of any two sides of a triangle is always greater than the measure of the third side.","Section 11.1"),
+("Can a triangle have sides 4 cm, 4 cm and 9 cm? Give a reason.","No. 4 + 4 = 8 which is not greater than 9, so the triangle inequality fails.","Section 11.1"),
+("Name the four cases in which a triangle is constructed.","(a) three sides given; (b) two sides and the included angle; (c) one side and two angles; (d) two sides and an angle opposite to one of them.","Section 11.1"),
+("List the steps to construct a triangle with sides 5.3 cm, 5.9 cm and 6.2 cm.","Draw AB = 5.3 cm. With centre A draw an arc of radius 5.9 cm and with centre B an arc of radius 6.2 cm. Let the arcs meet at C and join AC and BC.","Example 1"),
+("Find the third side CD of triangle BCD with BC = 5.5 cm, BD = 4.2 cm and included angle B = 60°.","CD² = 5.5² + 4.2² − 2(5.5)(4.2)cos 60° = 30.25 + 17.64 − 23.1 = 24.79, so CD ≈ 4.98 cm (this is the length measured on the drawing).","Example 2"),
+("A triangle CDE has DE = 4.3 cm, ∠D = 30° and ∠E = 120°. Find ∠C and name the type of the triangle.","∠C = 180° − 150° = 30°. Two angles are equal so the triangle is isosceles (CE = DE = 4.3 cm).","Example 3"),
+("When is only one triangle possible if the given angle opposite to a given side is obtuse?","If the angle opposite to the given side is obtuse, only one triangle is possible.","Example 4"),
+("Define the ambiguous case in triangle construction.","When two sides and an angle opposite to one of them (less than 90°) are given and the construction gives two different triangles, it is called the ambiguous case (SSA).","Example 5"),
+("DE = 6 cm and ∠D = 30°. For what values of EF are two triangles possible, one triangle possible and none possible?","The distance from E to the ray DX is 6 sin 30° = 3 cm. If 3 cm < EF < 6 cm two triangles are possible; if EF = 3 cm one (right-angled) triangle; if EF < 3 cm none.","Example 5 and Example 6"),
+("Define perpendicular bisector and median of a triangle.","A perpendicular bisector cuts a line segment at its midpoint at right angles. A median joins a vertex to the midpoint of the opposite side.","Section 11.2"),
+("Name the point of concurrency of (i) perpendicular bisectors (ii) medians of a triangle.","(i) circumcentre; (ii) centroid.","Section 11.2"),
+("Define an angle bisector of a triangle and name the point where the three meet.","An angle bisector divides an angle into two equal parts. The three angle bisectors meet at the incentre.","Section 11.3"),
+("Define an altitude of a triangle and name the point where the three meet.","An altitude is a line drawn from a vertex perpendicular to the opposite side. The three altitudes meet at the orthocentre.","Section 11.4"),
+("Construct triangle GHI with GH = 5.7 cm, ∠G = 68° and ∠H = 50°. Find ∠I.","∠I = 180° − 68° − 50° = 62°. Draw GH = 5.7 cm, draw angles 68° at G and 50° at H; the rays meet at I.","Example 9"),
+("Is the triangle with sides 5 cm, 6 cm and 7 cm acute, right or obtuse? (Exercise 11.1 Q1(i))","7² = 49 < 5² + 6² = 61, so the largest angle is acute and the triangle is acute-angled; its circumcentre lies inside the triangle.","Exercise 11.1, Q1(i)"),
+("In triangle LMN, LM = 4.9 cm, ∠L = 51° and ∠M = 38°. Find ∠N.","∠N = 180° − 51° − 38° = 91°.","Exercise 11.1, Q2(i)"),
+("Define the locus of a point.","A locus is a set of points that follow a given rule.","Section 11.5"),
+("What is the locus of a point at a distance of 3 cm from a fixed point O?","A circle with centre O and radius 3 cm.","Section 11.5.1"),
+("What is the locus of a point at a distance of 2.5 cm from a fixed line AB?","Two lines parallel to AB, one on each side, each at a distance of 2.5 cm from AB.","Section 11.5.1"),
+("Name the locus of a point equidistant from (i) two fixed points (ii) two intersecting lines.","(i) The perpendicular bisector of the segment joining the two points. (ii) The angle bisector of the angle between the two lines.","Section 11.5.1"),
+]
+assert len(short)==20
+long_=[
+("Construct a triangle of sides 5.3 cm, 5.9 cm and 6.2 cm. Write the steps of construction and verify the triangle inequality.","Steps: (i) Draw AB = 5.3 cm. (ii) With centre A draw an arc of radius 5.9 cm and with centre B an arc of radius 6.2 cm. (iii) The arcs meet at C. (iv) Join AC and BC. Triangle ABC is the required triangle.\nCheck: 5.3 + 5.9 = 11.2 > 6.2; 5.3 + 6.2 = 11.5 > 5.9; 5.9 + 6.2 = 12.1 > 5.3.","Example 1"),
+("(i) Construct a triangle BCD with BC = 5.5 cm, BD = 4.2 cm and ∠B = 60°.  (ii) Construct triangle CDE with DE = 4.3 cm, ∠D = 30° and ∠E = 120°.","(i) Draw BC = 5.5 cm; at B construct 60° with compasses and draw ray BX; with centre B and radius 4.2 cm cut BX at D; join C and D.\n(ii) Draw DE = 4.3 cm; construct 30° at D and 120° at E; the two rays meet at C. ∠C = 30° so CE = DE = 4.3 cm (isosceles).","Example 2 and Example 3"),
+("(i) Construct triangle DEF with DE = 6 cm, ∠D = 110° and EF = 9 cm. Why is only one triangle possible?  (ii) With DE = 6 cm and ∠D = 30° state how many triangles are possible when EF = 3.6 cm, 3 cm and 2.5 cm.","(i) Draw DE = 6 cm, construct 110° at D and ray DX; with centre E and radius 9 cm cut DX at F; join EF. Since the given angle is obtuse and 9 cm is greater than 6 cm, the arc cuts DX at only one point.\n(ii) The distance from E to DX is 6 sin 30° = 3 cm. EF = 3.6 cm: two triangles (ambiguous). EF = 3 cm: one right-angled triangle. EF = 2.5 cm: no triangle.","Example 4, 5 and 6"),
+("Construct triangle ABC with AB = 5 cm, BC = 6 cm and AC = 7 cm and verify that the perpendicular bisectors of its sides are concurrent. Where does the point of concurrency lie and why?","Draw the triangle (arcs from the ends of AB). For each side, draw arcs above and below with radius more than half the side from both ends and join the intersection points. The three perpendicular bisectors meet at one point, the circumcentre. Since 7² = 49 < 5² + 6² = 61 the triangle is acute-angled, so the circumcentre lies inside the triangle.","Exercise 11.1, Q1(i)"),
+("Construct triangle LMN with LM = 4.9 cm, ∠L = 51° and ∠M = 38° and verify that its medians are concurrent. Find ∠N and name the point of concurrency.","Draw LM = 4.9 cm, construct 51° at L and 38° at M; the rays meet at N. ∠N = 91°. Draw the perpendicular bisector of each side to get its midpoint, join each vertex to the opposite midpoint; the three medians pass through one point, the centroid.","Exercise 11.1, Q2(i)"),
+("Draw angle bisectors of triangle FGH with FG = 5.2 cm, GH = 4.1 cm and ∠FGH = 120° and show that they are concurrent. Name the point of concurrency.","Construct the triangle (draw FG, construct 120° at G, cut GH = 4.1 cm, join F and H). At each vertex draw an arc cutting the two sides, then from the two cut points draw equal arcs meeting at a point and join the vertex to it. The three bisectors FP, GQ and HR meet at one point O, the incentre.","Example 8 and Exercise 11.1, Q3(i)"),
+("Given DE = 4.8 cm, EF = 4 cm and ∠E = 45°, construct triangle DEF, draw its altitudes and find the orthocentre. State whether the orthocentre lies inside or outside.","Draw DE = 4.8 cm, construct 45° at E and cut EF = 4 cm; join D and F. From each vertex draw a perpendicular to the opposite side. The three altitudes meet at the orthocentre. DF² = 4.8² + 4² − 2(4.8)(4)cos 45° ≈ 11.9, and 4.8² = 23.04 < 16 + 11.9, so the triangle is acute and the orthocentre lies inside.","Exercise 11.1, Q4"),
+("Construct the following triangles and decide whether an ambiguous case exists: (i) BCD: BC = 5 cm, ∠B = 62° and CD = 4.7 cm  (ii) KLM: LM = 6 cm, ∠M = 42° and LK = 5 cm","(i) The distance from C to the line through B is 5 sin 62° ≈ 4.42 cm. CD = 4.7 cm is more than 4.42 cm and less than 5 cm, so the arc cuts the ray at two points: two triangles, an ambiguous case.\n(ii) The distance from L to the line through M is 6 sin 42° ≈ 4.01 cm. LK = 5 cm is more than 4.01 cm and less than 6 cm, so two triangles are possible: an ambiguous case.","Exercise 11.1, Q5"),
+]
+assert len(long_)==8
+write(11,"Loci and Construction",M,short,long_,mcq_count=len(M))

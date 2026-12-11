@@ -28,8 +28,8 @@
     [9, "Nature of Science", 1]
   ];
   // 9th Maths – chapters built so far (30 MCQs + 20 short / 8 long subjective each)
-  var MFORMS = { 1: "https://forms.cloud.microsoft/r/hMqUyPpVxv", 2: "https://forms.cloud.microsoft/r/BgVPMnuQjd", 3: "https://forms.cloud.microsoft/r/4jEC4tiuQJ", 4: "https://forms.cloud.microsoft/r/sJQ5FZqbHC", 5: "https://forms.cloud.microsoft/r/UZSp6nwgbV", 6: "https://forms.cloud.microsoft/r/XkWD6WEnjD", 7: "https://forms.cloud.microsoft/r/ZpJd6thAyC", 9: "https://forms.cloud.microsoft/r/VUGUtxVw7t", 10: "https://forms.cloud.microsoft/r/tKE7KuyD0c" };
-  var MATH9 = [[1, "Real Numbers"], [2, "Logarithms"], [3, "Sets"], [4, "Factorization and Algebraic Manipulation"], [5, "Linear Equations and Inequalities"], [6, "Trigonometry"], [7, "Coordinate Geometry"], [9, "Similar Figures"], [10, "Graphs of Functions"]];
+  var MFORMS = { 1: "https://forms.cloud.microsoft/r/hMqUyPpVxv", 2: "https://forms.cloud.microsoft/r/BgVPMnuQjd", 3: "https://forms.cloud.microsoft/r/4jEC4tiuQJ", 4: "https://forms.cloud.microsoft/r/sJQ5FZqbHC", 5: "https://forms.cloud.microsoft/r/UZSp6nwgbV", 6: "https://forms.cloud.microsoft/r/XkWD6WEnjD", 7: "https://forms.cloud.microsoft/r/ZpJd6thAyC", 9: "https://forms.cloud.microsoft/r/VUGUtxVw7t", 10: "https://forms.cloud.microsoft/r/tKE7KuyD0c", 11: "https://forms.cloud.microsoft/r/sSkBYLxZTR" };
+  var MATH9 = [[1, "Real Numbers"], [2, "Logarithms"], [3, "Sets"], [4, "Factorization and Algebraic Manipulation"], [5, "Linear Equations and Inequalities"], [6, "Trigonometry"], [7, "Coordinate Geometry"], [9, "Similar Figures"], [10, "Graphs of Functions"], [11, "Loci and Construction"]];
   var mbase = "assets/papers/9-maths/";
   var base = "assets/papers/9-physics/";
   var SUBJ = [1, 2, 3, 4, 5, 6, 7, 8, 9]; // chapters whose subjective paper PDF is ready

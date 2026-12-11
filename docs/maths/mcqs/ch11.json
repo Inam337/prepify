@@ -1,0 +1,366 @@
+{
+ "chapter": 11,
+ "title": "Loci and Construction",
+ "questions": [
+  {
+   "q": "A triangle can be constructed only if the sum of any two sides is _____ the third side.",
+   "o": [
+    "less than",
+    "equal to",
+    "greater than",
+    "half of"
+   ],
+   "a": 2,
+   "src": "Review Exercise 11, Q1(i)",
+   "why": "This is the triangle inequality theorem."
+  },
+  {
+   "q": "Which set of lengths can be the sides of a triangle?",
+   "o": [
+    "5 cm, 7 cm, 8 cm",
+    "2 cm, 3 cm, 6 cm",
+    "4 cm, 4 cm, 9 cm",
+    "1 cm, 2 cm, 3 cm"
+   ],
+   "a": 0,
+   "src": "Section 11.1",
+   "why": "5 + 7 > 8, 5 + 8 > 7 and 7 + 8 > 5."
+  },
+  {
+   "q": "A triangle with all three sides of different lengths is:",
+   "o": [
+    "isosceles",
+    "equilateral",
+    "right-angled always",
+    "scalene"
+   ],
+   "a": 3,
+   "src": "Section 11.1",
+   "why": "A scalene triangle has no two sides equal."
+  },
+  {
+   "q": "A triangle with two sides of equal length is:",
+   "o": [
+    "scalene",
+    "isosceles",
+    "equilateral",
+    "obtuse always"
+   ],
+   "a": 1,
+   "src": "Section 11.1",
+   "why": "This is the definition of an isosceles triangle."
+  },
+  {
+   "q": "An equilateral triangle:",
+   "o": [
+    "can be isosceles",
+    "can be right-angled",
+    "can be obtuse-angled",
+    "has each angle 50°"
+   ],
+   "a": 0,
+   "src": "Review Exercise 11, Q1(ii)",
+   "why": "All sides are equal so it also has two equal sides; each angle is 60°."
+  },
+  {
+   "q": "If the sum of two angles of a triangle is less than 90°, the triangle is:",
+   "o": [
+    "acute-angled",
+    "right-angled",
+    "equilateral",
+    "obtuse-angled"
+   ],
+   "a": 3,
+   "src": "Review Exercise 11, Q1(iii)",
+   "why": "The third angle is more than 90°."
+  },
+  {
+   "q": "Angles such as 30°, 45°, 60° and 90° can be constructed using:",
+   "o": [
+    "only a protractor",
+    "a pair of compasses",
+    "only a ruler",
+    "a set square only"
+   ],
+   "a": 1,
+   "src": "Section 11.1",
+   "why": "These angles are constructed with a pair of compasses."
+  },
+  {
+   "q": "To construct a triangle when three sides are given, we draw one side and then draw two:",
+   "o": [
+    "parallel lines",
+    "perpendicular bisectors",
+    "arcs",
+    "tangents"
+   ],
+   "a": 2,
+   "src": "Example 1",
+   "why": "Arcs with the other two lengths intersect at the third vertex."
+  },
+  {
+   "q": "When two sides and the included angle are given, the third vertex is found using:",
+   "o": [
+    "two angles",
+    "two perpendiculars",
+    "a median",
+    "an angle and an arc"
+   ],
+   "a": 3,
+   "src": "Example 2",
+   "why": "Draw the angle at one end of a side, then mark the second side's length with an arc."
+  },
+  {
+   "q": "A triangle CDE has DE = 4.3 cm, ∠D = 30° and ∠E = 120°. The angle at C is:",
+   "o": [
+    "60°",
+    "30°",
+    "90°",
+    "120°"
+   ],
+   "a": 1,
+   "src": "Example 3",
+   "why": "180° − 30° − 120° = 30°."
+  },
+  {
+   "q": "If the given angle opposite to the given side is obtuse (SSA), the number of possible triangles is:",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "infinite"
+   ],
+   "a": 2,
+   "src": "Example 4",
+   "why": "Only one triangle is possible."
+  },
+  {
+   "q": "The Ambiguous Case (SSA) occurs when two sides and the angle opposite to one of them are given and that angle is:",
+   "o": [
+    "less than 90°",
+    "equal to 90°",
+    "greater than 90°",
+    "exactly 180°"
+   ],
+   "a": 0,
+   "src": "Section 11.1(d)",
+   "why": "With an acute angle, two triangles may be possible."
+  },
+  {
+   "q": "In the ambiguous case with DE = 6 cm and ∠D = 30°, the distance from E to the ray DX is:",
+   "o": [
+    "6 cm",
+    "3 cm",
+    "2 cm",
+    "4.5 cm"
+   ],
+   "a": 1,
+   "src": "Example 6",
+   "why": "6 × sin 30° = 3 cm."
+  },
+  {
+   "q": "In that case (DE = 6 cm, ∠D = 30°), if EF > 3 cm (and less than 6 cm) the number of triangles is:",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "src": "Example 5",
+   "why": "The arc cuts DX at two points."
+  },
+  {
+   "q": "In that case, if EF = 3 cm the number of triangles is:",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "a": 0,
+   "src": "Example 6(a)",
+   "why": "The arc just touches DX; the triangle is right-angled at F."
+  },
+  {
+   "q": "In that case, if EF < 3 cm the number of triangles is:",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "a": 3,
+   "src": "Example 6(b)",
+   "why": "The arc does not meet DX."
+  },
+  {
+   "q": "A line that intersects a segment at 90° and divides it into two equal parts is its:",
+   "o": [
+    "median",
+    "altitude",
+    "perpendicular bisector",
+    "angle bisector"
+   ],
+   "a": 2,
+   "src": "Section 11.2",
+   "why": "This is the definition of a perpendicular bisector."
+  },
+  {
+   "q": "A median of a triangle joins a vertex to the:",
+   "o": [
+    "midpoint of the opposite side",
+    "foot of perpendicular on the opposite side",
+    "opposite vertex",
+    "centre of the triangle"
+   ],
+   "a": 0,
+   "src": "Section 11.2",
+   "why": "By definition."
+  },
+  {
+   "q": "The point where three or more lines meet is called a point of:",
+   "o": [
+    "tangency",
+    "symmetry",
+    "inclination",
+    "concurrency"
+   ],
+   "a": 3,
+   "src": "Section 11.2",
+   "why": "Concurrent lines pass through a single point."
+  },
+  {
+   "q": "The point of concurrency of the perpendicular bisectors of the sides of a triangle is the:",
+   "o": [
+    "centroid",
+    "circumcentre",
+    "incentre",
+    "orthocentre"
+   ],
+   "a": 1,
+   "src": "Section 11.2",
+   "why": "By definition."
+  },
+  {
+   "q": "The point of concurrency of the medians of a triangle is the:",
+   "o": [
+    "centroid",
+    "circumcentre",
+    "incentre",
+    "orthocentre"
+   ],
+   "a": 0,
+   "src": "Section 11.2",
+   "why": "By definition."
+  },
+  {
+   "q": "The point of concurrency of the angle bisectors of a triangle is the:",
+   "o": [
+    "circumcentre",
+    "centroid",
+    "orthocentre",
+    "incentre"
+   ],
+   "a": 3,
+   "src": "Section 11.3",
+   "why": "By definition."
+  },
+  {
+   "q": "The point of concurrency of the altitudes of a triangle is the:",
+   "o": [
+    "circumcentre",
+    "orthocentre",
+    "centroid",
+    "incentre"
+   ],
+   "a": 1,
+   "src": "Section 11.4",
+   "why": "By definition."
+  },
+  {
+   "q": "The angle bisectors of a triangle intersect at:",
+   "o": [
+    "two points",
+    "three points",
+    "one point",
+    "no point"
+   ],
+   "a": 2,
+   "src": "Review Exercise 11, Q1(v)",
+   "why": "They are concurrent."
+  },
+  {
+   "q": "An altitude is drawn from a vertex:",
+   "o": [
+    "to the midpoint of the opposite side",
+    "bisecting the angle",
+    "parallel to the opposite side",
+    "perpendicular to the opposite side"
+   ],
+   "a": 3,
+   "src": "Section 11.4",
+   "why": "By definition."
+  },
+  {
+   "q": "A locus is a set of points that:",
+   "o": [
+    "lie on a straight line only",
+    "follow a given rule",
+    "are equidistant from the origin only",
+    "lie inside a triangle only"
+   ],
+   "a": 1,
+   "src": "Section 11.5",
+   "why": "A locus is a set of points satisfying a given rule."
+  },
+  {
+   "q": "The locus of a point at a constant distance from a fixed point is a:",
+   "o": [
+    "perpendicular bisector",
+    "angle bisector",
+    "circle",
+    "pair of parallel lines"
+   ],
+   "a": 2,
+   "src": "Review Exercise 11, Q1(vi)",
+   "why": "The fixed point is the centre."
+  },
+  {
+   "q": "The locus of points equidistant from two fixed points is the:",
+   "o": [
+    "perpendicular bisector of the segment joining them",
+    "circle through them",
+    "angle bisector",
+    "line parallel to the segment"
+   ],
+   "a": 0,
+   "src": "Review Exercise 11, Q1(vii)",
+   "why": "By definition."
+  },
+  {
+   "q": "The locus of points at a fixed distance from a fixed line consists of:",
+   "o": [
+    "a circle",
+    "two parallel lines",
+    "an angle bisector",
+    "a perpendicular bisector"
+   ],
+   "a": 1,
+   "src": "Review Exercise 11, Q1(viii)",
+   "why": "One on each side of the line."
+  },
+  {
+   "q": "The locus of points equidistant from two intersecting lines is the:",
+   "o": [
+    "circle",
+    "perpendicular bisector",
+    "angle bisector",
+    "parallel lines"
+   ],
+   "a": 2,
+   "src": "Review Exercise 11, Q1(ix)",
+   "why": "It bisects the angle between the lines."
+  }
+ ]
+}

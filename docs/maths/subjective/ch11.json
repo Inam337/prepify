@@ -1,0 +1,159 @@
+{
+ "chapter": 11,
+ "title": "Loci and Construction",
+ "time": "1 Hour 30 Minutes",
+ "take_short": 12,
+ "take_long": 2,
+ "short": [
+  {
+   "q": "State the triangle inequality theorem.",
+   "a": "The sum of the measures of any two sides of a triangle is always greater than the measure of the third side.",
+   "src": "Section 11.1"
+  },
+  {
+   "q": "Can a triangle have sides 4 cm, 4 cm and 9 cm? Give a reason.",
+   "a": "No. 4 + 4 = 8 which is not greater than 9, so the triangle inequality fails.",
+   "src": "Section 11.1"
+  },
+  {
+   "q": "Name the four cases in which a triangle is constructed.",
+   "a": "(a) three sides given; (b) two sides and the included angle; (c) one side and two angles; (d) two sides and an angle opposite to one of them.",
+   "src": "Section 11.1"
+  },
+  {
+   "q": "List the steps to construct a triangle with sides 5.3 cm, 5.9 cm and 6.2 cm.",
+   "a": "Draw AB = 5.3 cm. With centre A draw an arc of radius 5.9 cm and with centre B an arc of radius 6.2 cm. Let the arcs meet at C and join AC and BC.",
+   "src": "Example 1"
+  },
+  {
+   "q": "Find the third side CD of triangle BCD with BC = 5.5 cm, BD = 4.2 cm and included angle B = 60°.",
+   "a": "CD² = 5.5² + 4.2² − 2(5.5)(4.2)cos 60° = 30.25 + 17.64 − 23.1 = 24.79, so CD ≈ 4.98 cm (this is the length measured on the drawing).",
+   "src": "Example 2"
+  },
+  {
+   "q": "A triangle CDE has DE = 4.3 cm, ∠D = 30° and ∠E = 120°. Find ∠C and name the type of the triangle.",
+   "a": "∠C = 180° − 150° = 30°. Two angles are equal so the triangle is isosceles (CE = DE = 4.3 cm).",
+   "src": "Example 3"
+  },
+  {
+   "q": "When is only one triangle possible if the given angle opposite to a given side is obtuse?",
+   "a": "If the angle opposite to the given side is obtuse, only one triangle is possible.",
+   "src": "Example 4"
+  },
+  {
+   "q": "Define the ambiguous case in triangle construction.",
+   "a": "When two sides and an angle opposite to one of them (less than 90°) are given and the construction gives two different triangles, it is called the ambiguous case (SSA).",
+   "src": "Example 5"
+  },
+  {
+   "q": "DE = 6 cm and ∠D = 30°. For what values of EF are two triangles possible, one triangle possible and none possible?",
+   "a": "The distance from E to the ray DX is 6 sin 30° = 3 cm. If 3 cm < EF < 6 cm two triangles are possible; if EF = 3 cm one (right-angled) triangle; if EF < 3 cm none.",
+   "src": "Example 5 and Example 6"
+  },
+  {
+   "q": "Define perpendicular bisector and median of a triangle.",
+   "a": "A perpendicular bisector cuts a line segment at its midpoint at right angles. A median joins a vertex to the midpoint of the opposite side.",
+   "src": "Section 11.2"
+  },
+  {
+   "q": "Name the point of concurrency of (i) perpendicular bisectors (ii) medians of a triangle.",
+   "a": "(i) circumcentre; (ii) centroid.",
+   "src": "Section 11.2"
+  },
+  {
+   "q": "Define an angle bisector of a triangle and name the point where the three meet.",
+   "a": "An angle bisector divides an angle into two equal parts. The three angle bisectors meet at the incentre.",
+   "src": "Section 11.3"
+  },
+  {
+   "q": "Define an altitude of a triangle and name the point where the three meet.",
+   "a": "An altitude is a line drawn from a vertex perpendicular to the opposite side. The three altitudes meet at the orthocentre.",
+   "src": "Section 11.4"
+  },
+  {
+   "q": "Construct triangle GHI with GH = 5.7 cm, ∠G = 68° and ∠H = 50°. Find ∠I.",
+   "a": "∠I = 180° − 68° − 50° = 62°. Draw GH = 5.7 cm, draw angles 68° at G and 50° at H; the rays meet at I.",
+   "src": "Example 9"
+  },
+  {
+   "q": "Is the triangle with sides 5 cm, 6 cm and 7 cm acute, right or obtuse? (Exercise 11.1 Q1(i))",
+   "a": "7² = 49 < 5² + 6² = 61, so the largest angle is acute and the triangle is acute-angled; its circumcentre lies inside the triangle.",
+   "src": "Exercise 11.1, Q1(i)"
+  },
+  {
+   "q": "In triangle LMN, LM = 4.9 cm, ∠L = 51° and ∠M = 38°. Find ∠N.",
+   "a": "∠N = 180° − 51° − 38° = 91°.",
+   "src": "Exercise 11.1, Q2(i)"
+  },
+  {
+   "q": "Define the locus of a point.",
+   "a": "A locus is a set of points that follow a given rule.",
+   "src": "Section 11.5"
+  },
+  {
+   "q": "What is the locus of a point at a distance of 3 cm from a fixed point O?",
+   "a": "A circle with centre O and radius 3 cm.",
+   "src": "Section 11.5.1"
+  },
+  {
+   "q": "What is the locus of a point at a distance of 2.5 cm from a fixed line AB?",
+   "a": "Two lines parallel to AB, one on each side, each at a distance of 2.5 cm from AB.",
+   "src": "Section 11.5.1"
+  },
+  {
+   "q": "Name the locus of a point equidistant from (i) two fixed points (ii) two intersecting lines.",
+   "a": "(i) The perpendicular bisector of the segment joining the two points. (ii) The angle bisector of the angle between the two lines.",
+   "src": "Section 11.5.1"
+  }
+ ],
+ "long": [
+  {
+   "q": "Construct a triangle of sides 5.3 cm, 5.9 cm and 6.2 cm. Write the steps of construction and verify the triangle inequality.",
+   "a": "Steps: (i) Draw AB = 5.3 cm. (ii) With centre A draw an arc of radius 5.9 cm and with centre B an arc of radius 6.2 cm. (iii) The arcs meet at C. (iv) Join AC and BC. Triangle ABC is the required triangle.\nCheck: 5.3 + 5.9 = 11.2 > 6.2; 5.3 + 6.2 = 11.5 > 5.9; 5.9 + 6.2 = 12.1 > 5.3.",
+   "m": 4,
+   "src": "Example 1"
+  },
+  {
+   "q": "(i) Construct a triangle BCD with BC = 5.5 cm, BD = 4.2 cm and ∠B = 60°.  (ii) Construct triangle CDE with DE = 4.3 cm, ∠D = 30° and ∠E = 120°.",
+   "a": "(i) Draw BC = 5.5 cm; at B construct 60° with compasses and draw ray BX; with centre B and radius 4.2 cm cut BX at D; join C and D.\n(ii) Draw DE = 4.3 cm; construct 30° at D and 120° at E; the two rays meet at C. ∠C = 30° so CE = DE = 4.3 cm (isosceles).",
+   "m": 4,
+   "src": "Example 2 and Example 3"
+  },
+  {
+   "q": "(i) Construct triangle DEF with DE = 6 cm, ∠D = 110° and EF = 9 cm. Why is only one triangle possible?  (ii) With DE = 6 cm and ∠D = 30° state how many triangles are possible when EF = 3.6 cm, 3 cm and 2.5 cm.",
+   "a": "(i) Draw DE = 6 cm, construct 110° at D and ray DX; with centre E and radius 9 cm cut DX at F; join EF. Since the given angle is obtuse and 9 cm is greater than 6 cm, the arc cuts DX at only one point.\n(ii) The distance from E to DX is 6 sin 30° = 3 cm. EF = 3.6 cm: two triangles (ambiguous). EF = 3 cm: one right-angled triangle. EF = 2.5 cm: no triangle.",
+   "m": 4,
+   "src": "Example 4, 5 and 6"
+  },
+  {
+   "q": "Construct triangle ABC with AB = 5 cm, BC = 6 cm and AC = 7 cm and verify that the perpendicular bisectors of its sides are concurrent. Where does the point of concurrency lie and why?",
+   "a": "Draw the triangle (arcs from the ends of AB). For each side, draw arcs above and below with radius more than half the side from both ends and join the intersection points. The three perpendicular bisectors meet at one point, the circumcentre. Since 7² = 49 < 5² + 6² = 61 the triangle is acute-angled, so the circumcentre lies inside the triangle.",
+   "m": 4,
+   "src": "Exercise 11.1, Q1(i)"
+  },
+  {
+   "q": "Construct triangle LMN with LM = 4.9 cm, ∠L = 51° and ∠M = 38° and verify that its medians are concurrent. Find ∠N and name the point of concurrency.",
+   "a": "Draw LM = 4.9 cm, construct 51° at L and 38° at M; the rays meet at N. ∠N = 91°. Draw the perpendicular bisector of each side to get its midpoint, join each vertex to the opposite midpoint; the three medians pass through one point, the centroid.",
+   "m": 4,
+   "src": "Exercise 11.1, Q2(i)"
+  },
+  {
+   "q": "Draw angle bisectors of triangle FGH with FG = 5.2 cm, GH = 4.1 cm and ∠FGH = 120° and show that they are concurrent. Name the point of concurrency.",
+   "a": "Construct the triangle (draw FG, construct 120° at G, cut GH = 4.1 cm, join F and H). At each vertex draw an arc cutting the two sides, then from the two cut points draw equal arcs meeting at a point and join the vertex to it. The three bisectors FP, GQ and HR meet at one point O, the incentre.",
+   "m": 4,
+   "src": "Example 8 and Exercise 11.1, Q3(i)"
+  },
+  {
+   "q": "Given DE = 4.8 cm, EF = 4 cm and ∠E = 45°, construct triangle DEF, draw its altitudes and find the orthocentre. State whether the orthocentre lies inside or outside.",
+   "a": "Draw DE = 4.8 cm, construct 45° at E and cut EF = 4 cm; join D and F. From each vertex draw a perpendicular to the opposite side. The three altitudes meet at the orthocentre. DF² = 4.8² + 4² − 2(4.8)(4)cos 45° ≈ 11.9, and 4.8² = 23.04 < 16 + 11.9, so the triangle is acute and the orthocentre lies inside.",
+   "m": 4,
+   "src": "Exercise 11.1, Q4"
+  },
+  {
+   "q": "Construct the following triangles and decide whether an ambiguous case exists: (i) BCD: BC = 5 cm, ∠B = 62° and CD = 4.7 cm  (ii) KLM: LM = 6 cm, ∠M = 42° and LK = 5 cm",
+   "a": "(i) The distance from C to the line through B is 5 sin 62° ≈ 4.42 cm. CD = 4.7 cm is more than 4.42 cm and less than 5 cm, so the arc cuts the ray at two points: two triangles, an ambiguous case.\n(ii) The distance from L to the line through M is 6 sin 42° ≈ 4.01 cm. LK = 5 cm is more than 4.01 cm and less than 6 cm, so two triangles are possible: an ambiguous case.",
+   "m": 4,
+   "src": "Exercise 11.1, Q5"
+  }
+ ]
+}

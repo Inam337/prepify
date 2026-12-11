@@ -1,0 +1,210 @@
+1. A triangle can be constructed only if the sum of any two sides is _____ the third side.
+A. less than
+B. equal to
+C. greater than
+D. half of
+Answer: C
+
+2. Which set of lengths can be the sides of a triangle?
+A. 5 cm, 7 cm, 8 cm
+B. 2 cm, 3 cm, 6 cm
+C. 4 cm, 4 cm, 9 cm
+D. 1 cm, 2 cm, 3 cm
+Answer: A
+
+3. A triangle with all three sides of different lengths is:
+A. isosceles
+B. equilateral
+C. right-angled always
+D. scalene
+Answer: D
+
+4. A triangle with two sides of equal length is:
+A. scalene
+B. isosceles
+C. equilateral
+D. obtuse always
+Answer: B
+
+5. An equilateral triangle:
+A. can be isosceles
+B. can be right-angled
+C. can be obtuse-angled
+D. has each angle 50°
+Answer: A
+
+6. If the sum of two angles of a triangle is less than 90°, the triangle is:
+A. acute-angled
+B. right-angled
+C. equilateral
+D. obtuse-angled
+Answer: D
+
+7. Angles such as 30°, 45°, 60° and 90° can be constructed using:
+A. only a protractor
+B. a pair of compasses
+C. only a ruler
+D. a set square only
+Answer: B
+
+8. To construct a triangle when three sides are given, we draw one side and then draw two:
+A. parallel lines
+B. perpendicular bisectors
+C. arcs
+D. tangents
+Answer: C
+
+9. When two sides and the included angle are given, the third vertex is found using:
+A. two angles
+B. two perpendiculars
+C. a median
+D. an angle and an arc
+Answer: D
+
+10. A triangle CDE has DE = 4.3 cm, ∠D = 30° and ∠E = 120°. The angle at C is:
+A. 60°
+B. 30°
+C. 90°
+D. 120°
+Answer: B
+
+11. If the given angle opposite to the given side is obtuse (SSA), the number of possible triangles is:
+A. 0
+B. 2
+C. 1
+D. infinite
+Answer: C
+
+12. The Ambiguous Case (SSA) occurs when two sides and the angle opposite to one of them are given and that angle is:
+A. less than 90°
+B. equal to 90°
+C. greater than 90°
+D. exactly 180°
+Answer: A
+
+13. In the ambiguous case with DE = 6 cm and ∠D = 30°, the distance from E to the ray DX is:
+A. 6 cm
+B. 3 cm
+C. 2 cm
+D. 4.5 cm
+Answer: B
+
+14. In that case (DE = 6 cm, ∠D = 30°), if EF > 3 cm (and less than 6 cm) the number of triangles is:
+A. 0
+B. 1
+C. 2
+D. 3
+Answer: C
+
+15. In that case, if EF = 3 cm the number of triangles is:
+A. 1
+B. 0
+C. 2
+D. 3
+Answer: A
+
+16. In that case, if EF < 3 cm the number of triangles is:
+A. 1
+B. 2
+C. 3
+D. 0
+Answer: D
+
+17. A line that intersects a segment at 90° and divides it into two equal parts is its:
+A. median
+B. altitude
+C. perpendicular bisector
+D. angle bisector
+Answer: C
+
+18. A median of a triangle joins a vertex to the:
+A. midpoint of the opposite side
+B. foot of perpendicular on the opposite side
+C. opposite vertex
+D. centre of the triangle
+Answer: A
+
+19. The point where three or more lines meet is called a point of:
+A. tangency
+B. symmetry
+C. inclination
+D. concurrency
+Answer: D
+
+20. The point of concurrency of the perpendicular bisectors of the sides of a triangle is the:
+A. centroid
+B. circumcentre
+C. incentre
+D. orthocentre
+Answer: B
+
+21. The point of concurrency of the medians of a triangle is the:
+A. centroid
+B. circumcentre
+C. incentre
+D. orthocentre
+Answer: A
+
+22. The point of concurrency of the angle bisectors of a triangle is the:
+A. circumcentre
+B. centroid
+C. orthocentre
+D. incentre
+Answer: D
+
+23. The point of concurrency of the altitudes of a triangle is the:
+A. circumcentre
+B. orthocentre
+C. centroid
+D. incentre
+Answer: B
+
+24. The angle bisectors of a triangle intersect at:
+A. two points
+B. three points
+C. one point
+D. no point
+Answer: C
+
+25. An altitude is drawn from a vertex:
+A. to the midpoint of the opposite side
+B. bisecting the angle
+C. parallel to the opposite side
+D. perpendicular to the opposite side
+Answer: D
+
+26. A locus is a set of points that:
+A. lie on a straight line only
+B. follow a given rule
+C. are equidistant from the origin only
+D. lie inside a triangle only
+Answer: B
+
+27. The locus of a point at a constant distance from a fixed point is a:
+A. perpendicular bisector
+B. angle bisector
+C. circle
+D. pair of parallel lines
+Answer: C
+
+28. The locus of points equidistant from two fixed points is the:
+A. perpendicular bisector of the segment joining them
+B. circle through them
+C. angle bisector
+D. line parallel to the segment
+Answer: A
+
+29. The locus of points at a fixed distance from a fixed line consists of:
+A. a circle
+B. two parallel lines
+C. an angle bisector
+D. a perpendicular bisector
+Answer: B
+
+30. The locus of points equidistant from two intersecting lines is the:
+A. circle
+B. perpendicular bisector
+C. angle bisector
+D. parallel lines
+Answer: C
+
