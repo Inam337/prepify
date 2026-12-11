@@ -3,13 +3,13 @@
 (function () {
   if (typeof tailwind === "undefined") return; // CDN not reachable: the site still works with style.css
   tailwind.config = {
-    corePlugins: { preflight: false },
+    corePlugins: { preflight: false, container: false },
     theme: {
       extend: {
         colors: {
-          navy: { DEFAULT: "#0a2259", 2: "#123a8f" },
-          brand: { DEFAULT: "#1478f0", 2: "#0e5fc4" },
-          gold: { DEFAULT: "#f5a623" }
+          navy: { DEFAULT: "#111111", 2: "#262626" },
+          brand: { DEFAULT: "#262626", 2: "#000000" },
+          gold: { DEFAULT: "#e5e5e5" }
         },
         boxShadow: { glow: "0 10px 40px -10px rgba(20,120,240,.45)", pop: "0 18px 50px -12px rgba(10,34,89,.35)" },
         keyframes: {
