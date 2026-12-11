@@ -53,13 +53,20 @@
                 subjKey: SUBJ.indexOf(c[0]) > -1 ? base + "ch" + pad(c[0]) + "-subjective-key.pdf" : null
               };
             }),
-            modelPapers: ["A", "B", "C"].map(function (s) {
+            modelPapers: ["Morning", "Evening"].map(function (s) {
+              var f = base + "model-" + s.toLowerCase();
+              return {
+                set: s, label: s + " Session", title: "Model Paper 2026 – " + s + " (Objective 12 MCQs + Subjective 48 marks)",
+                paper: f + "-objective.pdf", key: f + "-objective-key.pdf",
+                subj: f + "-subjective.pdf", subjKey: f + "-subjective-key.pdf"
+              };
+            }).concat(["A", "B", "C"].map(function (s) {
               return {
                 set: s, title: "Model Paper – Set " + s + " (Objective, 12 MCQs)",
                 paper: base + "model-set-" + s.toLowerCase() + ".pdf",
                 key: base + "model-set-" + s.toLowerCase() + "-key.pdf"
               };
-            })
+            }))
           },
           {
             id: "maths", name: "Mathematics", icon: "📐", status: "live", subjNote: "short and long questions",
