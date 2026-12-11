@@ -1,6 +1,7 @@
 """Build subjective chapter paper + marking scheme PDFs.
 Usage: python tools/mk_subjective.py 1   (reads docs/subjective/ch01.json)"""
 import json, re, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.lib import colors
@@ -11,17 +12,15 @@ from reportlab.pdfgen import canvas as cv
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-F='C:/Windows/Fonts/'
-for n,f in (('A','arial'),('AB','arialbd'),('AI','ariali'),('ABI','arialbi')): pdfmetrics.registerFont(TTFont(n,F+f+'.ttf'))
-pdfmetrics.registerFont(TTFont('SYM',F+'seguisym.ttf'))
-pdfmetrics.registerFontFamily('A',normal='A',bold='AB',italic='AI',boldItalic='ABI')
+from pdf_fonts import BASE as _ARIAL, SYMSET as _SYM
 NAVY=colors.HexColor('#0a2259'); BLUE=colors.HexColor('#1478f0'); GOLD=colors.HexColor('#f5a623'); GREY=colors.HexColor('#5b6b8a')
 LOGO=ROOT+'/assets/img/logo-full.png'
 W,H=A4; M=15*mm; HEAD=26*mm; FOOT=18*mm
 
 def fx(s):
-    s=s.replace('⇒','→').replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
-    s=s.replace('∈','<font name="SYM">∈</font>').replace('∪','<font name="SYM">∪</font>')
+    s=s.replace('⇒','→').replace('⇔','↔').replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
+    s=''.join(('<font name="SYM">%s</font>'%c) if (ord(c)>127 and ord(c) not in _ARIAL and ord(c) in _SYM) else c for c in s)
+    s=re.sub(r'log_(\w)(?![\w])',lambda m:'log<sub>'+m.group(1)+'</sub>',s)
     s=re.sub(r'\^\(([^)]*)\)',lambda m:'<super>'+m.group(1)+'</super>',s)
     s=re.sub(r'\^(-?\d+)',lambda m:'<super>'+m.group(1)+'</super>',s)
     return re.sub(r'\^([a-zA-Z])',lambda m:'<super>'+m.group(1)+'</super>',s)
@@ -46,8 +45,8 @@ class NumCanvas(cv.Canvas):
         s.setFillColor(NAVY); s.setFont('AB',7.5)
         s.drawString(M,FOOT-6*mm,'© 2026 Prepify. All rights reserved.')
         s.setFont('A',7); s.setFillColor(GREY)
-        s.drawString(M,FOOT-9.6*mm,'Practice paper prepared on the BISE Rawalpindi paper pattern. Not an official board publication; the board is not')
-        s.drawString(M,FOOT-12.6*mm,'affiliated with Prepify. Reproduction or redistribution without written permission is prohibited.')
+        s.drawString(M,FOOT-9.6*mm,'Practice paper prepared on the BISE Rawalpindi paper pattern. Not an official board publication;')
+        s.drawString(M,FOOT-12.6*mm,'the board is not affiliated with Prepify. Reproduction or redistribution without written permission is prohibited.')
         s.setFont('AB',8); s.setFillColor(NAVY); s.drawRightString(W-M,FOOT-6*mm,'Page %d of %d'%(s._pageNumber,n))
         s.setFont('A',7); s.setFillColor(GREY); s.drawRightString(W-M,FOOT-9.6*mm,'prepify  |  Prepare Smarter. Perform Better.')
 

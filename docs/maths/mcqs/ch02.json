@@ -1,0 +1,366 @@
+{
+ "chapter": 2,
+ "title": "Logarithms",
+ "questions": [
+  {
+   "q": "A number written in scientific notation has the form a × 10ⁿ, where:",
+   "o": [
+    "0 < a < 1 and n is a natural number",
+    "a is any real number and n is a fraction",
+    "1 ≤ a < 10 and n is an integer",
+    "10 ≤ a < 100 and n is a whole number"
+   ],
+   "a": 2,
+   "src": "Section 2.1",
+   "why": "In scientific notation the coefficient a lies from 1 up to (but not including) 10 and n ∈ Z."
+  },
+  {
+   "q": "The number 78,000,000 in scientific notation is:",
+   "o": [
+    "7.8 × 10⁷",
+    "7.8 × 10⁶",
+    "78 × 10⁶",
+    "0.78 × 10⁸"
+   ],
+   "a": 0,
+   "src": "Example 1",
+   "why": "Move the decimal 7 places to the left: 7.8 × 10⁷."
+  },
+  {
+   "q": "6.23 × 10⁻⁴ in ordinary notation is:",
+   "o": [
+    "0.00623",
+    "62300",
+    "0.0000623",
+    "0.000623"
+   ],
+   "a": 3,
+   "src": "Example 4",
+   "why": "The exponent is −4, so move the decimal 4 places to the left."
+  },
+  {
+   "q": "The circumference of the Earth, 40075000 m, in scientific notation is:",
+   "o": [
+    "4.0075 × 10⁶ m",
+    "4.0075 × 10⁷ m",
+    "40.075 × 10⁶ m",
+    "4.0075 × 10⁸ m"
+   ],
+   "a": 1,
+   "src": "Exercise 2.1, Q4",
+   "why": "Move the decimal point 7 places to the left."
+  },
+  {
+   "q": "If a number is less than 1, then in scientific notation the exponent of 10 is:",
+   "o": [
+    "negative",
+    "positive",
+    "zero",
+    "a fraction"
+   ],
+   "a": 0,
+   "src": "Remember box, 2.1",
+   "why": "Numbers smaller than 1 have a negative power of 10."
+  },
+  {
+   "q": "The word “logarithm” was introduced by the Scottish mathematician:",
+   "o": [
+    "Henry Briggs",
+    "Leonhard Euler",
+    "Isaac Newton",
+    "John Napier"
+   ],
+   "a": 3,
+   "src": "Section 2.2",
+   "why": "John Napier introduced the word logarithm."
+  },
+  {
+   "q": "If b is the base, then log_b x = y means:",
+   "o": [
+    "y^b = x",
+    "b^y = x",
+    "x^y = b",
+    "b^x = y"
+   ],
+   "a": 1,
+   "src": "Section 2.2.1",
+   "why": "Logarithmic form log_b x = y is equivalent to the exponential form b^y = x."
+  },
+  {
+   "q": "The logarithmic form of 10³ = 1000 is:",
+   "o": [
+    "log₃ 1000 = 10",
+    "log₁₀ 3 = 1000",
+    "log₁₀ 1000 = 3",
+    "log₁₀₀₀ 10 = 3"
+   ],
+   "a": 2,
+   "src": "Exercise 2.2, Q1(i)",
+   "why": "The base 10, exponent 3 and result 1000 give log₁₀ 1000 = 3."
+  },
+  {
+   "q": "The exponential form of log₅ 125 = 3 is:",
+   "o": [
+    "3⁵ = 125",
+    "125³ = 5",
+    "5¹²⁵ = 3",
+    "5³ = 125"
+   ],
+   "a": 3,
+   "src": "Exercise 2.2, Q2(i)",
+   "why": "Base 5 raised to the power 3 gives 125."
+  },
+  {
+   "q": "The value of x in log₅ 25 = x is:",
+   "o": [
+    "5",
+    "2",
+    "25",
+    "3"
+   ],
+   "a": 1,
+   "src": "Example 7(i)",
+   "why": "5ˣ = 25 = 5², so x = 2."
+  },
+  {
+   "q": "If log_x 64 = 3, then the value of x is:",
+   "o": [
+    "8",
+    "16",
+    "4",
+    "3"
+   ],
+   "a": 2,
+   "src": "Exercise 2.2, Q3(i)",
+   "why": "x³ = 64, so x = 4."
+  },
+  {
+   "q": "The value of x in log₅ 1 = x is:",
+   "o": [
+    "0",
+    "1",
+    "5",
+    "undefined"
+   ],
+   "a": 0,
+   "src": "Exercise 2.2, Q3(ii)",
+   "why": "5⁰ = 1, so x = 0."
+  },
+  {
+   "q": "If log₁₀ x = −3, then x =",
+   "o": [
+    "−1000",
+    "0.001",
+    "1000",
+    "0.03"
+   ],
+   "a": 1,
+   "src": "Exercise 2.2, Q3(iv)",
+   "why": "x = 10⁻³ = 0.001."
+  },
+  {
+   "q": "The base of the natural logarithm is:",
+   "o": [
+    "10",
+    "2",
+    "e ≈ 2.71828",
+    "π"
+   ],
+   "a": 2,
+   "src": "Section 2.3.4",
+   "why": "The natural logarithm ln uses the constant e as its base."
+  },
+  {
+   "q": "The common logarithm and the logarithm table were developed by:",
+   "o": [
+    "Henry Briggs",
+    "John Napier",
+    "Leonhard Euler",
+    "Al-Khwarizmi"
+   ],
+   "a": 0,
+   "src": "History box, 2.3",
+   "why": "Henry Briggs extended Napier's work and introduced the common logarithm and its table."
+  },
+  {
+   "q": "The value of log 0.01 is:",
+   "o": [
+    "2",
+    "−1",
+    "0.01",
+    "−2"
+   ],
+   "a": 3,
+   "src": "Section 2.3",
+   "why": "0.01 = 10⁻², so log 0.01 = −2."
+  },
+  {
+   "q": "The characteristic of log 567 is:",
+   "o": [
+    "3",
+    "0.567",
+    "2",
+    "567"
+   ],
+   "a": 2,
+   "src": "Section 2.3.1",
+   "why": "Number of digits to the left of the decimal point minus 1: 3 − 1 = 2."
+  },
+  {
+   "q": "The characteristic of log 0.0123 is:",
+   "o": [
+    "−2",
+    "2",
+    "−1",
+    "−3"
+   ],
+   "a": 0,
+   "src": "Section 2.3.1",
+   "why": "For a number less than 1: −(number of zeros after the decimal point + 1) = −(1 + 1) = −2."
+  },
+  {
+   "q": "The mantissa of a logarithm is always:",
+   "o": [
+    "negative",
+    "zero",
+    "an integer",
+    "positive"
+   ],
+   "a": 3,
+   "src": "Section 2.3.1",
+   "why": "The mantissa is the decimal part and is always taken positive."
+  },
+  {
+   "q": "log (number) is equal to:",
+   "o": [
+    "characteristic × mantissa",
+    "characteristic + mantissa",
+    "characteristic − mantissa",
+    "characteristic ÷ mantissa"
+   ],
+   "a": 1,
+   "src": "Section 2.3.2",
+   "why": "log (Number) = Characteristic + Mantissa."
+  },
+  {
+   "q": "If log 3.177 = 0.5019, then log 3177 =",
+   "o": [
+    "3.5019",
+    "2.5019",
+    "4.5019",
+    "0.5019"
+   ],
+   "a": 0,
+   "src": "Exercise 2.3, Q3(i)",
+   "why": "3177 = 3.177 × 10³, so the characteristic becomes 3: 3.5019."
+  },
+  {
+   "q": "The inverse operation of a logarithm is called:",
+   "o": [
+    "characteristic",
+    "mantissa",
+    "exponent",
+    "antilogarithm"
+   ],
+   "a": 3,
+   "src": "Section 2.3.3",
+   "why": "An antilogarithm finds the number whose logarithm is given."
+  },
+  {
+   "q": "The product law of logarithms states that log_b (xy) =",
+   "o": [
+    "log_b x − log_b y",
+    "log_b x + log_b y",
+    "log_b x × log_b y",
+    "y log_b x"
+   ],
+   "a": 1,
+   "src": "Section 2.4",
+   "why": "The logarithm of a product is the sum of the logarithms of the factors."
+  },
+  {
+   "q": "The standard form of 5.2 × 10⁶ is:",
+   "o": [
+    "52,000",
+    "520,000",
+    "5,200,000",
+    "52,000,000"
+   ],
+   "a": 2,
+   "src": "Review Exercise 2, Q1(i)",
+   "why": "Move the decimal 6 places to the right."
+  },
+  {
+   "q": "The scientific notation of 0.00034 is:",
+   "o": [
+    "3.4 × 10³",
+    "3.4 × 10⁴",
+    "3.4 × 10⁻³",
+    "3.4 × 10⁻⁴"
+   ],
+   "a": 3,
+   "src": "Review Exercise 2, Q1(ii)",
+   "why": "Move the decimal 4 places to the right, so the exponent is −4."
+  },
+  {
+   "q": "The base of the common logarithm is:",
+   "o": [
+    "2",
+    "10",
+    "5",
+    "e"
+   ],
+   "a": 1,
+   "src": "Review Exercise 2, Q1(iii)",
+   "why": "A logarithm with base 10 is called a common logarithm."
+  },
+  {
+   "q": "The value of log 100 is:",
+   "o": [
+    "3",
+    "10",
+    "2",
+    "1"
+   ],
+   "a": 2,
+   "src": "Review Exercise 2, Q1(v)",
+   "why": "100 = 10², so log 100 = 2."
+  },
+  {
+   "q": "If log 2 = 0.3010, then log 200 is:",
+   "o": [
+    "2.3010",
+    "1.3010",
+    "0.6010",
+    "2.6010"
+   ],
+   "a": 0,
+   "src": "Review Exercise 2, Q1(vi)",
+   "why": "200 = 2 × 10², so the characteristic is 2: 2.3010."
+  },
+  {
+   "q": "The value of log 0 is:",
+   "o": [
+    "positive",
+    "undefined",
+    "negative",
+    "zero"
+   ],
+   "a": 1,
+   "src": "Review Exercise 2, Q1(vii)",
+   "why": "No power of 10 equals 0, so log 0 is undefined."
+  },
+  {
+   "q": "The value of log 10,000 is:",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "src": "Review Exercise 2, Q1(viii)",
+   "why": "10,000 = 10⁴, so log 10,000 = 4."
+  }
+ ]
+}

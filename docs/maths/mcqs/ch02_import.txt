@@ -1,0 +1,210 @@
+1. A number written in scientific notation has the form a × 10ⁿ, where:
+A. 0 < a < 1 and n is a natural number
+B. a is any real number and n is a fraction
+C. 1 ≤ a < 10 and n is an integer
+D. 10 ≤ a < 100 and n is a whole number
+Answer: C
+
+2. The number 78,000,000 in scientific notation is:
+A. 7.8 × 10⁷
+B. 7.8 × 10⁶
+C. 78 × 10⁶
+D. 0.78 × 10⁸
+Answer: A
+
+3. 6.23 × 10⁻⁴ in ordinary notation is:
+A. 0.00623
+B. 62300
+C. 0.0000623
+D. 0.000623
+Answer: D
+
+4. The circumference of the Earth, 40075000 m, in scientific notation is:
+A. 4.0075 × 10⁶ m
+B. 4.0075 × 10⁷ m
+C. 40.075 × 10⁶ m
+D. 4.0075 × 10⁸ m
+Answer: B
+
+5. If a number is less than 1, then in scientific notation the exponent of 10 is:
+A. negative
+B. positive
+C. zero
+D. a fraction
+Answer: A
+
+6. The word “logarithm” was introduced by the Scottish mathematician:
+A. Henry Briggs
+B. Leonhard Euler
+C. Isaac Newton
+D. John Napier
+Answer: D
+
+7. If b is the base, then log_b x = y means:
+A. y^b = x
+B. b^y = x
+C. x^y = b
+D. b^x = y
+Answer: B
+
+8. The logarithmic form of 10³ = 1000 is:
+A. log₃ 1000 = 10
+B. log₁₀ 3 = 1000
+C. log₁₀ 1000 = 3
+D. log₁₀₀₀ 10 = 3
+Answer: C
+
+9. The exponential form of log₅ 125 = 3 is:
+A. 3⁵ = 125
+B. 125³ = 5
+C. 5¹²⁵ = 3
+D. 5³ = 125
+Answer: D
+
+10. The value of x in log₅ 25 = x is:
+A. 5
+B. 2
+C. 25
+D. 3
+Answer: B
+
+11. If log_x 64 = 3, then the value of x is:
+A. 8
+B. 16
+C. 4
+D. 3
+Answer: C
+
+12. The value of x in log₅ 1 = x is:
+A. 0
+B. 1
+C. 5
+D. undefined
+Answer: A
+
+13. If log₁₀ x = −3, then x =
+A. −1000
+B. 0.001
+C. 1000
+D. 0.03
+Answer: B
+
+14. The base of the natural logarithm is:
+A. 10
+B. 2
+C. e ≈ 2.71828
+D. π
+Answer: C
+
+15. The common logarithm and the logarithm table were developed by:
+A. Henry Briggs
+B. John Napier
+C. Leonhard Euler
+D. Al-Khwarizmi
+Answer: A
+
+16. The value of log 0.01 is:
+A. 2
+B. −1
+C. 0.01
+D. −2
+Answer: D
+
+17. The characteristic of log 567 is:
+A. 3
+B. 0.567
+C. 2
+D. 567
+Answer: C
+
+18. The characteristic of log 0.0123 is:
+A. −2
+B. 2
+C. −1
+D. −3
+Answer: A
+
+19. The mantissa of a logarithm is always:
+A. negative
+B. zero
+C. an integer
+D. positive
+Answer: D
+
+20. log (number) is equal to:
+A. characteristic × mantissa
+B. characteristic + mantissa
+C. characteristic − mantissa
+D. characteristic ÷ mantissa
+Answer: B
+
+21. If log 3.177 = 0.5019, then log 3177 =
+A. 3.5019
+B. 2.5019
+C. 4.5019
+D. 0.5019
+Answer: A
+
+22. The inverse operation of a logarithm is called:
+A. characteristic
+B. mantissa
+C. exponent
+D. antilogarithm
+Answer: D
+
+23. The product law of logarithms states that log_b (xy) =
+A. log_b x − log_b y
+B. log_b x + log_b y
+C. log_b x × log_b y
+D. y log_b x
+Answer: B
+
+24. The standard form of 5.2 × 10⁶ is:
+A. 52,000
+B. 520,000
+C. 5,200,000
+D. 52,000,000
+Answer: C
+
+25. The scientific notation of 0.00034 is:
+A. 3.4 × 10³
+B. 3.4 × 10⁴
+C. 3.4 × 10⁻³
+D. 3.4 × 10⁻⁴
+Answer: D
+
+26. The base of the common logarithm is:
+A. 2
+B. 10
+C. 5
+D. e
+Answer: B
+
+27. The value of log 100 is:
+A. 3
+B. 10
+C. 2
+D. 1
+Answer: C
+
+28. If log 2 = 0.3010, then log 200 is:
+A. 2.3010
+B. 1.3010
+C. 0.6010
+D. 2.6010
+Answer: A
+
+29. The value of log 0 is:
+A. positive
+B. undefined
+C. negative
+D. zero
+Answer: B
+
+30. The value of log 10,000 is:
+A. 2
+B. 3
+C. 4
+D. 5
+Answer: C
+

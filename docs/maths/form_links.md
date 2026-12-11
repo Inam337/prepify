@@ -3,3 +3,4 @@
 | Ch | Title | MCQs | Link |
 |---|---|---|---|
 | 1 | Real Numbers | 30 | https://forms.cloud.microsoft/r/hMqUyPpVxv |
+| 2 | Logarithms | 30 | https://forms.cloud.microsoft/r/BgVPMnuQjd |

@@ -92,15 +92,30 @@
     var nav = links.map(function (l) {
       return '<a href="' + ROOT + l[1] + '"' + (active === l[0] ? ' class="active"' : "") + ">" + l[2] + "</a>";
     }).join("");
-    nav += u
-      ? '<span class="user-chip">' + (admin ? '<span class="tag gold">Admin</span>' : "Hi,") + ' <b>' + esc(u.name.split(" ")[0]) + '</b></span><a href="#" id="logout" class="btn btn-outline btn-sm">Log out</a>'
-      : '<a href="' + ROOT + 'login/" class="btn btn-primary btn-sm">Log in</a>';
+    var profile = "";
+    if (u) {
+      var nm = u.name || u.email || "User", ini = nm.trim().split(/\s+/).map(function (w) { return w[0]; }).slice(0, 2).join("").toUpperCase() || "U";
+      profile = '<div class="profile" id="profile"><button class="profile-btn" id="pbtn" type="button" aria-haspopup="true" aria-expanded="false">' +
+        '<span class="avatar" aria-hidden="true">' + esc(ini) + '</span><span class="p-name">' + esc(nm.split(" ")[0]) + '</span><span class="p-caret" aria-hidden="true">▾</span></button>' +
+        '<div class="profile-menu" id="pmenu" role="menu"><div class="pm-head"><span class="avatar lg" aria-hidden="true">' + esc(ini) + '</span><div><b>' + esc(nm) + '</b>' +
+        '<small>' + esc(u.email || "") + '</small><span class="tag ' + (admin ? "gold" : "") + '">' + (admin ? "Admin" : esc(u.klass ? "Class " + u.klass : "Student")) + '</span></div></div>' +
+        (u.school ? '<div class="pm-row">🏫 ' + esc(u.school) + '</div>' : "") +
+        '<a href="#" id="logout" class="pm-out" role="menuitem">Log out</a></div></div>';
+    } else nav += '<a href="' + ROOT + 'login/" class="btn btn-primary btn-sm">Log in</a>';
     var h = document.getElementById("site-header");
     if (!h) return;
     h.className = "site-header";
     h.innerHTML = '<div class="container"><a class="brand" href="' + ROOT + '"><img src="' + ROOT + 'assets/img/logo-full.png" alt="Prepify"></a>' +
-      '<button class="menu-toggle" aria-label="Menu" id="mt">☰</button><nav class="nav" id="nav">' + nav + "</nav></div>";
-    document.getElementById("mt").onclick = function () { document.getElementById("nav").classList.toggle("open"); };
+      '<div class="hdr-right">' + profile + '<button class="menu-toggle" aria-label="Menu" aria-expanded="false" id="mt">☰</button></div><nav class="nav" id="nav">' + nav + "</nav></div>";
+    var mt = document.getElementById("mt");
+    mt.onclick = function () { var o = document.getElementById("nav").classList.toggle("open"); mt.setAttribute("aria-expanded", o); };
+    var pb = document.getElementById("pbtn"), pm = document.getElementById("pmenu");
+    if (pb) {
+      var shut = function () { pm.classList.remove("open"); pb.setAttribute("aria-expanded", "false"); };
+      pb.onclick = function (e) { e.stopPropagation(); var o = pm.classList.toggle("open"); pb.setAttribute("aria-expanded", o); };
+      document.addEventListener("click", function (e) { if (!pm.contains(e.target)) shut(); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") { shut(); pb.focus(); } });
+    }
     var lo = document.getElementById("logout");
     if (lo) lo.onclick = function (e) { e.preventDefault(); Auth.logout(); location.href = ROOT; };
   }
