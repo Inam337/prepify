@@ -36,18 +36,19 @@
     App.header("admin"); App.footer();
     var cur = JSON.parse(JSON.stringify(PREPIFY_CONFIG.current || {}));
     var saved = localStorage.getItem("prepify_admin_draft"); if (saved) try { cur = JSON.parse(saved); } catch (e) {}
-    var liveSubjects = [];
+    var liveSubjects = [], openState = {};
     PREPIFY.classes.forEach(function (k) { k.subjects.forEach(function (s) { if (s.status === "live") liveSubjects.push([k, s]); }); });
     var totalCh = liveSubjects.reduce(function (a, x) { return a + x[1].chapters.length; }, 0);
     var open = Object.keys(cur).reduce(function (a, k) { return a + cur[k].length; }, 0);
     document.getElementById("stats").innerHTML =
-      [["Live subjects", liveSubjects.length], ["Chapters with tests", totalCh], ["Open for students", open]].map(function (x) {
-        return '<div class="card"><h3 style="font-size:2rem;margin:0">' + x[1] + "</h3><p style='margin:0'>" + x[0] + "</p></div>"; }).join("");
+      [["Live subjects", liveSubjects.length], ["Chapters with tests", totalCh], ["Open for students", open]].map(function (x, i) {
+        return '<div class="card stat st' + (i + 1) + '"><h3>' + x[1] + "</h3><p>" + x[0] + "</p></div>"; }).join("");
     function render() {
       var h = "";
-      liveSubjects.forEach(function (x) {
+      liveSubjects.forEach(function (x, idx) {
         var k = x[0], s = x[1], key = k.id + "-" + s.id, list = cur[key] || [];
-        h += '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 10px"><h3 style="margin:0;color:var(--navy)">' + k.name + " – " + s.name + '</h3><button type="button" class="btn btn-outline btn-sm copyall" data-k="' + key + '">Copy all form links</button></div>' +
+        var isOpen = key in openState ? openState[key] : (idx === 0);
+        h += '<details class="acc" data-k="' + key + '"' + (isOpen ? " open" : "") + '><summary><span class="acc-t">' + k.name + " – " + s.name + '</span><span class="acc-m"><span class="tag live">' + list.length + " of " + s.chapters.length + ' open</span><button type="button" class="btn btn-outline btn-sm copyall" data-k="' + key + '">Copy all form links</button></span></summary><div class="acc-b">' +
           '<div class="table-wrap" style="overflow-x:auto"><table class="t adm"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Form link</th><th>MCQ paper</th><th>MCQ key</th><th>Subjective</th><th>Marking scheme</th></tr></thead><tbody>';
         s.chapters.forEach(function (c) {
           var dl = function (href) { return href ? '<a class="dl" href="../' + href + '" download>⬇ PDF</a>' : '<span class="dash">–</span>'; };
@@ -56,8 +57,9 @@
             "<td>" + dl(c.paper) + "</td><td>" + dl(c.key) + "</td><td>" + dl(c.subj) + "</td><td>" + dl(c.subjKey) + "</td></tr>";
         });
         h += "</tbody></table></div>";
-        h += '<h3 style="margin:22px 0 10px;color:var(--navy)">Model papers (objective)</h3><div class="table-wrap"><table class="t"><tbody>' + (s.modelPapers || []).map(function (m) {
-          return "<tr><td><b>Set " + m.set + "</b> – " + App.esc(m.title) + '</td><td class="acts"><a class="btn btn-outline btn-sm" href="../' + m.paper + '" download>⬇ Paper</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" download>⬇ Key</a></td></tr>'; }).join("") + "</tbody></table></div>";
+        h += '<h3 style="margin:22px 0 10px;color:var(--navy)">Model papers</h3><div class="table-wrap"><table class="t"><tbody>' + (s.modelPapers || []).map(function (m) {
+          var x = m.subj ? '<a class="btn btn-outline btn-sm" href="../' + m.subj + '" download>⬇ Subjective</a><a class="btn btn-outline btn-sm" href="../' + m.subjKey + '" download>⬇ Marking scheme</a>' : "";
+          return "<tr><td><b>" + App.esc(m.label || "Set " + m.set) + "</b> – " + App.esc(m.title) + '</td><td class="acts"><a class="btn btn-outline btn-sm" href="../' + m.paper + '" download>⬇ Paper</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" download>⬇ Key</a>' + x + "</td></tr>"; }).join("") + "</tbody></table></div></div></details>";
       });
       document.getElementById("pub").innerHTML = h;
       var js = "  current: " + JSON.stringify(cur).replace(/"([^"]+)":/g, '"$1": ').replace(/,"/g, ', "') + "\n";
@@ -70,12 +72,13 @@
       l.sort(function (a, b) { return a - b; }); cur[key] = l;
       localStorage.setItem("prepify_admin_draft", JSON.stringify(cur)); render();
     });
+    document.addEventListener("toggle", function (e) { var d = e.target; if (d.classList && d.classList.contains("acc")) openState[d.dataset.k] = d.open; }, true);
     function copyText(t, btn) {
       (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { var o = btn.textContent; btn.textContent = "Copied ✓"; setTimeout(function () { btn.textContent = o; }, 1500); }, function () { window.prompt("Copy:", t); });
     }
     document.addEventListener("click", function (e) {
       var b = e.target.closest(".copy"); if (b) return copyText(b.dataset.u, b);
-      b = e.target.closest(".copyall"); if (!b) return;
+      b = e.target.closest(".copyall"); if (!b) return; e.preventDefault();
       var x = liveSubjects.filter(function (y) { return y[0].id + "-" + y[1].id === b.dataset.k; })[0];
       copyText(x[1].chapters.map(function (c) { return "Chapter " + c.n + " – " + c.title + "\n" + c.form; }).join("\n\n"), b);
     });

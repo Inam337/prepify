@@ -74,7 +74,14 @@
                 subjKey: mbase + "ch" + pad(c[0]) + "-subjective-key.pdf"
               };
             }),
-            modelPapers: []
+            modelPapers: ["Morning", "Evening"].map(function (s) {
+              var f = mbase + "model-" + s.toLowerCase();
+              return {
+                set: s, label: s + " Session", title: "Model Paper 2026 – " + s + " (Objective 15 MCQs + Subjective 60 marks)",
+                paper: f + "-objective.pdf", key: f + "-objective-key.pdf",
+                subj: f + "-subjective.pdf", subjKey: f + "-subjective-key.pdf"
+              };
+            })
           },
           { id: "chemistry", name: "Chemistry", icon: "🧪", status: "soon", chapters: [] },
           { id: "biology", name: "Biology", icon: "🧬", status: "soon", chapters: [] },

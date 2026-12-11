@@ -154,8 +154,12 @@
           '<td><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="' + c.form + '">Open form</a></td>' +
           '<td style="text-align:right">' + menuHtml(c, i) + "</td></tr>";
       });
-      h += '</tbody></table></div><h2 style="margin:34px 0 8px;color:var(--navy)">Model papers (Objective)</h2><div class="grid c3">';
-      (s.modelPapers || []).forEach(function (m) { h += '<div class="card"><h3>Set ' + m.set + "</h3><p>" + App.esc(m.title) + '</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-gold btn-sm" href="../' + m.paper + '" target="_blank">Paper</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" target="_blank">Key</a></div></div>'; });
+      h += '</tbody></table></div><h2 style="margin:34px 0 8px;color:var(--navy)">Model papers</h2><div class="grid c3">';
+      (s.modelPapers || []).forEach(function (m) {
+        var b = '<a class="btn btn-gold btn-sm" href="../' + m.paper + '" target="_blank">' + (m.subj ? "Objective" : "Paper") + '</a><a class="btn btn-outline btn-sm" href="../' + m.key + '" target="_blank">' + (m.subj ? "Obj. key" : "Key") + "</a>";
+        if (m.subj) b += '<a class="btn btn-gold btn-sm" href="../' + m.subj + '" target="_blank">Subjective</a><a class="btn btn-outline btn-sm" href="../' + m.subjKey + '" target="_blank">Marking scheme</a>';
+        h += '<div class="card"><h3>' + App.esc(m.label || "Set " + m.set) + "</h3><p>" + App.esc(m.title) + '</p><div style="display:flex;gap:8px;flex-wrap:wrap">' + b + "</div></div>";
+      });
       out.innerHTML = h + '</div><p class="notice" style="margin-top:24px">To change which test students see, use the <a href="../admin/">Admin</a> page.</p>';
     }
 

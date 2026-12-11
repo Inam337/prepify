@@ -26,7 +26,7 @@
       <div class="stats">
         <div><b data-n="720">0</b><span>MCQs</span></div>
         <div><b data-n="21">0</b><span>Chapters</span></div>
-        <div><b data-n="90">0</b><span>PDF papers</span></div>
+        <div><b data-n="98">0</b><span>PDF papers</span></div>
       </div>
     </div>
     <div class="pill-grid">
@@ -36,6 +36,7 @@
       <div class="pill"><div class="ico">📊</div><div><b>Track Progress</b><span>Tick chapters done</span></div></div>
     </div>
   </div>
+  <div class="hero-wave" aria-hidden="true"></div>
 </section>
 <div class="band">Learn <i>•</i> Practice <i>•</i> Excel</div>
 
@@ -126,7 +127,7 @@
   function cardHtml(x) {
     var k = x.k, s = x.s, on = s.status === "live", n = s.chapters.length, no = x.no;
     var mcq = s.chapters.reduce(function (a, c) { return a + c.mcqs; }, 0);
-    var pdfs = s.chapters.reduce(function (a, c) { return a + [c.paper, c.key, c.subj, c.subjKey].filter(Boolean).length; }, 0) + (s.modelPapers || []).length * 2;
+    var pdfs = s.chapters.reduce(function (a, c) { return a + [c.paper, c.key, c.subj, c.subjKey].filter(Boolean).length; }, 0) + (s.modelPapers || []).reduce(function (a, m) { return a + [m.paper, m.key, m.subj, m.subjKey].filter(Boolean).length; }, 0);
     return '<div class="card subj k' + (no % 12) + ' p' + (no % 12) + ' ' + (on ? "live" : "soon") + '">' +
       (on ? "" : '<span class="ribbon">Coming soon</span>') +
       '<div class="icon">' + s.icon + '</div>' +

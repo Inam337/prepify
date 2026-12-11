@@ -120,6 +120,17 @@
     if (lo) lo.onclick = function (e) { e.preventDefault(); Auth.logout(); location.href = ROOT; };
   }
 
+  // Visitor counter: one count per browser session via the free Abacus counter API (no cookies, no personal data sent).
+  function visitCount() {
+    var box = document.getElementById("ft-visits"), out = document.getElementById("ft-vcount");
+    if (!box || !window.fetch) return;
+    var base = "https://abacus.jasoncameron.dev/", key = "prepify-ai-exams/visits", seen = false;
+    try { seen = sessionStorage.getItem("prepify_counted") === "1"; } catch (e) {}
+    function show(j) { if (j && typeof j.value === "number") { out.textContent = j.value.toLocaleString("en-US"); box.hidden = false; } }
+    function hit() { return fetch(base + "hit/" + key).then(function (r) { return r.json(); }).then(function (j) { try { sessionStorage.setItem("prepify_counted", "1"); } catch (e) {} show(j); }); }
+    (seen ? fetch(base + "get/" + key).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(show).catch(hit) : hit()).catch(function () {});
+  }
+
   function footer() {
     var f = document.getElementById("site-footer");
     if (!f) return;
@@ -138,7 +149,9 @@
       '</div>' +
       '<div class="ft-bottom"><div class="container"><span>© ' + new Date().getFullYear() + ' <b>Prepify</b>. All rights reserved.</span>' +
         '<span class="ft-note">Practice material prepared on the BISE Rawalpindi paper pattern. Not an official board publication; not affiliated with any examination board.</span>' +
+        '<span class="ft-visits" id="ft-visits" hidden>👁 Visitors: <b id="ft-vcount">–</b></span>' +
         '<a href="#" class="ft-top" id="ft-top" aria-label="Back to top">↑ Top</a></div></div>';
+    visitCount();
     var tp = document.getElementById("ft-top");
     if (tp) tp.onclick = function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); };
   }
