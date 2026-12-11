@@ -1,0 +1,210 @@
+1. An equation of the form ax + b = 0, where a ≠ 0, is called a:
+A. quadratic equation in one variable
+B. linear equation in two variables
+C. linear equation in one variable
+D. cubic equation
+Answer: C
+
+2. The highest power of the variable in a linear equation is always:
+A. 1
+B. 0
+C. 2
+D. 3
+Answer: A
+
+3. A linear equation in one variable has:
+A. no solution
+B. two solutions
+C. infinitely many solutions
+D. exactly one solution
+Answer: D
+
+4. The solution of 5x − 10 = 10 is:
+A. 0
+B. 4
+C. 50
+D. −4
+Answer: B
+
+5. The solution of 3x − 5 = 7 is:
+A. 4
+B. 2
+C. 3
+D. −4
+Answer: A
+
+6. The solution of 12x + 30 = −6 is:
+A. 3
+B. −36
+C. −2
+D. −3
+Answer: D
+
+7. The solution of x/3 + 6 = −12 is:
+A. −18
+B. −54
+C. 54
+D. −6
+Answer: B
+
+8. In the following, a linear equation is:
+A. 5x > 7
+B. 4x − 2 < 1
+C. 2x + 1 = 1
+D. 4 = 1 + 3
+Answer: C
+
+9. Which symbol means greater than or equal to?
+A. >
+B. ≤
+C. <
+D. ≥
+Answer: D
+
+10. Which of the following is an inequality in two variables?
+A. ax + b > c
+B. ax + by > c
+C. ax + b = 0
+D. ax² + b = 0
+Answer: B
+
+11. Multiplying both sides of an inequality by a negative number:
+A. does not change the inequality
+B. turns it into an equation
+C. reverses the order of the inequality
+D. makes both sides zero
+Answer: C
+
+12. The solution of (2/3)x − 1 < 0 is:
+A. x < 3/2
+B. x < 2/3
+C. x < −3/2
+D. x < 3
+Answer: A
+
+13. The interval notation of x ≥ 1 is:
+A. (1, ∞)
+B. [1, ∞)
+C. (−∞, 1]
+D. (−∞, 1)
+Answer: B
+
+14. If 7x + 4 < 6x + 6, then x belongs to the interval:
+A. (2, ∞)
+B. [2, ∞)
+C. (−∞, 2)
+D. (−∞, 2]
+Answer: C
+
+15. The solution of 7 − x > 9 is:
+A. x < −2
+B. x > −2
+C. x < 2
+D. x > 2
+Answer: A
+
+16. The solution of 6(x + 10) ≤ 0 is:
+A. x ≥ −10
+B. x ≤ 10
+C. x < −10
+D. x ≤ −10
+Answer: D
+
+17. The solution of 3x + 7 < 16 is:
+A. x > 3
+B. x < 23/3
+C. x < 3
+D. x < 9
+Answer: C
+
+18. A solution of a linear inequality in x and y is:
+A. an ordered pair that satisfies the inequality
+B. a single real number
+C. only a point on the boundary line
+D. always the origin
+Answer: A
+
+19. The line ax + by = c divides the plane into two:
+A. quadrants
+B. triangles
+C. circles
+D. half planes
+Answer: D
+
+20. The equation obtained by replacing the inequality sign with = is called the:
+A. cubic equation
+B. associated equation
+C. quadratic equation
+D. feasible region
+Answer: B
+
+21. A vertical line divides the plane into:
+A. left and right half planes
+B. upper and lower half planes
+C. four quadrants
+D. a single region
+Answer: A
+
+22. The boundary line for the graph of x + 2y < 6 is drawn as a:
+A. solid line
+B. curve
+C. double line
+D. dashed line
+Answer: D
+
+23. The boundary line for the graph of x + 2y ≤ 6 is drawn as a:
+A. dashed line
+B. solid line
+C. dotted curve
+D. broken curve
+Answer: B
+
+24. The point usually chosen as the test point is:
+A. (1, 1)
+B. (6, 0)
+C. (0, 0)
+D. (0, 6)
+Answer: C
+
+25. The graph of 2x ≥ −3 in the xy-plane is the line x = −3/2 together with the half plane to its:
+A. left
+B. top
+C. bottom
+D. right
+Answer: D
+
+26. The graph of y ≤ 2 consists of the line y = 2 and the half plane:
+A. above it
+B. below it
+C. to its left
+D. to its right
+Answer: B
+
+27. The common region of the graphs of a system of inequalities is called the:
+A. boundary line
+B. vertex
+C. solution region
+D. test region
+Answer: C
+
+28. The non-negative variables used in the constraints of a real-life problem are called:
+A. decision variables
+B. fixed variables
+C. imaginary variables
+D. objective constants
+Answer: A
+
+29. Each point of the feasible region is called a:
+A. objective function
+B. feasible solution
+C. vertex only
+D. test point
+Answer: B
+
+30. A point where two boundary lines of a solution region intersect is called a:
+A. test point
+B. decision variable
+C. corner point (vertex)
+D. constraint
+Answer: C
+

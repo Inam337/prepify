@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""Maths 9, Unit 7: Coordinate Geometry (excluded: Ex7.1 Q6,9,10; Ex7.2 Q2(iii,iv),Q12,Q13; 7.3 + Ex7.3; Review Q4-10)"""
+import sys; sys.path.insert(0,'tools')
+from maths_common import write
+M=[
+("The Cartesian coordinate system was invented by:","Rene Descartes",["Euclid","Pythagoras","Isaac Newton"],"The rectangular (Cartesian) coordinate system is due to the French mathematician Rene Descartes.","Section 7.1"),
+("The x-coordinate of a point is also called its:","abscissa",["ordinate","origin","slope"],"The first component of (x, y) is the abscissa and the second is the ordinate.","Section 7.1"),
+("The coordinate axes divide the plane into how many quadrants?","4",["2","3","8"],"The axes divide the plane into four quadrants.","Section 7.1"),
+("A point (x, y) with x < 0 and y > 0 lies in quadrant:","II",["I","III","IV"],"Quadrant II has x negative and y positive.","Section 7.1"),
+("Every point on the x-axis has the form:","(a, 0)",["(0, b)","(a, a)","(0, 0) only"],"Points on the x-axis have zero ordinate.","Section 7.1"),
+("The distance between A(x1, y1) and B(x2, y2) is:","√((x2 − x1)² + (y2 − y1)²)",["(x2 − x1) + (y2 − y1)","√((x2 + x1)² + (y2 + y1)²)","(x2 − x1)(y2 − y1)"],"This is the distance formula obtained from Pythagoras theorem.","Section 7.1.1"),
+("The distance between A(5, 6) and B(5, −2) is:","8 units",["4 units","6 units","10 units"],"d = √(0 + (−8)²) = 8.","Example 1(i)"),
+("The distance of the point (3, 4) from the origin is:","5 units",["7 units","12 units","1 unit"],"d = √(9 + 16) = 5.","Section 7.1.1"),
+("The midpoint of the segment joining (x1, y1) and (x2, y2) is:","((x1 + x2)/2, (y1 + y2)/2)",["(x1 − x2, y1 − y2)","((x1 + x2), (y1 + y2))","((x2 − x1)/2, (y2 − y1)/2)"],"The midpoint has the average of the x-coordinates and of the y-coordinates.","Section 7.1.2"),
+("The midpoint of the line segment joining A(2, 3) and B(8, 7) is:","(5, 5)",["(10, 10)","(6, 4)","(3, 5)"],"((2+8)/2, (3+7)/2) = (5, 5).","Example 4"),
+("The midpoint of the segment joining (3, 1) and (−2, −4) is:","(1/2, −3/2)",["(5/2, 5/2)","(1, 3)","(−1/2, 3/2)"],"((3−2)/2, (1−4)/2) = (1/2, −3/2).","Exercise 7.1, Q3"),
+("Which of these points is at a distance of 15 units from the origin?","(√176, 7)",["(10, −10)","(1, 15)","(7, 15)"],"176 + 49 = 225 = 15².","Exercise 7.1, Q4"),
+("The inclination α of a non-horizontal line is measured from the:","positive x-axis counterclockwise",["positive y-axis clockwise","negative x-axis only","origin"],"Inclination is the angle from the positive x-axis, measured counterclockwise to the line.","Section 7.2"),
+("The slope of a non-vertical line with inclination α is:","tan α",["sin α","cos α","cot α"],"m = tan α.","Section 7.2"),
+("The slope of a line parallel to the x-axis is:","0",["1","undefined","−1"],"A horizontal line has α = 0° so m = tan 0° = 0.","Section 7.2"),
+("The slope of a vertical line is:","undefined",["0","1","−1"],"For α = 90°, tan α is not defined.","Section 7.2"),
+("The slope of the line joining (x1, y1) and (x2, y2) is:","(y2 − y1)/(x2 − x1)",["(x2 − x1)/(y2 − y1)","(y2 + y1)/(x2 + x1)","(y2 − y1)(x2 − x1)"],"m = rise/run = (y2 − y1)/(x2 − x1).","Theorem 1"),
+("Two non-vertical lines with slopes m1 and m2 are parallel if:","m1 = m2",["m1 m2 = −1","m1 + m2 = 0","m1 = 0"],"Parallel lines have equal slopes.","Theorem 2"),
+("Two lines with slopes m1 and m2 are perpendicular if:","m1 m2 = −1",["m1 = m2","m1 + m2 = 1","m1 m2 = 1"],"Slopes of perpendicular lines have product −1.","Theorem 2"),
+("The slope of the line joining (2, 4) and (5, 11) is:","7/3",["3/7","7","−7/3"],"m = (11 − 4)/(5 − 2) = 7/3.","Exercise 7.2, Q1(i)"),
+("The equation of a line parallel to the x-axis at a distance a from it is:","y = a",["x = a","y = ax","x + y = a"],"Every point on it has ordinate a.","Section 7.2.2"),
+("The equation of the y-axis is:","x = 0",["y = 0","x = y","y = 1"],"All points on the y-axis have abscissa 0.","Section 7.2.3"),
+("The slope-intercept form of the equation of a line is:","y = mx + c",["y − y1 = m(x − x1)","x/a + y/b = 1","x cos α + y sin α = p"],"m is the slope and c the y-intercept.","Theorem 3"),
+("The point-slope form of the equation of a line is:","y − y1 = m(x − x1)",["y = mx + c","x/a + y/b = 1","ax + by + c = 0"],"The line has slope m and passes through (x1, y1).","Theorem 4"),
+("The two-intercept form of the equation of a line is:","x/a + y/b = 1",["y = mx + c","x cos α + y sin α = p","y − y1 = m(x − x1)"],"The line cuts the axes at (a, 0) and (0, b).","Theorem 6"),
+("The normal form of the equation of a line is:","x cos α + y sin α = p",["x/a + y/b = 1","y = mx + c","y − y1 = m(x − x1)"],"p is the length of the perpendicular from the origin and α its inclination.","Theorem 7"),
+("The equation of a straight line through (5, 1) with slope −2 is:","2x + y − 11 = 0",["2x − y − 11 = 0","x + 2y − 7 = 0","2x + y + 11 = 0"],"y − 1 = −2(x − 5) gives 2x + y − 11 = 0.","Example 8"),
+("The equation of the line cutting the axes at (2, 0) and (0, −4) is:","2x − y − 4 = 0",["2x + y − 4 = 0","x − 2y − 4 = 0","x + y − 4 = 0"],"x/2 + y/(−4) = 1 gives 2x − y − 4 = 0.","Example 10"),
+("The slope of the line ax + by + c = 0 (b ≠ 0) is:","−a/b",["a/b","−b/a","−c/b"],"Writing y = (−a/b)x − c/b gives slope −a/b.","Theorem 8"),
+("The distance between P(1, 2) and Q(4, 6) is:","5 units",["6 units","√13 units","4 units"],"d = √(9 + 16) = 5.","Review Exercise 7, Q1(iv)"),
+]
+short=[
+("Define the x-coordinate (abscissa) and the y-coordinate (ordinate) of a point P(x, y).","The first component x of the ordered pair is the abscissa (x-coordinate) and the second component y is the ordinate (y-coordinate).","Section 7.1"),
+("Describe the location of the point P(x, y) when x > 0 and y > 0.","P lies in the first quadrant.","Exercise 7.1, Q1"),
+("Find the distance between the points C(−4, −2) and D(0, 9).","d = √((0 + 4)² + (9 + 2)²) = √(16 + 121) = √137.","Example 1(ii)"),
+("Find the distance between A(6, 7) and B(0, −2).","d = √((0 − 6)² + (−2 − 7)²) = √(36 + 81) = √117 = 3√13.","Exercise 7.1, Q2"),
+("Find the midpoint of the segment joining A(−8, 3) and B(2, −1).","M = ((−8 + 2)/2, (3 − 1)/2) = (−3, 1).","Exercise 7.1, Q3"),
+("Which of the points (10, −10) and (√176, 7) is at a distance of 15 units from the origin?","(10, −10): 100 + 100 = 200 ≠ 225. (√176, 7): 176 + 49 = 225 = 15². So only (√176, 7).","Exercise 7.1, Q4"),
+("Show that the points A(3, 1), B(−2, −3) and C(2, 2) are vertices of an isosceles triangle.","AB² = 25 + 16 = 41, BC² = 16 + 25 = 41, AC² = 1 + 1 = 2. Since AB = BC, the triangle is isosceles.","Exercise 7.1, Q5(ii)"),
+("The points A(−5, −2) and B(5, −4) are ends of a diameter of a circle. Find its centre.","The centre is the midpoint of AB: ((−5 + 5)/2, (−2 − 4)/2) = (0, −3).","Exercise 7.1, Q8"),
+("Define the inclination of a line and the slope of a line.","The inclination α (0° ≤ α < 180°) is the angle measured counterclockwise from the positive x-axis to the line. The slope is m = tan α.","Section 7.2"),
+("Find the slope of the line joining (3, −2) and (2, 7).","m = (7 + 2)/(2 − 3) = −9.","Exercise 7.2, Q1"),
+("By slopes, show that A(−1, −3), B(1, 5) and C(2, 9) lie on the same line.","Slope AB = 8/2 = 4 and slope BC = 4/1 = 4. Equal slopes with a common point B, so they are collinear.","Exercise 7.2, Q2(i)"),
+("Find k so that the line joining A(7, 3) and B(k, −6) is parallel to the line joining C(−4, 5) and D(−6, 4).","Slope CD = (4 − 5)/(−6 + 4) = 1/2. Slope AB = −9/(k − 7) = 1/2, so k − 7 = −18 and k = −11.","Exercise 7.2, Q3"),
+("Write an equation of the horizontal line through (7, −9).","y = −9.","Exercise 7.2, Q6(a)"),
+("Write an equation of the vertical line through (−5, 3).","x = −5.","Exercise 7.2, Q6(b)"),
+("Find an equation of the line with y-intercept −7 and slope −5.","y = mx + c gives y = −5x − 7, i.e. 5x + y + 7 = 0.","Exercise 7.2, Q6(g)"),
+("Find an equation of the line with x-intercept −3 and y-intercept 4.","x/(−3) + y/4 = 1, so −4x + 3y = 12, i.e. 4x − 3y + 12 = 0.","Exercise 7.2, Q6(h)"),
+("Find an equation of the line through (−4, −6) perpendicular to a line of slope −3/2.","Required slope = 2/3. y + 6 = (2/3)(x + 4), so 3y + 18 = 2x + 8, i.e. 2x − 3y − 10 = 0.","Exercise 7.2, Q8"),
+("Check whether the lines 2x + y − 3 = 0 and 4x + 2y + 5 = 0 are parallel, perpendicular or neither.","Slope of the first = −2 and of the second = −4/2 = −2. Equal slopes, so the lines are parallel.","Exercise 7.2, Q11(a)"),
+("Write the slope and y-intercept of the line 3x + 2y − 8 = 0.","y = −(3/2)x + 4, so the slope is −3/2 and the y-intercept is 4.","Section 7.2.6"),
+("Find the midpoint of the segment joining (4, −2) and (−6, 3).","((4 − 6)/2, (−2 + 3)/2) = (−1, 1/2).","Review Exercise 7, Q3"),
+]
+assert len(short)==20
+long_=[
+("(i) Find the distance between A(2, 3) and B(7, 8).  (ii) Show that the points A(−1, 2), B(7, 5) and C(2, −6) are vertices of a right triangle.","(i) d = √(25 + 25) = 5√2.\n(ii) AB² = 64 + 9 = 73, CA² = 9 + 64 = 73, BC² = 25 + 121 = 146. Since AB² + CA² = BC², the triangle is right-angled at A.","Review Exercise 7, Q2 and Example 2"),
+("(i) Show that A(0, 2), B(√3, 1) and C(0, −2) are vertices of a right triangle.  (ii) Find h so that A(−1, h), B(3, 2) and C(7, 3) are collinear.","(i) AB² = 3 + 1 = 4, BC² = 3 + 9 = 12, AC² = 16. AB² + BC² = AC², so the right angle is at B.\n(ii) Slope BC = 1/4. Slope AB = (2 − h)/4. Collinear means 2 − h = 1 so h = 1.","Exercise 7.1, Q5(i) and Q7"),
+("(i) The points A(−5, −2) and B(5, −4) are ends of a diameter of a circle. Find its centre and radius.  (ii) Find the midpoint of A(3, 1) and B(−2, −4).","(i) Centre = midpoint = (0, −3). AB² = 100 + 4 = 104 so the diameter = 2√26 and the radius = √26.\n(ii) Midpoint = (1/2, −3/2).","Exercise 7.1, Q8 and Q3"),
+("(i) Find the slope and inclination of the line joining (2, 4) and (5, 11).  (ii) Show by slopes that P(4, −5), Q(7, 5) and R(10, 15) are collinear.","(i) m = 7/3, so α = tan⁻¹(7/3) ≈ 66.8°.\n(ii) Slope PQ = 10/3 and slope QR = 10/3. Equal, so P, Q, R are collinear.","Exercise 7.2, Q1 and Q2"),
+("Using slopes, show that the triangle with vertices A(6, 1), B(2, 7) and C(−6, −7) is a right triangle. Also find k so that the line joining A(7, 3), B(k, −6) is perpendicular to the line joining C(−4, 5), D(−6, 4).","Slope AB = 6/(−4) = −3/2, slope AC = (−8)/(−12) = 2/3. Product = −1, so AB ⊥ AC and the right angle is at A.\nSlope CD = 1/2, so slope AB must be −2: −9/(k − 7) = −2, giving k = 23/2.","Exercise 7.2, Q4 and Q3"),
+("Find an equation of: (a) the line through A(−6, 5) with slope 7  (b) the line through (−5, −3) and (9, −1)  (c) the line with x-intercept −9 and slope −4","(a) y − 5 = 7(x + 6), i.e. 7x − y + 47 = 0.\n(b) Slope = 2/14 = 1/7, y + 3 = (x + 5)/7, i.e. x − 7y − 16 = 0.\n(c) Passes through (−9, 0): y = −4(x + 9), i.e. 4x + y + 36 = 0.","Exercise 7.2, Q6(c), (f), (i)"),
+("(i) Find an equation of the perpendicular bisector of the segment joining A(3, 5) and B(9, 8).  (ii) Find an equation of the line through (−4, −6) perpendicular to a line of slope −3/2.","(i) Midpoint = (6, 13/2); slope AB = 1/2, so the required slope = −2: y − 13/2 = −2(x − 6), i.e. 4x + 2y − 37 = 0.\n(ii) Slope = 2/3: y + 6 = (2/3)(x + 4), i.e. 2x − 3y − 10 = 0.","Exercise 7.2, Q7 and Q8"),
+("Convert 4x + 7y − 2 = 0 into (a) slope-intercept form (b) two-intercept form (c) normal form.","(a) y = −(4/7)x + 2/7.\n(b) 4x + 7y = 2, so x/(1/2) + y/(2/7) = 1.\n(c) Divide by √(16 + 49) = √65 (RHS 2 is positive): (4/√65)x + (7/√65)y = 2/√65.","Exercise 7.2, Q10(b)"),
+]
+assert len(long_)==8
+write(7,"Coordinate Geometry",M,short,long_,mcq_count=len(M))

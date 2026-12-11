@@ -1,0 +1,159 @@
+{
+ "chapter": 6,
+ "title": "Trigonometry",
+ "time": "1 Hour 30 Minutes",
+ "take_short": 12,
+ "take_long": 2,
+ "short": [
+  {
+   "q": "Define an angle in standard position.",
+   "a": "An angle is in standard position if its vertex is at the origin of the coordinate plane and its initial side lies along the positive x-axis.",
+   "src": "Section 6.1"
+  },
+  {
+   "q": "In which quadrant does −40° lie? Write one co-terminal angle of it.",
+   "a": "−40° lies in the 4th quadrant (the terminal side is rotated clockwise). A co-terminal angle is −40° + 360° = 320°.",
+   "src": "Exercise 6.1, Q1"
+  },
+  {
+   "q": "Convert 123.456° into degrees, minutes and seconds.",
+   "a": "0.456 × 60 = 27.36′, so 27′; 0.36 × 60 = 21.6″. Hence 123.456° = 123° 27′ 21.6″.",
+   "src": "Exercise 6.1, Q2"
+  },
+  {
+   "q": "Convert 65° 32′ 15″ into decimal degrees.",
+   "a": "65 + 32/60 + 15/3600 = 65 + 0.5333 + 0.0042 = 65.5375°.",
+   "src": "Exercise 6.1, Q3"
+  },
+  {
+   "q": "Convert 67.5° into radians.",
+   "a": "67.5 × π/180 = 3π/8 radians (≈ 1.178 rad).",
+   "src": "Exercise 6.1, Q4"
+  },
+  {
+   "q": "Convert 11π/6 radians into degrees.",
+   "a": "11π/6 × 180°/π = 330°.",
+   "src": "Exercise 6.1, Q5"
+  },
+  {
+   "q": "Define one radian.",
+   "a": "One radian is the angle subtended at the centre of a circle by an arc whose length is equal to the radius of the circle.",
+   "src": "Section 6.1.4"
+  },
+  {
+   "q": "Find the percentage of the area of a circle represented by a sector subtending an angle of π/4 radians.",
+   "a": "Fraction = θ/2π = (π/4)/(2π) = 1/8, so the sector is 12.5% of the circle.",
+   "src": "Exercise 6.1, Q8"
+  },
+  {
+   "q": "Write the six trigonometric ratios of an acute angle θ in terms of perpendicular (p), base (b) and hypotenuse (h).",
+   "a": "sin θ = p/h, cos θ = b/h, tan θ = p/b, cosec θ = h/p, sec θ = h/b, cot θ = b/p.",
+   "src": "Section 6.2.1"
+  },
+  {
+   "q": "Complete: sin 30° = sin(90° − 60°) = ?",
+   "a": "sin(90° − 60°) = cos 60° = 1/2.",
+   "src": "Exercise 6.2, Q4"
+  },
+  {
+   "q": "State the three Pythagorean identities.",
+   "a": "sin²θ + cos²θ = 1;  1 + tan²θ = sec²θ;  1 + cot²θ = cosec²θ.",
+   "src": "Section 6.3"
+  },
+  {
+   "q": "If sin θ = 2/3 and θ lies in the first quadrant, find cos θ.",
+   "a": "cos²θ = 1 − sin²θ = 1 − 4/9 = 5/9, so cos θ = √5/3.",
+   "src": "Exercise 6.3, Q1"
+  },
+  {
+   "q": "Prove that (sin θ + cos θ)² = 1 + 2 sin θ cos θ.",
+   "a": "L.H.S. = sin²θ + cos²θ + 2 sin θ cos θ = 1 + 2 sin θ cos θ = R.H.S.",
+   "src": "Exercise 6.3, Q2"
+  },
+  {
+   "q": "Prove that sin θ/(1 − cos θ) = (1 + cos θ)/sin θ.",
+   "a": "L.H.S. = sin θ(1 + cos θ) / [(1 − cos θ)(1 + cos θ)] = sin θ(1 + cos θ)/(1 − cos²θ) = sin θ(1 + cos θ)/sin²θ = (1 + cos θ)/sin θ = R.H.S.",
+   "src": "Review Exercise 6, Q3(i)"
+  },
+  {
+   "q": "Prove that cos²θ − sin²θ = 1 − 2 sin²θ.",
+   "a": "L.H.S. = (1 − sin²θ) − sin²θ = 1 − 2 sin²θ = R.H.S.",
+   "src": "Exercise 6.3, Q6"
+  },
+  {
+   "q": "Find without a calculator: sec 30°",
+   "a": "sec 30° = 1/cos 30° = 1/(√3/2) = 2/√3.",
+   "src": "Exercise 6.4, Q1"
+  },
+  {
+   "q": "Evaluate: 2 sin 45° + 2 cos 45°",
+   "a": "2(1/√2) + 2(1/√2) = 4/√2 = 2√2.",
+   "src": "Exercise 6.4, Q2"
+  },
+  {
+   "q": "Each side of a square field is 60 m long. Find the length of its diagonal.",
+   "a": "Diagonal = √(60² + 60²) = 60√2 ≈ 84.85 m.",
+   "src": "Exercise 6.5, Q3"
+  },
+  {
+   "q": "A ladder 8 m long has its foot 2 m away from a wall. Find the height reached on the wall.",
+   "a": "Height = √(8² − 2²) = √60 = 2√15 ≈ 7.75 m.",
+   "src": "Exercise 6.5, Q7"
+  },
+  {
+   "q": "Convert 142.5° into radians, giving the answer in terms of π.",
+   "a": "142.5 × π/180 = 19π/24 radians.",
+   "src": "Review Exercise 6, Q2(a)"
+  }
+ ],
+ "long": [
+  {
+   "q": "Find the arc length and the area of a sector if: (i) r = 6 cm and θ = π/3 radians  (ii) r = 4.8 cm and θ = 5π/6 radians",
+   "a": "Use s = rθ and A = ½ r²θ.\n(i) s = 6 × π/3 = 2π ≈ 6.28 cm; A = ½ × 36 × π/3 = 6π ≈ 18.85 cm².\n(ii) s = 4.8 × 5π/6 = 4π ≈ 12.57 cm; A = ½ × (4.8)² × 5π/6 = 9.6π ≈ 30.16 cm².",
+   "m": 4,
+   "src": "Exercise 6.1, Q6"
+  },
+  {
+   "q": "(i) The central angle of a sector is 60° and the radius is 12 cm. Find its area and the percentage of the circle it represents.  (ii) A sector of radius 12 cm and angle 150° is bent to form a cone. Find the slant height and the radius of the base.",
+   "a": "(i) θ = 60° = π/3 rad; A = ½ × 144 × π/3 = 24π ≈ 75.4 cm². Percentage = 60/360 = 1/6 ≈ 16.67% of the circle.\n(ii) Slant height = radius of the sector = 12 cm. Arc length = 12 × 5π/6 = 10π cm, which equals the circumference of the base: 2πr = 10π, so the base radius r = 5 cm.",
+   "m": 4,
+   "src": "Exercise 6.1, Q7 and Q9"
+  },
+  {
+   "q": "(i) In a right triangle the perpendicular is 8, the base is 15 and the hypotenuse is 17. Find all six trigonometric ratios of θ.  (ii) In right triangle ABC, ∠B = 90° and ∠C = 60°. Write sin 60°, cos 60°, tan 60° and cot 60°.",
+   "a": "(i) sin θ = 8/17, cos θ = 15/17, tan θ = 8/15, cosec θ = 17/8, sec θ = 17/15, cot θ = 15/8.\n(ii) Taking BC = 1, AC = 2 and AB = √3: sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3, cot 60° = 1/√3.",
+   "m": 4,
+   "src": "Exercise 6.2, Q1 and Q5"
+  },
+  {
+   "q": "If θ lies in the first quadrant, find the remaining trigonometric ratios of θ when: (i) sin θ = 2/3  (ii) tan θ = 1/2",
+   "a": "(i) cos θ = √5/3, tan θ = 2/√5, cosec θ = 3/2, sec θ = 3/√5, cot θ = √5/2.\n(ii) The hypotenuse = √(1² + 2²) = √5: sin θ = 1/√5, cos θ = 2/√5, cosec θ = √5, sec θ = √5/2, cot θ = 2.",
+   "m": 4,
+   "src": "Exercise 6.3, Q1"
+  },
+  {
+   "q": "Prove the identities: (i) cos²θ − sin²θ = 2cos²θ − 1  (ii) (sec θ − tan θ)² = (1 − sin θ)/(1 + sin θ)",
+   "a": "(i) L.H.S. = cos²θ − (1 − cos²θ) = 2cos²θ − 1 = R.H.S.\n(ii) L.H.S. = (1/cos θ − sin θ/cos θ)² = (1 − sin θ)²/cos²θ = (1 − sin θ)²/[(1 − sin θ)(1 + sin θ)] = (1 − sin θ)/(1 + sin θ) = R.H.S.",
+   "m": 4,
+   "src": "Exercise 6.3, Q4 and Q8"
+  },
+  {
+   "q": "Prove the identities: (i) (tan θ + cot θ)² = sec²θ cosec²θ  (ii) sin θ(cosec θ − sin θ) = 1/sec²θ",
+   "a": "(i) tan θ + cot θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ). Squaring: 1/(sin²θ cos²θ) = sec²θ cosec²θ.\n(ii) L.H.S. = sin θ cosec θ − sin²θ = 1 − sin²θ = cos²θ = 1/sec²θ = R.H.S.",
+   "m": 4,
+   "src": "Exercise 6.3, Q9 and Review Exercise 6, Q3(ii)"
+  },
+  {
+   "q": "Evaluate without a calculator: (i) 2 sin 60° cos 60°  (ii) sin 60° cos 30° + cos 60° sin 30°  (iii) cos 60° cos 30° − sin 60° sin 30°  (iv) 3 cos 45° + 4 sin 45°",
+   "a": "(i) 2 × (√3/2) × (1/2) = √3/2.\n(ii) (√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 1.\n(iii) (1/2)(√3/2) − (√3/2)(1/2) = 0.\n(iv) 3(1/√2) + 4(1/√2) = 7/√2 = 7√2/2.",
+   "m": 4,
+   "src": "Exercise 6.4, Q2 and Q3"
+  },
+  {
+   "q": "Solve the right triangle ABC (∠B = 90°) when: (i) ∠C = 60° and c = 3√3 cm  (ii) a = 12 cm and c = 6 cm  (iii) ∠A = 60° and c = 4 cm",
+   "a": "(i) ∠A = 30°. sin 60° = c/b gives b = 3√3 ÷ (√3/2) = 6 cm; a = b sin 30° = 3 cm.\n(ii) b = √(12² + 6²) = √180 = 6√5 ≈ 13.42 cm; tan A = 12/6 = 2, so ∠A ≈ 63.4° and ∠C ≈ 26.6°.\n(iii) ∠C = 30°; cos 60° = c/b gives b = 4 ÷ 1/2 = 8 cm; a = c tan 60° = 4√3 ≈ 6.93 cm.",
+   "m": 4,
+   "src": "Exercise 6.5, Q4"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+1. The Cartesian coordinate system was invented by:
+A. Euclid
+B. Pythagoras
+C. Rene Descartes
+D. Isaac Newton
+Answer: C
+
+2. The x-coordinate of a point is also called its:
+A. abscissa
+B. ordinate
+C. origin
+D. slope
+Answer: A
+
+3. The coordinate axes divide the plane into how many quadrants?
+A. 2
+B. 3
+C. 8
+D. 4
+Answer: D
+
+4. A point (x, y) with x < 0 and y > 0 lies in quadrant:
+A. I
+B. II
+C. III
+D. IV
+Answer: B
+
+5. Every point on the x-axis has the form:
+A. (a, 0)
+B. (0, b)
+C. (a, a)
+D. (0, 0) only
+Answer: A
+
+6. The distance between A(x1, y1) and B(x2, y2) is:
+A. (x2 − x1) + (y2 − y1)
+B. √((x2 + x1)² + (y2 + y1)²)
+C. (x2 − x1)(y2 − y1)
+D. √((x2 − x1)² + (y2 − y1)²)
+Answer: D
+
+7. The distance between A(5, 6) and B(5, −2) is:
+A. 4 units
+B. 8 units
+C. 6 units
+D. 10 units
+Answer: B
+
+8. The distance of the point (3, 4) from the origin is:
+A. 7 units
+B. 12 units
+C. 5 units
+D. 1 unit
+Answer: C
+
+9. The midpoint of the segment joining (x1, y1) and (x2, y2) is:
+A. (x1 − x2, y1 − y2)
+B. ((x1 + x2), (y1 + y2))
+C. ((x2 − x1)/2, (y2 − y1)/2)
+D. ((x1 + x2)/2, (y1 + y2)/2)
+Answer: D
+
+10. The midpoint of the line segment joining A(2, 3) and B(8, 7) is:
+A. (10, 10)
+B. (5, 5)
+C. (6, 4)
+D. (3, 5)
+Answer: B
+
+11. The midpoint of the segment joining (3, 1) and (−2, −4) is:
+A. (5/2, 5/2)
+B. (1, 3)
+C. (1/2, −3/2)
+D. (−1/2, 3/2)
+Answer: C
+
+12. Which of these points is at a distance of 15 units from the origin?
+A. (√176, 7)
+B. (10, −10)
+C. (1, 15)
+D. (7, 15)
+Answer: A
+
+13. The inclination α of a non-horizontal line is measured from the:
+A. positive y-axis clockwise
+B. positive x-axis counterclockwise
+C. negative x-axis only
+D. origin
+Answer: B
+
+14. The slope of a non-vertical line with inclination α is:
+A. sin α
+B. cos α
+C. tan α
+D. cot α
+Answer: C
+
+15. The slope of a line parallel to the x-axis is:
+A. 0
+B. 1
+C. undefined
+D. −1
+Answer: A
+
+16. The slope of a vertical line is:
+A. 0
+B. 1
+C. −1
+D. undefined
+Answer: D
+
+17. The slope of the line joining (x1, y1) and (x2, y2) is:
+A. (x2 − x1)/(y2 − y1)
+B. (y2 + y1)/(x2 + x1)
+C. (y2 − y1)/(x2 − x1)
+D. (y2 − y1)(x2 − x1)
+Answer: C
+
+18. Two non-vertical lines with slopes m1 and m2 are parallel if:
+A. m1 = m2
+B. m1 m2 = −1
+C. m1 + m2 = 0
+D. m1 = 0
+Answer: A
+
+19. Two lines with slopes m1 and m2 are perpendicular if:
+A. m1 = m2
+B. m1 + m2 = 1
+C. m1 m2 = 1
+D. m1 m2 = −1
+Answer: D
+
+20. The slope of the line joining (2, 4) and (5, 11) is:
+A. 3/7
+B. 7/3
+C. 7
+D. −7/3
+Answer: B
+
+21. The equation of a line parallel to the x-axis at a distance a from it is:
+A. y = a
+B. x = a
+C. y = ax
+D. x + y = a
+Answer: A
+
+22. The equation of the y-axis is:
+A. y = 0
+B. x = y
+C. y = 1
+D. x = 0
+Answer: D
+
+23. The slope-intercept form of the equation of a line is:
+A. y − y1 = m(x − x1)
+B. y = mx + c
+C. x/a + y/b = 1
+D. x cos α + y sin α = p
+Answer: B
+
+24. The point-slope form of the equation of a line is:
+A. y = mx + c
+B. x/a + y/b = 1
+C. y − y1 = m(x − x1)
+D. ax + by + c = 0
+Answer: C
+
+25. The two-intercept form of the equation of a line is:
+A. y = mx + c
+B. x cos α + y sin α = p
+C. y − y1 = m(x − x1)
+D. x/a + y/b = 1
+Answer: D
+
+26. The normal form of the equation of a line is:
+A. x/a + y/b = 1
+B. x cos α + y sin α = p
+C. y = mx + c
+D. y − y1 = m(x − x1)
+Answer: B
+
+27. The equation of a straight line through (5, 1) with slope −2 is:
+A. 2x − y − 11 = 0
+B. x + 2y − 7 = 0
+C. 2x + y − 11 = 0
+D. 2x + y + 11 = 0
+Answer: C
+
+28. The equation of the line cutting the axes at (2, 0) and (0, −4) is:
+A. 2x − y − 4 = 0
+B. 2x + y − 4 = 0
+C. x − 2y − 4 = 0
+D. x + y − 4 = 0
+Answer: A
+
+29. The slope of the line ax + by + c = 0 (b ≠ 0) is:
+A. a/b
+B. −a/b
+C. −b/a
+D. −c/b
+Answer: B
+
+30. The distance between P(1, 2) and Q(4, 6) is:
+A. 6 units
+B. √13 units
+C. 5 units
+D. 4 units
+Answer: C
+

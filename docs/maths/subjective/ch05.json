@@ -1,0 +1,159 @@
+{
+ "chapter": 5,
+ "title": "Linear Equations and Inequalities",
+ "time": "1 Hour 30 Minutes",
+ "take_short": 12,
+ "take_long": 2,
+ "short": [
+  {
+   "q": "Define a linear equation in one variable.",
+   "a": "An equation of the form ax + b = 0, where a and b are constants and a ≠ 0, is a linear equation in one variable; the highest power of the variable is 1.",
+   "src": "Section 5.1"
+  },
+  {
+   "q": "Solve the equation: 12x + 30 = −6",
+   "a": "12x = −6 − 30 = −36, so x = −3.",
+   "src": "Exercise 5.1, Q1"
+  },
+  {
+   "q": "Solve the equation: (3x + 1)/2 = 5",
+   "a": "3x + 1 = 10, so 3x = 9 and x = 3.",
+   "src": "Exercise 5.1, Q1"
+  },
+  {
+   "q": "Write the four symbols used in inequalities.",
+   "a": ">  (greater than),  <  (less than),  ≥  (greater than or equal to),  ≤  (less than or equal to).",
+   "src": "Section 5.2"
+  },
+  {
+   "q": "Solve and represent the solution on the real line: 7 − x > 9",
+   "a": "−x > 2, so x < −2. The solution is the interval (−∞, −2): an open circle at −2 with the line shaded to the left.",
+   "src": "Exercise 5.1, Q2"
+  },
+  {
+   "q": "Solve: 6(x + 10) ≤ 0",
+   "a": "x + 10 ≤ 0, so x ≤ −10; the solution is (−∞, −10].",
+   "src": "Exercise 5.1, Q2"
+  },
+  {
+   "q": "What happens to the sign of an inequality when each side is multiplied by a negative number?",
+   "a": "The order of the inequality is reversed. For example, −x > 2 gives x < −2.",
+   "src": "Section 5.2"
+  },
+  {
+   "q": "Write the solution of x ≥ 1 in interval notation.",
+   "a": "[1, ∞)",
+   "src": "Section 5.2"
+  },
+  {
+   "q": "Solve and represent on the real line: 3x + 7 < 16",
+   "a": "3x < 9, so x < 3; the solution is (−∞, 3).",
+   "src": "Review Exercise 5, Q2"
+  },
+  {
+   "q": "What is a half plane?",
+   "a": "A line ax + by = c divides the plane into two regions called half planes; the line is the boundary of each half plane.",
+   "src": "Section 5.2.1"
+  },
+  {
+   "q": "Shade the solution region of 2x + y ≤ 6 in the xy-plane.",
+   "a": "Draw the solid line 2x + y = 6 through (3, 0) and (0, 6). The origin satisfies 0 ≤ 6, so shade the half plane containing the origin (below the line).",
+   "src": "Exercise 5.1, Q3"
+  },
+  {
+   "q": "Shade the solution region of 3x − 2y ≥ 6 in the xy-plane.",
+   "a": "Draw the solid line 3x − 2y = 6 through (2, 0) and (0, −3). The origin gives 0 ≥ 6, which is false, so shade the half plane not containing the origin.",
+   "src": "Exercise 5.1, Q3"
+  },
+  {
+   "q": "Shade the solution region of 2x + 1 ≥ 0 in the xy-plane.",
+   "a": "2x + 1 ≥ 0 means x ≥ −1/2. Draw the solid vertical line x = −1/2 and shade the half plane to its right.",
+   "src": "Exercise 5.1, Q3"
+  },
+  {
+   "q": "Shade the solution region of 3y − 4 ≤ 0 in the xy-plane.",
+   "a": "3y − 4 ≤ 0 means y ≤ 4/3. Draw the solid horizontal line y = 4/3 and shade the half plane below it.",
+   "src": "Exercise 5.1, Q3"
+  },
+  {
+   "q": "Find the vertex of the solution region of the system 2x − 3y ≤ 6 and 2x + 3y ≤ 12.",
+   "a": "The boundary lines are 2x − 3y = 6 and 2x + 3y = 12. Adding: 4x = 18, so x = 9/2; then 3y = 12 − 9 = 3, so y = 1. The vertex is (9/2, 1); the region lies on the origin side of both lines.",
+   "src": "Exercise 5.1, Q4"
+  },
+  {
+   "q": "What is the solution region of a system of linear inequalities?",
+   "a": "It is the common region obtained by taking the intersection of the graphs of all the inequalities of the system, drawn on the same axes.",
+   "src": "Section 5.2.2"
+  },
+  {
+   "q": "What is a test point? Why is the origin usually used?",
+   "a": "A test point not on the boundary line is substituted in the inequality to decide which half plane is the solution. The origin (0, 0) is usually used because it is easy to substitute.",
+   "src": "Section 5.2.1"
+  },
+  {
+   "q": "Define a feasible region.",
+   "a": "A region restricted to the first quadrant for a set of given constraints is called the feasible region; each point of it is a feasible solution.",
+   "src": "Section 5.3"
+  },
+  {
+   "q": "Define a corner point (vertex) of a solution region.",
+   "a": "A point of a solution region where two of its boundary lines intersect is called a corner point or vertex of the region.",
+   "src": "Section 5.3"
+  },
+  {
+   "q": "What is an objective function?",
+   "a": "A function which is to be maximized or minimized is called an objective function; the feasible solution that gives its maximum or minimum value is the optimal solution.",
+   "src": "Section 5.3.2"
+  }
+ ],
+ "long": [
+  {
+   "q": "Solve the equations and represent each solution on the real line: (i) 12x + 30 = −6  (ii) (3x − 2)/4 = (x + 1)/2  (iii) x/3 + 6 = −12",
+   "a": "(i) 12x = −36, so x = −3. Check: 12(−3) + 30 = −6.\n(ii) Multiply by 4: 3x − 2 = 2(x + 1) = 2x + 2, so x = 4. Check: (12 − 2)/4 = 5/2 = (4 + 1)/2.\n(iii) x/3 = −18, so x = −54.\nEach solution is a single point marked on the real line: −3, 4 and −54 respectively.",
+   "m": 4,
+   "src": "Exercise 5.1, Q1"
+  },
+  {
+   "q": "Solve the inequalities and represent each solution on the real line: (i) 7 − x > 9  (ii) −9 > −16 + x  (iii) 3 + 2x ≥ 3  (iv) 6(x + 10) ≤ 0",
+   "a": "(i) −x > 2, so x < −2: (−∞, −2).\n(ii) −9 + 16 > x, so x < 7: (−∞, 7).\n(iii) 2x ≥ 0, so x ≥ 0: [0, ∞).\n(iv) x + 10 ≤ 0, so x ≤ −10: (−∞, −10].\nUse an open circle for < and >, and a closed circle for ≤ and ≥.",
+   "m": 4,
+   "src": "Exercise 5.1, Q2"
+  },
+  {
+   "q": "Shade the solution region of: (i) 2x + y ≤ 6  (ii) 3x + 7y ≥ 21  (iii) 3x − 2y ≥ 6",
+   "a": "(i) Solid line through (3, 0) and (0, 6); the origin satisfies 0 ≤ 6, so shade the origin side.\n(ii) Solid line through (7, 0) and (0, 3); the origin gives 0 ≥ 21, which is false, so shade the side away from the origin.\n(iii) Solid line through (2, 0) and (0, −3); the origin gives 0 ≥ 6, which is false, so shade the side away from the origin.",
+   "m": 4,
+   "src": "Exercise 5.1, Q3"
+  },
+  {
+   "q": "Shade the solution region of: (i) 5x − 4y ≤ 20  (ii) 2x + 1 ≥ 0  (iii) 3y − 4 ≤ 0",
+   "a": "(i) Solid line through (4, 0) and (0, −5); the origin gives 0 ≤ 20, which is true, so shade the origin side.\n(ii) x ≥ −1/2: solid vertical line x = −1/2; shade the right half plane.\n(iii) y ≤ 4/3: solid horizontal line y = 4/3; shade the half plane below it.",
+   "m": 4,
+   "src": "Exercise 5.1, Q3"
+  },
+  {
+   "q": "Indicate the solution region of the system 2x − 3y ≤ 6 and 2x + 3y ≤ 12 by shading.",
+   "a": "Line 2x − 3y = 6 passes through (3, 0) and (0, −2); the origin gives 0 ≤ 6, so shade the origin side.\nLine 2x + 3y = 12 passes through (6, 0) and (0, 4); the origin gives 0 ≤ 12, so shade the origin side.\nThe lines meet at (9/2, 1). The solution region is the common region on the origin side of both lines.",
+   "m": 4,
+   "src": "Exercise 5.1, Q4"
+  },
+  {
+   "q": "Indicate the solution region of the system x + y ≥ 5 and x − y ≤ 1 by shading.",
+   "a": "Line x + y = 5 passes through (5, 0) and (0, 5); the origin gives 0 ≥ 5, false, so shade the side away from the origin.\nLine x − y = 1 passes through (1, 0) and (0, −1); the origin gives 0 ≤ 1, true, so shade the origin side.\nThe lines meet where x + y = 5 and x − y = 1, giving (3, 2). The solution region is the common region of the two shaded parts.",
+   "m": 4,
+   "src": "Exercise 5.1, Q4"
+  },
+  {
+   "q": "Solve and represent on the real line: (i) (x + 5)/3 = 1 − x  (ii) (2x + 1)/3 = (x − 1)/2  (iii) 3x + 7 < 16  (iv) 5(x − 3) ≥ 26x − (10x + 4)",
+   "a": "(i) x + 5 = 3 − 3x, so 4x = −2 and x = −1/2.\n(ii) 2(2x + 1) = 3(x − 1), so 4x + 2 = 3x − 3 and x = −5.\n(iii) 3x < 9, so x < 3: (−∞, 3).\n(iv) 5x − 15 ≥ 16x − 4, so −11 ≥ 11x and x ≤ −1: (−∞, −1].",
+   "m": 4,
+   "src": "Review Exercise 5, Q2"
+  },
+  {
+   "q": "Solve in the xy-plane: (i) 2x ≥ −3  (ii) y ≤ 2. Then find the solution region of x − 2y ≤ 6 and 2x + y ≥ 2.",
+   "a": "(i) 2x ≥ −3 means x ≥ −3/2: the solid vertical line x = −3/2 and the half plane to its right.\n(ii) y ≤ 2: the solid horizontal line y = 2 and the half plane below it.\nSystem: x − 2y = 6 passes through (6, 0) and (0, −3); the origin gives 0 ≤ 6, so shade the origin side. 2x + y = 2 passes through (1, 0) and (0, 2); the origin gives 0 ≥ 2, false, so shade the side away from the origin. The solution region is the intersection of the two shaded half planes.",
+   "m": 4,
+   "src": "Examples 4 and 5"
+  }
+ ]
+}

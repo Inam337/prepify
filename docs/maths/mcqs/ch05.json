@@ -1,0 +1,366 @@
+{
+ "chapter": 5,
+ "title": "Linear Equations and Inequalities",
+ "questions": [
+  {
+   "q": "An equation of the form ax + b = 0, where a ≠ 0, is called a:",
+   "o": [
+    "quadratic equation in one variable",
+    "linear equation in two variables",
+    "linear equation in one variable",
+    "cubic equation"
+   ],
+   "a": 2,
+   "src": "Section 5.1",
+   "why": "ax + b = 0 with a ≠ 0 is the general form of a linear equation in one variable."
+  },
+  {
+   "q": "The highest power of the variable in a linear equation is always:",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "a": 0,
+   "src": "Section 5.1",
+   "why": "In a linear equation the highest power of the variable is 1."
+  },
+  {
+   "q": "A linear equation in one variable has:",
+   "o": [
+    "no solution",
+    "two solutions",
+    "infinitely many solutions",
+    "exactly one solution"
+   ],
+   "a": 3,
+   "src": "Example 1, Remember box",
+   "why": "A linear equation in one variable has only one solution."
+  },
+  {
+   "q": "The solution of 5x − 10 = 10 is:",
+   "o": [
+    "0",
+    "4",
+    "50",
+    "−4"
+   ],
+   "a": 1,
+   "src": "Review Exercise 5, Q1(ii)",
+   "why": "5x = 20, so x = 4."
+  },
+  {
+   "q": "The solution of 3x − 5 = 7 is:",
+   "o": [
+    "4",
+    "2",
+    "3",
+    "−4"
+   ],
+   "a": 0,
+   "src": "Example 1(i)",
+   "why": "3x = 12, so x = 4."
+  },
+  {
+   "q": "The solution of 12x + 30 = −6 is:",
+   "o": [
+    "3",
+    "−36",
+    "−2",
+    "−3"
+   ],
+   "a": 3,
+   "src": "Exercise 5.1, Q1(i)",
+   "why": "12x = −36, so x = −3."
+  },
+  {
+   "q": "The solution of x/3 + 6 = −12 is:",
+   "o": [
+    "−18",
+    "−54",
+    "54",
+    "−6"
+   ],
+   "a": 1,
+   "src": "Exercise 5.1, Q1",
+   "why": "x/3 = −18, so x = −54."
+  },
+  {
+   "q": "In the following, a linear equation is:",
+   "o": [
+    "5x > 7",
+    "4x − 2 < 1",
+    "2x + 1 = 1",
+    "4 = 1 + 3"
+   ],
+   "a": 2,
+   "src": "Review Exercise 5, Q1(i)",
+   "why": "A linear equation contains the equality sign and a variable with power 1."
+  },
+  {
+   "q": "Which symbol means greater than or equal to?",
+   "o": [
+    ">",
+    "≤",
+    "<",
+    "≥"
+   ],
+   "a": 3,
+   "src": "Section 5.2",
+   "why": "≥ means greater than or equal to."
+  },
+  {
+   "q": "Which of the following is an inequality in two variables?",
+   "o": [
+    "ax + b > c",
+    "ax + by > c",
+    "ax + b = 0",
+    "ax² + b = 0"
+   ],
+   "a": 1,
+   "src": "Section 5.2",
+   "why": "It contains the two variables x and y and an inequality sign."
+  },
+  {
+   "q": "Multiplying both sides of an inequality by a negative number:",
+   "o": [
+    "does not change the inequality",
+    "turns it into an equation",
+    "reverses the order of the inequality",
+    "makes both sides zero"
+   ],
+   "a": 2,
+   "src": "Section 5.2, Do you know",
+   "why": "The order of an inequality changes when each side is multiplied or divided by a negative constant."
+  },
+  {
+   "q": "The solution of (2/3)x − 1 < 0 is:",
+   "o": [
+    "x < 3/2",
+    "x < 2/3",
+    "x < −3/2",
+    "x < 3"
+   ],
+   "a": 0,
+   "src": "Example 2",
+   "why": "(2/3)x < 1, so 2x < 3 and x < 3/2."
+  },
+  {
+   "q": "The interval notation of x ≥ 1 is:",
+   "o": [
+    "(1, ∞)",
+    "[1, ∞)",
+    "(−∞, 1]",
+    "(−∞, 1)"
+   ],
+   "a": 1,
+   "src": "Section 5.2",
+   "why": "x ≥ 1 includes 1 and extends to infinity."
+  },
+  {
+   "q": "If 7x + 4 < 6x + 6, then x belongs to the interval:",
+   "o": [
+    "(2, ∞)",
+    "[2, ∞)",
+    "(−∞, 2)",
+    "(−∞, 2]"
+   ],
+   "a": 2,
+   "src": "Review Exercise 5, Q1(iii)",
+   "why": "Subtracting 6x + 4: x < 2."
+  },
+  {
+   "q": "The solution of 7 − x > 9 is:",
+   "o": [
+    "x < −2",
+    "x > −2",
+    "x < 2",
+    "x > 2"
+   ],
+   "a": 0,
+   "src": "Exercise 5.1, Q2",
+   "why": "−x > 2, and multiplying by −1 reverses the sign: x < −2."
+  },
+  {
+   "q": "The solution of 6(x + 10) ≤ 0 is:",
+   "o": [
+    "x ≥ −10",
+    "x ≤ 10",
+    "x < −10",
+    "x ≤ −10"
+   ],
+   "a": 3,
+   "src": "Exercise 5.1, Q2(iv)",
+   "why": "x + 10 ≤ 0, so x ≤ −10."
+  },
+  {
+   "q": "The solution of 3x + 7 < 16 is:",
+   "o": [
+    "x > 3",
+    "x < 23/3",
+    "x < 3",
+    "x < 9"
+   ],
+   "a": 2,
+   "src": "Review Exercise 5, Q2(iii)",
+   "why": "3x < 9, so x < 3."
+  },
+  {
+   "q": "A solution of a linear inequality in x and y is:",
+   "o": [
+    "an ordered pair that satisfies the inequality",
+    "a single real number",
+    "only a point on the boundary line",
+    "always the origin"
+   ],
+   "a": 0,
+   "src": "Section 5.2.1",
+   "why": "A solution is an ordered pair of numbers which satisfies the inequality."
+  },
+  {
+   "q": "The line ax + by = c divides the plane into two:",
+   "o": [
+    "quadrants",
+    "triangles",
+    "circles",
+    "half planes"
+   ],
+   "a": 3,
+   "src": "Section 5.2.1",
+   "why": "The line is the boundary of each half plane."
+  },
+  {
+   "q": "The equation obtained by replacing the inequality sign with = is called the:",
+   "o": [
+    "cubic equation",
+    "associated equation",
+    "quadratic equation",
+    "feasible region"
+   ],
+   "a": 1,
+   "src": "Section 5.2.1",
+   "why": "It is called the associated or corresponding equation of the inequality."
+  },
+  {
+   "q": "A vertical line divides the plane into:",
+   "o": [
+    "left and right half planes",
+    "upper and lower half planes",
+    "four quadrants",
+    "a single region"
+   ],
+   "a": 0,
+   "src": "Section 5.2.1",
+   "why": "A vertical line gives a left half plane and a right half plane."
+  },
+  {
+   "q": "The boundary line for the graph of x + 2y < 6 is drawn as a:",
+   "o": [
+    "solid line",
+    "curve",
+    "double line",
+    "dashed line"
+   ],
+   "a": 3,
+   "src": "Section 5.2.1, Example 3",
+   "why": "A dashed line is used for the symbols < and >."
+  },
+  {
+   "q": "The boundary line for the graph of x + 2y ≤ 6 is drawn as a:",
+   "o": [
+    "dashed line",
+    "solid line",
+    "dotted curve",
+    "broken curve"
+   ],
+   "a": 1,
+   "src": "Section 5.2.1, Example 3",
+   "why": "A solid line is used for the symbols ≤ and ≥."
+  },
+  {
+   "q": "The point usually chosen as the test point is:",
+   "o": [
+    "(1, 1)",
+    "(6, 0)",
+    "(0, 0)",
+    "(0, 6)"
+   ],
+   "a": 2,
+   "src": "Section 5.2.1, Do you know",
+   "why": "The origin is usually taken as the test point if it is not on the line."
+  },
+  {
+   "q": "The graph of 2x ≥ −3 in the xy-plane is the line x = −3/2 together with the half plane to its:",
+   "o": [
+    "left",
+    "top",
+    "bottom",
+    "right"
+   ],
+   "a": 3,
+   "src": "Example 4(i)",
+   "why": "x ≥ −3/2 lies on the right of the vertical line."
+  },
+  {
+   "q": "The graph of y ≤ 2 consists of the line y = 2 and the half plane:",
+   "o": [
+    "above it",
+    "below it",
+    "to its left",
+    "to its right"
+   ],
+   "a": 1,
+   "src": "Example 4(ii)",
+   "why": "y ≤ 2 means all points on or below the horizontal line."
+  },
+  {
+   "q": "The common region of the graphs of a system of inequalities is called the:",
+   "o": [
+    "boundary line",
+    "vertex",
+    "solution region",
+    "test region"
+   ],
+   "a": 2,
+   "src": "Section 5.2.2",
+   "why": "The common region is the solution region of the system."
+  },
+  {
+   "q": "The non-negative variables used in the constraints of a real-life problem are called:",
+   "o": [
+    "decision variables",
+    "fixed variables",
+    "imaginary variables",
+    "objective constants"
+   ],
+   "a": 0,
+   "src": "Section 5.3",
+   "why": "These non-negative constraints are called decision variables."
+  },
+  {
+   "q": "Each point of the feasible region is called a:",
+   "o": [
+    "objective function",
+    "feasible solution",
+    "vertex only",
+    "test point"
+   ],
+   "a": 1,
+   "src": "Section 5.3",
+   "why": "Each point of the feasible region is a feasible solution of the system."
+  },
+  {
+   "q": "A point where two boundary lines of a solution region intersect is called a:",
+   "o": [
+    "test point",
+    "decision variable",
+    "corner point (vertex)",
+    "constraint"
+   ],
+   "a": 2,
+   "src": "Section 5.3",
+   "why": "It is called a corner point or vertex of the solution region."
+  }
+ ]
+}

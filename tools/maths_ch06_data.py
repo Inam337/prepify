@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""Maths 9, Unit 6: Trigonometry (excluded: Ex12, Ex6.3 Q10-12, Ex6.4 Q2(vii,viii) Q3(iii), Ex6.5 Q5,6,9, all of 6.6 + Ex 6.6, Review Q1(iii) Q3(iii-vi) Q5 Q6)"""
+import sys; sys.path.insert(0,'tools')
+from maths_common import write
+M=[
+("An angle is in standard position if its vertex is located at:","the origin of the coordinate plane",["any point on the y-axis","the point (1, 0)","the point (0, 1)"],"In standard position the vertex is at the origin and the initial side lies along the positive x-axis.","Section 6.1"),
+("In standard position, the initial side of an angle lies along the:","positive x-axis",["negative x-axis","positive y-axis","negative y-axis"],"The initial side lies along the positive x-axis.","Section 6.1"),
+("An angle is positive if its terminal side is rotated from the initial side:","counterclockwise",["clockwise","vertically only","horizontally only"],"Counterclockwise rotation gives a positive angle and clockwise rotation a negative angle.","Section 6.1"),
+("An obtuse angle θ satisfies:","90° < θ < 180°",["0° < θ < 90°","180° < θ < 360°","θ = 180°"],"An obtuse angle lies between 90° and 180°.","Section 6.1"),
+("Co-terminal angles differ by a multiple of:","360°",["90°","180°","45°"],"Co-terminal angles differ by a multiple of 360° (or 2π radians).","Section 6.1"),
+("One degree is equal to:","60 minutes",["30 minutes","100 minutes","3600 minutes"],"1° = 60′ and 1′ = 60″.","Section 6.1.1"),
+("The angle 73.12° in degrees, minutes and seconds is:","73° 7′ 12″",["73° 12′ 7″","73° 1′ 12″","73° 70′ 12″"],"0.12 × 60 = 7.2′, and 0.2 × 60 = 12″.","Example 1"),
+("The angle 45° 45′ 45″ in decimal degrees is:","45.7625°",["45.4545°","45.075°","45.5°"],"45 + 45/60 + 45/3600 = 45 + 0.75 + 0.0125 = 45.7625.","Example 3"),
+("One radian is approximately equal to:","57.3°",["180°","90°","3.14°"],"1 rad = 180°/π ≈ 57.2958°.","Section 6.1.4"),
+("One full revolution is equal to:","2π radians",["π radians","π/2 radians","4π radians"],"360° = 2π radians.","Section 6.1.4"),
+("The angle 5π/3 radians is equal to:","300°",["150°","270°","330°"],"5π/3 × 180°/π = 300°.","Example 5(i)"),
+("The angle 15° in radians is:","π/12",["π/6","π/15","π/18"],"15 × π/180 = π/12.","Example 6(i)"),
+("The arc length s of a sector with radius r and central angle θ (in radians) is:","s = rθ",["s = r/θ","s = ½ r²θ","s = 2πθ"],"Arc length of a sector is s = rθ.","Section 6.1.4"),
+("The area of a sector with radius r and central angle θ (in radians) is:","½ r²θ",["rθ","r²θ","2πr"],"Area of a sector A = ½ r²θ.","Section 6.1.4"),
+("The reciprocal of sin θ is:","cosec θ",["sec θ","cot θ","tan θ"],"cosec θ = 1/sin θ.","Section 6.2.1"),
+("tan θ is equal to:","sin θ / cos θ",["cos θ / sin θ","sin θ × cos θ","1 / sin θ"],"tan θ = sin θ / cos θ.","Section 6.2.1"),
+("sin(90° − θ) is equal to:","cos θ",["sin θ","tan θ","sec θ"],"The sine of the complement of an angle equals the cosine of the angle.","Section 6.2.2"),
+("tan(90° − θ) is equal to:","cot θ",["tan θ","cos θ","cosec θ"],"The tangent of the complement of an angle equals its cotangent.","Section 6.2.2"),
+("The identity sin²θ + cos²θ is equal to:","1",["0","2","tan²θ"],"This is the Pythagorean identity.","Section 6.3"),
+("1 + tan²θ is equal to:","sec²θ",["cosec²θ","cot²θ","cos²θ"],"Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ.","Section 6.3"),
+("1 + cot²θ is equal to:","cosec²θ",["sec²θ","tan²θ","sin²θ"],"Dividing sin²θ + cos²θ = 1 by sin²θ gives 1 + cot²θ = cosec²θ.","Section 6.3"),
+("sec²θ − tan²θ =","1",["sin²θ","cos²θ","cot²θ"],"From 1 + tan²θ = sec²θ we get sec²θ − tan²θ = 1.","Review Exercise 6, Q1(iv)"),
+("The value of sin 30° is:","1/2",["√3/2","1/√2","1"],"sin 30° = 1/2.","Section 6.4"),
+("The value of tan 45° is:","1",["0","√3","1/√3"],"In a right isosceles triangle the perpendicular and base are equal, so tan 45° = 1.","Section 6.4"),
+("sin 60° =","√3/2",["1/2","1/√2","1"],"sin 60° = √3/2.","Review Exercise 6, Q1(ix)"),
+("Finding the measures of the remaining elements of a triangle from the given elements is called:","solution of the triangle",["construction of the triangle","bisection of the triangle","rotation of the triangle"],"This process is called the solution of a triangle.","Section 6.5"),
+("If sin θ = 3/5 and θ is acute, then cos²θ =","16/25",["7/25","24/25","4/25"],"cos²θ = 1 − sin²θ = 1 − 9/25 = 16/25.","Review Exercise 6, Q1(v)"),
+("The angle 5π/24 radians in degrees is:","37.5°",["30°","45°","52.5°"],"5π/24 × 180°/π = 37.5°.","Review Exercise 6, Q1(vi)"),
+("The angle 292.5° in radians is:","1.625π",["1.6π","17π/6","17π/4"],"292.5 × π/180 = 1.625π.","Review Exercise 6, Q1(vii)"),
+("In a right triangle the hypotenuse is 13 units and one angle is 30°. The length of the opposite side is:","6.5 units",["7.5 units","6 units","5 units"],"Opposite = 13 × sin 30° = 13 × 1/2 = 6.5.","Review Exercise 6, Q1(ii)"),
+]
+short=[
+("Define an angle in standard position.","An angle is in standard position if its vertex is at the origin of the coordinate plane and its initial side lies along the positive x-axis.","Section 6.1"),
+("In which quadrant does −40° lie? Write one co-terminal angle of it.","−40° lies in the 4th quadrant (the terminal side is rotated clockwise). A co-terminal angle is −40° + 360° = 320°.","Exercise 6.1, Q1"),
+("Convert 123.456° into degrees, minutes and seconds.","0.456 × 60 = 27.36′, so 27′; 0.36 × 60 = 21.6″. Hence 123.456° = 123° 27′ 21.6″.","Exercise 6.1, Q2"),
+("Convert 65° 32′ 15″ into decimal degrees.","65 + 32/60 + 15/3600 = 65 + 0.5333 + 0.0042 = 65.5375°.","Exercise 6.1, Q3"),
+("Convert 67.5° into radians.","67.5 × π/180 = 3π/8 radians (≈ 1.178 rad).","Exercise 6.1, Q4"),
+("Convert 11π/6 radians into degrees.","11π/6 × 180°/π = 330°.","Exercise 6.1, Q5"),
+("Define one radian.","One radian is the angle subtended at the centre of a circle by an arc whose length is equal to the radius of the circle.","Section 6.1.4"),
+("Find the percentage of the area of a circle represented by a sector subtending an angle of π/4 radians.","Fraction = θ/2π = (π/4)/(2π) = 1/8, so the sector is 12.5% of the circle.","Exercise 6.1, Q8"),
+("Write the six trigonometric ratios of an acute angle θ in terms of perpendicular (p), base (b) and hypotenuse (h).","sin θ = p/h, cos θ = b/h, tan θ = p/b, cosec θ = h/p, sec θ = h/b, cot θ = b/p.","Section 6.2.1"),
+("Complete: sin 30° = sin(90° − 60°) = ?","sin(90° − 60°) = cos 60° = 1/2.","Exercise 6.2, Q4"),
+("State the three Pythagorean identities.","sin²θ + cos²θ = 1;  1 + tan²θ = sec²θ;  1 + cot²θ = cosec²θ.","Section 6.3"),
+("If sin θ = 2/3 and θ lies in the first quadrant, find cos θ.","cos²θ = 1 − sin²θ = 1 − 4/9 = 5/9, so cos θ = √5/3.","Exercise 6.3, Q1"),
+("Prove that (sin θ + cos θ)² = 1 + 2 sin θ cos θ.","L.H.S. = sin²θ + cos²θ + 2 sin θ cos θ = 1 + 2 sin θ cos θ = R.H.S.","Exercise 6.3, Q2"),
+("Prove that sin θ/(1 − cos θ) = (1 + cos θ)/sin θ.","L.H.S. = sin θ(1 + cos θ) / [(1 − cos θ)(1 + cos θ)] = sin θ(1 + cos θ)/(1 − cos²θ) = sin θ(1 + cos θ)/sin²θ = (1 + cos θ)/sin θ = R.H.S.","Review Exercise 6, Q3(i)"),
+("Prove that cos²θ − sin²θ = 1 − 2 sin²θ.","L.H.S. = (1 − sin²θ) − sin²θ = 1 − 2 sin²θ = R.H.S.","Exercise 6.3, Q6"),
+("Find without a calculator: sec 30°","sec 30° = 1/cos 30° = 1/(√3/2) = 2/√3.","Exercise 6.4, Q1"),
+("Evaluate: 2 sin 45° + 2 cos 45°","2(1/√2) + 2(1/√2) = 4/√2 = 2√2.","Exercise 6.4, Q2"),
+("Each side of a square field is 60 m long. Find the length of its diagonal.","Diagonal = √(60² + 60²) = 60√2 ≈ 84.85 m.","Exercise 6.5, Q3"),
+("A ladder 8 m long has its foot 2 m away from a wall. Find the height reached on the wall.","Height = √(8² − 2²) = √60 = 2√15 ≈ 7.75 m.","Exercise 6.5, Q7"),
+("Convert 142.5° into radians, giving the answer in terms of π.","142.5 × π/180 = 19π/24 radians.","Review Exercise 6, Q2(a)"),
+]
+assert len(short)==20
+long_=[
+("Find the arc length and the area of a sector if: (i) r = 6 cm and θ = π/3 radians  (ii) r = 4.8 cm and θ = 5π/6 radians","Use s = rθ and A = ½ r²θ.\n(i) s = 6 × π/3 = 2π ≈ 6.28 cm; A = ½ × 36 × π/3 = 6π ≈ 18.85 cm².\n(ii) s = 4.8 × 5π/6 = 4π ≈ 12.57 cm; A = ½ × (4.8)² × 5π/6 = 9.6π ≈ 30.16 cm².","Exercise 6.1, Q6"),
+("(i) The central angle of a sector is 60° and the radius is 12 cm. Find its area and the percentage of the circle it represents.  (ii) A sector of radius 12 cm and angle 150° is bent to form a cone. Find the slant height and the radius of the base.","(i) θ = 60° = π/3 rad; A = ½ × 144 × π/3 = 24π ≈ 75.4 cm². Percentage = 60/360 = 1/6 ≈ 16.67% of the circle.\n(ii) Slant height = radius of the sector = 12 cm. Arc length = 12 × 5π/6 = 10π cm, which equals the circumference of the base: 2πr = 10π, so the base radius r = 5 cm.","Exercise 6.1, Q7 and Q9"),
+("(i) In a right triangle the perpendicular is 8, the base is 15 and the hypotenuse is 17. Find all six trigonometric ratios of θ.  (ii) In right triangle ABC, ∠B = 90° and ∠C = 60°. Write sin 60°, cos 60°, tan 60° and cot 60°.","(i) sin θ = 8/17, cos θ = 15/17, tan θ = 8/15, cosec θ = 17/8, sec θ = 17/15, cot θ = 15/8.\n(ii) Taking BC = 1, AC = 2 and AB = √3: sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3, cot 60° = 1/√3.","Exercise 6.2, Q1 and Q5"),
+("If θ lies in the first quadrant, find the remaining trigonometric ratios of θ when: (i) sin θ = 2/3  (ii) tan θ = 1/2","(i) cos θ = √5/3, tan θ = 2/√5, cosec θ = 3/2, sec θ = 3/√5, cot θ = √5/2.\n(ii) The hypotenuse = √(1² + 2²) = √5: sin θ = 1/√5, cos θ = 2/√5, cosec θ = √5, sec θ = √5/2, cot θ = 2.","Exercise 6.3, Q1"),
+("Prove the identities: (i) cos²θ − sin²θ = 2cos²θ − 1  (ii) (sec θ − tan θ)² = (1 − sin θ)/(1 + sin θ)","(i) L.H.S. = cos²θ − (1 − cos²θ) = 2cos²θ − 1 = R.H.S.\n(ii) L.H.S. = (1/cos θ − sin θ/cos θ)² = (1 − sin θ)²/cos²θ = (1 − sin θ)²/[(1 − sin θ)(1 + sin θ)] = (1 − sin θ)/(1 + sin θ) = R.H.S.","Exercise 6.3, Q4 and Q8"),
+("Prove the identities: (i) (tan θ + cot θ)² = sec²θ cosec²θ  (ii) sin θ(cosec θ − sin θ) = 1/sec²θ","(i) tan θ + cot θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ). Squaring: 1/(sin²θ cos²θ) = sec²θ cosec²θ.\n(ii) L.H.S. = sin θ cosec θ − sin²θ = 1 − sin²θ = cos²θ = 1/sec²θ = R.H.S.","Exercise 6.3, Q9 and Review Exercise 6, Q3(ii)"),
+("Evaluate without a calculator: (i) 2 sin 60° cos 60°  (ii) sin 60° cos 30° + cos 60° sin 30°  (iii) cos 60° cos 30° − sin 60° sin 30°  (iv) 3 cos 45° + 4 sin 45°","(i) 2 × (√3/2) × (1/2) = √3/2.\n(ii) (√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 1.\n(iii) (1/2)(√3/2) − (√3/2)(1/2) = 0.\n(iv) 3(1/√2) + 4(1/√2) = 7/√2 = 7√2/2.","Exercise 6.4, Q2 and Q3"),
+("Solve the right triangle ABC (∠B = 90°) when: (i) ∠C = 60° and c = 3√3 cm  (ii) a = 12 cm and c = 6 cm  (iii) ∠A = 60° and c = 4 cm","(i) ∠A = 30°. sin 60° = c/b gives b = 3√3 ÷ (√3/2) = 6 cm; a = b sin 30° = 3 cm.\n(ii) b = √(12² + 6²) = √180 = 6√5 ≈ 13.42 cm; tan A = 12/6 = 2, so ∠A ≈ 63.4° and ∠C ≈ 26.6°.\n(iii) ∠C = 30°; cos 60° = c/b gives b = 4 ÷ 1/2 = 8 cm; a = c tan 60° = 4√3 ≈ 6.93 cm.","Exercise 6.5, Q4"),
+]
+assert len(long_)==8
+write(6,"Trigonometry",M,short,long_,mcq_count=len(M))

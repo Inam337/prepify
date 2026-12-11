@@ -1,0 +1,366 @@
+{
+ "chapter": 6,
+ "title": "Trigonometry",
+ "questions": [
+  {
+   "q": "An angle is in standard position if its vertex is located at:",
+   "o": [
+    "any point on the y-axis",
+    "the point (1, 0)",
+    "the origin of the coordinate plane",
+    "the point (0, 1)"
+   ],
+   "a": 2,
+   "src": "Section 6.1",
+   "why": "In standard position the vertex is at the origin and the initial side lies along the positive x-axis."
+  },
+  {
+   "q": "In standard position, the initial side of an angle lies along the:",
+   "o": [
+    "positive x-axis",
+    "negative x-axis",
+    "positive y-axis",
+    "negative y-axis"
+   ],
+   "a": 0,
+   "src": "Section 6.1",
+   "why": "The initial side lies along the positive x-axis."
+  },
+  {
+   "q": "An angle is positive if its terminal side is rotated from the initial side:",
+   "o": [
+    "clockwise",
+    "vertically only",
+    "horizontally only",
+    "counterclockwise"
+   ],
+   "a": 3,
+   "src": "Section 6.1",
+   "why": "Counterclockwise rotation gives a positive angle and clockwise rotation a negative angle."
+  },
+  {
+   "q": "An obtuse angle θ satisfies:",
+   "o": [
+    "0° < θ < 90°",
+    "90° < θ < 180°",
+    "180° < θ < 360°",
+    "θ = 180°"
+   ],
+   "a": 1,
+   "src": "Section 6.1",
+   "why": "An obtuse angle lies between 90° and 180°."
+  },
+  {
+   "q": "Co-terminal angles differ by a multiple of:",
+   "o": [
+    "360°",
+    "90°",
+    "180°",
+    "45°"
+   ],
+   "a": 0,
+   "src": "Section 6.1",
+   "why": "Co-terminal angles differ by a multiple of 360° (or 2π radians)."
+  },
+  {
+   "q": "One degree is equal to:",
+   "o": [
+    "30 minutes",
+    "100 minutes",
+    "3600 minutes",
+    "60 minutes"
+   ],
+   "a": 3,
+   "src": "Section 6.1.1",
+   "why": "1° = 60′ and 1′ = 60″."
+  },
+  {
+   "q": "The angle 73.12° in degrees, minutes and seconds is:",
+   "o": [
+    "73° 12′ 7″",
+    "73° 7′ 12″",
+    "73° 1′ 12″",
+    "73° 70′ 12″"
+   ],
+   "a": 1,
+   "src": "Example 1",
+   "why": "0.12 × 60 = 7.2′, and 0.2 × 60 = 12″."
+  },
+  {
+   "q": "The angle 45° 45′ 45″ in decimal degrees is:",
+   "o": [
+    "45.4545°",
+    "45.075°",
+    "45.7625°",
+    "45.5°"
+   ],
+   "a": 2,
+   "src": "Example 3",
+   "why": "45 + 45/60 + 45/3600 = 45 + 0.75 + 0.0125 = 45.7625."
+  },
+  {
+   "q": "One radian is approximately equal to:",
+   "o": [
+    "180°",
+    "90°",
+    "3.14°",
+    "57.3°"
+   ],
+   "a": 3,
+   "src": "Section 6.1.4",
+   "why": "1 rad = 180°/π ≈ 57.2958°."
+  },
+  {
+   "q": "One full revolution is equal to:",
+   "o": [
+    "π radians",
+    "2π radians",
+    "π/2 radians",
+    "4π radians"
+   ],
+   "a": 1,
+   "src": "Section 6.1.4",
+   "why": "360° = 2π radians."
+  },
+  {
+   "q": "The angle 5π/3 radians is equal to:",
+   "o": [
+    "150°",
+    "270°",
+    "300°",
+    "330°"
+   ],
+   "a": 2,
+   "src": "Example 5(i)",
+   "why": "5π/3 × 180°/π = 300°."
+  },
+  {
+   "q": "The angle 15° in radians is:",
+   "o": [
+    "π/12",
+    "π/6",
+    "π/15",
+    "π/18"
+   ],
+   "a": 0,
+   "src": "Example 6(i)",
+   "why": "15 × π/180 = π/12."
+  },
+  {
+   "q": "The arc length s of a sector with radius r and central angle θ (in radians) is:",
+   "o": [
+    "s = r/θ",
+    "s = rθ",
+    "s = ½ r²θ",
+    "s = 2πθ"
+   ],
+   "a": 1,
+   "src": "Section 6.1.4",
+   "why": "Arc length of a sector is s = rθ."
+  },
+  {
+   "q": "The area of a sector with radius r and central angle θ (in radians) is:",
+   "o": [
+    "rθ",
+    "r²θ",
+    "½ r²θ",
+    "2πr"
+   ],
+   "a": 2,
+   "src": "Section 6.1.4",
+   "why": "Area of a sector A = ½ r²θ."
+  },
+  {
+   "q": "The reciprocal of sin θ is:",
+   "o": [
+    "cosec θ",
+    "sec θ",
+    "cot θ",
+    "tan θ"
+   ],
+   "a": 0,
+   "src": "Section 6.2.1",
+   "why": "cosec θ = 1/sin θ."
+  },
+  {
+   "q": "tan θ is equal to:",
+   "o": [
+    "cos θ / sin θ",
+    "sin θ × cos θ",
+    "1 / sin θ",
+    "sin θ / cos θ"
+   ],
+   "a": 3,
+   "src": "Section 6.2.1",
+   "why": "tan θ = sin θ / cos θ."
+  },
+  {
+   "q": "sin(90° − θ) is equal to:",
+   "o": [
+    "sin θ",
+    "tan θ",
+    "cos θ",
+    "sec θ"
+   ],
+   "a": 2,
+   "src": "Section 6.2.2",
+   "why": "The sine of the complement of an angle equals the cosine of the angle."
+  },
+  {
+   "q": "tan(90° − θ) is equal to:",
+   "o": [
+    "cot θ",
+    "tan θ",
+    "cos θ",
+    "cosec θ"
+   ],
+   "a": 0,
+   "src": "Section 6.2.2",
+   "why": "The tangent of the complement of an angle equals its cotangent."
+  },
+  {
+   "q": "The identity sin²θ + cos²θ is equal to:",
+   "o": [
+    "0",
+    "2",
+    "tan²θ",
+    "1"
+   ],
+   "a": 3,
+   "src": "Section 6.3",
+   "why": "This is the Pythagorean identity."
+  },
+  {
+   "q": "1 + tan²θ is equal to:",
+   "o": [
+    "cosec²θ",
+    "sec²θ",
+    "cot²θ",
+    "cos²θ"
+   ],
+   "a": 1,
+   "src": "Section 6.3",
+   "why": "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ."
+  },
+  {
+   "q": "1 + cot²θ is equal to:",
+   "o": [
+    "cosec²θ",
+    "sec²θ",
+    "tan²θ",
+    "sin²θ"
+   ],
+   "a": 0,
+   "src": "Section 6.3",
+   "why": "Dividing sin²θ + cos²θ = 1 by sin²θ gives 1 + cot²θ = cosec²θ."
+  },
+  {
+   "q": "sec²θ − tan²θ =",
+   "o": [
+    "sin²θ",
+    "cos²θ",
+    "cot²θ",
+    "1"
+   ],
+   "a": 3,
+   "src": "Review Exercise 6, Q1(iv)",
+   "why": "From 1 + tan²θ = sec²θ we get sec²θ − tan²θ = 1."
+  },
+  {
+   "q": "The value of sin 30° is:",
+   "o": [
+    "√3/2",
+    "1/2",
+    "1/√2",
+    "1"
+   ],
+   "a": 1,
+   "src": "Section 6.4",
+   "why": "sin 30° = 1/2."
+  },
+  {
+   "q": "The value of tan 45° is:",
+   "o": [
+    "0",
+    "√3",
+    "1",
+    "1/√3"
+   ],
+   "a": 2,
+   "src": "Section 6.4",
+   "why": "In a right isosceles triangle the perpendicular and base are equal, so tan 45° = 1."
+  },
+  {
+   "q": "sin 60° =",
+   "o": [
+    "1/2",
+    "1/√2",
+    "1",
+    "√3/2"
+   ],
+   "a": 3,
+   "src": "Review Exercise 6, Q1(ix)",
+   "why": "sin 60° = √3/2."
+  },
+  {
+   "q": "Finding the measures of the remaining elements of a triangle from the given elements is called:",
+   "o": [
+    "construction of the triangle",
+    "solution of the triangle",
+    "bisection of the triangle",
+    "rotation of the triangle"
+   ],
+   "a": 1,
+   "src": "Section 6.5",
+   "why": "This process is called the solution of a triangle."
+  },
+  {
+   "q": "If sin θ = 3/5 and θ is acute, then cos²θ =",
+   "o": [
+    "7/25",
+    "24/25",
+    "16/25",
+    "4/25"
+   ],
+   "a": 2,
+   "src": "Review Exercise 6, Q1(v)",
+   "why": "cos²θ = 1 − sin²θ = 1 − 9/25 = 16/25."
+  },
+  {
+   "q": "The angle 5π/24 radians in degrees is:",
+   "o": [
+    "37.5°",
+    "30°",
+    "45°",
+    "52.5°"
+   ],
+   "a": 0,
+   "src": "Review Exercise 6, Q1(vi)",
+   "why": "5π/24 × 180°/π = 37.5°."
+  },
+  {
+   "q": "The angle 292.5° in radians is:",
+   "o": [
+    "1.6π",
+    "1.625π",
+    "17π/6",
+    "17π/4"
+   ],
+   "a": 1,
+   "src": "Review Exercise 6, Q1(vii)",
+   "why": "292.5 × π/180 = 1.625π."
+  },
+  {
+   "q": "In a right triangle the hypotenuse is 13 units and one angle is 30°. The length of the opposite side is:",
+   "o": [
+    "7.5 units",
+    "6 units",
+    "6.5 units",
+    "5 units"
+   ],
+   "a": 2,
+   "src": "Review Exercise 6, Q1(ii)",
+   "why": "Opposite = 13 × sin 30° = 13 × 1/2 = 6.5."
+  }
+ ]
+}
