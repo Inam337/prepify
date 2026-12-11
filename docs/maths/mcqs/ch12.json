@@ -1,0 +1,366 @@
+{
+ "chapter": 12,
+ "title": "Information Handling",
+ "questions": [
+  {
+   "q": "Data that is not arranged in any systematic order (groups or classes) is called:",
+   "o": [
+    "grouped data",
+    "frequency distribution",
+    "ungrouped data",
+    "class data"
+   ],
+   "a": 2,
+   "src": "Section 12.1",
+   "why": "Ungrouped data is also known as raw data."
+  },
+  {
+   "q": "Data arranged in groups or classes is called:",
+   "o": [
+    "grouped data",
+    "ungrouped data",
+    "raw data",
+    "discrete only"
+   ],
+   "a": 0,
+   "src": "Section 12.1",
+   "why": "By definition."
+  },
+  {
+   "q": "In the class 10-14, the numbers 10 and 14 are called the:",
+   "o": [
+    "class boundaries",
+    "class marks",
+    "frequencies",
+    "lower and upper class limits"
+   ],
+   "a": 3,
+   "src": "Section 12.1",
+   "why": "10 is the lower and 14 the upper class limit."
+  },
+  {
+   "q": "The number of times a value occurs in a data set is called its:",
+   "o": [
+    "range",
+    "frequency",
+    "class mark",
+    "mean"
+   ],
+   "a": 1,
+   "src": "Review Exercise 12, Q1(ii)",
+   "why": "It is denoted by f."
+  },
+  {
+   "q": "The difference between the greatest and the smallest value of the data is called the:",
+   "o": [
+    "range",
+    "midpoint",
+    "class limit",
+    "frequency"
+   ],
+   "a": 0,
+   "src": "Review Exercise 12, Q1(v)",
+   "why": "Range = Xmax − Xmin."
+  },
+  {
+   "q": "The size of a class is found by dividing the range by the:",
+   "o": [
+    "total frequency",
+    "mean",
+    "smallest value",
+    "number of classes"
+   ],
+   "a": 3,
+   "src": "Section 12.1.1",
+   "why": "Size of class = Range / Number of classes."
+  },
+  {
+   "q": "For data with greatest value 35, smallest value 5 and 7 classes, the (rounded) class size is:",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 1,
+   "src": "Example 1",
+   "why": "Range 30, 30/7 ≈ 4.28 which is rounded to 5."
+  },
+  {
+   "q": "The class boundaries of the class 10-14 are:",
+   "o": [
+    "10 - 14",
+    "9 - 15",
+    "9.5 - 14.5",
+    "10.5 - 14.5"
+   ],
+   "a": 2,
+   "src": "Example 1",
+   "why": "Subtract 0.5 from the lower limit and add 0.5 to the upper limit."
+  },
+  {
+   "q": "The midpoint of the class 34-38 is:",
+   "o": [
+    "34",
+    "35",
+    "38",
+    "36"
+   ],
+   "a": 3,
+   "src": "Exercise 12.1, Q1(iii)",
+   "why": "(34 + 38)/2 = 36."
+  },
+  {
+   "q": "The midpoint of a class is also known as the:",
+   "o": [
+    "class limit",
+    "class mark",
+    "class boundary",
+    "frequency"
+   ],
+   "a": 1,
+   "src": "Review Exercise 12, Q1(iii)",
+   "why": "Midpoint = (lower limit + upper limit)/2."
+  },
+  {
+   "q": "In a frequency distribution, the class sizes in the table 24-28, 29-33, 34-38 … are:",
+   "o": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ],
+   "a": 2,
+   "src": "Exercise 12.1, Q1(v)",
+   "why": "Each class has five values, e.g. 29 to 33."
+  },
+  {
+   "q": "A histogram is a graph of:",
+   "o": [
+    "adjacent rectangles",
+    "a straight line",
+    "a pie chart",
+    "a circle"
+   ],
+   "a": 0,
+   "src": "Section 12.1.2",
+   "why": "The bars are drawn without gaps over the class boundaries."
+  },
+  {
+   "q": "The class boundaries are marked on the ___ of a histogram.",
+   "o": [
+    "y-axis",
+    "x-axis",
+    "both axes",
+    "origin"
+   ],
+   "a": 1,
+   "src": "Section 12.1.2",
+   "why": "Frequencies are shown on the y-axis."
+  },
+  {
+   "q": "For a histogram with unequal class sizes the height of each rectangle is:",
+   "o": [
+    "frequency times class size",
+    "class size divided by frequency",
+    "frequency divided by class size",
+    "frequency only"
+   ],
+   "a": 2,
+   "src": "Section 12.1.3",
+   "why": "This gives the adjusted frequency."
+  },
+  {
+   "q": "A frequency polygon is drawn by plotting the frequencies against the:",
+   "o": [
+    "midpoints",
+    "class limits",
+    "class boundaries only",
+    "ranges"
+   ],
+   "a": 0,
+   "src": "Section 12.1.4",
+   "why": "The points are joined by straight lines."
+  },
+  {
+   "q": "A discrete frequency distribution is formed when the data takes:",
+   "o": [
+    "all values in an interval",
+    "only negative values",
+    "only decimals",
+    "only some specific values"
+   ],
+   "a": 3,
+   "src": "Review Exercise 12, Q1(i)",
+   "why": "For example, the number of heads in coin tosses."
+  },
+  {
+   "q": "The measure of central tendency gives the:",
+   "o": [
+    "spread of the data",
+    "range of the data",
+    "middle or central value of a data set",
+    "largest value"
+   ],
+   "a": 2,
+   "src": "Review Exercise 12, Q1(vi)",
+   "why": "Mean, median and mode are measures of central tendency."
+  },
+  {
+   "q": "The arithmetic mean of a set of n values is:",
+   "o": [
+    "sum of the values divided by n",
+    "middle value",
+    "most frequent value",
+    "largest minus smallest"
+   ],
+   "a": 0,
+   "src": "Section 12.2.1",
+   "why": "X-bar = Σx / n."
+  },
+  {
+   "q": "The arithmetic mean of 64, 75, 81, 87, 90 is:",
+   "o": [
+    "75",
+    "81",
+    "77.4",
+    "79.4"
+   ],
+   "a": 3,
+   "src": "Example 4",
+   "why": "Sum 397, 397/5 = 79.4."
+  },
+  {
+   "q": "The arithmetic mean of 4, 6, 10, 12, 15, 20, 25, 28, 30 is:",
+   "o": [
+    "15",
+    "16.67",
+    "18",
+    "12"
+   ],
+   "a": 1,
+   "src": "Exercise 12.2, Q1(i)",
+   "why": "Sum 150, 150/9 ≈ 16.67."
+  },
+  {
+   "q": "If the mean of the five numbers 5, 7, 8, 9 and x is 7.5, then x equals:",
+   "o": [
+    "8.5",
+    "8",
+    "10",
+    "5.8"
+   ],
+   "a": 0,
+   "src": "Review Exercise 12, Q1(vii)",
+   "why": "The total is 5 × 7.5 = 37.5, so 5 + 7 + 8 + 9 + x = 37.5 and x = 8.5."
+  },
+  {
+   "q": "If the arithmetic mean of 45 numbers is 80, their sum is:",
+   "o": [
+    "125",
+    "1800",
+    "80",
+    "3600"
+   ],
+   "a": 3,
+   "src": "Exercise 12.2, Q7",
+   "why": "Sum = 45 × 80 = 3600."
+  },
+  {
+   "q": "The short formula for the mean of ungrouped data is X = A + ΣD/n, where D is:",
+   "o": [
+    "x + A",
+    "x − A",
+    "A − x",
+    "x/A"
+   ],
+   "a": 1,
+   "src": "Section 12.2.1",
+   "why": "D is the deviation of x from the assumed mean A."
+  },
+  {
+   "q": "The median is the _____ of data arranged in ascending or descending order.",
+   "o": [
+    "most frequent value",
+    "average of all values",
+    "middle value",
+    "largest value"
+   ],
+   "a": 2,
+   "src": "Section 12.2.2",
+   "why": "Median divides the data into two equal parts."
+  },
+  {
+   "q": "The median of 5, 8, 12, 13, 16, 18, 20 is:",
+   "o": [
+    "12",
+    "16",
+    "12.5",
+    "13"
+   ],
+   "a": 3,
+   "src": "Example 11",
+   "why": "n = 7, the 4th value is 13."
+  },
+  {
+   "q": "The median of the 12 heights 51, 52, 53, 54, 55, 56, 57, 58, 60, 61, 62, 63 is:",
+   "o": [
+    "56",
+    "56.5",
+    "57",
+    "55"
+   ],
+   "a": 1,
+   "src": "Exercise 12.2, Q2",
+   "why": "(6th + 7th)/2 = (56 + 57)/2 = 56.5."
+  },
+  {
+   "q": "The median of 110, 125, 122, 130, 124, 127 and 120 is:",
+   "o": [
+    "122",
+    "125",
+    "124",
+    "127"
+   ],
+   "a": 2,
+   "src": "Review Exercise 12, Q1(x)",
+   "why": "Arranged: 110, 120, 122, 124, 125, 127, 130; the 4th is 124."
+  },
+  {
+   "q": "The mode of the data 75, 76, 80, 80, 82, 82, 82, 85 is:",
+   "o": [
+    "82",
+    "80",
+    "85",
+    "81"
+   ],
+   "a": 0,
+   "src": "Example 15",
+   "why": "82 occurs most often."
+  },
+  {
+   "q": "The value that occurs most often in a data set is the:",
+   "o": [
+    "mean",
+    "mode",
+    "median",
+    "range"
+   ],
+   "a": 1,
+   "src": "Review Exercise 12, Q1(ix)",
+   "why": "By definition."
+  },
+  {
+   "q": "The mode of the data 2, 5, 8, 9, 0, 1, 3, 7 and 10 is:",
+   "o": [
+    "0",
+    "5",
+    "no mode",
+    "10"
+   ],
+   "a": 2,
+   "src": "Review Exercise 12, Q1(viii)",
+   "why": "Every value occurs once."
+  }
+ ]
+}

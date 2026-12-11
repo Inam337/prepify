@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""Maths 9, Unit 12: Information Handling (excluded: Ex12.1 Q8; 12.2.4 Ex19,20; Ex12.2 Q11(ii),Q13-20; Review Q7,Q12)"""
+import sys; sys.path.insert(0,'tools')
+from maths_common import write
+M=[
+("Data that is not arranged in any systematic order (groups or classes) is called:","ungrouped data",["grouped data","frequency distribution","class data"],"Ungrouped data is also known as raw data.","Section 12.1"),
+("Data arranged in groups or classes is called:","grouped data",["ungrouped data","raw data","discrete only"],"By definition.","Section 12.1"),
+("In the class 10-14, the numbers 10 and 14 are called the:","lower and upper class limits",["class boundaries","class marks","frequencies"],"10 is the lower and 14 the upper class limit.","Section 12.1"),
+("The number of times a value occurs in a data set is called its:","frequency",["range","class mark","mean"],"It is denoted by f.","Review Exercise 12, Q1(ii)"),
+("The difference between the greatest and the smallest value of the data is called the:","range",["midpoint","class limit","frequency"],"Range = Xmax − Xmin.","Review Exercise 12, Q1(v)"),
+("The size of a class is found by dividing the range by the:","number of classes",["total frequency","mean","smallest value"],"Size of class = Range / Number of classes.","Section 12.1.1"),
+("For data with greatest value 35, smallest value 5 and 7 classes, the (rounded) class size is:","5",["4","6","7"],"Range 30, 30/7 ≈ 4.28 which is rounded to 5.","Example 1"),
+("The class boundaries of the class 10-14 are:","9.5 - 14.5",["10 - 14","9 - 15","10.5 - 14.5"],"Subtract 0.5 from the lower limit and add 0.5 to the upper limit.","Example 1"),
+("The midpoint of the class 34-38 is:","36",["34","35","38"],"(34 + 38)/2 = 36.","Exercise 12.1, Q1(iii)"),
+("The midpoint of a class is also known as the:","class mark",["class limit","class boundary","frequency"],"Midpoint = (lower limit + upper limit)/2.","Review Exercise 12, Q1(iii)"),
+("In a frequency distribution, the class sizes in the table 24-28, 29-33, 34-38 … are:","5",["4","6","3"],"Each class has five values, e.g. 29 to 33.","Exercise 12.1, Q1(v)"),
+("A histogram is a graph of:","adjacent rectangles",["a straight line","a pie chart","a circle"],"The bars are drawn without gaps over the class boundaries.","Section 12.1.2"),
+("The class boundaries are marked on the ___ of a histogram.","x-axis",["y-axis","both axes","origin"],"Frequencies are shown on the y-axis.","Section 12.1.2"),
+("For a histogram with unequal class sizes the height of each rectangle is:","frequency divided by class size",["frequency times class size","class size divided by frequency","frequency only"],"This gives the adjusted frequency.","Section 12.1.3"),
+("A frequency polygon is drawn by plotting the frequencies against the:","midpoints",["class limits","class boundaries only","ranges"],"The points are joined by straight lines.","Section 12.1.4"),
+("A discrete frequency distribution is formed when the data takes:","only some specific values",["all values in an interval","only negative values","only decimals"],"For example, the number of heads in coin tosses.","Review Exercise 12, Q1(i)"),
+("The measure of central tendency gives the:","middle or central value of a data set",["spread of the data","range of the data","largest value"],"Mean, median and mode are measures of central tendency.","Review Exercise 12, Q1(vi)"),
+("The arithmetic mean of a set of n values is:","sum of the values divided by n",["middle value","most frequent value","largest minus smallest"],"X-bar = Σx / n.","Section 12.2.1"),
+("The arithmetic mean of 64, 75, 81, 87, 90 is:","79.4",["75","81","77.4"],"Sum 397, 397/5 = 79.4.","Example 4"),
+("The arithmetic mean of 4, 6, 10, 12, 15, 20, 25, 28, 30 is:","16.67",["15","18","12"],"Sum 150, 150/9 ≈ 16.67.","Exercise 12.2, Q1(i)"),
+("If the mean of the five numbers 5, 7, 8, 9 and x is 7.5, then x equals:","8.5",["8","10","5.8"],"The total is 5 × 7.5 = 37.5, so 5 + 7 + 8 + 9 + x = 37.5 and x = 8.5.","Review Exercise 12, Q1(vii)"),
+("If the arithmetic mean of 45 numbers is 80, their sum is:","3600",["125","1800","80"],"Sum = 45 × 80 = 3600.","Exercise 12.2, Q7"),
+("The short formula for the mean of ungrouped data is X = A + ΣD/n, where D is:","x − A",["x + A","A − x","x/A"],"D is the deviation of x from the assumed mean A.","Section 12.2.1"),
+("The median is the _____ of data arranged in ascending or descending order.","middle value",["most frequent value","average of all values","largest value"],"Median divides the data into two equal parts.","Section 12.2.2"),
+("The median of 5, 8, 12, 13, 16, 18, 20 is:","13",["12","16","12.5"],"n = 7, the 4th value is 13.","Example 11"),
+("The median of the 12 heights 51, 52, 53, 54, 55, 56, 57, 58, 60, 61, 62, 63 is:","56.5",["56","57","55"],"(6th + 7th)/2 = (56 + 57)/2 = 56.5.","Exercise 12.2, Q2"),
+("The median of 110, 125, 122, 130, 124, 127 and 120 is:","124",["122","125","127"],"Arranged: 110, 120, 122, 124, 125, 127, 130; the 4th is 124.","Review Exercise 12, Q1(x)"),
+("The mode of the data 75, 76, 80, 80, 82, 82, 82, 85 is:","82",["80","85","81"],"82 occurs most often.","Example 15"),
+("The value that occurs most often in a data set is the:","mode",["mean","median","range"],"By definition.","Review Exercise 12, Q1(ix)"),
+("The mode of the data 2, 5, 8, 9, 0, 1, 3, 7 and 10 is:","no mode",["0","5","10"],"Every value occurs once.","Review Exercise 12, Q1(viii)"),
+]
+short=[
+("Define ungrouped data and grouped data.","Ungrouped (raw) data is not arranged in any systematic order. Grouped data is data arranged into classes or groups.","Section 12.1"),
+("The scores of 65 students are tabulated in the classes 24-28, 29-33, 34-38, 39-43, 44-48, 49-53 with frequencies 3, 6, 12, 23, 15, 6. Write the upper limit of the last class and the lower limit of the class 39-43.","Upper limit of the last class = 53; lower limit of 39-43 = 39.","Exercise 12.1, Q1(i), (ii)"),
+("For the same table find the number of students with scores between 24 and 43.","3 + 6 + 12 + 23 = 44 students.","Exercise 12.1, Q1(viii)"),
+("For the same table find the lower limit of the class whose frequency is 15, and the class with the minimum number of students.","The class 44-48 has frequency 15, so the lower limit is 44. The minimum frequency is 3 for the class 24-28.","Exercise 12.1, Q1(vi), (vii)"),
+("State the formula for the size of a class and find it when the greatest value is 136, the smallest is 30 and 10 classes are required.","Size = Range / number of classes = (136 − 30)/10 = 10.6 ≈ 11.","Section 12.1.1"),
+("Give the greatest and smallest values of the data 145, 152, 153, 156, 158, 160, 146, 152, 155, 159, 161, 163, 165, 147, 148, 151, 154, 156, 158, 160, 144, 167, 151, 150, 152, 149, 145, 153, 152, 155 and the class size for 8 classes.","Greatest = 167, smallest = 144, range = 23; 23/8 ≈ 2.9, so the class size is 3.","Exercise 12.1, Q2"),
+("Using the data of the previous question with classes 144-146, 147-149, …, write the frequencies of the last three classes.","159-161: 4, 162-164: 1, 165-167: 2.","Exercise 12.1, Q2"),
+("Find the class boundaries of the class 15-19.","Subtract 0.5 from the lower limit and add 0.5 to the upper limit: 14.5 - 19.5.","Example 1"),
+("Define a histogram and write what is plotted on its axes.","A histogram is a graph of adjacent rectangles drawn for a frequency distribution: class boundaries are marked on the x-axis and frequencies on the y-axis.","Section 12.1.2"),
+("How is the height of a rectangle found in a histogram with unequal class sizes? Give the height for the class 2-4 with frequency 7.","Height = frequency / class size. For 2-4: class size = 2, height = 7/2 = 3.5.","Example 2"),
+("Define a frequency polygon and the midpoint of a class.","A frequency polygon is a line graph in which frequencies are plotted against the class midpoints and joined by straight lines. Midpoint = (lower limit + upper limit)/2.","Section 12.1.4"),
+("Find the midpoints of the classes 45-49, 50-54 and 55-59.","47, 52 and 57.","Example 3"),
+("Find the arithmetic mean of 12, 18, 19, 0, −19, −18, −12.","Sum = 0, n = 7, so the mean = 0.","Exercise 12.2, Q1(ii)"),
+("Find the arithmetic mean of 8, 10, 12, 14, 16, 20, 22.","Sum = 102, n = 7, mean = 102/7 ≈ 14.57.","Exercise 12.2, Q1(iv)"),
+("Find the median of the earnings 88, 70, 72, 125, 115, 95, 81, 90, 95, 90 (rupees).","Arranged: 70, 72, 81, 88, 90, 90, 95, 95, 115, 125. n = 10, median = (90 + 90)/2 = 90.","Exercise 12.2, Q3"),
+("Find the mode of the earnings 88, 70, 72, 125, 115, 95, 81, 90, 95, 90.","90 and 95 each occur twice, so the data has two modes: 90 and 95.","Exercise 12.2, Q3"),
+("Find the mean, median and mode of 1, 4, 0, 7, 9.","Mean = 21/5 = 4.2; arranged 0, 1, 4, 7, 9 so median = 4; no value repeats so there is no mode.","Exercise 12.2, Q8"),
+("Find the median and the mode of the attendances 21, 15, 16, 18, 14, 17, 15, 12, 13, 11.","Arranged: 11, 12, 13, 14, 15, 15, 16, 17, 18, 21; median = (15 + 15)/2 = 15; mode = 15.","Exercise 12.2, Q10"),
+("Write the formula for the median of grouped data and name the symbols.","Median = l + (h/f)(n/2 − c), where l = lower boundary of the median class, h = class size, f = frequency of the median class, n = total frequency, c = cumulative frequency preceding the median class.","Section 12.2.2"),
+("Define weighted mean and write its formula.","Weighted mean is used when observations have different importance: X-bar(w) = Σwx / Σw, where w are the weights.","Section 12.2.4"),
+]
+assert len(short)==20
+long_=[
+("The weights (kg) of 30 students are 30, 33, 24, 21, 15, 39, 37, 44, 42, 33, 33, 28, 29, 32, 31, 28, 26, 32, 34, 35, 38, 36, 41, 30, 35, 41, 23, 26, 18, 34. Take 6 classes and prepare a frequency table with tally marks.","Range = 44 − 15 = 29; 29/6 ≈ 4.8 so class size 5. Classes and frequencies: 15-19: 2, 20-24: 3, 25-29: 5, 30-34: 10, 35-39: 6, 40-44: 4 (total 30). Class boundaries 14.5-19.5, 19.5-24.5 etc.; midpoints 17, 22, 27, 32, 37, 42 for the frequency polygon.","Exercise 12.1, Q3"),
+("The expenditures (Rs in hundred) are: 145, 152, 153, 156, 158, 160, 146, 152, 155, 159, 161, 163, 165, 147, 148, 151, 154, 156, 158, 160, 144, 167, 151, 150, 152, 149, 145, 153, 152, 155. Prepare a frequency distribution by the tally bar method with 8 classes. Also write the frequencies of the last three classes.","Range = 167 − 144 = 23, size 3. Classes (frequency): 144-146 (4), 147-149 (3), 150-152 (7), 153-155 (5), 156-158 (4), 159-161 (4), 162-164 (1), 165-167 (2); total 30. The last three classes have frequencies 4, 1 and 2.","Exercise 12.1, Q2"),
+("The marks of students grouped in classes 35-37, 38-44, 45-54, 55-61, 62-67, 68-72 have frequencies 2, 12, 16, 13, 9, 3. Write the class boundaries and the class sizes and explain how the histogram is drawn.","Class boundaries: 34.5-37.5, 37.5-44.5, 44.5-54.5, 54.5-61.5, 61.5-67.5, 67.5-72.5. Class sizes: 3, 7, 10, 7, 6, 5 (unequal). The height of each rectangle is frequency/class size: 2/3 ≈ 0.67, 12/7 ≈ 1.71, 16/10 = 1.6, 13/7 ≈ 1.86, 9/6 = 1.5, 3/5 = 0.6.","Exercise 12.1, Q7"),
+("Find the mean of the marks of 100 students: 30-35 (14), 35-40 (16), 40-45 (18), 45-50 (23), 50-55 (18), 55-60 (11).","Midpoints 32.5, 37.5, 42.5, 47.5, 52.5, 57.5. fx = 455, 600, 765, 1092.5, 945, 632.5; Σfx = 4490; Σf = 100. Mean = 4490/100 = 44.9 marks.","Example 6"),
+("The marks of English: classes 15-19, 20-24, 25-29, 30-34, 35-39 with frequencies 9, 18, 35, 17, 5. Find (i) the arithmetic mean (ii) the median.","(i) Midpoints 17, 22, 27, 32, 37: Σfx = 153 + 396 + 945 + 544 + 185 = 2223; Σf = 84; mean = 2223/84 ≈ 26.46. (ii) n/2 = 42; cumulative frequencies 9, 27, 62: median class 25-29 (boundaries 24.5-29.5), l = 24.5, h = 5, f = 35, c = 27. Median = 24.5 + (5/35)(42 − 27) = 24.5 + 2.14 ≈ 26.64.","Exercise 12.2, Q4"),
+("Find the median and the mode of the weights of 50 men: 110-114 (5), 115-119 (12), 120-124 (23), 125-129 (6), 130-134 (4). Also find the mode of the heights of 40 students: 48-50 (5), 50-52 (7), 52-54 (10), 54-56 (9), 56-58 (6), 58-60 (3).","Weights: boundaries 109.5-114.5 … ; cumulative frequencies 5, 17, 40, 46, 50. n/2 = 25 so median class 119.5-124.5: Median = 119.5 + (5/23)(25 − 17) = 119.5 + 1.74 = 121.24 kg. Heights: modal class 52-54, l = 52, fm = 10, f1 = 7, f2 = 9, h = 2: Mode = 52 + (3/(3 + 1)) × 2 = 53.5 inches.","Example 14 and Example 18"),
+("(i) Find the mean of the runs 40, 45, 50, 52, 50, 60, 56, 70 by the short formula taking A = 52.  (ii) The data 148, 145, 160, 157, 156, 160 is given. Show that mode > median > mean.","(i) D = −12, −7, −2, 0, −2, 8, 4, 18; ΣD = 7; mean = 52 + 7/8 = 52.875 ≈ 52.88.\n(ii) Mean = 926/6 ≈ 154.33. Arranged: 145, 148, 156, 157, 160, 160; median = (156 + 157)/2 = 156.5; mode = 160. So 160 > 156.5 > 154.33.","Example 7 and Exercise 12.2, Q9"),
+("(i) For the classes 20-24 … 45-49 define the class boundaries of the 5th class (40-44), all lower class boundaries and the midpoints.  (ii) A toy factory data: classes 10-20, 20-30, 30-40, 40-50, 50-60 with frequencies 15, 28, 45, 29, 20. Find the mean, median and modal class.","(i) The 5th class has boundaries 39.5-44.5 so its upper boundary is 44.5. Lower boundaries for 20-24, 25-29, 30-34, 35-39, 40-44, 45-49: 19.5, 24.5, 29.5, 34.5, 39.5, 44.5. Midpoints: 22, 27, 32, 37, 42, 47.\n(ii) Mean = 4905/137 ≈ 35.8. n/2 = 68.5, median class 30-40: 30 + (10/45)(68.5 − 43) ≈ 35.67. The modal class is 30-40.","Review Exercise 12, Q5 and Example 21"),
+]
+assert len(long_)==8
+write(12,"Information Handling",M,short,long_,mcq_count=len(M))
