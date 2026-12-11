@@ -380,3 +380,11 @@ table.t{width:100%;border-collapse:collapse}
 .chap-row .acts{display:flex;gap:8px;flex-wrap:wrap}
 .chap .url{display:block;font-size:.88rem;word-break:break-all}
 .chap>label{padding-bottom:16px}
+
+/* demo login box – simple v3 */
+.demo{text-align:center;padding:14px 16px}
+.demo-t{font-weight:800;color:var(--navy);margin-bottom:8px}
+.demo-l{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:6px;text-align:left}
+.demo-l span{color:var(--muted);font-size:.82rem;font-weight:700}
+.demo-l code{background:none;border:0;padding:0;font-size:.92rem;color:var(--navy);font-weight:600;word-break:break-all;text-align:right}
+.demo .btn{margin-top:6px;width:100%}

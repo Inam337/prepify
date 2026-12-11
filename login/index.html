@@ -50,9 +50,8 @@
   var D = window.PREPIFY_CONFIG && PREPIFY_CONFIG.demo;
   if (D && D.show) {
     var box = $("demo"); box.hidden = false;
-    box.innerHTML = '<b>Login details</b>' + [["Student", D.student]].map(function (r) {
-      return '<div class="demo-row"><span class="tag ' + (r[0] === "Admin" ? "gold" : "live") + '">' + r[0] + '</span><dl><dt>Username</dt><dd><code>' + App.esc(r[1].email) + '</code></dd><dt>Password</dt><dd><code>' + App.esc(r[1].password) + '</code></dd></dl><button type="button" class="btn btn-outline btn-sm" data-u="' + App.esc(r[1].email) + '" data-p="' + App.esc(r[1].password) + '">Use</button></div>';
-    }).join("");
+    var r = D.student;
+    box.innerHTML = '<div class="demo-t">Demo login</div><div class="demo-l"><span>Email</span><code>' + App.esc(r.email) + '</code></div><div class="demo-l"><span>Password</span><code>' + App.esc(r.password) + '</code></div><button type="button" class="btn btn-outline btn-sm" data-u="' + App.esc(r.email) + '" data-p="' + App.esc(r.password) + '">Fill in for me</button>';
     box.onclick = function (e) { var b = e.target.closest("button"); if (!b) return; show(false); $("in-email").value = b.dataset.u; $("in-pass").value = b.dataset.p; };
   }
   if (App.Auth.user()) go();

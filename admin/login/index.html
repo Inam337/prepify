@@ -34,7 +34,7 @@
   var D = window.PREPIFY_CONFIG && PREPIFY_CONFIG.demo;
   if (D && D.show && D.admin) {
     var box = $("demo"); box.hidden = false;
-    box.innerHTML = '<b>Admin login details</b><div class="demo-row"><span class="tag gold">Admin</span><dl><dt>Username</dt><dd><code>' + App.esc(D.admin.email) + '</code></dd><dt>Password</dt><dd><code>' + App.esc(D.admin.password) + '</code></dd></dl><button type="button" class="btn btn-outline btn-sm" id="use">Use</button></div>';
+    box.innerHTML = '<div class="demo-t">Admin login</div><div class="demo-l"><span>Email</span><code>' + App.esc(D.admin.email) + '</code></div><div class="demo-l"><span>Password</span><code>' + App.esc(D.admin.password) + '</code></div><button type="button" class="btn btn-outline btn-sm" id="use">Fill in for me</button>';
     $("use").onclick = function () { $("em").value = D.admin.email; $("pw").value = D.admin.password; };
   }
   $("f").onsubmit = function (e) {
