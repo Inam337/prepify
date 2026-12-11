@@ -709,3 +709,25 @@ body{background:#fafafa;color:var(--ink)}
 .card.subj.live[class*=" k"] .btn-primary{background:#fff!important;color:#111!important}
 .card.subj.live[class*=" k"] .btn-outline{color:#fff!important;border-color:rgba(255,255,255,.6)!important}
 .card.subj.live[class*=" k"] .btn-outline:hover{background:#fff!important;color:#111!important}
+
+/* ===== theme v6: brown gradient buttons, dark text on secondary buttons, aligned admin link column, themed logo ===== */
+:root{--grad-btn:linear-gradient(to right,#9a8478,#1e130c)}
+.btn-primary,.nav a.btn-primary,.nav a.active,.tab.on,.card.subj[class*=" k"] .btn-primary{background:#1e130c;background:-webkit-linear-gradient(to right,#9a8478,#1e130c);background:linear-gradient(to right,#9a8478,#1e130c)!important;color:#fff!important;border-color:#1e130c!important}
+.btn-primary:hover{filter:brightness(1.12)}
+/* secondary buttons: light face, black text by default */
+.btn-outline,.btn-gold,.nav a.btn-outline,.hero .btn-outline,.hero .btn-gold,.card.subj[class*=" k"] .btn-outline,.card.subj.live[class*=" k"] .btn-outline,.card.subj.live[class*=" k"] .btn-primary,.ft-cta .btn,.site-footer .btn{background:#fff!important;color:#000!important;border:1.5px solid #d9cfc9!important;text-decoration:none}
+.btn-outline:hover,.btn-gold:hover,.hero .btn-outline:hover,.hero .btn-gold:hover,.nav a.btn-outline:hover,.card.subj[class*=" k"] .btn-outline:hover,.card.subj.live[class*=" k"] .btn-outline:hover,.ft-cta .btn:hover,.site-footer .btn:hover{background:#1e130c;background:linear-gradient(to right,#9a8478,#1e130c)!important;color:#fff!important;border-color:#1e130c!important}
+.page-head a.btn,.page-head a.btn-primary{color:#000!important;background:#fff!important}
+.avatar{background:linear-gradient(to right,#9a8478,#1e130c)!important}
+.t.adm .cp{background:#fff;color:#000}
+.t.adm .cp:hover{background:linear-gradient(to right,#9a8478,#1e130c);color:#fff;border-color:#1e130c}
+/* admin form-link column: link left, Copy button pinned right, same width every row */
+.t.adm td.lk,.t.adm th:nth-child(4){width:360px;min-width:300px}
+.t.adm .lkc{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.t.adm .lkc .url{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0}
+.t.adm .lkc .cp{flex:0 0 auto;margin-left:auto}
+.t.adm td,.t.adm th{vertical-align:middle}
+/* logo follows the theme */
+.brand img,.auth-card .logo{mix-blend-mode:normal}
+.ft-logo{background:transparent;padding:0;border-radius:0}
+.ft-logo img{height:48px}

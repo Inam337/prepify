@@ -21,8 +21,8 @@ def write(n,title,M,short,long_,mcq_count=30):
     from docx import Document
     doc=Document(); doc.add_heading('9th Maths - Chapter %d: %s (BISERWP)'%(n,title),1)
     for i,q in enumerate(qs,1):
-        doc.add_paragraph('%d. %s'%(i,q['q']))
-        for j,o in enumerate(q['o']): doc.add_paragraph('%s) %s'%("abcd"[j],o))
+        for t in ['%d. %s'%(i,q['q'])]+['%s) %s'%("abcd"[j],o) for j,o in enumerate(q['o'])]:
+            doc.add_paragraph(t).paragraph_format.keep_with_next=True   # never split a question across a page break (breaks Forms import)
         doc.add_paragraph('Answer: %s'%"abcd"[q['a']])
     doc.save("docs/maths/mcqs/ch%02d_forms_import.docx"%n)
     print("ch%02d data ok"%n,dict(Counter(q["a"] for q in qs)))

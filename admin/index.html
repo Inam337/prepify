@@ -52,7 +52,7 @@
         s.chapters.forEach(function (c) {
           var dl = function (href) { return href ? '<a class="dl" href="../' + href + '" download>⬇ PDF</a>' : '<span class="dash">–</span>'; };
           h += '<tr><td><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td>" +
-            '<td class="lk"><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form.replace("https://", "")) + '</a> <button type="button" class="cp copy" data-u="' + App.esc(c.form) + '">Copy</button></td>' +
+            '<td class="lk"><div class="lkc"><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form.replace("https://", "")) + '</a><button type="button" class="cp copy" data-u="' + App.esc(c.form) + '">Copy</button></div></td>' +
             "<td>" + dl(c.paper) + "</td><td>" + dl(c.key) + "</td><td>" + dl(c.subj) + "</td><td>" + dl(c.subjKey) + "</td></tr>";
         });
         h += "</tbody></table></div>";

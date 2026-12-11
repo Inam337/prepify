@@ -105,7 +105,7 @@
     var h = document.getElementById("site-header");
     if (!h) return;
     h.className = "site-header";
-    h.innerHTML = '<div class="container"><a class="brand" href="' + ROOT + '"><img src="' + ROOT + 'assets/img/logo-full.png" alt="Prepify"></a>' +
+    h.innerHTML = '<div class="container"><a class="brand" href="' + ROOT + '"><img src="' + ROOT + 'assets/img/logo-full-brown.png" alt="Prepify"></a>' +
       '<div class="hdr-right">' + profile + '<button class="menu-toggle" aria-label="Menu" aria-expanded="false" id="mt">☰</button></div><nav class="nav" id="nav">' + nav + "</nav></div>";
     var mt = document.getElementById("mt");
     mt.onclick = function () { var o = document.getElementById("nav").classList.toggle("open"); mt.setAttribute("aria-expanded", o); };
@@ -129,7 +129,7 @@
     f.innerHTML =
       '<div class="ft-wave"></div>' +
       '<div class="container ft-grid">' +
-        '<div class="ft-brand"><span class="ft-logo"><img src="' + ROOT + 'assets/img/logo-full.png" alt="Prepify"></span>' +
+        '<div class="ft-brand"><span class="ft-logo"><img src="' + ROOT + 'assets/img/logo-full-light.png" alt="Prepify"></span>' +
           '<p>Chapter-wise MCQ tests, printable board-style papers and books for 9th and 10th class.</p>' +
           '<div class="ft-badges"><span>9th Class</span><span>10th Class</span><span>BISE Rawalpindi pattern</span></div></div>' +
         '<div><h4>Explore</h4><a href="' + ROOT + '">Home</a><a href="' + ROOT + my[0] + '">' + my[1] + '</a>' + (u ? '<a href="' + ROOT + 'books/">Books</a>' : "") + (u ? "" : '<a href="' + ROOT + 'login/#signup">Create account</a>') + '</div>' +
