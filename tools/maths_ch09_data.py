@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""Maths 9, Unit 9: Similar Figures (excluded: Ex9.1 Q8,9; Ex9.2 Q5,8; all 9.4 + Ex9.4; Review Q1(iv,vi-x),Q2,Q4,Q7-9)"""
+import sys; sys.path.insert(0,'tools')
+from maths_common import write
+M=[
+("Two polygons are similar if their corresponding angles are equal and their corresponding sides are:","proportional",["equal","parallel","perpendicular"],"Similar figures have the same shape; corresponding sides are in the same ratio.","Section 9.1"),
+("The symbol used for similarity is:","~",["≅","≈","∥"],"The similarity symbol is ~.","Section 9.1.1"),
+("If two angles of a triangle are congruent to two angles of another triangle, then:","the triangles are similar",["the triangles are congruent","the triangles have equal areas","the triangles are equilateral"],"The third angles are then also equal, so the triangles are similar (AAA).","Section 9.1.1"),
+("Two triangles are similar if the ratio of two corresponding sides and the included angle are:","equal",["unequal","supplementary","complementary"],"This is the SAS similarity criterion.","Section 9.1.1(ii)"),
+("If all three pairs of corresponding sides of two triangles are in the same ratio, the triangles are:","similar",["congruent","right-angled","isosceles"],"This is the SSS similarity criterion.","Section 9.1.1(iii)"),
+("All equilateral triangles are:","similar to each other",["congruent to each other","right-angled","scalene"],"They all have angles 60°, 60°, 60° and proportional sides.","Section 9.1"),
+("If AB is parallel to CD in the figure of two intersecting lines at O, then triangles OAB and ODC are:","similar",["congruent","equal in area","isosceles"],"Vertically opposite and alternate angles are equal, so all three angles correspond.","Example 1"),
+("Triangles ABC and DEF are similar with AB = 12 cm, DE = 6 cm and AC = 20 cm. Then DF is:","10 cm",["5 cm","12 cm","40 cm"],"Scale factor DE/AB = 1/2 so DF = 20 × 1/2 = 10 cm.","Exercise 9.1, Q3"),
+("In triangles ABC and DEF the sides are 6, 9, 12 and 10.5, 15.75, 21. The ratio of corresponding sides is:","4 : 7",["2 : 3","3 : 4","1 : 2"],"6/10.5 = 9/15.75 = 12/21 = 4/7.","Exercise 9.1, Q2"),
+("A man 1.8 m tall casts a shadow of 0.9 m. A pole casting a shadow of 3 m at the same time has height:","6 m",["1.5 m","5.4 m","4 m"],"Heights are proportional to shadows: h/3 = 1.8/0.9 so h = 6 m.","Exercise 9.1, Q6"),
+("In a similarity the ratio of corresponding lengths is called the:","scale factor",["gradient","altitude","tangent"],"If one length is k times the other, k is the scale factor.","Section 9.2"),
+("The ratio of the areas of two similar figures is equal to:","the square of the ratio of corresponding lengths",["the ratio of corresponding lengths","the cube of the ratio of corresponding lengths","the sum of corresponding lengths"],"A1/A2 = (l1/l2)².","Section 9.2"),
+("If the ratio of corresponding lengths of two similar figures is 1 : 3, the ratio of their areas is:","1 : 9",["1 : 3","1 : 6","1 : 27"],"(1/3)² = 1/9.","Exercise 9.2, Q1(i)"),
+("If the ratio of corresponding lengths is 3 : 4, the ratio of areas is:","9 : 16",["3 : 4","6 : 8","27 : 64"],"(3/4)² = 9/16.","Exercise 9.2, Q1(ii)"),
+("If the ratio of corresponding lengths is 2 : 7, the ratio of areas is:","4 : 49",["2 : 7","4 : 7","8 : 343"],"(2/7)² = 4/49.","Exercise 9.2, Q1(iii)"),
+("Two similar triangles have scale factor k = 3. If the smaller has area 50 cm², the larger has area:","450 cm²",["150 cm²","300 cm²","1350 cm²"],"Area scales by k² = 9: 50 × 9 = 450.","Exercise 9.2, Q4"),
+("The areas of two similar triangles are 16 cm² and 25 cm². The ratio of a pair of corresponding sides is:","4 : 5",["16 : 25","2 : 3","5 : 4"],"The ratio of sides is the square root of the ratio of areas: 4/5.","Exercise 9.2, Q6"),
+("The areas of two similar triangles are 144 cm² and 81 cm². If the base of the larger is 30 cm, the base of the smaller is:","22.5 cm",["20 cm","24 cm","16.9 cm"],"Sides ratio = 12/9 = 4/3, so 30 × 3/4 = 22.5 cm.","Exercise 9.2, Q7"),
+("Each side of a larger heptagon is 1.7 times the side of a smaller similar heptagon of area 100 cm². The area of the larger heptagon is:","289 cm²",["170 cm²","17 cm²","491.3 cm²"],"100 × (1.7)² = 100 × 2.89 = 289.","Exercise 9.2, Q8"),
+("Two polygons are similar with ratio of corresponding sides 5 : 3 and the smaller area is 54 cm². The larger area is:","150 cm²",["90 cm²","162 cm²","250 cm²"],"54 × 25/9 = 150.","Example 7"),
+("The ratio of the volumes of two similar solids equals:","the cube of the ratio of corresponding lengths",["the square of the ratio of corresponding lengths","the ratio of corresponding lengths","the sum of corresponding lengths"],"V1/V2 = (l1/l2)³.","Section 9.3"),
+("The radii of two spheres are in the ratio 3 : 4. The ratio of their volumes is:","27 : 64",["9 : 16","3 : 4","81 : 256"],"(3/4)³ = 27/64.","Exercise 9.3, Q1"),
+("Two regular tetrahedrons have volumes in the ratio 8 : 27. The ratio of their sides is:","2 : 3",["8 : 27","4 : 9","3 : 2"],"Cube root of 8/27 is 2/3.","Exercise 9.3, Q2"),
+("The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their heights is:","4 : 5",["16 : 25","8 : 5","64 : 125"],"Cube root of 64/125 is 4/5.","Exercise 9.3, Q3(i)"),
+("The volumes of two similar right cones are in the ratio 64 to 125, so the ratio of their base areas is:","16 : 25",["4 : 5","64 : 125","8 : 25"],"Base areas are in the ratio of the squares of lengths: (4/5)² = 16/25.","Exercise 9.3, Q3(ii)"),
+("The ratio of the masses of two similar solids of the same material equals the ratio of their:","volumes",["areas","heights","surface perimeters"],"Mass is proportional to volume.","Section 9.3"),
+("A sack of rice of height 60 cm has mass 50 kg. A similar sack of height 90 cm has mass:","168.75 kg",["75 kg","112.5 kg","225 kg"],"50 × (90/60)³ = 50 × 27/8 = 168.75 kg.","Example 11"),
+("If the corresponding lengths of two similar solids are in the ratio 2 to 3, the ratio of their volumes is:","8 : 27",["2 : 3","4 : 9","6 : 9"],"(2/3)³ = 8/27.","Section 9.3"),
+("If the volumes of two similar solids are 125 cm³ and 27 cm³, the ratio of their corresponding heights is:","5 : 3",["3 : 5","25 : 9","9 : 25"],"Cube root of 125/27 is 5/3.","Review Exercise 9, Q1(iii)"),
+("A parallelogram of area 64 cm² is similar to one of area 144 cm². If a side of the smaller is 8 cm, the corresponding side of the larger is:","12 cm",["10 cm","16 cm","18 cm"],"Side ratio = 8/12 = 2/3, so 8 × 3/2 = 12 cm.","Review Exercise 9, Q1(v)"),
+]
+short=[
+("Define similar polygons.","Two polygons are similar if their corresponding angles are equal and their corresponding sides are proportional.","Section 9.1"),
+("State the three conditions that make two triangles similar.","(i) Corresponding angles are equal (AAA). (ii) Two corresponding sides are proportional and the included angles are equal (SAS). (iii) All three pairs of corresponding sides are proportional (SSS).","Section 9.1.1"),
+("In triangles ABC and DEF, AB = 6 cm, BC = 9 cm, CA = 12 cm and DE = 10.5 cm, EF = 15.75 cm, FD = 21 cm. Prove they are similar.","6/10.5 = 4/7, 9/15.75 = 4/7, 12/21 = 4/7. The three ratios are equal, so the triangles are similar (SSS).","Exercise 9.1, Q2"),
+("△ABC ~ △DEF with AB = 12 cm, AC = 20 cm, BC = 16 cm and DE = 6 cm. Find DF and EF.","Scale factor = 6/12 = 1/2. DF = 20 × 1/2 = 10 cm and EF = 16 × 1/2 = 8 cm.","Exercise 9.1, Q3"),
+("A man 1.8 m tall casts a shadow 0.76 m long. Find the height of a pole casting a 3 m shadow at the same time.","h/3 = 1.8/0.76, so h = 5.4/0.76 ≈ 7.1 m.","Exercise 9.1, Q6"),
+("In an isosceles trapezoid ABCD with AB ∥ CD, the diagonals meet at E. If AB = 8 cm, CD = 4 cm and AE = 3 cm, find CE.","△ABE ~ △CDE, so AE/CE = AB/CD = 2. Hence CE = 3/2 = 1.5 cm.","Exercise 9.1, Q8"),
+("The perimeter of a regular octagon is 48 cm. A second octagon has sides 1.2 times as long. Find its side.","First side = 48/8 = 6 cm. Second side = 6 × 1.2 = 7.2 cm.","Example 5"),
+("State the relation between the ratio of areas and the ratio of corresponding lengths of similar figures.","A1/A2 = (l1/l2)², i.e. the ratio of areas equals the square of the ratio of corresponding lengths.","Section 9.2"),
+("Find the ratio of the areas of similar figures if their corresponding lengths are in the ratio 8 : 9.","(8/9)² = 64/81, i.e. 64 : 81.","Exercise 9.2, Q1(iv)"),
+("Find the ratio of the areas of similar figures if their corresponding lengths are in the ratio 6 : 5.","(6/5)² = 36/25, i.e. 36 : 25.","Exercise 9.2, Q1(v)"),
+("In △ABC, DE ∥ BC with D on AB, AB = 6 cm and BD = 4 cm. If the area of △ABC is 36 cm², find the area of △ADE.","AD = 2 cm, so AD/AB = 1/3 and area ratio = 1/9. Area of △ADE = 36/9 = 4 cm².","Exercise 9.2, Q3(a)"),
+("In △ABC, DE ∥ BC, area of △ABC = 36 cm² and area of △ADE = 4 cm². Find the area of trapezium BCED.","Area of trapezium BCED = 36 − 4 = 32 cm².","Exercise 9.2, Q3(b)"),
+("The areas of two similar triangles are 16 cm² and 25 cm². Find the ratio of a pair of corresponding sides.","The sides are in the ratio √16 : √25 = 4 : 5.","Exercise 9.2, Q6"),
+("State the relation between the volumes of two similar solids and the ratio of their corresponding lengths.","V1/V2 = (l1/l2)³: the ratio of volumes equals the cube of the ratio of corresponding lengths.","Section 9.3"),
+("The radii of two spheres are in the ratio 3 : 4. Find the ratio of their volumes.","(3/4)³ = 27/64, i.e. 27 : 64.","Exercise 9.3, Q1"),
+("Two regular tetrahedrons have volumes in the ratio 8 : 27. Find the ratio of their sides.","Sides ratio = ∛8 : ∛27 = 2 : 3.","Exercise 9.3, Q2"),
+("The volumes of two similar right cones are in the ratio 64 : 125. Find the ratio of their base areas.","Length ratio = 4 : 5, so base areas are in the ratio 16 : 25.","Exercise 9.3, Q3(ii)"),
+("Two similar solids have masses w1, w2 and volumes V1, V2. Write the relation between them and one use of it.","V1/V2 = w1/w2 because mass is proportional to volume. It gives the mass of a similar solid from its length ratio: w1/w2 = (l1/l2)³.","Section 9.3"),
+("Two similar bottles are such that one is twice as high as the other. Find the ratio of their surface areas and capacities.","Length ratio 2 : 1, so surface areas 4 : 1 and capacities 8 : 1.","Review Exercise 9, Q3"),
+("The mass of a sack of rice of height 60 cm is 50 kg. Find the mass of a similar sack of height 90 cm.","50 × (90/60)³ = 50 × 27/8 = 168.75 kg.","Example 11"),
+]
+assert len(short)==20
+long_=[
+("Prove that the triangles ABC and DEF with sides AB = 6 cm, BC = 9 cm, CA = 12 cm and DE = 10.5 cm, EF = 15.75 cm, FD = 21 cm are similar.","AB/DE = 6/10.5 = 4/7; BC/EF = 9/15.75 = 4/7; CA/FD = 12/21 = 4/7. All three ratios of corresponding sides are equal, so △ABC ~ △DEF.","Exercise 9.1, Q2"),
+("(i) △ABC ~ △DEF with AB = 12 cm, AC = 20 cm, BC = 16 cm and DE = 6 cm: find DF and EF.  (ii) A man 1.8 m tall casts a shadow of 0.76 m. Find the height of a pole casting a 3 m shadow.","(i) k = DE/AB = 1/2: DF = 10 cm, EF = 8 cm.\n(ii) Height/3 = 1.8/0.76, so the height = 5.4/0.76 ≈ 7.1 m.","Exercise 9.1, Q3 and Q6"),
+("(i) In quadrilateral ABCD: AB = 5, BC = 8, CD = 10, AD = 12 cm, ∠A = 90°, ∠B = 120°, ∠C = 90°. In EFGH: EF = 10, FG = 16, GH = 20, EH = 24 cm, ∠E = 90°, ∠F = 120°, ∠H = 60°. Prove ABCD ~ EFGH.  (ii) In trapezoid ABCD with AB ∥ CD, AB = 8 cm, CD = 4 cm and AE = 3 cm (E the intersection of diagonals), find CE.","(i) ∠D = 360° − 300° = 60° and ∠G = 360° − 270° = 90°, so the angles correspond: A=E, B=F, C=G, D=H. Ratios: 5/10 = 8/16 = 10/20 = 12/24 = 1/2. Angles equal and sides proportional, so ABCD ~ EFGH.\n(ii) △ABE ~ △CDE, so AE/CE = AB/CD = 2 and CE = 1.5 cm.","Example 3 and Exercise 9.1, Q8"),
+("(i) Find the ratio of areas of similar figures when the corresponding lengths are in the ratio 1 : 3, 3 : 4 and 2 : 7.  (ii) If the area of △ABC is 50 cm² and △DEF has scale factor k = 3 to it, find the area of △DEF.  (iii) A larger heptagon has each side 1.7 times that of a smaller similar heptagon of area 100 cm². Find its area.","(i) 1 : 9, 9 : 16 and 4 : 49.\n(ii) 50 × 3² = 450 cm².\n(iii) 100 × (1.7)² = 289 cm².","Exercise 9.2, Q1, Q4 and Q8"),
+("(i) In △ABC, DE ∥ BC, AB = 6 cm and BD = 4 cm. If area of △ABC = 36 cm², find the area of △ADE and of trapezium BCED.  (ii) The areas of two similar triangles are 144 cm² and 81 cm². If the base of the larger is 30 cm, find the base of the smaller.","(i) AD = 2 cm, so △ADE ~ △ABC with ratio 1/3 and area ratio 1/9. Area △ADE = 4 cm²; trapezium = 36 − 4 = 32 cm².\n(ii) Side ratio = 12 : 9 = 4 : 3. Smaller base = 30 × 3/4 = 22.5 cm.","Exercise 9.2, Q3 and Q7"),
+("(i) The radii of two spheres are in the ratio 3 : 4. Find the ratio of their volumes.  (ii) Two regular tetrahedrons have volumes in the ratio 8 : 27. Find the ratio of their sides.  (iii) Two right cones have volumes in the ratio 64 : 125. Find the ratio of their heights and of their base areas.","(i) (3/4)³ = 27/64, i.e. 27 : 64.\n(ii) ∛(8/27) = 2/3, i.e. 2 : 3.\n(iii) Heights 4 : 5; base areas (4/5)² = 16 : 25.","Exercise 9.3, Q1, Q2 and Q3"),
+("(i) The ratio of corresponding lengths of two similar conical cans is 3 : 2. The larger has surface area 96 m². Find the surface area of the smaller. (ii) The smaller can has volume 240 m³. Find the volume of the larger.  (iii) Two similar water tanks have heights in the ratio 5 : 3. The larger has surface area 250 m² and the smaller has volume 270 m³. Find the surface area of the smaller and the volume of the larger.","(i) 96 × (2/3)² = 96 × 4/9 = 128/3 ≈ 42.67 m².\n(ii) 240 × (3/2)³ = 240 × 27/8 = 810 m³.\n(iii) Surface area of smaller = 250 × 9/25 = 90 m². Volume of larger = 270 × 125/27 = 1250 m³.","Exercise 9.3, Q5 and Q6"),
+("(i) Three similar jugs have heights 8 cm, 12 cm and 16 cm. If the smallest holds 1/2 litre, find the capacities of the other two.  (ii) Three similar glasses have heights 7.5 cm, 9 cm and 10.5 cm. If the tallest holds 343 ml, find the capacities of the other two.","(i) 12 cm jug: 0.5 × (12/8)³ = 0.5 × 27/8 = 1.6875 litres. 16 cm jug: 0.5 × 2³ = 4 litres.\n(ii) 9 cm glass: 343 × (9/10.5)³ = 343 × (6/7)³ = 216 ml. 7.5 cm glass: 343 × (5/7)³ = 125 ml.","Review Exercise 9, Q5 and Q6"),
+]
+assert len(long_)==8
+write(9,"Similar Figures",M,short,long_,mcq_count=len(M))

@@ -9,3 +9,4 @@
 | 5 | Linear Equations and Inequalities | 30 | https://forms.cloud.microsoft/r/UZSp6nwgbV |
 | 6 | Trigonometry | 30 | https://forms.cloud.microsoft/r/XkWD6WEnjD |
 | 7 | Coordinate Geometry | 30 | https://forms.cloud.microsoft/r/ZpJd6thAyC |
+| 9 | Similar Figures | 30 | https://forms.cloud.microsoft/r/VUGUtxVw7t |
