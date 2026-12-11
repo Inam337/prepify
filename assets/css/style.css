@@ -850,3 +850,19 @@ details.acc .acc-b h3{margin-top:18px}
 .p-caret{display:inline-flex;font-size:inherit;opacity:.85}
 .p-caret .fi{transition:transform .2s}
 .p-caret .fi{width:16px;height:16px}
+
+/* admin stat cards: black text on light theme tints */
+.card.stat{color:#000;box-shadow:0 4px 14px rgba(25,10,5,.08);border:1px solid rgba(25,10,5,.1)}
+.card.stat h3,.card.stat p{color:#000;opacity:1}
+.card.stat p{font-weight:700}
+.card.stat::after{background:rgba(25,10,5,.06)}
+.card.stat.st1{background:linear-gradient(135deg,#f1e6df,#e3d0c5);border-left:6px solid #190A05}
+.card.stat.st2{background:linear-gradient(135deg,#f8e1de,#efc3bd);border-left:6px solid #870000}
+.card.stat.st3{background:linear-gradient(135deg,#ece4df,#d9c8bf);border-left:6px solid #9a8478;color:#000}
+.card.stat.st3::after{background:rgba(25,10,5,.06)}
+.card.stat.st1{background:linear-gradient(135deg,#f1e6df,#e3d0c5)!important}
+.card.stat.st2{background:linear-gradient(135deg,#f8e1de,#efc3bd)!important}
+.card.stat.st3{background:linear-gradient(135deg,#ece4df,#d9c8bf)!important}
+.section:not(.alt) .grid.c3 > .card.stat.st1:not(.subj){background:linear-gradient(135deg,#f1e6df,#e3d0c5)!important}
+.section:not(.alt) .grid.c3 > .card.stat.st2:not(.subj){background:linear-gradient(135deg,#f8e1de,#efc3bd)!important}
+.section:not(.alt) .grid.c3 > .card.stat.st3:not(.subj){background:linear-gradient(135deg,#ece4df,#d9c8bf)!important}
