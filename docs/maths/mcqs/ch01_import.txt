@@ -1,0 +1,210 @@
+1. A number that can be written in the form p/q, where p and q are integers and q ≠ 0, is called a:
+A. irrational number
+B. whole number
+C. rational number
+D. natural number
+Answer: C
+
+2. The decimal form of 1/8 is 0.125. It is a:
+A. terminating decimal
+B. non-terminating recurring decimal
+C. non-terminating non-recurring decimal
+D. irrational number
+Answer: A
+
+3. 0.333… (3 repeats infinitely) is a:
+A. terminating decimal
+B. non-terminating non-recurring decimal
+C. irrational number
+D. non-terminating recurring decimal (a rational number)
+Answer: D
+
+4. Which of the following is an irrational number?
+A. 0.35
+B. 3.36788542… (non-terminating, non-recurring)
+C. 0.444…
+D. 3.555…
+Answer: B
+
+5. The set of real numbers R is equal to:
+A. Q ∪ Q′ (union of rational and irrational numbers)
+B. Q ∩ Q′
+C. Q only
+D. Q′ only
+Answer: A
+
+6. The sum of a rational number and an irrational number is always:
+A. rational
+B. an integer
+C. zero
+D. irrational
+Answer: D
+
+7. The product of a non-zero rational number and an irrational number is:
+A. rational
+B. irrational
+C. a natural number
+D. a whole number
+Answer: B
+
+8. The recurring decimal 0.555… (5 repeating) expressed as p/q is:
+A. 5/10
+B. 1/2
+C. 5/9
+D. 55/100
+Answer: C
+
+9. A rational number between 2 and 3 is:
+A. 7/2
+B. 1/2
+C. 6
+D. 5/2
+Answer: D
+
+10. The additive identity of real numbers is:
+A. 1
+B. 0
+C. −1
+D. there is none
+Answer: B
+
+11. The multiplicative inverse of 2/5 is:
+A. −2/5
+B. −5/2
+C. 5/2
+D. 0
+Answer: C
+
+12. Which real number has no multiplicative inverse?
+A. 0
+B. 1
+C. −1
+D. 10
+Answer: A
+
+13. a(b + c) = ab + ac is called the:
+A. right distributive property of multiplication over addition
+B. left distributive property of multiplication over addition
+C. associative property of multiplication
+D. commutative property of addition
+Answer: B
+
+14. √2 + √3 = √3 + √2 is an example of the:
+A. associative property w.r.t. addition
+B. closure property
+C. commutative property w.r.t. addition
+D. additive inverse property
+Answer: C
+
+15. If a > b and c < 0, then:
+A. ac < bc
+B. ac > bc
+C. ac = bc
+D. a + c = b + c
+Answer: A
+
+16. The product a^m × a^n is equal to:
+A. a^(mn)
+B. a^(m−n)
+C. a^m + a^n
+D. a^(m+n)
+Answer: D
+
+17. The value of 8^(2/3) is:
+A. 16/3
+B. 2
+C. 4
+D. 8
+Answer: C
+
+18. An irrational radical with a rational radicand is called a:
+A. surd
+B. monomial
+C. binomial
+D. conjugate
+Answer: A
+
+19. The conjugate of the surd √5 + √2 is:
+A. √2 − √5
+B. −√5 − √2
+C. √5 × √2
+D. √5 − √2
+Answer: D
+
+20. 3/(√5 + √2) is equal to:
+A. √5 + √2
+B. √5 − √2
+C. 3(√5 − √2)
+D. (√5 + √2)/3
+Answer: B
+
+21. The number √7 is:
+A. an irrational number
+B. an integer
+C. a rational number
+D. a natural number
+Answer: A
+
+22. Both π and e belong to the set of:
+A. natural numbers
+B. integers
+C. rational numbers
+D. irrational numbers
+Answer: D
+
+23. The square root of a natural number which is not a perfect square is:
+A. a rational number
+B. an irrational number
+C. a natural number
+D. an integer
+Answer: B
+
+24. The number √3 + √5 is:
+A. a whole number
+B. an integer
+C. an irrational number
+D. a rational number
+Answer: C
+
+25. For all x ∈ R, x = x is called the:
+A. transitive property
+B. symmetric property
+C. trichotomy property
+D. reflexive property
+Answer: D
+
+26. For a, b, c ∈ R, the statement a > b and b > c ⇒ a > c is called the:
+A. trichotomy property
+B. transitive property
+C. additive property
+D. multiplicative property
+Answer: B
+
+27. If 2^x × 8^x = 64, then the value of x is:
+A. 3/4
+B. 5/6
+C. 3/2
+D. 2/3
+Answer: C
+
+28. For a, b ∈ R, the statement a = b ⇒ b = a is called the:
+A. symmetric property
+B. reflexive property
+C. transitive property
+D. additive property
+Answer: A
+
+29. The sum √75 + √27 is equal to:
+A. √102
+B. 8√3
+C. 9√3
+D. 5√3
+Answer: B
+
+30. The product (3 + √5)(3 − √5) is a:
+A. prime number
+B. odd number
+C. rational number
+D. irrational number
+Answer: C
+

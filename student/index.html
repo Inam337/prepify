@@ -6,6 +6,8 @@
 <title>My Page – Prepify</title>
 <link rel="icon" href="../assets/img/favicon.png">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../assets/js/tw.js"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -13,8 +15,7 @@
 <section class="section">
   <div class="container">
     <div class="prog-row" id="prog"></div>
-    <h2 style="margin:0 0 6px;color:var(--navy)">⚛️ Physics – Current Test</h2>
-    <p class="sub" id="sub">The test your teacher has opened for you right now.</p>
+    <p class="sub" id="sub">The tests your teacher has opened for you right now.</p>
     <div id="out"></div>
     <p class="notice blue" style="margin-top:26px">More subjects will appear here as your teacher opens them.</p>
   </div>
@@ -34,22 +35,28 @@
       document.getElementById("who").textContent = user.klass + " Class · " + user.school;
       var CUR = PREPIFY_CONFIG.current || {};
       var k = PREPIFY.classes.filter(function (x) { return x.short === user.klass; })[0] || PREPIFY.classes[0];
-      var s = k.subjects.filter(function (x) { return x.id === "physics"; })[0];
+      var subs = k.subjects.filter(function (x) { return x.status === "live"; });
       var out = document.getElementById("out");
+      function openOf(s) { return s.chapters.filter(function (c) { return (CUR[k.id + "-" + s.id] || []).indexOf(c.n) > -1; }); }
       function render() {
-        var open = (s.status === "live") ? s.chapters.filter(function (c) { return (CUR[k.id + "-" + s.id] || []).indexOf(c.n) > -1; }) : [];
-        var prog = App.Progress.all(), done = open.filter(function (c) { return prog[k.id + "-" + s.id + "-" + c.n]; }).length;
-        document.getElementById("prog").innerHTML = open.length ? "<b>" + done + " / " + open.length + ' test done</b><div class="progress"><i style="width:' + Math.round(done / open.length * 100) + '%"></i></div>' : "";
-        if (!open.length) { out.innerHTML = '<div class="notice blue"><b>No physics test is open right now.</b> Your teacher will publish the next one here.</div>'; return; }
-        out.innerHTML = open.map(function (c) {
-          var id = k.id + "-" + s.id + "-" + c.n;
-          return '<div class="card live chap"><div class="chap-head"><span class="chap-no">Chapter ' + c.n + '</span><h3>' + App.esc(c.title) + '</h3><span class="tag live">Open now</span></div>' +
-            '<div class="chap-row"><div><b>Part 1 – ' + c.mcqs + ' MCQs (online)</b><div class="meta" style="margin:2px 0 0">Microsoft Forms link:</div><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form) + '</a></div>' +
-            '<div class="acts"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="' + c.form + '">Start test</a><button type="button" class="btn btn-outline btn-sm copy" data-u="' + App.esc(c.form) + '">Copy link</button></div></div>' +
-            '<div class="chap-row"><div><b>MCQ paper – PDF</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · printable</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + c.paper + '" target="_blank">Open PDF</a></div></div>' +
-            (c.subj ? '<div class="chap-row"><div><b>Part 2 – Subjective paper (40 marks)</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · short, long and numerical</div></div><div class="acts"><a class="btn btn-gold btn-sm" href="../' + c.subj + '" target="_blank">Open PDF</a></div></div>' : "") +
-            '<label style="display:flex;gap:8px;align-items:center;margin-top:14px;color:var(--muted);font-size:.9rem"><input class="done-box" type="checkbox" data-id="' + id + '"' + (prog[id] ? " checked" : "") + "> I have finished this test</label></div>";
-        }).join("") + '<p class="notice" style="margin-top:22px">Answer all 40 MCQs, fill Candidate Name, Roll No and School at the end, then submit. Your teacher will share your marks.</p>';
+        var prog = App.Progress.all(), total = 0, done = 0;
+        subs.forEach(function (s) { openOf(s).forEach(function (c) { total++; if (prog[k.id + "-" + s.id + "-" + c.n]) done++; }); });
+        document.getElementById("prog").innerHTML = total ? "<b>" + done + " / " + total + ' test' + (total > 1 ? "s" : "") + ' done</b><div class="progress"><i style="width:' + Math.round(done / total * 100) + '%"></i></div>' : "";
+        var html = subs.map(function (s) {
+          var open = openOf(s);
+          var head = '<h2 class="subj-title" style="margin:22px 0 10px;color:var(--navy)">' + s.icon + " " + s.name + " – Current Test" + (open.length > 1 ? "s" : "") + "</h2>";
+          if (!open.length) return head + '<div class="notice blue"><b>No ' + s.name + ' test is open right now.</b> Your teacher will publish the next one here.</div>';
+          return head + open.map(function (c) {
+            var id = k.id + "-" + s.id + "-" + c.n;
+            return '<div class="card live chap"><div class="chap-head"><span class="chap-no">Chapter ' + c.n + '</span><h3>' + App.esc(c.title) + '</h3><span class="tag live">Open now</span></div>' +
+              '<div class="chap-row"><div><b>Part 1 – ' + c.mcqs + ' MCQs (online)</b><div class="meta" style="margin:2px 0 0">Microsoft Forms link:</div><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form) + '</a></div>' +
+              '<div class="acts"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="' + c.form + '">Start test</a><button type="button" class="btn btn-outline btn-sm copy" data-u="' + App.esc(c.form) + '">Copy link</button></div></div>' +
+              '<div class="chap-row"><div><b>MCQ paper – PDF</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · printable</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + c.paper + '" download>⬇ Download</a></div></div>' +
+              (c.subj ? '<div class="chap-row"><div><b>Part 2 – Subjective paper (40 marks)</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · ' + (s.subjNote || "short, long and numerical") + '</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + c.subj + '" download>⬇ Download</a></div></div>' : "") +
+              '<label style="display:flex;gap:8px;align-items:center;margin-top:14px;color:var(--muted);font-size:.9rem"><input class="done-box" type="checkbox" data-id="' + id + '"' + (prog[id] ? " checked" : "") + '> I have finished this test</label></div>';
+          }).join("");
+        }).join("");
+        out.innerHTML = html + '<p class="notice" style="margin-top:22px">Answer every MCQ, fill Candidate Name, Roll No and School at the end, then submit. Your teacher will share your marks.</p>';
       }
       document.addEventListener("click", function (e) {
         var b = e.target.closest(".copy"); if (!b) return;

@@ -108,13 +108,51 @@
   function footer() {
     var f = document.getElementById("site-footer");
     if (!f) return;
+    var u = Auth.user(), admin = Auth.isAdmin();
     f.className = "site-footer";
-    f.innerHTML = '<div class="container"><div><b style="color:#fff">Prepify</b><br>Prepare Smarter. Perform Better.</div>' +
-      '<div><a href="' + ROOT + '">Home</a><a href="' + ROOT + 'tests/">Tests</a><a href="' + ROOT + 'books/">Books</a><a href="' + ROOT + 'login/">Login</a></div>' +
-      "<small>Practice material prepared on the BISE Rawalpindi paper pattern. Not an official board publication.</small></div>";
+    var my = admin ? ["admin/", "Admin dashboard"] : u ? ["student/", "My page"] : ["login/", "Student login"];
+    f.innerHTML =
+      '<div class="ft-wave"></div>' +
+      '<div class="container ft-grid">' +
+        '<div class="ft-brand"><span class="ft-logo"><img src="' + ROOT + 'assets/img/logo-full.png" alt="Prepify"></span>' +
+          '<p>Chapter-wise MCQ tests, printable board-style papers and books for 9th and 10th class.</p>' +
+          '<div class="ft-badges"><span>9th Class</span><span>10th Class</span><span>BISE Rawalpindi pattern</span></div></div>' +
+        '<div><h4>Explore</h4><a href="' + ROOT + '">Home</a><a href="' + ROOT + my[0] + '">' + my[1] + '</a>' + (u ? '<a href="' + ROOT + 'books/">Books</a>' : "") + (u ? "" : '<a href="' + ROOT + 'login/#signup">Create account</a>') + '</div>' +
+        '<div><h4>Subjects</h4><a href="' + ROOT + (u ? (admin ? "tests/" : "student/") : "login/") + '">Physics · 9th</a><span class="soon">Chemistry · soon</span><span class="soon">Biology · soon</span><span class="soon">Mathematics · soon</span></div>' +
+        '<div class="ft-cta"><h4>Learn · Practice · Excel</h4><p>Pick your chapter, take the test and check your paper.</p><a class="btn btn-gold btn-sm" href="' + ROOT + my[0] + '">' + (u ? "Go to " + my[1].toLowerCase() : "Get started") + '</a></div>' +
+      '</div>' +
+      '<div class="ft-bottom"><div class="container"><span>© ' + new Date().getFullYear() + ' <b>Prepify</b>. All rights reserved.</span>' +
+        '<span class="ft-note">Practice material prepared on the BISE Rawalpindi paper pattern. Not an official board publication; not affiliated with any examination board.</span>' +
+        '<a href="#" class="ft-top" id="ft-top" aria-label="Back to top">↑ Top</a></div></div>';
+    var tp = document.getElementById("ft-top");
+    if (tp) tp.onclick = function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); };
   }
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
-  window.App = { Auth: Auth, Progress: Progress, require: require, header: header, footer: footer, esc: esc, next: nextParam, root: ROOT };
+  // ---- theme motion: scroll-reveal + header shadow ----
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var io = (!reduce && "IntersectionObserver" in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" }) : null;
+  function reveal() {
+    var list = document.querySelectorAll(".card:not(.rv), .class-head:not(.rv), .section > .container > h2:not(.rv), .chap:not(.rv), .table-wrap:not(.rv), .page-head .container:not(.rv)");
+    [].forEach.call(list, function (el, i) {
+      el.classList.add("rv");
+      el.style.setProperty("--d", (Math.min(i % 6, 5) * 70) + "ms");
+      if (io) io.observe(el); else el.classList.add("in");
+    });
+  }
+  document.addEventListener("DOMContentLoaded", reveal);
+  window.addEventListener("load", reveal);
+  if ("MutationObserver" in window) {
+    var t = null;
+    new MutationObserver(function () { clearTimeout(t); t = setTimeout(reveal, 60); }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+  window.addEventListener("scroll", function () {
+    var h = document.getElementById("site-header");
+    if (h) h.classList.toggle("scrolled", window.scrollY > 8);
+  }, { passive: true });
+
+  window.App = { reveal: reveal, Auth: Auth, Progress: Progress, require: require, header: header, footer: footer, esc: esc, next: nextParam, root: ROOT };
 })();

@@ -7,6 +7,8 @@
 <meta name="description" content="Chapter-wise MCQ tests, printable PDF papers and books for 9th and 10th class, on the BISE Rawalpindi pattern.">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/css/style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tw.js"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -53,7 +55,34 @@
 <section class="section alt">
   <div class="container">
     <h2>Subjects</h2>
-    <p class="sub">Physics (9th) is live now. More subjects and 10th class are being added with the same pattern.</p>
+    <p class="sub">Physics and Mathematics (9th) are live now. More subjects and 10th class are being added with the same pattern.</p>
+
+    <!-- searchable filters (Tailwind) -->
+    <div id="filters" class="filter-bar relative z-20 mb-8 grid gap-4 rounded-3xl border border-white/70 bg-white/75 p-4 shadow-pop backdrop-blur-md md:grid-cols-[1fr_1fr_auto] md:items-end animate-fade-up">
+      <div class="combo relative" data-key="class">
+        <label class="mb-1.5 block text-[11px] font-extrabold uppercase tracking-[.16em] text-navy/60" for="f-class">🎓 Class</label>
+        <div class="relative">
+          <input id="f-class" type="text" role="combobox" aria-expanded="false" aria-controls="l-class" aria-autocomplete="list" autocomplete="off" placeholder="Search class… e.g. 9th"
+            class="w-full rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 pr-11 font-semibold text-navy outline-none transition focus:border-brand focus:ring-4 focus:ring-brand/20">
+          <button type="button" class="clr absolute right-2 top-1/2 hidden h-8 w-8 -translate-y-1/2 rounded-full text-lg font-bold text-slate-400 transition hover:bg-slate-100 hover:text-navy" aria-label="Clear class">×</button>
+          <span class="chev pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400">▾</span>
+        </div>
+        <ul id="l-class" role="listbox" hidden class="list absolute left-0 right-0 z-30 mt-2 max-h-64 overflow-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-pop animate-pop-in"></ul>
+      </div>
+      <div class="combo relative" data-key="subject">
+        <label class="mb-1.5 block text-[11px] font-extrabold uppercase tracking-[.16em] text-navy/60" for="f-subject">📚 Subject</label>
+        <div class="relative">
+          <input id="f-subject" type="text" role="combobox" aria-expanded="false" aria-controls="l-subject" aria-autocomplete="list" autocomplete="off" placeholder="Search subject… e.g. phy"
+            class="w-full rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 pr-11 font-semibold text-navy outline-none transition focus:border-brand focus:ring-4 focus:ring-brand/20">
+          <button type="button" class="clr absolute right-2 top-1/2 hidden h-8 w-8 -translate-y-1/2 rounded-full text-lg font-bold text-slate-400 transition hover:bg-slate-100 hover:text-navy" aria-label="Clear subject">×</button>
+          <span class="chev pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400">▾</span>
+        </div>
+        <ul id="l-subject" role="listbox" hidden class="list absolute left-0 right-0 z-30 mt-2 max-h-64 overflow-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-pop animate-pop-in"></ul>
+      </div>
+      <button id="f-reset" type="button" class="rounded-2xl bg-gradient-to-r from-navy to-brand px-5 py-3 font-bold text-white shadow-glow transition hover:-translate-y-0.5 hover:shadow-pop active:translate-y-0">↺ Reset</button>
+      <p id="f-count" class="text-sm font-semibold text-navy/70 md:col-span-3" aria-live="polite"></p>
+    </div>
+
     <div id="subjects"></div>
   </div>
 </section>
@@ -81,28 +110,97 @@
     document.getElementById("cta-sign").outerHTML = '<a class="btn btn-outline" href="books/">Books</a>';
   }
   var box = document.getElementById("subjects");
-  var cardNo = 0;
-  PREPIFY.classes.forEach(function (k) {
-    var live = k.subjects.filter(function (s) { return s.status === "live"; }).length;
-    box.insertAdjacentHTML("beforeend",
-      '<div class="class-head"><h3>' + k.name + '</h3><span class="tag ' + (live ? "live" : "soon") + '">' + live + " of " + k.subjects.length + " subjects live</span></div>");
-    var g = document.createElement("div"); g.className = "grid c3 subj-grid"; box.appendChild(g);
-    k.subjects.forEach(function (s) {
-      var on = s.status === "live", n = s.chapters.length;
-      g.insertAdjacentHTML("beforeend",
-        '<div class="card subj k' + (cardNo % 12) + ' p' + (cardNo++ % 12) + ' ' + (on ? "live" : "soon") + '">' +
-        (on ? "" : '<span class="ribbon">Coming soon</span>') +
-        '<div class="icon">' + s.icon + '</div>' +
-        '<small class="cls">' + k.name + '</small><h3>' + s.name + '</h3>' +
-        (on ? '<div class="mini"><div><b>' + n + '</b><span>Chapters</span></div><div><b>' + n * 40 + '</b><span>MCQs</span></div><div><b>' + (n * 2 + 6) + '</b><span>PDFs</span></div></div>' +
-              '<p>Chapter-wise online tests, printable papers and answer keys.</p>' +
-              '<div class="acts"><a class="btn btn-primary btn-sm" href="' + (App.Auth.isAdmin() ? "tests/?c=" + k.id + "&s=" + s.id : App.Auth.user() ? "student/" : "login/") + '">' + (App.Auth.user() ? "Open tests" : "Log in to start") + '</a>' +
-              (s.book ? '<a class="btn btn-outline btn-sm" href="books/">Book</a>' : "") + '</div>'
-            : '<p>Same pattern as Physics: 40 MCQs per chapter, PDF papers and keys.</p><span class="btn btn-outline btn-sm disabled">Notify me soon</span>') +
-        '</div>');
-    });
+  var ALL = [], cardNo = 0;
+  PREPIFY.classes.forEach(function (k) { k.subjects.forEach(function (s) { ALL.push({ k: k, s: s, no: cardNo++ }); }); });
+  var CLS = PREPIFY.classes.map(function (k) { return { v: k.id, t: k.name, alias: k.short + " " + k.id + " class" }; });
+  var SUBS = [], seen = {};
+  ALL.forEach(function (x) {
+    if (!seen[x.s.id]) { seen[x.s.id] = { v: x.s.id, name: x.s.name, icon: x.s.icon, live: false, alias: x.s.id + " " + x.s.name }; SUBS.push(seen[x.s.id]); }
+    if (x.s.status === "live") seen[x.s.id].live = true;
   });
-  box.style.maxHeight = "none";
+  SUBS.forEach(function (o) { o.t = o.icon + " " + o.name + (o.live ? "" : " (soon)"); });
+  var F = { class: "", subject: "" };
+  var qs0 = new URLSearchParams(location.search);
+  if (CLS.some(function (o) { return o.v === qs0.get("class"); })) F.class = qs0.get("class");
+  if (SUBS.some(function (o) { return o.v === qs0.get("subject"); })) F.subject = qs0.get("subject");
+
+  function cardHtml(x) {
+    var k = x.k, s = x.s, on = s.status === "live", n = s.chapters.length, no = x.no;
+    var mcq = s.chapters.reduce(function (a, c) { return a + c.mcqs; }, 0);
+    var pdfs = s.chapters.reduce(function (a, c) { return a + [c.paper, c.key, c.subj, c.subjKey].filter(Boolean).length; }, 0) + (s.modelPapers || []).length * 2;
+    return '<div class="card subj k' + (no % 12) + ' p' + (no % 12) + ' ' + (on ? "live" : "soon") + '">' +
+      (on ? "" : '<span class="ribbon">Coming soon</span>') +
+      '<div class="icon">' + s.icon + '</div>' +
+      '<small class="cls">' + k.name + '</small><h3>' + s.name + '</h3>' +
+      (on ? '<div class="mini"><div><b>' + n + '</b><span>Chapters</span></div><div><b>' + mcq + '</b><span>MCQs</span></div><div><b>' + pdfs + '</b><span>PDFs</span></div></div>' +
+            '<p>Chapter-wise online tests, printable papers and answer keys.</p>' +
+            '<div class="acts"><a class="btn btn-primary btn-sm" href="' + (App.Auth.isAdmin() ? "tests/?c=" + k.id + "&s=" + s.id : App.Auth.user() ? "student/" : "login/") + '">' + (App.Auth.user() ? "Open tests" : "Log in to start") + '</a>' +
+            (s.book ? '<a class="btn btn-outline btn-sm" href="books/">Book</a>' : "") + '</div>'
+          : '<p>Same pattern as Physics: chapter-wise MCQs, PDF papers and keys.</p><span class="btn btn-outline btn-sm disabled">Notify me soon</span>') +
+      '</div>';
+  }
+  function renderSubjects() {
+    var shown = ALL.filter(function (x) { return (!F.class || x.k.id === F.class) && (!F.subject || x.s.id === F.subject); });
+    box.innerHTML = "";
+    var last = null, g = null;
+    PREPIFY.classes.forEach(function (k) {
+      var mine = shown.filter(function (x) { return x.k === k; });
+      if (!mine.length) return;
+      var live = k.subjects.filter(function (s) { return s.status === "live"; }).length;
+      box.insertAdjacentHTML("beforeend", '<div class="class-head"><h3>' + k.name + '</h3><span class="tag ' + (live ? "live" : "soon") + '">' + live + " of " + k.subjects.length + " subjects live</span></div>");
+      g = document.createElement("div"); g.className = "grid c3 subj-grid"; box.appendChild(g);
+      mine.forEach(function (x) { g.insertAdjacentHTML("beforeend", cardHtml(x)); });
+    });
+    if (!shown.length) box.innerHTML = '<div class="mx-auto max-w-md rounded-3xl border-2 border-dashed border-brand/30 bg-white/70 p-10 text-center animate-fade-up"><div class="text-5xl animate-floaty">🔍</div><h3 class="mt-3 text-xl font-bold text-navy">No subject found</h3><p class="mt-1 text-slate-500">Try a different class or subject.</p></div>';
+    document.getElementById("f-count").textContent = "Showing " + shown.length + " of " + ALL.length + " subjects" + (F.class || F.subject ? " · filters on" : "");
+    document.getElementById("f-reset").style.visibility = (F.class || F.subject) ? "visible" : "hidden";
+    var q = new URLSearchParams(); if (F.class) q.set("class", F.class); if (F.subject) q.set("subject", F.subject);
+    try { history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q : "")); } catch (e) {}
+    if (App.reveal) App.reveal();
+  }
+  // searchable combobox (type to filter, arrows + Enter, Esc to close)
+  function combo(el, key, opts) {
+    var inp = el.querySelector("input"), list = el.querySelector(".list"), clr = el.querySelector(".clr"), cur = -1, vis = [];
+    function label(v) { var o = opts.filter(function (x) { return x.v === v; })[0]; return o ? o.t : ""; }
+    function close() { list.hidden = true; inp.setAttribute("aria-expanded", "false"); cur = -1; }
+    function sync() { clr.classList.toggle("hidden", !F[key]); el.querySelector(".chev").style.display = F[key] ? "none" : ""; }
+    function draw(q) {
+      q = (q || "").trim().toLowerCase();
+      vis = opts.filter(function (o) { return !q || (o.t + " " + (o.alias || "")).toLowerCase().indexOf(q) > -1; });
+      list.innerHTML = vis.map(function (o, i) {
+        var t = o.t.replace(/ \(soon\)$/, ""), soon = / \(soon\)$/.test(o.t);
+        return '<li role="option" data-i="' + i + '" class="flex cursor-pointer items-center justify-between rounded-xl px-3 py-2.5 font-semibold text-navy transition ' + (o.v === F[key] ? "bg-brand/10 " : "") + 'hover:bg-sky-100">' +
+          "<span>" + t + "</span>" + (soon ? '<span class="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-700">soon</span>' : (o.v === F[key] ? '<span class="text-brand">✓</span>' : "")) + "</li>";
+      }).join("") || '<li class="px-3 py-3 text-sm text-slate-400">No match</li>';
+      list.hidden = false; inp.setAttribute("aria-expanded", "true"); cur = -1;
+    }
+    function pick(o) { F[key] = o ? o.v : ""; inp.value = o ? o.t.replace(/ \(soon\)$/, "") : ""; sync(); close(); renderSubjects(); }
+    function hi() { [].forEach.call(list.children, function (li, i) { li.classList.toggle("bg-sky-100", i === cur); if (i === cur) li.scrollIntoView({ block: "nearest" }); }); }
+    inp.value = label(F[key]).replace(/ \(soon\)$/, ""); sync();
+    inp.addEventListener("focus", function () { inp.select(); draw(""); });
+    inp.addEventListener("click", function () { if (list.hidden) draw(""); });
+    inp.addEventListener("input", function () { draw(inp.value); if (!inp.value && F[key]) { F[key] = ""; sync(); renderSubjects(); } });
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown") { e.preventDefault(); if (list.hidden) draw(inp.value); cur = Math.min(cur + 1, vis.length - 1); hi(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); cur = Math.max(cur - 1, 0); hi(); }
+      else if (e.key === "Enter") { e.preventDefault(); if (cur > -1 && vis[cur]) pick(vis[cur]); else if (vis.length === 1) pick(vis[0]); }
+      else if (e.key === "Escape") { close(); inp.value = label(F[key]).replace(/ \(soon\)$/, ""); inp.blur(); }
+    });
+    list.addEventListener("mousedown", function (e) { var li = e.target.closest("li[data-i]"); if (li) { e.preventDefault(); pick(vis[+li.dataset.i]); } });
+    clr.addEventListener("click", function () { pick(null); inp.focus(); });
+    inp.addEventListener("blur", function () { setTimeout(function () { close(); inp.value = label(F[key]).replace(/ \(soon\)$/, ""); }, 120); });
+  }
+  combo(document.querySelector('.combo[data-key="class"]'), "class", CLS);
+  combo(document.querySelector('.combo[data-key="subject"]'), "subject", SUBS);
+  document.getElementById("f-reset").addEventListener("click", function () {
+    F.class = ""; F.subject = "";
+    document.querySelectorAll(".combo input").forEach(function (i) { i.value = ""; });
+    document.querySelectorAll(".combo .clr").forEach(function (c) { c.classList.add("hidden"); });
+    document.querySelectorAll(".combo .chev").forEach(function (c) { c.style.display = ""; });
+    renderSubjects();
+  });
+  renderSubjects();
+
   // rotating word
   var words = ["Better.", "Faster.", "Higher.", "Confidently."], wi = 0, ci = words[0].length, del = true, r = document.getElementById("rot");
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) (function tick() {

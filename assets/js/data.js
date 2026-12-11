@@ -27,6 +27,10 @@
     [8, "Magnetism", 1],
     [9, "Nature of Science", 1]
   ];
+  // 9th Maths – chapters built so far (30 MCQs + 20 short / 8 long subjective each)
+  var MFORMS = { 1: "https://forms.cloud.microsoft/r/hMqUyPpVxv" };
+  var MATH9 = [[1, "Real Numbers"]];
+  var mbase = "assets/papers/9-maths/";
   var base = "assets/papers/9-physics/";
   var SUBJ = [1, 2, 3, 4, 5, 6, 7, 8, 9]; // chapters whose subjective paper PDF is ready
   function pad(n) { return (n < 10 ? "0" : "") + n; }
@@ -57,9 +61,23 @@
               };
             })
           },
+          {
+            id: "maths", name: "Mathematics", icon: "📐", status: "live", subjNote: "short and long questions",
+            book: { title: "Mathematics 9", publisher: "Punjab Textbook Board (EM, 2025-26)", file: "assets/books/9 Maths EM BISEPAKISTAN.pdf", size: "68 MB" },
+            chapters: MATH9.map(function (c) {
+              return {
+                n: c[0], title: c[1], mcqs: 30, boardMcqs: 1,
+                form: MFORMS[c[0]],
+                paper: mbase + "ch" + pad(c[0]) + "-test.pdf",
+                key: mbase + "ch" + pad(c[0]) + "-key.pdf",
+                subj: mbase + "ch" + pad(c[0]) + "-subjective.pdf",
+                subjKey: mbase + "ch" + pad(c[0]) + "-subjective-key.pdf"
+              };
+            }),
+            modelPapers: []
+          },
           { id: "chemistry", name: "Chemistry", icon: "🧪", status: "soon", chapters: [] },
           { id: "biology", name: "Biology", icon: "🧬", status: "soon", chapters: [] },
-          { id: "maths", name: "Mathematics", icon: "📐", status: "soon", chapters: [] },
           { id: "computer", name: "Computer Science", icon: "💻", status: "soon", chapters: [] },
           { id: "english", name: "English", icon: "📖", status: "soon", chapters: [] }
         ]

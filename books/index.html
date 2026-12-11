@@ -6,6 +6,8 @@
 <title>Books – Prepify</title>
 <link rel="icon" href="../assets/img/favicon.png">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../assets/js/tw.js"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -36,7 +38,7 @@
           '<span class="tag ' + (b ? "live" : "soon") + '">' + (b ? "Available" : "Coming soon") + "</span>" +
           '<h3 style="margin-top:8px">' + (b ? App.esc(b.title) : k.short + " " + s.name) + "</h3>" +
           '<p class="meta">' + (b ? App.esc(b.publisher) + " · PDF · " + b.size : "Will be added soon") + "</p>" +
-          (b ? '<a class="btn btn-primary btn-sm" href="../' + b.file + '" download>Download PDF</a> <a class="btn btn-outline btn-sm" href="../' + b.file + '" target="_blank">Read online</a>'
+          (b ? '<a class="btn btn-primary btn-sm" href="../' + encodeURI(b.file) + '" download>Download PDF</a> <a class="btn btn-outline btn-sm" href="../' + encodeURI(b.file) + '" target="_blank">Read online</a>'
              : '<span class="btn btn-outline btn-sm disabled">Not yet available</span>') + "</div></div>";
       });
       document.getElementById("out").innerHTML = h;

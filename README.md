@@ -129,3 +129,10 @@ The generator shrinks the text slightly when needed so each paper stays on one p
 ## License / disclaimer
 
 Questions and papers are original practice material written for this project from the Punjab Textbook Board syllabus. Textbooks belong to their publishers. Prepify is not affiliated with any examination board.
+
+## Update – Mathematics, filters and theme
+
+- **9th Mathematics (BISE Rawalpindi smart syllabus)** – Chapter 1 *Real Numbers* is live: 30 MCQs (Microsoft Form + PDF + key) and a subjective paper (20 short, attempt 12 × 2 marks; 8 long, attempt 4 × 4 marks = 40 marks) with marking scheme. Sources: `docs/maths/`, generator `tools/mk_maths.py`, chapter data `tools/maths_ch01_data.py`, output `assets/papers/9-maths/`. Links are listed in `docs/maths/form_links.md`.
+- **Student page** now lists every live subject that the admin has opened (`current` in `assets/js/config.js`, e.g. `"9-maths": [1]`).
+- **Searchable filters** on the home page: type-to-search *Class* and *Subject* boxes (keyboard friendly, URL keeps `?class=9&subject=physics`).
+- **Tailwind CSS** (Play CDN, preflight off so it sits on top of `style.css`) – config in `assets/js/tw.js`; scroll-reveal, glass header, button shine and animated page headers live in `assets/css/style.css` / `assets/js/app.js`. If the CDN is unreachable the site still works through `style.css`.

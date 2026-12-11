@@ -13,14 +13,18 @@ from reportlab.pdfbase.ttfonts import TTFont
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F='C:/Windows/Fonts/'
 for n,f in (('A','arial'),('AB','arialbd'),('AI','ariali'),('ABI','arialbi')): pdfmetrics.registerFont(TTFont(n,F+f+'.ttf'))
+pdfmetrics.registerFont(TTFont('SYM',F+'seguisym.ttf'))
 pdfmetrics.registerFontFamily('A',normal='A',bold='AB',italic='AI',boldItalic='ABI')
 NAVY=colors.HexColor('#0a2259'); BLUE=colors.HexColor('#1478f0'); GOLD=colors.HexColor('#f5a623'); GREY=colors.HexColor('#5b6b8a')
 LOGO=ROOT+'/assets/img/logo-full.png'
 W,H=A4; M=15*mm; HEAD=26*mm; FOOT=18*mm
 
 def fx(s):
-    s=s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
-    return re.sub(r'\^(-?\d+)',lambda m:'<super>'+m.group(1)+'</super>',s)
+    s=s.replace('⇒','→').replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
+    s=s.replace('∈','<font name="SYM">∈</font>').replace('∪','<font name="SYM">∪</font>')
+    s=re.sub(r'\^\(([^)]*)\)',lambda m:'<super>'+m.group(1)+'</super>',s)
+    s=re.sub(r'\^(-?\d+)',lambda m:'<super>'+m.group(1)+'</super>',s)
+    return re.sub(r'\^([a-zA-Z])',lambda m:'<super>'+m.group(1)+'</super>',s)
 def P(n,**k): return ParagraphStyle(n,fontName=k.pop('fontName','A'),**k)
 Q=P('q',fontSize=10.5,leading=13.6)
 QS=P('qs',fontSize=10.5,leading=13.6,leftIndent=26,firstLineIndent=-26)
@@ -59,6 +63,7 @@ def page_deco(title_l,title_r):
     return f
 
 HEAD1=44*mm
+SUBJ_TITLE='PHYSICS  (CLASS 9th)'
 def first_deco(kind):
     def f(c,d):
         c.saveState()
@@ -67,7 +72,7 @@ def first_deco(kind):
         c.setFillColor(colors.white); c.setFont('AB',8.5)
         c.drawCentredString(W/2,H-5.65*mm,'P R A C T I C E   P A P E R   ·   B I S E   R A W A L P I N D I   P A T T E R N   ·   A N N U A L   2 0 2 6')
         c.drawImage(LOGO,W/2-18*mm,H-29*mm,width=36*mm,height=36*mm*430/1360,mask='auto')
-        c.setFillColor(NAVY); c.setFont('AB',17); c.drawCentredString(W/2,H-35*mm,'PHYSICS  (CLASS 9th)')
+        c.setFillColor(NAVY); c.setFont('AB',17); c.drawCentredString(W/2,H-35*mm,SUBJ_TITLE)
         c.setFont('A',10); c.setFillColor(GREY); c.drawCentredString(W/2,H-40.5*mm,kind)
         c.restoreState()
     return f

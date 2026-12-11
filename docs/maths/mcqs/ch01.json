@@ -1,0 +1,366 @@
+{
+ "chapter": 1,
+ "title": "Real Numbers",
+ "questions": [
+  {
+   "q": "A number that can be written in the form p/q, where p and q are integers and q ≠ 0, is called a:",
+   "o": [
+    "irrational number",
+    "whole number",
+    "rational number",
+    "natural number"
+   ],
+   "a": 2,
+   "src": "Section 1.1.1",
+   "why": "This is the definition of a rational number."
+  },
+  {
+   "q": "The decimal form of 1/8 is 0.125. It is a:",
+   "o": [
+    "terminating decimal",
+    "non-terminating recurring decimal",
+    "non-terminating non-recurring decimal",
+    "irrational number"
+   ],
+   "a": 0,
+   "src": "Section 1.1.2",
+   "why": "A decimal with a finite number of digits is a terminating decimal."
+  },
+  {
+   "q": "0.333… (3 repeats infinitely) is a:",
+   "o": [
+    "terminating decimal",
+    "non-terminating non-recurring decimal",
+    "irrational number",
+    "non-terminating recurring decimal (a rational number)"
+   ],
+   "a": 3,
+   "src": "Section 1.1.2",
+   "why": "1/3 = 0.333…; recurring decimals are rational numbers."
+  },
+  {
+   "q": "Which of the following is an irrational number?",
+   "o": [
+    "0.35",
+    "3.36788542… (non-terminating, non-recurring)",
+    "0.444…",
+    "3.555…"
+   ],
+   "a": 1,
+   "src": "Example 1",
+   "why": "Only a non-terminating, non-recurring decimal is irrational."
+  },
+  {
+   "q": "The set of real numbers R is equal to:",
+   "o": [
+    "Q ∪ Q′ (union of rational and irrational numbers)",
+    "Q ∩ Q′",
+    "Q only",
+    "Q′ only"
+   ],
+   "a": 0,
+   "src": "Section 1.1.1",
+   "why": "R = Q ∪ Q′."
+  },
+  {
+   "q": "The sum of a rational number and an irrational number is always:",
+   "o": [
+    "rational",
+    "an integer",
+    "zero",
+    "irrational"
+   ],
+   "a": 3,
+   "src": "Remember box, 1.1.4",
+   "why": "Rational + irrational = irrational."
+  },
+  {
+   "q": "The product of a non-zero rational number and an irrational number is:",
+   "o": [
+    "rational",
+    "irrational",
+    "a natural number",
+    "a whole number"
+   ],
+   "a": 1,
+   "src": "Remember box, 1.1.4",
+   "why": "Non-zero rational × irrational = irrational."
+  },
+  {
+   "q": "The recurring decimal 0.555… (5 repeating) expressed as p/q is:",
+   "o": [
+    "5/10",
+    "1/2",
+    "5/9",
+    "55/100"
+   ],
+   "a": 2,
+   "src": "Example 3",
+   "why": "Let x = 0.555…; 10x − x = 5, so 9x = 5 and x = 5/9."
+  },
+  {
+   "q": "A rational number between 2 and 3 is:",
+   "o": [
+    "7/2",
+    "1/2",
+    "6",
+    "5/2"
+   ],
+   "a": 3,
+   "src": "Example 4",
+   "why": "The average (2 + 3)/2 = 5/2 lies between 2 and 3."
+  },
+  {
+   "q": "The additive identity of real numbers is:",
+   "o": [
+    "1",
+    "0",
+    "−1",
+    "there is none"
+   ],
+   "a": 1,
+   "src": "Section 1.1.5",
+   "why": "a + 0 = a = 0 + a for every real number a."
+  },
+  {
+   "q": "The multiplicative inverse of 2/5 is:",
+   "o": [
+    "−2/5",
+    "−5/2",
+    "5/2",
+    "0"
+   ],
+   "a": 2,
+   "src": "Section 1.1.5",
+   "why": "(2/5) × (5/2) = 1."
+  },
+  {
+   "q": "Which real number has no multiplicative inverse?",
+   "o": [
+    "0",
+    "1",
+    "−1",
+    "10"
+   ],
+   "a": 0,
+   "src": "Remember box, 1.1.5",
+   "why": "1/0 is undefined, so 0 has no multiplicative inverse."
+  },
+  {
+   "q": "a(b + c) = ab + ac is called the:",
+   "o": [
+    "right distributive property of multiplication over addition",
+    "left distributive property of multiplication over addition",
+    "associative property of multiplication",
+    "commutative property of addition"
+   ],
+   "a": 1,
+   "src": "Section 1.1.5",
+   "why": "Here the multiplier a stands on the left of the bracket."
+  },
+  {
+   "q": "√2 + √3 = √3 + √2 is an example of the:",
+   "o": [
+    "associative property w.r.t. addition",
+    "closure property",
+    "commutative property w.r.t. addition",
+    "additive inverse property"
+   ],
+   "a": 2,
+   "src": "Exercise 1.1, Q4",
+   "why": "Changing the order of the terms does not change the sum."
+  },
+  {
+   "q": "If a > b and c < 0, then:",
+   "o": [
+    "ac < bc",
+    "ac > bc",
+    "ac = bc",
+    "a + c = b + c"
+   ],
+   "a": 0,
+   "src": "Order properties",
+   "why": "Multiplying both sides of an inequality by a negative number reverses its sign."
+  },
+  {
+   "q": "The product a^m × a^n is equal to:",
+   "o": [
+    "a^(mn)",
+    "a^(m−n)",
+    "a^m + a^n",
+    "a^(m+n)"
+   ],
+   "a": 3,
+   "src": "Section 1.2.1",
+   "why": "Law of indices: a^m · a^n = a^(m+n)."
+  },
+  {
+   "q": "The value of 8^(2/3) is:",
+   "o": [
+    "16/3",
+    "2",
+    "4",
+    "8"
+   ],
+   "a": 2,
+   "src": "Exercise 1.2, Q2",
+   "why": "8^(1/3) = 2, so 8^(2/3) = 2² = 4."
+  },
+  {
+   "q": "An irrational radical with a rational radicand is called a:",
+   "o": [
+    "surd",
+    "monomial",
+    "binomial",
+    "conjugate"
+   ],
+   "a": 0,
+   "src": "Section 1.2.2",
+   "why": "This is the definition of a surd, e.g. √5."
+  },
+  {
+   "q": "The conjugate of the surd √5 + √2 is:",
+   "o": [
+    "√2 − √5",
+    "−√5 − √2",
+    "√5 × √2",
+    "√5 − √2"
+   ],
+   "a": 3,
+   "src": "Section 1.2.2",
+   "why": "The conjugate of √a + √b is √a − √b."
+  },
+  {
+   "q": "3/(√5 + √2) is equal to:",
+   "o": [
+    "√5 + √2",
+    "√5 − √2",
+    "3(√5 − √2)",
+    "(√5 + √2)/3"
+   ],
+   "a": 1,
+   "src": "Example 8",
+   "why": "Multiply by the conjugate: 3(√5 − √2)/(5 − 2) = √5 − √2."
+  },
+  {
+   "q": "The number √7 is:",
+   "o": [
+    "an irrational number",
+    "an integer",
+    "a rational number",
+    "a natural number"
+   ],
+   "a": 0,
+   "src": "Review Exercise 1, Q1(i)",
+   "why": "7 is not a perfect square, so √7 is irrational."
+  },
+  {
+   "q": "Both π and e belong to the set of:",
+   "o": [
+    "natural numbers",
+    "integers",
+    "rational numbers",
+    "irrational numbers"
+   ],
+   "a": 3,
+   "src": "Review Exercise 1, Q1(ii)",
+   "why": "Both have non-terminating, non-recurring decimals."
+  },
+  {
+   "q": "The square root of a natural number which is not a perfect square is:",
+   "o": [
+    "a rational number",
+    "an irrational number",
+    "a natural number",
+    "an integer"
+   ],
+   "a": 1,
+   "src": "Review Exercise 1, Q1(iii)",
+   "why": "The square root of a non-square natural number is irrational."
+  },
+  {
+   "q": "The number √3 + √5 is:",
+   "o": [
+    "a whole number",
+    "an integer",
+    "an irrational number",
+    "a rational number"
+   ],
+   "a": 2,
+   "src": "Review Exercise 1, Q1(iv)",
+   "why": "The sum of two non-similar surds is irrational."
+  },
+  {
+   "q": "For all x ∈ R, x = x is called the:",
+   "o": [
+    "transitive property",
+    "symmetric property",
+    "trichotomy property",
+    "reflexive property"
+   ],
+   "a": 3,
+   "src": "Review Exercise 1, Q1(v)",
+   "why": "Every real number is equal to itself: reflexive property."
+  },
+  {
+   "q": "For a, b, c ∈ R, the statement a > b and b > c ⇒ a > c is called the:",
+   "o": [
+    "trichotomy property",
+    "transitive property",
+    "additive property",
+    "multiplicative property"
+   ],
+   "a": 1,
+   "src": "Review Exercise 1, Q1(vi)",
+   "why": "Transitive property of order."
+  },
+  {
+   "q": "If 2^x × 8^x = 64, then the value of x is:",
+   "o": [
+    "3/4",
+    "5/6",
+    "3/2",
+    "2/3"
+   ],
+   "a": 2,
+   "src": "Review Exercise 1, Q1(vii)",
+   "why": "2^x · 2^(3x) = 2^(4x) = 2^6, so 4x = 6 and x = 3/2."
+  },
+  {
+   "q": "For a, b ∈ R, the statement a = b ⇒ b = a is called the:",
+   "o": [
+    "symmetric property",
+    "reflexive property",
+    "transitive property",
+    "additive property"
+   ],
+   "a": 0,
+   "src": "Review Exercise 1, Q1(viii)",
+   "why": "Symmetric property of equality."
+  },
+  {
+   "q": "The sum √75 + √27 is equal to:",
+   "o": [
+    "√102",
+    "8√3",
+    "9√3",
+    "5√3"
+   ],
+   "a": 1,
+   "src": "Review Exercise 1, Q1(ix)",
+   "why": "√75 = 5√3 and √27 = 3√3, so the sum is 8√3."
+  },
+  {
+   "q": "The product (3 + √5)(3 − √5) is a:",
+   "o": [
+    "prime number",
+    "odd number",
+    "rational number",
+    "irrational number"
+   ],
+   "a": 2,
+   "src": "Review Exercise 1, Q1(x)",
+   "why": "(3)² − (√5)² = 9 − 5 = 4, which is rational (and even)."
+  }
+ ]
+}

@@ -11,5 +11,5 @@ window.PREPIFY_CONFIG = {
   ],
   // show these logins at the bottom of the login page. Set show:false before going public.
   demo: { show: true, student: { email: "student@prepify.pk", password: "Student@Demo26" }, admin: { email: "admin@prepify.pk", password: "Prepify@Admin26" } },
-  current: { "9-physics": [1] }
+  current: { "9-physics": [1], "9-maths": [1] }
 };

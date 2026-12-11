@@ -1,0 +1,139 @@
+{
+ "chapter": 1,
+ "title": "Real Numbers",
+ "time": "1 Hour 30 Minutes",
+ "take_short": 12,
+ "take_long": 4,
+ "short": [
+  {
+   "q": "Define rational numbers. Give two examples.",
+   "a": "A number that can be written as p/q, where p and q are integers and q ≠ 0, is called a rational number. Examples: 3/4, −5 (= −5/1), 0.25."
+  },
+  {
+   "q": "Define irrational numbers. Give two examples.",
+   "a": "A number that cannot be written as p/q (p, q integers, q ≠ 0) is called an irrational number. Its decimal form is non-terminating and non-recurring. Examples: √2, π."
+  },
+  {
+   "q": "Define a terminating decimal and a non-terminating recurring decimal. Give one example of each.",
+   "a": "A decimal with a finite number of digits after the decimal point is a terminating decimal, e.g. 0.375. A decimal in which a digit or block of digits repeats infinitely is a non-terminating recurring decimal, e.g. 0.333…"
+  },
+  {
+   "q": "Write the set of real numbers R in terms of the sets Q and Q′. What does each symbol denote?",
+   "a": "R = Q ∪ Q′, where Q is the set of rational numbers and Q′ is the set of irrational numbers. Hence every real number is either rational or irrational."
+  },
+  {
+   "q": "Identify each as rational or irrational: (i) 2.353535…  (ii) 2.236067…  (iii) π  (iv) 0.6",
+   "a": "(i) Rational: non-terminating but recurring.\n(ii) Irrational: non-terminating and non-recurring.\n(iii) Irrational: π = 3.14159… never repeats.\n(iv) Rational: a terminating decimal, 0.6 = 3/5."
+  },
+  {
+   "q": "Express 0.7777… and 0.9393… in the form p/q.",
+   "a": "Let x = 0.7777…; 10x − x = 7, so x = 7/9.\nLet y = 0.9393…; 100y − y = 93, so 99y = 93 and y = 93/99 = 31/33."
+  },
+  {
+   "q": "Find two rational numbers between 4 and 5.",
+   "a": "Average of 4 and 5 = (4 + 5)/2 = 9/2. Average of 9/2 and 5 = (9/2 + 5)/2 = 19/4. Hence 9/2 and 19/4 lie between 4 and 5."
+  },
+  {
+   "q": "Find two rational numbers between 3/5 and 4/5.",
+   "a": "Average = (3/5 + 4/5)/2 = 7/10. Average of 7/10 and 4/5 = (7/10 + 8/10)/2 = 3/4. Hence 7/10 and 3/4 lie between 3/5 and 4/5."
+  },
+  {
+   "q": "Is 0 a rational number? Explain.",
+   "a": "Yes. 0 can be written as 0/1 = p/q with p = 0, q = 1 ≠ 0, so it satisfies the definition of a rational number."
+  },
+  {
+   "q": "State the trichotomy property of real numbers.",
+   "a": "For any two real numbers a and b, exactly one of the following holds: a < b, or a = b, or a > b."
+  },
+  {
+   "q": "Name the property used: (i) 16 + 0 = 16  (ii) 100 × 1 = 100  (iii) √2 + √3 = √3 + √2  (iv) 4 × (5 × 8) = (4 × 5) × 8",
+   "a": "(i) Additive identity property.\n(ii) Multiplicative identity property.\n(iii) Commutative property w.r.t. addition.\n(iv) Associative property w.r.t. multiplication."
+  },
+  {
+   "q": "Name the property used: (i) a < b ⇒ a + c < b + c  (ii) ac < bc and c > 0 ⇒ a < b  (iii) ac < bc and c < 0 ⇒ a > b  (iv) a > b or a = b or a < b",
+   "a": "(i) Additive property of order.\n(ii) Cancellation (division) property w.r.t. multiplication for c > 0.\n(iii) Multiplicative property of order for c < 0 (inequality reverses).\n(iv) Trichotomy property."
+  },
+  {
+   "q": "Define nth root, radical, index and radicand.",
+   "a": "If x^n = a, then x is called an nth root of a, written x = a^(1/n) or ⁿ√a. The symbol √ is called the radical, n is the index of the radical, and a (the number under the radical sign) is the radicand."
+  },
+  {
+   "q": "What is a surd? Is √9 a surd? Is √5 a surd?",
+   "a": "An irrational radical with a rational radicand is called a surd. √5 is a surd because it is irrational. √9 = 3 is rational, so it is not a surd."
+  },
+  {
+   "q": "Define a monomial surd, a binomial surd and conjugate surds with examples.",
+   "a": "A surd with a single term is a monomial surd, e.g. √5. A surd that is the sum of two monomial surds is a binomial surd, e.g. √3 + √5. Surds √a + √b and √a − √b are conjugate surds of each other; their product is rational."
+  },
+  {
+   "q": "State any four laws of indices.",
+   "a": "(i) a^m · a^n = a^(m+n)  (ii) (a^m)^n = a^(mn)  (iii) (ab)^n = a^n b^n  (iv) a^m / a^n = a^(m−n)  (also a^0 = 1)."
+  },
+  {
+   "q": "Simplify: (27)^(2/3) × (16)^(−1/2)",
+   "a": "(27)^(2/3) = (3³)^(2/3) = 3² = 9\n(16)^(−1/2) = 1/√16 = 1/4\nProduct = 9 × 1/4 = 9/4."
+  },
+  {
+   "q": "Simplify: (81/16)^(−3/4)",
+   "a": "(81/16)^(−3/4) = (16/81)^(3/4) = [(2/3)⁴]^(3/4) = (2/3)³ = 8/27."
+  },
+  {
+   "q": "Rationalize the denominator of 1/(4 + √3).",
+   "a": "1/(4 + √3) × (4 − √3)/(4 − √3) = (4 − √3)/(16 − 3) = (4 − √3)/13."
+  },
+  {
+   "q": "Simplify (3 + √5)(3 − √5) and state whether the result is rational or irrational.",
+   "a": "(3 + √5)(3 − √5) = 3² − (√5)² = 9 − 5 = 4. The product of conjugate surds is a rational number."
+  }
+ ],
+ "long": [
+  {
+   "q": "If a = 2/3, b = 3/4 and c = 5/6, verify that: (i) a(b + c) = ab + ac  (ii) (a + b)c = ac + bc.",
+   "a": "(i) b + c = 3/4 + 5/6 = 19/12, so LHS = a(b + c) = 2/3 × 19/12 = 19/18.\nab = 2/3 × 3/4 = 1/2 and ac = 2/3 × 5/6 = 5/9, so RHS = 1/2 + 5/9 = 9/18 + 10/18 = 19/18. LHS = RHS.\n(ii) a + b = 2/3 + 3/4 = 17/12, so LHS = (a + b)c = 17/12 × 5/6 = 85/72.\nac = 5/9 and bc = 3/4 × 5/6 = 5/8, so RHS = 5/9 + 5/8 = 40/72 + 45/72 = 85/72. LHS = RHS.",
+   "m": 4,
+   "src": "Exercise 1.1 / Review Ex. 1 Q2"
+  },
+  {
+   "q": "If a = 3/4, b = 2/3 and c = 5/6, verify the associative property of real numbers w.r.t. (i) addition  (ii) multiplication.",
+   "a": "(i) (a + b) + c = (3/4 + 2/3) + 5/6 = 17/12 + 10/12 = 27/12 = 9/4.\na + (b + c) = 3/4 + (2/3 + 5/6) = 3/4 + 3/2 = 9/4. Equal, so (a + b) + c = a + (b + c).\n(ii) (ab)c = (3/4 × 2/3) × 5/6 = 1/2 × 5/6 = 5/12.\na(bc) = 3/4 × (2/3 × 5/6) = 3/4 × 5/9 = 5/12. Equal, so (ab)c = a(bc).",
+   "m": 4,
+   "src": "Review Exercise 1, Q3"
+  },
+  {
+   "q": "Express the recurring decimals as p/q: (i) 0.3737…  (ii) 0.2121…",
+   "a": "(i) Let x = 0.3737…; multiply by 100: 100x = 37.3737….\nSubtract: 100x − x = 37, so 99x = 37 and x = 37/99.\n(ii) Let y = 0.2121…; 100y = 21.2121….\nSubtract: 99y = 21, so y = 21/99 = 7/33.",
+   "m": 4,
+   "src": "Exercise 1.1, Q3"
+  },
+  {
+   "q": "Simplify using laws of indices: (i) (16x⁴y⁸)^(1/4)  (ii) (27x⁶y³z⁹)^(1/3)",
+   "a": "(i) (16x⁴y⁸)^(1/4) = 16^(1/4) · x^(4/4) · y^(8/4) = 2xy².\n(ii) (27x⁶y³z⁹)^(1/3) = 27^(1/3) · x^(6/3) · y^(3/3) · z^(9/3) = 3x²yz³.",
+   "m": 4,
+   "src": "Example 7 / Exercise 1.2"
+  },
+  {
+   "q": "Rationalize the denominator and simplify: (i) (6 − 4√2)/(6 + 4√2)  (ii) (√7 − √5)/(√7 + √5)",
+   "a": "(i) Multiply by the conjugate (6 − 4√2): (6 − 4√2)² / (36 − 32) = (36 − 48√2 + 32)/4 = (68 − 48√2)/4 = 17 − 12√2.\n(ii) Multiply by (√7 − √5): (√7 − √5)² / (7 − 5) = (12 − 2√35)/2 = 6 − √35.",
+   "m": 4,
+   "src": "Exercise 1.2, Q1"
+  },
+  {
+   "q": "If x = 3 + √8, find the value of: (i) 1/x  (ii) x + 1/x  (iii) x − 1/x  (iv) x² + 1/x²",
+   "a": "(i) 1/x = 1/(3 + √8) × (3 − √8)/(3 − √8) = (3 − √8)/(9 − 8) = 3 − √8.\n(ii) x + 1/x = (3 + √8) + (3 − √8) = 6.\n(iii) x − 1/x = (3 + √8) − (3 − √8) = 2√8 = 4√2.\n(iv) x² + 1/x² = (x + 1/x)² − 2 = 36 − 2 = 34.",
+   "m": 4,
+   "src": "Exercise 1.2, Q3"
+  },
+  {
+   "q": "Find the rational numbers p and q such that (8 − 3√2)/(4 + 3√2) = p + q√2.",
+   "a": "Multiply numerator and denominator by (4 − 3√2):\nNumerator: (8 − 3√2)(4 − 3√2) = 32 − 24√2 − 12√2 + 18 = 50 − 36√2.\nDenominator: 16 − 18 = −2.\nSo the expression = (50 − 36√2)/(−2) = −25 + 18√2.\nHence p = −25 and q = 18.",
+   "m": 4,
+   "src": "Exercise 1.2, Q4"
+  },
+  {
+   "q": "Simplify: [5·(25)^(n+1) − 25·(5)^(2n)] / [5·(5)^(2n+3) − (25)^(n+1)]",
+   "a": "Write 25 = 5². Numerator: 5·5^(2n+2) − 5²·5^(2n) = 5^(2n+3) − 5^(2n+2) = 5^(2n+2)(5 − 1) = 4·5^(2n+2).\nDenominator: 5^(2n+4) − 5^(2n+2) = 5^(2n+2)(25 − 1) = 24·5^(2n+2).\nRatio = 4/24 = 1/6.",
+   "m": 4,
+   "src": "Exercise 1.2, Q5"
+  }
+ ]
+}
