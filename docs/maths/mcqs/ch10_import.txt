@@ -1,0 +1,210 @@
+1. A linear function has the general form:
+A. f(x) = ax² + bx + c
+B. f(x) = k a^x
+C. f(x) = mx + c
+D. f(x) = a/x
+Answer: C
+
+2. In the linear function y = mx + c, the number c is the:
+A. y-intercept
+B. slope
+C. x-intercept
+D. gradient
+Answer: A
+
+3. The y-intercept of the line y = 2x − 1 is:
+A. 2
+B. 1/2
+C. 1
+D. −1
+Answer: D
+
+4. The x-intercept of the line y = 2x − 1 is:
+A. −1
+B. 1/2
+C. 2
+D. −1/2
+Answer: B
+
+5. The graph of y = 3x − 5 cuts the x-axis at:
+A. x = 5/3
+B. x = −5
+C. x = 3/5
+D. x = 5
+Answer: A
+
+6. The graph of y = −2x + 8 cuts the y-axis at:
+A. −2
+B. 4
+C. −8
+D. 8
+Answer: D
+
+7. The graph of the line y = 0.5x − 1 cuts the x-axis at:
+A. x = −1
+B. x = 2
+C. x = 0.5
+D. x = −2
+Answer: B
+
+8. The graph of a quadratic function is always a:
+A. straight line
+B. hyperbola
+C. parabola
+D. circle
+Answer: C
+
+9. The parabola y = ax² + bx + c opens upward when:
+A. a < 0
+B. b > 0
+C. c > 0
+D. a > 0
+Answer: D
+
+10. The graph of y = x² passes through the origin and opens:
+A. downward
+B. upward
+C. to the left
+D. to the right
+Answer: B
+
+11. The graph of y = −x² opens:
+A. upward
+B. to the left
+C. downward
+D. to the right
+Answer: C
+
+12. The graph of y = 2x² − 7x − 9 cuts the y-axis at:
+A. (0, −9)
+B. (0, 9)
+C. (0, −7)
+D. (−1, 0)
+Answer: A
+
+13. The graph of y = 2x² − 7x − 9 cuts the x-axis at x = −1 and x =
+A. −4.5
+B. 4.5
+C. 9
+D. 3.5
+Answer: B
+
+14. The standard form of a cubic function is:
+A. y = ax² + bx + c
+B. y = mx + c
+C. y = ax³ + bx² + cx + d, a ≠ 0
+D. y = k a^x
+Answer: C
+
+15. The graph of a cubic function has at most how many turning points?
+A. 2
+B. 1
+C. 3
+D. 4
+Answer: A
+
+16. The graph of y = −x³ passes through the point:
+A. (2, 8)
+B. (−2, −8)
+C. (1, 1)
+D. (2, −8)
+Answer: D
+
+17. A reciprocal function has the form:
+A. y = ax + b
+B. y = ax²
+C. y = a/x, x ≠ 0
+D. y = a^x
+Answer: C
+
+18. A line that a graph approaches but never touches is called a(n):
+A. asymptote
+B. tangent
+C. intercept
+D. chord
+Answer: A
+
+19. The vertical asymptote of y = 1/(x − 0.5) is the line:
+A. x = 0
+B. y = 0.5
+C. x = −0.5
+D. x = 0.5
+Answer: D
+
+20. The graph of y = 1/(x − 3) is undefined at:
+A. x = 0
+B. x = 3
+C. x = −3
+D. x = 1
+Answer: B
+
+21. The graph of y = 1/x has two branches lying in the:
+A. first and third quadrants
+B. first and second quadrants
+C. second and fourth quadrants
+D. third and fourth quadrants
+Answer: A
+
+22. An exponential function has the form:
+A. y = k x^a
+B. y = ax + b
+C. y = a/x
+D. y = k a^x, a > 1
+Answer: D
+
+23. For the exponential function y = 2^x, the value of y at x = 0 is:
+A. 0
+B. 1
+C. 2
+D. undefined
+Answer: B
+
+24. The graph of y = 2^x represents:
+A. a decay curve
+B. a straight line
+C. a growth curve
+D. a parabola
+Answer: C
+
+25. The value of e used in y = e^x is approximately:
+A. 3.14
+B. 1.41
+C. 1.73
+D. 2.72
+Answer: D
+
+26. The value of y = e^x at x = 1 (to two decimal places) is:
+A. 1
+B. 2.72
+C. 2
+D. 7.39
+Answer: B
+
+27. The graph of y = x³ passes through the origin and the point:
+A. (2, 6)
+B. (2, 4)
+C. (2, 8)
+D. (1, 8)
+Answer: C
+
+28. The graph of y = 3^x represents:
+A. growth
+B. decay
+C. both growth and decay
+D. a line
+Answer: A
+
+29. The graph of y = −x² + 5 opens:
+A. upward
+B. downward
+C. left side
+D. right side
+Answer: B
+
+30. The graph of y = 5^x is the graph of a(n) _____ function.
+A. linear
+B. quadratic
+C. exponential
+D. cubic
+Answer: C
+

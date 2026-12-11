@@ -10,3 +10,4 @@
 | 6 | Trigonometry | 30 | https://forms.cloud.microsoft/r/XkWD6WEnjD |
 | 7 | Coordinate Geometry | 30 | https://forms.cloud.microsoft/r/ZpJd6thAyC |
 | 9 | Similar Figures | 30 | https://forms.cloud.microsoft/r/VUGUtxVw7t |
+| 10 | Graphs of Functions | 30 | https://forms.cloud.microsoft/r/tKE7KuyD0c |

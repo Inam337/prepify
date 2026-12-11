@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""Maths 9, Unit 10: Graphs of Functions (excluded: 10.2 Ex 12-15 incl. 10.2.1/10.2.2 examples, Ex10.2 complete, Review Q3,5,6,7)"""
+import sys; sys.path.insert(0,'tools')
+from maths_common import write
+M=[
+("A linear function has the general form:","f(x) = mx + c",["f(x) = ax² + bx + c","f(x) = k a^x","f(x) = a/x"],"The graph of f(x) = mx + c is a straight line with slope m and y-intercept c.","Section 10.1.1"),
+("In the linear function y = mx + c, the number c is the:","y-intercept",["slope","x-intercept","gradient"],"c is where the line crosses the y-axis.","Section 10.1.1"),
+("The y-intercept of the line y = 2x − 1 is:","−1",["2","1/2","1"],"Putting x = 0 gives y = −1.","Example 1"),
+("The x-intercept of the line y = 2x − 1 is:","1/2",["−1","2","−1/2"],"Putting y = 0 gives 2x = 1 so x = 1/2.","Example 1"),
+("The graph of y = 3x − 5 cuts the x-axis at:","x = 5/3",["x = −5","x = 3/5","x = 5"],"3x − 5 = 0 gives x = 5/3.","Exercise 10.1, Q1(i)"),
+("The graph of y = −2x + 8 cuts the y-axis at:","8",["−2","4","−8"],"Putting x = 0 gives y = 8.","Exercise 10.1, Q1(ii)"),
+("The graph of the line y = 0.5x − 1 cuts the x-axis at:","x = 2",["x = −1","x = 0.5","x = −2"],"0.5x − 1 = 0 gives x = 2.","Exercise 10.1, Q1(iii)"),
+("The graph of a quadratic function is always a:","parabola",["straight line","hyperbola","circle"],"The graph of y = ax² + bx + c is a parabola.","Section 10.1.2"),
+("The parabola y = ax² + bx + c opens upward when:","a > 0",["a < 0","b > 0","c > 0"],"If a > 0 the parabola opens upward; if a < 0 it opens downward.","Section 10.1.2"),
+("The graph of y = x² passes through the origin and opens:","upward",["downward","to the left","to the right"],"Here a = 1 > 0.","Example 2(i)"),
+("The graph of y = −x² opens:","downward",["upward","to the left","to the right"],"Here a = −1 < 0.","Example 2(ii)"),
+("The graph of y = 2x² − 7x − 9 cuts the y-axis at:","(0, −9)",["(0, 9)","(0, −7)","(−1, 0)"],"Putting x = 0 gives y = −9.","Example 3"),
+("The graph of y = 2x² − 7x − 9 cuts the x-axis at x = −1 and x =","4.5",["−4.5","9","3.5"],"2x² − 7x − 9 = (2x − 9)(x + 1), so x = 9/2 = 4.5 or x = −1.","Example 3"),
+("The standard form of a cubic function is:","y = ax³ + bx² + cx + d, a ≠ 0",["y = ax² + bx + c","y = mx + c","y = k a^x"],"A cubic is a polynomial of degree 3.","Section 10.1.3"),
+("The graph of a cubic function has at most how many turning points?","2",["1","3","4"],"A cubic curve has at most two turning points and an S-shaped appearance.","Section 10.1.3"),
+("The graph of y = −x³ passes through the point:","(2, −8)",["(2, 8)","(−2, −8)","(1, 1)"],"y = −(2)³ = −8.","Example 4"),
+("A reciprocal function has the form:","y = a/x, x ≠ 0",["y = ax + b","y = ax²","y = a^x"],"The variable x appears in the denominator.","Section 10.1.4"),
+("A line that a graph approaches but never touches is called a(n):","asymptote",["tangent","intercept","chord"],"This is the definition of an asymptote.","Section 10.1.4"),
+("The vertical asymptote of y = 1/(x − 0.5) is the line:","x = 0.5",["x = 0","y = 0.5","x = −0.5"],"The function is undefined at x = 0.5.","Example 6"),
+("The graph of y = 1/(x − 3) is undefined at:","x = 3",["x = 0","x = −3","x = 1"],"The denominator is zero when x = 3.","Exercise 10.1, Q3(iii)"),
+("The graph of y = 1/x has two branches lying in the:","first and third quadrants",["first and second quadrants","second and fourth quadrants","third and fourth quadrants"],"For x > 0 y is positive; for x < 0 y is negative.","Example 10"),
+("An exponential function has the form:","y = k a^x, a > 1",["y = k x^a","y = ax + b","y = a/x"],"The variable is in the exponent.","Section 10.1.5"),
+("For the exponential function y = 2^x, the value of y at x = 0 is:","1",["0","2","undefined"],"2⁰ = 1.","Example 7"),
+("The graph of y = 2^x represents:","a growth curve",["a decay curve","a straight line","a parabola"],"y increases rapidly as x increases.","Example 7"),
+("The value of e used in y = e^x is approximately:","2.72",["3.14","1.41","1.73"],"e = 2.71828…, i.e. 2.72 to two decimal places.","Example 8"),
+("The value of y = e^x at x = 1 (to two decimal places) is:","2.72",["1","2","7.39"],"e¹ = e ≈ 2.72.","Example 8"),
+("The graph of y = x³ passes through the origin and the point:","(2, 8)",["(2, 6)","(2, 4)","(1, 8)"],"2³ = 8.","Example 9"),
+("The graph of y = 3^x represents:","growth",["decay","both growth and decay","a line"],"Since 3 > 1, y increases as x increases.","Review Exercise 10, Q1(v)"),
+("The graph of y = −x² + 5 opens:","downward",["upward","left side","right side"],"The coefficient of x² is negative.","Review Exercise 10, Q1(vi)"),
+("The graph of y = 5^x is the graph of a(n) _____ function.","exponential",["linear","quadratic","cubic"],"The variable is the exponent.","Review Exercise 10, Q1(viii)"),
+]
+short=[
+("What is a linear function? Write its general form.","A linear function represents a straight-line relationship between two variables. Its general form is f(x) = mx + c (or y = mx + c), where m is the slope and c the y-intercept.","Section 10.1.1"),
+("Find the x-intercept and y-intercept of y = 3x − 5.","y-intercept: put x = 0, y = −5. x-intercept: put y = 0, 3x = 5, x = 5/3.","Exercise 10.1, Q1(i)"),
+("Find the x-intercept and y-intercept of y = −2x + 8.","y-intercept: 8. x-intercept: −2x + 8 = 0, so x = 4.","Exercise 10.1, Q1(ii)"),
+("Find the intercepts of y = 0.5x − 1 and state whether the line rises or falls to the right.","y-intercept −1, x-intercept 2. The slope 0.5 is positive so the line rises to the right.","Exercise 10.1, Q1(iii)"),
+("Write the general form of a quadratic function and name its graph.","y = ax² + bx + c (a ≠ 0). Its graph is a parabola.","Section 10.1.2"),
+("State what decides whether a parabola opens upward or downward.","If a > 0 the parabola opens upward; if a < 0 it opens downward.","Section 10.1.2"),
+("Complete the table for y = x² and y = −x² at x = −2, −1, 0, 1, 2.","y = x²: 4, 1, 0, 1, 4. y = −x²: −4, −1, 0, −1, −4.","Example 2"),
+("Find the x-intercepts and y-intercept of y = x² + x − 2.","x² + x − 2 = (x + 2)(x − 1) = 0 gives x = −2 and x = 1. y-intercept: put x = 0, y = −2.","Exercise 10.1, Q2(ii)"),
+("Find the y-intercept and x-intercepts of y = 5x² − 2x − 3.","y-intercept −3. 5x² − 2x − 3 = (5x + 3)(x − 1) = 0, so x = −3/5 and x = 1.","Exercise 10.1, Q2(iv)"),
+("Find the values of y = 2x² − 7x − 9 at x = −1 and x = 4.5 and say what they show.","At x = −1: 2 + 7 − 9 = 0. At x = 4.5: 40.5 − 31.5 − 9 = 0. So the graph cuts the x-axis at (−1, 0) and (4.5, 0).","Example 3"),
+("Write the standard form of a cubic function and state the maximum number of turning points of its graph.","y = ax³ + bx² + cx + d (a ≠ 0). Its graph has at most two turning points.","Section 10.1.3"),
+("Find the values of y = −x³ at x = −2, −1, 0, 1, 2.","8, 1, 0, −1, −8.","Example 4"),
+("Factorise y = x³ + 2x² − 5x − 6 and write its x-intercepts.","y = (x − 2)(x + 1)(x + 3), so the x-intercepts are 2, −1 and −3.","Exercise 10.1, Q2(i)"),
+("Find the x-intercepts of y = x³ + 3x² + 2x.","y = x(x + 1)(x + 2) = 0 gives x = 0, −1, −2.","Exercise 10.1, Q2(iii)"),
+("What is a reciprocal function? What is an asymptote?","A reciprocal function has the form y = a/x (x ≠ 0). An asymptote is a line that the graph approaches but never touches.","Section 10.1.4"),
+("State the asymptotes of y = 1/(x − 0.5).","The function is undefined at x = 0.5, so the vertical asymptote is x = 0.5. As x becomes very large y approaches 0, so the horizontal asymptote is y = 0.","Example 6"),
+("Find y for y = 1/(x − 3) at x = 2 and x = 4.","At x = 2: 1/(−1) = −1. At x = 4: 1/1 = 1. (The function is undefined at x = 3.)","Exercise 10.1, Q3(iii)"),
+("Write the general form of an exponential function y = k a^x and state the condition on a.","y = k a^x where k and a are constants and a > 1.","Section 10.1.5"),
+("Complete the table for y = 2^x at x = −2, 0, 2, 3.","0.25, 1, 4, 8.","Example 7"),
+("Find y = e^x at x = 0, 1 and 2 correct to two decimal places.","1, 2.72 and 7.39.","Example 8"),
+]
+assert len(short)==20
+long_=[
+("Find the x-intercept and y-intercept of each line and state whether the graph rises or falls to the right: (i) y = 3x − 5  (ii) y = −2x + 8","(i) y-intercept −5; x-intercept 5/3. Slope 3 > 0 so the line rises to the right.\n(ii) y-intercept 8; x-intercept 4. Slope −2 < 0 so the line falls to the right.","Exercise 10.1, Q1(i), (ii)"),
+("(i) Sketch the graph of y = 0.5x − 1 by finding its intercepts.  (ii) Sketch y = 2x − 1 and state its slope and intercepts.","(i) Intercepts (0, −1) and (2, 0); join them with a straight line (rising).\n(ii) Intercepts (0, −1) and (1/2, 0); slope 2; the line rises to the right.","Exercise 10.1, Q1(iii) and Example 1"),
+("Plot the graphs of y = x² and y = −x² on the same axes for −3 ≤ x ≤ 3. Give a table and describe both graphs.","x: −3, −2, −1, 0, 1, 2, 3. y = x²: 9, 4, 1, 0, 1, 4, 9. y = −x²: −9, −4, −1, 0, −1, −4, −9. Both are parabolas through the origin; y = x² opens upward and y = −x² opens downward.","Example 2"),
+("Sketch y = 2x² − 7x − 9 for −3 ≤ x ≤ 6: prepare a table and find the intercepts.","x = −3, −2, −1, 0, 1, 2, 3, 4, 5, 6 gives y = 30, 13, 0, −9, −14, −15, −12, −5, 6, 21. y-intercept (0, −9); x-intercepts (−1, 0) and (4.5, 0). The parabola opens upward.","Example 3"),
+("Plot y = x² + x − 2 for −3 ≤ x ≤ 2: make a table, find the intercepts and describe the graph.","x = −3, −2, −1, 0, 1, 2 gives y = 4, 0, −2, −2, 0, 4. x-intercepts −2 and 1; y-intercept −2. Since a = 1 > 0 the parabola opens upward and its lowest point is near x = −0.5, y = −2.25.","Exercise 10.1, Q2(ii)"),
+("Plot y = x³ + 2x² − 5x − 6 for −3.5 ≤ x ≤ 2.5: factorise, find the intercepts and compute the values at x = −3, −2, −1, 0, 1, 2.","y = (x − 2)(x + 1)(x + 3). x-intercepts −3, −1, 2; y-intercept −6. Values: −3 → 0, −2 → 4, −1 → 0, 0 → −6, 1 → −8, 2 → 0.","Exercise 10.1, Q2(i)"),
+("Sketch y = 1/(x − 0.5) (x ≠ 0.5): complete the table for x = −1, 0, 1, 1.5, 2 and state the asymptotes. Also find y for y = 1/(x − 3) at x = 2 and 4.","y = 1/(x − 0.5): x = −1 → −0.67, 0 → −2, 1 → 2, 1.5 → 1, 2 → 0.67. Vertical asymptote x = 0.5; horizontal asymptote y = 0.\nFor y = 1/(x − 3): x = 2 → −1, x = 4 → 1 (undefined at x = 3).","Example 6 and Exercise 10.1, Q3(iii)"),
+("(i) Plot y = 2^x for −3 ≤ x ≤ 3 and say what it represents.  (ii) Plot y = x² − 3 and y = 15 − x² for −5 ≤ x ≤ 5: give the vertex and intercepts of each.","(i) x = −3, −2, −1, 0, 1, 2, 3 gives y = 0.125, 0.25, 0.5, 1, 2, 4, 8. It is a growth curve (a > 1) passing through (0, 1).\n(ii) y = x² − 3: vertex (0, −3), x-intercepts ±√3 ≈ ±1.73, opens upward, y = 22 at x = ±5. y = 15 − x²: vertex (0, 15), x-intercepts ±√15 ≈ ±3.87, opens downward, y = −10 at x = ±5.","Example 7 and Review Exercise 10, Q4"),
+]
+assert len(long_)==8
+write(10,"Graphs of Functions",M,short,long_,mcq_count=len(M))
