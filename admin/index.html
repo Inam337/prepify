@@ -46,12 +46,12 @@
       liveSubjects.forEach(function (x) {
         var k = x[0], s = x[1], key = k.id + "-" + s.id, list = cur[key] || [];
         h += '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 10px"><h3 style="margin:0;color:var(--navy)">' + k.name + " – " + s.name + '</h3><button type="button" class="btn btn-outline btn-sm copyall" data-k="' + key + '">Copy all form links</button></div>' +
-          '<div class="table-wrap"><table class="t"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Microsoft Form link</th><th>PDFs – download</th></tr></thead><tbody>';
+          '<div class="table-wrap" style="overflow-x:auto"><table class="t adm"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Form link</th><th>MCQ paper</th><th>MCQ key</th><th>Subjective</th><th>Marking scheme</th></tr></thead><tbody>';
         s.chapters.forEach(function (c) {
-          var pdf = function (href, label, cls) { return '<a class="btn ' + cls + ' btn-sm" href="../' + href + '" download>⬇ ' + label + "</a>"; };
+          var dl = function (href) { return href ? '<a class="dl" href="../' + href + '" download>⬇ PDF</a>' : '<span class="dash">–</span>'; };
           h += '<tr><td><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td>" +
-            '<td><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form) + '</a><div style="margin-top:6px"><button type="button" class="btn btn-outline btn-sm copy" data-u="' + App.esc(c.form) + '">Copy link</button></div></td>' +
-            '<td class="acts">' + pdf(c.paper, "MCQ paper", "btn-outline") + pdf(c.key, "MCQ key", "btn-outline") + (c.subj ? pdf(c.subj, "Subjective paper", "btn-gold") + pdf(c.subjKey, "Marking scheme", "btn-gold") : '<span class="tag soon">Subjective: not made</span>') + "</td></tr>";
+            '<td class="lk"><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form.replace("https://", "")) + '</a> <button type="button" class="cp copy" data-u="' + App.esc(c.form) + '">Copy</button></td>' +
+            "<td>" + dl(c.paper) + "</td><td>" + dl(c.key) + "</td><td>" + dl(c.subj) + "</td><td>" + dl(c.subjKey) + "</td></tr>";
         });
         h += "</tbody></table></div>";
         h += '<h3 style="margin:22px 0 10px;color:var(--navy)">Model papers (objective)</h3><div class="table-wrap"><table class="t"><tbody>' + (s.modelPapers || []).map(function (m) {
