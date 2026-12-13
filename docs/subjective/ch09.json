@@ -24,8 +24,8 @@
    "a": "A law is a concise statement (often a mathematical relation) describing what always happens, e.g. Newton's law of gravitation. A theory is a well-tested explanation of why it happens, e.g. the particle theory of matter; a theory may be modified."
   },
   {
-   "q": "What is falsifiability concept? How is it important?",
-   "a": "A scientific statement must be capable of being proved false by some experiment or observation. It is important because it separates science from non-science: an idea that nothing can disprove cannot be tested."
+   "q": "Describe three jobs that need the use of scientific knowledge.",
+   "a": "A doctor uses physics (X-rays, ultrasound) to diagnose disease; an engineer uses mechanics and materials science to design bridges and machines; a pilot uses the physics of motion and forces to fly an aircraft safely."
   },
   {
    "q": "Is the theory of science an ultimate truth? Describe briefly.",
@@ -40,20 +40,20 @@
    "a": "A theory is rejected when experiments contradict its predictions or a better theory explains more facts. It is modified when it explains most observations but fails in a few cases."
   },
   {
-   "q": "Comment on the statement: \"A theory capable of being proved right but not being proved wrong is not a scientific theory.\"",
-   "a": "A scientific theory must be falsifiable. If no possible observation could ever show it wrong, it cannot be tested and so it is not scientific."
+   "q": "What is meant by a prediction in the scientific method? Give an example.",
+   "a": "A prediction is a statement about what will happen under given conditions, made on the basis of a hypothesis. Example: \"If I do not study for this test, I will not get a good grade.\""
   },
   {
    "q": "If a hypothesis is not testable, is the hypothesis wrong? Explain.",
    "a": "Not necessarily. An untestable hypothesis is not wrong; it simply cannot be judged by science until a way of testing it exists."
   },
   {
-   "q": "Explain how a small amount of data cannot prove that a prediction is always correct but can prove it is not always correct.",
-   "a": "Many agreeing results never prove that a prediction is always right, since a later case may fail; but a single contradicting result is enough to show that the prediction is not always correct (e.g. one black swan disproves \"all swans are white\")."
+   "q": "Differentiate between a hypothesis and a theory.",
+   "a": "A hypothesis is a proposed explanation that can be tested. A theory is a hypothesis that has been tested many times by experiments and is generally accepted as a well-supported explanation."
   },
   {
-   "q": "What is the relationship between an experiment and a hypothesis?",
-   "a": "An experiment is designed to test a hypothesis. Its results support or reject the hypothesis, and the hypothesis tells what to measure in the experiment."
+   "q": "Define space and time in physics.",
+   "a": "Space is the boundless three-dimensional extent in which objects and events have position and direction. Time is the continuous measure of the duration between events."
   }
  ],
  "long": [

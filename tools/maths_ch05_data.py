@@ -54,7 +54,7 @@ short=[
 ("What is a test point? Why is the origin usually used?","A test point not on the boundary line is substituted in the inequality to decide which half plane is the solution. The origin (0, 0) is usually used because it is easy to substitute.","Section 5.2.1"),
 ("Define a feasible region.","A region restricted to the first quadrant for a set of given constraints is called the feasible region; each point of it is a feasible solution.","Section 5.3"),
 ("Define a corner point (vertex) of a solution region.","A point of a solution region where two of its boundary lines intersect is called a corner point or vertex of the region.","Section 5.3"),
-("What is an objective function?","A function which is to be maximized or minimized is called an objective function; the feasible solution that gives its maximum or minimum value is the optimal solution.","Section 5.3.2"),
+("Define a linear inequality in one variable and give an example.","An inequality that contains a linear expression in one variable and uses one of the symbols <, >, ≤, ≥ is called a linear inequality in one variable. Example: 3x + 7 < 16.","Section 5.2"),
 ]
 assert len(short)==20
 long_=[

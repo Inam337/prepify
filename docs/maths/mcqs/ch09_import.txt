@@ -117,11 +117,11 @@ C. 22.5 cm
 D. 16.9 cm
 Answer: C
 
-18. Each side of a larger heptagon is 1.7 times the side of a smaller similar heptagon of area 100 cm². The area of the larger heptagon is:
-A. 289 cm²
-B. 170 cm²
-C. 17 cm²
-D. 491.3 cm²
+18. If two similar triangles have areas in the ratio 4 : 9, the ratio of their corresponding sides is:
+A. 2 : 3
+B. 4 : 9
+C. 16 : 81
+D. 3 : 2
 Answer: A
 
 19. Two polygons are similar with ratio of corresponding sides 5 : 3 and the smaller area is 54 cm². The larger area is:

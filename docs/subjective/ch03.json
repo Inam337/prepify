@@ -20,20 +20,20 @@
    "a": "Because of inertia: your body tends to stay at rest while the car and seat move forward, so you are pushed back relative to the seat."
   },
   {
-   "q": "The force expressed in Newton's second law is a net force. Why is it so?",
-   "a": "Several forces (weight, friction, applied force etc.) can act on a body together. Its acceleration depends on their resultant (net) force, so F = m a refers to the net force."
+   "q": "What is inertia? Give one example.",
+   "a": "Inertia is the property of a body by which it resists any change in its state of rest or of uniform motion in a straight line. Example: passengers lean forward when a moving bus stops suddenly."
   },
   {
-   "q": "How can you show that rolling friction is lesser than the sliding friction?",
-   "a": "Pull a loaded block along a table with a spring balance and note the force. Now place the block on rollers or wheels and pull again. The force needed is smaller, so rolling friction is less than sliding friction."
+   "q": "What is friction? Name its two types.",
+   "a": "Friction is the force that opposes the relative motion between two surfaces in contact. Its types are static friction (before motion starts) and kinetic (sliding or rolling) friction (during motion)."
   },
   {
    "q": "Define terminal velocity of an object.",
    "a": "The constant maximum velocity reached by a body falling through a fluid when the drag (and upthrust) becomes equal to its weight, so the net force and acceleration are zero."
   },
   {
-   "q": "An astronaut walking in space wants to return to his spaceship by firing a hand rocket. In what direction does he fire the rocket?",
-   "a": "He fires it in the direction away from the spaceship. By Newton's third law the reaction force pushes him towards the spaceship."
+   "q": "Differentiate between mass and weight.",
+   "a": "Mass is the quantity of matter in a body; it is constant everywhere and measured in kg. Weight is the force with which the Earth attracts the body, w = m g; it changes with place and is measured in newton."
   }
  ],
  "long": [

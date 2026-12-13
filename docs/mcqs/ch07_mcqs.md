@@ -1,25 +1,25 @@
 # Chapter 7: Thermal Properties of Matter - MCQs (40)
 
-**Q1.** Plasma, the fourth state of matter, is a gas in which most atoms are:
+**Q1.** The SI unit of temperature is the:
 
-- A) neutral and at rest
-- B) frozen into a lattice
-- C) ionized, giving positive ions and free electrons
-- D) converted into liquid droplets
+- A) degree Celsius
+- B) kelvin
+- C) degree Fahrenheit
+- D) joule
 
-**Q2.** Which of the following is in the plasma state?
+**Q2.** On the Celsius scale, the number of equal divisions between the ice point and the steam point is:
 
-- A) The Sun and most other stars
-- B) Ice cubes
-- C) Mercury in a thermometer
-- D) Air in a room
+- A) 180
+- B) 273
+- C) 100
+- D) 212
 
-**Q3.** Plasma is a good conductor of electricity because it contains:
+**Q3.** Heat is a form of energy, so its SI unit is the:
 
-- A) only neutral atoms
-- B) only molecules at rest
-- C) only negative ions fixed in place
-- D) free electrons and positive ions
+- A) watt
+- B) joule
+- C) newton
+- D) kelvin
 
 **Q4.** Temperature of a body is defined as its:
 
@@ -280,15 +280,14 @@
 - C) the wires are cooled to absolute zero
 - D) the two junctions are at different temperatures
 
-
 ---
 ## Answer key (do not share before the test)
 
 | Q | Ans | Source | Why |
 |---|---|---|---|
-| 1 | C | Chapter - Plasma | Plasma contains positive ions and electrons. |
-| 2 | A | Chapter - Plasma | Stars are mostly plasma. |
-| 3 | D | Chapter - Plasma | Free charges allow current to pass. |
+| 1 | B | Chapter - 7.3 | The SI unit of temperature is the kelvin (K). |
+| 2 | C | Chapter - 7.3 | The ice point is 0 degrees C and the steam point is 100 degrees C, so there are 100 divisions. |
+| 3 | B | Chapter - 7.2 | Heat is energy in transit and is measured in joules. |
 | 4 | B | Exercise MCQ 7.3 | Temperature measures hotness or coldness. |
 | 5 | C | Chapter - 7.2 | Heat flows from higher to lower temperature. |
 | 6 | A | Exercise MCQ 7.4 | Heat is energy in transit. |

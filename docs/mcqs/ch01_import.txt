@@ -257,12 +257,12 @@ C. a changing temperature
 D. a wrong unit
 Answer: B
 
-38. Which instrument can measure both the internal diameter of a test tube and the depth of a beaker?
-A. Metre rule
-B. Measuring tape
-C. Micrometer screw gauge
-D. Vernier Callipers
-Answer: D
+38. The number of significant figures in 0.0450 m is:
+A. 2
+B. 3
+C. 4
+D. 5
+Answer: B
 
 39. The surface of water in a measuring cylinder is concave, so the reading is taken at the:
 A. top edge of the meniscus

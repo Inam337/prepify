@@ -47,19 +47,19 @@ C. Electrostatic force
 D. Friction
 Answer: D
 
-8. The value of the constant of gravitation G is:
-A. 6.67 x 10⁻¹¹ N m² kg⁻²
-B. 6.67 x 10¹¹ N m² kg⁻²
-C. 9.8 N kg⁻¹
-D. 10 m s⁻²
-Answer: A
+8. A net force of 6 N acts on a body of mass 2 kg. Its acceleration is:
+A. 12 m s^-2
+B. 0.33 m s^-2
+C. 3 m s^-2
+D. 4 m s^-2
+Answer: C
 
-9. According to Newton's law of gravitation, the force between two masses m1 and m2 at distance r is:
-A. F = G m1 m2 r
-B. F = G m1 m2 / r²
-C. F = G r² / (m1 m2)
-D. F = m1 m2 / G r
-Answer: B
+9. Compared with rolling friction, sliding friction is generally:
+A. smaller
+B. equal
+C. zero
+D. greater
+Answer: D
 
 10. Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:
 A. it is heavy
@@ -124,11 +124,11 @@ C. a smaller reaction
 D. a reaction in the same direction
 Answer: B
 
-19. Action and reaction forces never balance each other because they:
-A. are unequal
-B. act on two different bodies
-C. act on the same body
-D. act in the same direction
+19. A force of 10 N acts on a body for 2 s. The impulse of the force is:
+A. 5 N s
+B. 20 N s
+C. 12 N s
+D. 0.2 N s
 Answer: B
 
 20. The mass of a body is a measure of the:

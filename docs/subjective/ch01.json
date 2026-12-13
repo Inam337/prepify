@@ -20,20 +20,20 @@
    "a": "Base quantities: length, mass, time. Derived quantities: area, volume, speed (also density, force)."
   },
   {
-   "q": "Which SI unit will you use to express the height of your desk?",
-   "a": "Metre (m); for a desk height centimetre may be used for convenience, but the SI unit is the metre."
+   "q": "Why is it better to place the object close to the metre scale while measuring its length?",
+   "a": "Close to the scale, the eye can be placed directly above the mark and the object touches the scale, so parallax error (the apparent shift of the object against the scale when seen from an angle) is avoided and the reading is accurate."
   },
   {
    "q": "Why is a prefix used? Name three sub-multiple and three multiple prefixes with their symbols.",
    "a": "Prefixes express very large or very small quantities conveniently as powers of 10. Sub-multiples: milli (m) 10^-3, micro (μ) 10^-6, nano (n) 10^-9. Multiples: kilo (k) 10^3, mega (M) 10^6, giga (G) 10^9."
   },
   {
-   "q": "What is meant by: (a) 5 pm  (b) 15 ns  (c) 6 μm  (d) 5 fs?",
-   "a": "(a) 5 pm = 5 × 10^-12 m (b) 15 ns = 15 × 10^-9 s (c) 6 μm = 6 × 10^-6 m (d) 5 fs = 5 × 10^-15 s."
+   "q": "The end of a metre scale is worn out. How will you find the length of a pencil with it?",
+   "a": "Place one end of the pencil at a clear full mark of the scale (for example 1.0 cm) instead of the worn end, read the position of the other end, and subtract the starting reading from it."
   },
   {
-   "q": "(a) For what purpose is a Vernier Callipers used?  (b) How is its least count found?",
-   "a": "(a) To measure lengths, external and internal diameters and depths accurately (up to 0.1 mm). (b) Least count = value of the smallest division of the main scale ÷ number of divisions on the Vernier scale (e.g. 1 mm ÷ 10 = 0.1 mm)."
+   "q": "It is difficult to locate the meniscus in a wider vessel. Why?",
+   "a": "In a wide vessel the liquid surface is almost flat and the curvature of the meniscus is confined to the edges and spread over a large area, so its lowest point cannot be located easily. In a narrow measuring cylinder the meniscus is clear."
   }
  ],
  "long": [
@@ -68,9 +68,9 @@
   {
    "parts": [
     {
-     "q": "State the similarities between Vernier Callipers and micrometer screw gauge.",
+     "q": "Describe how a micrometer screw gauge is used to measure the diameter of a wire.",
      "m": 4,
-     "a": "Both measure small lengths precisely; both have a fixed and a movable jaw/stud; both have a main scale and a second scale (Vernier / circular); both have a least count; both can have zero error that must be corrected."
+     "a": "The screw gauge has a U-shaped frame with an anvil and a spindle, a sleeve with a main scale (1 mm steps) and a thimble with a circular scale of 100 divisions (least count 0.01 mm). First find the zero error. Place the wire between the anvil and the spindle and close the gap with the ratchet until it clicks. Reading = sleeve (main scale) reading + circular scale division x 0.01 mm. Apply the zero error correction to get the true diameter."
     },
     {
      "q": "What is meant by least count? How is it found for a Vernier Callipers and for a micrometer screw gauge? Explain with an example.",
@@ -88,10 +88,10 @@
    "a": "(a) 4 × 10^-4 + 0.3 × 10^-4 = 4.3 × 10^-4 kg.\n(b) 0.54 × 10^-5 − 3.2 × 10^-5 = (0.54 − 3.2) × 10^-5 = −2.66 × 10^-5 m."
   },
   {
-   "q": "A light year is a unit of distance used in astronomy. It is the distance covered by light in one year. Taking the speed of light as 3.0 × 10^8 m s^-1, calculate the distance.",
+   "q": "Calculate the number of seconds in (a) a week (b) a month of 30 days and state your answers using SI prefixes.",
    "m": 4,
-   "src": "Numerical 1.9",
-   "a": "Time t = 1 year = 365 × 24 × 60 × 60 = 3.1536 × 10^7 s. Distance = speed × time = 3.0 × 10^8 × 3.1536 × 10^7 = 9.46 × 10^15 m."
+   "src": "Numerical 1.1",
+   "a": "(a) 7 x 24 x 3600 = 604 800 s = 604.8 ks.  (b) 30 x 24 x 3600 = 2 592 000 s = 2.592 Ms."
   },
   {
    "q": "Express the density of mercury given as 13.6 g cm^-3 in kg m^-3.",

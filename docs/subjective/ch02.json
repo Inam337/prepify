@@ -24,16 +24,16 @@
    "a": "No. In the absence of air resistance all objects fall with the same acceleration g (about 10 m s^-2), so a heavier object does not fall faster; both reach the ground together."
   },
   {
-   "q": "Vector quantities are sometimes written in scalar notation (not bold face). How is the direction indicated?",
-   "a": "The direction is indicated by an angle with a reference axis or a compass direction (e.g. 30° north of east), or by plus and minus signs along a chosen axis."
+   "q": "Define average speed and write its formula.",
+   "a": "Average speed is the total distance covered divided by the total time taken: average speed = total distance / total time."
   },
   {
-   "q": "A body is moving with uniform speed. Will its velocity be uniform? Give reason.",
-   "a": "Not necessarily. Velocity includes direction. If the direction changes (e.g. motion in a circle) the velocity changes even though the speed is uniform. Velocity is uniform only for uniform speed in a straight line."
+   "q": "What is free fall? State the value of g used in this book.",
+   "a": "Free fall is the motion of a body under the action of gravity alone (air resistance neglected). Near the Earth's surface the free fall acceleration is taken as g = 10 m s^-2 in this book."
   },
   {
-   "q": "Is it possible for a body to have acceleration when moving with (i) constant velocity (ii) constant speed?",
-   "a": "(i) No; constant velocity means zero acceleration. (ii) Yes; if the direction keeps changing (e.g. uniform circular motion) the velocity changes, so there is acceleration."
+   "q": "Define acceleration and write its SI unit.",
+   "a": "Acceleration is the time rate of change of velocity: a = (vf - vi) / t. Its SI unit is metre per second squared (m s^-2)."
   }
  ],
  "long": [
@@ -73,9 +73,9 @@
      "a": "For uniform speed v for time t, the graph is a horizontal line and the area of the rectangle = v × t = distance covered. For uniform acceleration from v_i to v_f in time t, the graph is a straight sloping line; the area of the trapezium = ½ (v_i + v_f) × t = average speed × time = distance S."
     },
     {
-     "q": "How can the equations of motion be applied to bodies moving under the action of gravity?",
+     "q": "Write the three equations of motion for uniformly accelerated motion and state the meaning of each symbol.",
      "m": 4,
-     "a": "Replace the acceleration a by g and the distance S by the height h. Take g = +10 m s^-2 for a falling body and g = −10 m s^-2 for a body thrown upward: v_f = v_i + g t, h = v_i t + ½ g t^2, 2 g h = v_f^2 − v_i^2. For a body dropped from rest v_i = 0; at the highest point of an upward throw v_f = 0."
+     "a": "vf = vi + a t;  S = vi t + 1/2 a t^2;  2 a S = vf^2 - vi^2. Here vi is the initial velocity, vf the final velocity, a the uniform acceleration, t the time taken and S the distance covered. The equations are used for a body moving with constant acceleration."
     }
    ]
   }

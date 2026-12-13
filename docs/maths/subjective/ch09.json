@@ -31,9 +31,9 @@
    "src": "Exercise 9.1, Q6"
   },
   {
-   "q": "In an isosceles trapezoid ABCD with AB ∥ CD, the diagonals meet at E. If AB = 8 cm, CD = 4 cm and AE = 3 cm, find CE.",
-   "a": "△ABE ~ △CDE, so AE/CE = AB/CD = 2. Hence CE = 3/2 = 1.5 cm.",
-   "src": "Exercise 9.1, Q8"
+   "q": "Two similar triangles have corresponding sides 6 cm and 9 cm. If the perimeter of the smaller triangle is 20 cm, find the perimeter of the larger triangle.",
+   "a": "The ratio of perimeters equals the ratio of corresponding sides = 9/6 = 3/2. Perimeter of the larger triangle = 20 × 3/2 = 30 cm.",
+   "src": "Section 9.1"
   },
   {
    "q": "The perimeter of a regular octagon is 48 cm. A second octagon has sides 1.2 times as long. Find its side.",
@@ -120,16 +120,16 @@
    "src": "Exercise 9.1, Q3 and Q6"
   },
   {
-   "q": "(i) In quadrilateral ABCD: AB = 5, BC = 8, CD = 10, AD = 12 cm, ∠A = 90°, ∠B = 120°, ∠C = 90°. In EFGH: EF = 10, FG = 16, GH = 20, EH = 24 cm, ∠E = 90°, ∠F = 120°, ∠H = 60°. Prove ABCD ~ EFGH.  (ii) In trapezoid ABCD with AB ∥ CD, AB = 8 cm, CD = 4 cm and AE = 3 cm (E the intersection of diagonals), find CE.",
-   "a": "(i) ∠D = 360° − 300° = 60° and ∠G = 360° − 270° = 90°, so the angles correspond: A=E, B=F, C=G, D=H. Ratios: 5/10 = 8/16 = 10/20 = 12/24 = 1/2. Angles equal and sides proportional, so ABCD ~ EFGH.\n(ii) △ABE ~ △CDE, so AE/CE = AB/CD = 2 and CE = 1.5 cm.",
+   "q": "(i) In quadrilateral ABCD: AB = 5, BC = 8, CD = 10, AD = 12 cm, ∠A = 90°, ∠B = 120°, ∠C = 90°. In EFGH: EF = 10, FG = 16, GH = 20, EH = 24 cm, ∠E = 90°, ∠F = 120°, ∠H = 60°. Prove ABCD ~ EFGH.  (ii) In similar triangles ABC and DEF, AB = 6 cm, DE = 9 cm and BC = 8 cm. Find EF.",
+   "a": "(i) ∠D = 360° − 300° = 60° and ∠G = 360° − 270° = 90°, so the angles correspond: A=E, B=F, C=G, D=H. Ratios: 5/10 = 8/16 = 10/20 = 12/24 = 1/2. Angles equal and sides proportional, so ABCD ~ EFGH.\n(ii) The scale factor is DE/AB = 9/6 = 3/2, so EF = 8 × 3/2 = 12 cm.",
    "m": 4,
-   "src": "Example 3 and Exercise 9.1, Q8"
+   "src": "Example 3 and Section 9.1"
   },
   {
-   "q": "(i) Find the ratio of areas of similar figures when the corresponding lengths are in the ratio 1 : 3, 3 : 4 and 2 : 7.  (ii) If the area of △ABC is 50 cm² and △DEF has scale factor k = 3 to it, find the area of △DEF.  (iii) A larger heptagon has each side 1.7 times that of a smaller similar heptagon of area 100 cm². Find its area.",
-   "a": "(i) 1 : 9, 9 : 16 and 4 : 49.\n(ii) 50 × 3² = 450 cm².\n(iii) 100 × (1.7)² = 289 cm².",
+   "q": "(i) Find the ratio of areas of similar figures when the corresponding lengths are in the ratio 1 : 3, 3 : 4 and 2 : 7.  (ii) If the area of △ABC is 50 cm² and △DEF has scale factor k = 3 to it, find the area of △DEF.  (iii) A larger polygon has each side 1.5 times that of a similar smaller polygon of area 80 cm². Find its area.",
+   "a": "(i) 1 : 9, 9 : 16 and 4 : 49.\n(ii) 50 × 3² = 450 cm².\n(iii) 80 × (1.5)² = 80 × 2.25 = 180 cm².",
    "m": 4,
-   "src": "Exercise 9.2, Q1, Q4 and Q8"
+   "src": "Exercise 9.2, Q1, Q4 and Section 9.2"
   },
   {
    "q": "(i) In △ABC, DE ∥ BC, AB = 6 cm and BD = 4 cm. If area of △ABC = 36 cm², find the area of △ADE and of trapezium BCED.  (ii) The areas of two similar triangles are 144 cm² and 81 cm². If the base of the larger is 30 cm, find the base of the smaller.",

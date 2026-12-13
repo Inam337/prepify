@@ -20,8 +20,8 @@
    "a": "Elasticity is the property of a solid body by which it regains its original shape and size when the deforming force is removed."
   },
   {
-   "q": "What is Hooke's law? Does an object remain elastic beyond the elastic limit? Give reason.",
-   "a": "Hooke's law: within the elastic limit, the extension produced in a body is directly proportional to the applied force (F = k x). No: beyond the elastic limit the body does not return to its original size and shape because of permanent deformation."
+   "q": "Define density and write its SI unit.",
+   "a": "Density is the mass per unit volume of a substance: rho = m / V. Its SI unit is kilogram per cubic metre (kg m^-3)."
   },
   {
    "q": "Distinguish between force and pressure.",
@@ -68,14 +68,14 @@
   {
    "parts": [
     {
-     "q": "Explain that the atmosphere exerts pressure.",
+     "q": "State Hooke's law and explain it with the help of a force-extension graph.",
      "m": 4,
-     "a": "Air has weight, so the column of air above any surface presses on it. At sea level this pressure is about 1.01 × 10^5 Pa (101 kPa). It can be shown by a nearly empty tin can that crumples when cooled (outside air pressure is greater), or by the fact that water stays in an inverted full glass covered with card."
+     "a": "Hooke's law: within the elastic limit, the extension produced in a spring is directly proportional to the applied force, F = k x, where k is the spring constant (N m^-1). The force-extension graph is a straight line through the origin; its slope gives k. Beyond the elastic limit the graph curves and the spring does not return to its original length."
     },
     {
-     "q": "What are its applications? Give at least three examples.",
+     "q": "What is pressure? How does it depend on force and area? Give two examples.",
      "m": 4,
-     "a": "Drinking through a straw, a medicine dropper / syringe, a rubber suction cup (sucker), and a vacuum cleaner or siphon all work because of atmospheric pressure."
+     "a": "Pressure is the force acting normally per unit area: P = F / A; its SI unit is the pascal (N m^-2). For a given force, pressure is greater when the area is smaller and smaller when the area is larger. Examples: a sharp knife cuts easily because of its small edge area; wide tyres of a tractor exert less pressure on the soil."
     }
    ]
   }
@@ -94,10 +94,10 @@
    "a": "V = 60 cm^3 = 60 × 10^-6 m^3.\nm = ρ V = 8 × 10^3 × 60 × 10^-6 = 0.48 kg."
   },
   {
-   "q": "The force exerted normally on the hydraulic brake system of a car, with its piston of cross-sectional area 5 cm^2 is 500 N. What will be the: (a) pressure transferred to the brake oil? (b) force on the brake piston of area of cross-section 20 cm^2?",
-   "m": 2,
-   "src": "Numerical 6.12",
-   "a": "A1 = 5 cm^2 = 5 × 10^-4 m^2, A2 = 20 cm^2 = 20 × 10^-4 m^2.\n(a) P = F ÷ A1 = 500 ÷ (5 × 10^-4) = 1.0 × 10^6 N m^-2.\n(b) F2 = P × A2 = 1.0 × 10^6 × 20 × 10^-4 = 2000 N."
+   "q": "Find the pressure of water at a depth of 10 m. (Density of water = 1000 kg m^-3, g = 10 m s^-2.)",
+   "m": 4,
+   "src": "Chapter - 6.5",
+   "a": "P = h rho g = 10 x 1000 x 10 = 1.0 x 10^5 Pa."
   },
   {
    "q": "What will be the height of the column in a barometer at sea level if mercury is replaced by water of density 1000 kg m^-3, where density of mercury is 13.6 × 10^3 kg m^-3?",

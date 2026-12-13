@@ -16,16 +16,16 @@
    "a": "The straight line along which a force acts, passing through its point of application in the direction of the force."
   },
   {
-   "q": "With the help of a diagram, show that the resultant force is zero but the resultant torque is not zero.",
-   "a": "Take two equal and opposite parallel forces F acting along different lines of action a distance d apart (a couple). Resultant force = F − F = 0, but the torque = F × d ≠ 0, e.g. turning a steering wheel."
+   "q": "What is a couple? Give two examples.",
+   "a": "A couple is a pair of equal and opposite parallel forces, with different lines of action, that produces a turning effect only. Examples: turning a steering wheel, turning a tap with two fingers."
   },
   {
    "q": "Give an example of the body which is moving yet in equilibrium.",
    "a": "A car moving along a straight road with constant velocity (or a ball rolling with uniform speed): net force and net torque are zero, so it is in equilibrium."
   },
   {
-   "q": "How can you prove that the centripetal force always acts perpendicular to velocity?",
-   "a": "In circular motion the velocity is along the tangent while the centripetal force acts along the radius towards the centre. A tangent is perpendicular to the radius, so the force is perpendicular to the velocity; it changes only the direction, not the speed."
+   "q": "What is meant by centripetal force? Give two examples.",
+   "a": "The centripetal force is the force that keeps a body moving in a circle; it is directed towards the centre. Examples: tension in the string of a whirled stone, the Earth's gravitational pull on the Moon."
   },
   {
    "q": "A car travels at the same speed around two curves with different radii. For which radius does the car experience more centripetal force? Prove your answer.",

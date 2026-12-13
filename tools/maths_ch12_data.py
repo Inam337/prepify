@@ -54,7 +54,7 @@ short=[
 ("Find the mean, median and mode of 1, 4, 0, 7, 9.","Mean = 21/5 = 4.2; arranged 0, 1, 4, 7, 9 so median = 4; no value repeats so there is no mode.","Exercise 12.2, Q8"),
 ("Find the median and the mode of the attendances 21, 15, 16, 18, 14, 17, 15, 12, 13, 11.","Arranged: 11, 12, 13, 14, 15, 15, 16, 17, 18, 21; median = (15 + 15)/2 = 15; mode = 15.","Exercise 12.2, Q10"),
 ("Write the formula for the median of grouped data and name the symbols.","Median = l + (h/f)(n/2 − c), where l = lower boundary of the median class, h = class size, f = frequency of the median class, n = total frequency, c = cumulative frequency preceding the median class.","Section 12.2.2"),
-("Define weighted mean and write its formula.","Weighted mean is used when observations have different importance: X-bar(w) = Σwx / Σw, where w are the weights.","Section 12.2.4"),
+("Define the median of a set of data. How is it found when the number of values is even?","The median is the middle value of the data arranged in ascending or descending order. When the number of values is even, the median is the mean of the two middle values.","Section 12.2.2"),
 ]
 assert len(short)==20
 long_=[

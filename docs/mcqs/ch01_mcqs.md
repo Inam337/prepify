@@ -259,12 +259,12 @@
 - C) a changing temperature
 - D) a wrong unit
 
-**Q38.** Which instrument can measure both the internal diameter of a test tube and the depth of a beaker?
+**Q38.** The number of significant figures in 0.0450 m is:
 
-- A) Metre rule
-- B) Measuring tape
-- C) Micrometer screw gauge
-- D) Vernier Callipers
+- A) 2
+- B) 3
+- C) 4
+- D) 5
 
 **Q39.** The surface of water in a measuring cylinder is concave, so the reading is taken at the:
 
@@ -279,7 +279,6 @@
 - B) more precise
 - C) meaningless
 - D) a derived quantity
-
 
 ---
 ## Answer key (do not share before the test)
@@ -323,6 +322,6 @@
 | 35 | B | Chapter - Screw gauge example | 6.5 + 25 x 0.01 = 6.75 mm. |
 | 36 | B | Chapter - Zero error | The instrument reads more than the actual length, so the error is subtracted. |
 | 37 | B | Chapter - Metre rule | The eye must be perpendicular to the scale reading. |
-| 38 | D | Exercise CRQ 1.10 | Inside jaws give internal diameter; the tail (depth gauge) gives depth. |
+| 38 | B | Chapter - Significant figures | Leading zeros are not significant; 4, 5 and the trailing 0 after the decimal digits are significant, so there are 3. |
 | 39 | B | Chapter - Measuring cylinder | Water curves downward; read at the lower level of the meniscus. |
 | 40 | C | Chapter - Units | A measurement consists of a number and a unit; without a unit it has no meaning. |

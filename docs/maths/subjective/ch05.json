@@ -101,9 +101,9 @@
    "src": "Section 5.3"
   },
   {
-   "q": "What is an objective function?",
-   "a": "A function which is to be maximized or minimized is called an objective function; the feasible solution that gives its maximum or minimum value is the optimal solution.",
-   "src": "Section 5.3.2"
+   "q": "Define a linear inequality in one variable and give an example.",
+   "a": "An inequality that contains a linear expression in one variable and uses one of the symbols <, >, ≤, ≥ is called a linear inequality in one variable. Example: 3x + 7 < 16.",
+   "src": "Section 5.2"
   }
  ],
  "long": [

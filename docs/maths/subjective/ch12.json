@@ -101,9 +101,9 @@
    "src": "Section 12.2.2"
   },
   {
-   "q": "Define weighted mean and write its formula.",
-   "a": "Weighted mean is used when observations have different importance: X-bar(w) = Σwx / Σw, where w are the weights.",
-   "src": "Section 12.2.4"
+   "q": "Define the median of a set of data. How is it found when the number of values is even?",
+   "a": "The median is the middle value of the data arranged in ascending or descending order. When the number of values is even, the median is the mean of the two middle values.",
+   "src": "Section 12.2.2"
   }
  ],
  "long": [

@@ -3,40 +3,40 @@
  "title": "Thermal Properties of Matter",
  "questions": [
   {
-   "q": "Plasma, the fourth state of matter, is a gas in which most atoms are:",
+   "q": "The SI unit of temperature is the:",
    "o": [
-    "neutral and at rest",
-    "frozen into a lattice",
-    "ionized, giving positive ions and free electrons",
-    "converted into liquid droplets"
+    "degree Celsius",
+    "kelvin",
+    "degree Fahrenheit",
+    "joule"
+   ],
+   "a": 1,
+   "src": "Chapter - 7.3",
+   "why": "The SI unit of temperature is the kelvin (K)."
+  },
+  {
+   "q": "On the Celsius scale, the number of equal divisions between the ice point and the steam point is:",
+   "o": [
+    "180",
+    "273",
+    "100",
+    "212"
    ],
    "a": 2,
-   "src": "Chapter - Plasma",
-   "why": "Plasma contains positive ions and electrons."
+   "src": "Chapter - 7.3",
+   "why": "The ice point is 0 degrees C and the steam point is 100 degrees C, so there are 100 divisions."
   },
   {
-   "q": "Which of the following is in the plasma state?",
+   "q": "Heat is a form of energy, so its SI unit is the:",
    "o": [
-    "The Sun and most other stars",
-    "Ice cubes",
-    "Mercury in a thermometer",
-    "Air in a room"
+    "watt",
+    "joule",
+    "newton",
+    "kelvin"
    ],
-   "a": 0,
-   "src": "Chapter - Plasma",
-   "why": "Stars are mostly plasma."
-  },
-  {
-   "q": "Plasma is a good conductor of electricity because it contains:",
-   "o": [
-    "only neutral atoms",
-    "only molecules at rest",
-    "only negative ions fixed in place",
-    "free electrons and positive ions"
-   ],
-   "a": 3,
-   "src": "Chapter - Plasma",
-   "why": "Free charges allow current to pass."
+   "a": 1,
+   "src": "Chapter - 7.2",
+   "why": "Heat is energy in transit and is measured in joules."
   },
   {
    "q": "Temperature of a body is defined as its:",

@@ -1,23 +1,23 @@
-1. Plasma, the fourth state of matter, is a gas in which most atoms are:
-A. neutral and at rest
-B. frozen into a lattice
-C. ionized, giving positive ions and free electrons
-D. converted into liquid droplets
+1. The SI unit of temperature is the:
+A. degree Celsius
+B. kelvin
+C. degree Fahrenheit
+D. joule
+Answer: B
+
+2. On the Celsius scale, the number of equal divisions between the ice point and the steam point is:
+A. 180
+B. 273
+C. 100
+D. 212
 Answer: C
 
-2. Which of the following is in the plasma state?
-A. The Sun and most other stars
-B. Ice cubes
-C. Mercury in a thermometer
-D. Air in a room
-Answer: A
-
-3. Plasma is a good conductor of electricity because it contains:
-A. only neutral atoms
-B. only molecules at rest
-C. only negative ions fixed in place
-D. free electrons and positive ions
-Answer: D
+3. Heat is a form of energy, so its SI unit is the:
+A. watt
+B. joule
+C. newton
+D. kelvin
+Answer: B
 
 4. Temperature of a body is defined as its:
 A. total amount of heat in it

@@ -207,16 +207,16 @@
    "why": "Sides ratio = 12/9 = 4/3, so 30 × 3/4 = 22.5 cm."
   },
   {
-   "q": "Each side of a larger heptagon is 1.7 times the side of a smaller similar heptagon of area 100 cm². The area of the larger heptagon is:",
+   "q": "If two similar triangles have areas in the ratio 4 : 9, the ratio of their corresponding sides is:",
    "o": [
-    "289 cm²",
-    "170 cm²",
-    "17 cm²",
-    "491.3 cm²"
+    "2 : 3",
+    "4 : 9",
+    "16 : 81",
+    "3 : 2"
    ],
    "a": 0,
-   "src": "Exercise 9.2, Q8",
-   "why": "100 × (1.7)² = 100 × 2.89 = 289."
+   "src": "Section 9.2",
+   "why": "Ratio of areas = (ratio of sides)², so ratio of sides = √4 : √9 = 2 : 3."
   },
   {
    "q": "Two polygons are similar with ratio of corresponding sides 5 : 3 and the smaller area is 54 cm². The larger area is:",

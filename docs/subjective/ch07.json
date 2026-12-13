@@ -28,8 +28,8 @@
    "a": "The Kelvin scale starts at absolute zero (0 K = −273 °C), the lowest possible temperature, where molecular motion is minimum. Nothing can be colder, so no negative temperature exists."
   },
   {
-   "q": "Comment on the statement: \"A thermometer measures its own temperature.\"",
-   "a": "When a thermometer is placed in contact with a body, heat flows until thermal equilibrium is reached. The thermometer then shows its own temperature, which is equal to that of the body."
+   "q": "Why is mercury usually preferred to alcohol as a thermometric liquid?",
+   "a": "Mercury is opaque and shiny so it is easily seen, it is a good conductor of heat, expands uniformly, does not wet the glass and has a wide liquid range (-39 C to 357 C). Alcohol is colourless and must be coloured and boils at only 78 C."
   },
   {
    "q": "Which is greater: an increase in temperature of 1 °C or one 1 °F?",
@@ -68,9 +68,9 @@
   {
    "parts": [
     {
-     "q": "Define heat as energy in transit and state its SI unit.",
+     "q": "Describe the working of a thermocouple thermometer.",
      "m": 4,
-     "a": "Heat is the energy that is transferred from one body to another because of a temperature difference. It is energy in transit; its SI unit is the joule (J)."
+     "a": "A thermocouple consists of two wires of different metals joined at two junctions. One junction is kept at a known (reference) temperature and the other is placed at the temperature to be measured. Because of the temperature difference, a small electric current flows in the circuit; the current (or voltage) is read on a meter that is calibrated to show temperature. It is used for very high and very low temperatures."
     },
     {
      "q": "Distinguish between heat and internal energy.",
@@ -94,10 +94,10 @@
    "a": "C = 5/9 (F − 32) = 5/9 × (5 − 32) = 5/9 × (−27) = −15 °C.\nK = C + 273 = −15 + 273 = 258 K."
   },
   {
-   "q": "The ice and steam points on an ungraduated thermometer are found to be 192 mm apart. What temperature will be on Celsius scale if the length of the mercury thread is at 67.2 mm above the ice point mark?",
+   "q": "Convert 104 degrees F into the Celsius and Kelvin scales.",
    "m": 4,
-   "src": "Numerical 7.5",
-   "a": "192 mm corresponds to 100 °C.\nTemperature = (67.2 ÷ 192) × 100 = 35 °C."
+   "src": "Chapter - Example 7.1",
+   "a": "T(C) = (T(F) - 32) x 5/9 = (104 - 32) x 5/9 = 40 C. T(K) = 40 + 273 = 313 K."
   }
  ]
 }

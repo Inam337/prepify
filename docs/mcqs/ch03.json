@@ -87,28 +87,28 @@
    "why": "Friction acts at the point of contact between two surfaces."
   },
   {
-   "q": "The value of the constant of gravitation G is:",
+   "q": "A net force of 6 N acts on a body of mass 2 kg. Its acceleration is:",
    "o": [
-    "6.67 x 10⁻¹¹ N m² kg⁻²",
-    "6.67 x 10¹¹ N m² kg⁻²",
-    "9.8 N kg⁻¹",
-    "10 m s⁻²"
+    "12 m s^-2",
+    "0.33 m s^-2",
+    "3 m s^-2",
+    "4 m s^-2"
    ],
-   "a": 0,
-   "src": "Chapter - Gravitational force",
-   "why": "In F = G m1 m2 / r², G = 6.67 x 10⁻¹¹ N m² kg⁻²."
+   "a": 2,
+   "src": "Chapter - Newton's second law",
+   "why": "a = F / m = 6 / 2 = 3 m s^-2."
   },
   {
-   "q": "According to Newton's law of gravitation, the force between two masses m1 and m2 at distance r is:",
+   "q": "Compared with rolling friction, sliding friction is generally:",
    "o": [
-    "F = G m1 m2 r",
-    "F = G m1 m2 / r²",
-    "F = G r² / (m1 m2)",
-    "F = m1 m2 / G r"
+    "smaller",
+    "equal",
+    "zero",
+    "greater"
    ],
-   "a": 1,
-   "src": "Chapter - Gravitational force",
-   "why": "F = G m1 m2 / r²."
+   "a": 3,
+   "src": "Chapter - Friction",
+   "why": "Rolling friction is much smaller than sliding friction."
   },
   {
    "q": "Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:",
@@ -219,16 +219,16 @@
    "why": "Action and reaction are equal in magnitude and opposite in direction."
   },
   {
-   "q": "Action and reaction forces never balance each other because they:",
+   "q": "A force of 10 N acts on a body for 2 s. The impulse of the force is:",
    "o": [
-    "are unequal",
-    "act on two different bodies",
-    "act on the same body",
-    "act in the same direction"
+    "5 N s",
+    "20 N s",
+    "12 N s",
+    "0.2 N s"
    ],
    "a": 1,
-   "src": "Exercise CRQ 3.3 / Chapter",
-   "why": "Forces cancel only if they act on the same body."
+   "src": "Chapter - Impulse",
+   "why": "Impulse = F x t = 10 x 2 = 20 N s."
   },
   {
    "q": "The mass of a body is a measure of the:",

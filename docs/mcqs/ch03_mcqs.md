@@ -49,19 +49,19 @@
 - C) Electrostatic force
 - D) Friction
 
-**Q8.** The value of the constant of gravitation G is:
+**Q8.** A net force of 6 N acts on a body of mass 2 kg. Its acceleration is:
 
-- A) 6.67 x 10⁻¹¹ N m² kg⁻²
-- B) 6.67 x 10¹¹ N m² kg⁻²
-- C) 9.8 N kg⁻¹
-- D) 10 m s⁻²
+- A) 12 m s^-2
+- B) 0.33 m s^-2
+- C) 3 m s^-2
+- D) 4 m s^-2
 
-**Q9.** According to Newton's law of gravitation, the force between two masses m1 and m2 at distance r is:
+**Q9.** Compared with rolling friction, sliding friction is generally:
 
-- A) F = G m1 m2 r
-- B) F = G m1 m2 / r²
-- C) F = G r² / (m1 m2)
-- D) F = m1 m2 / G r
+- A) smaller
+- B) equal
+- C) zero
+- D) greater
 
 **Q10.** Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:
 
@@ -126,12 +126,12 @@
 - C) a smaller reaction
 - D) a reaction in the same direction
 
-**Q19.** Action and reaction forces never balance each other because they:
+**Q19.** A force of 10 N acts on a body for 2 s. The impulse of the force is:
 
-- A) are unequal
-- B) act on two different bodies
-- C) act on the same body
-- D) act in the same direction
+- A) 5 N s
+- B) 20 N s
+- C) 12 N s
+- D) 0.2 N s
 
 **Q20.** The mass of a body is a measure of the:
 
@@ -280,7 +280,6 @@
 - C) 4 m/s in the opposite direction
 - D) 5.3 m/s in the same direction
 
-
 ---
 ## Answer key (do not share before the test)
 
@@ -293,8 +292,8 @@
 | 5 | B | Chapter - Conservation of momentum | There is a total transfer of momentum from the first ball to the second. |
 | 6 | C | Chapter - Concept of force | Force can start, stop or change the speed or direction of a body. |
 | 7 | D | Exercise Short Q 3.2 | Friction acts at the point of contact between two surfaces. |
-| 8 | A | Chapter - Gravitational force | In F = G m1 m2 / r², G = 6.67 x 10⁻¹¹ N m² kg⁻². |
-| 9 | B | Chapter - Gravitational force | F = G m1 m2 / r². |
+| 8 | C | Chapter - Newton's second law | a = F / m = 6 / 2 = 3 m s^-2. |
+| 9 | D | Chapter - Friction | Rolling friction is much smaller than sliding friction. |
 | 10 | B | Exercise Comprehensive Q 3.2 | Statement of the first law. |
 | 11 | C | Chapter - Inertia | This is the definition of inertia. |
 | 12 | B | Chapter - Newton's first law | Passengers want to continue their state of motion. |
@@ -304,7 +303,7 @@
 | 16 | C | Exercise Numerical 3.1 | a = F / m = 5 / 10 = 0.5 m/s². |
 | 17 | B | Exercise Numerical 3.3 | a = 20/10 = 2 m/s²; F = 800 x 2 = 1600 N. |
 | 18 | B | Chapter - Newton's third law | Action and reaction are equal in magnitude and opposite in direction. |
-| 19 | B | Exercise CRQ 3.3 / Chapter | Forces cancel only if they act on the same body. |
+| 19 | B | Chapter - Impulse | Impulse = F x t = 10 x 2 = 20 N s. |
 | 20 | B | Chapter - Mass and weight | Mass is the quantity of matter in a body; it is a scalar and does not change with place. |
 | 21 | C | Chapter - Mass and weight | Weight is the gravitational force: w = mg. |
 | 22 | C | Exercise Numerical 3.2 | w = mg = 80 x 10 = 800 N. |
