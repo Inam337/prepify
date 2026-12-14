@@ -887,7 +887,7 @@ details.acc .acc-b h3{margin-top:18px}
   .t.adm tr.chrow td{display:block;width:auto;padding:0;border:0;min-width:0}
   .t.adm td.c-open{flex:0 0 auto;display:flex;align-items:center}
   .t.adm td.c-open .pub{width:26px;height:26px;margin:0}
-  .t.adm td.c-num{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#190A05,#870000);color:#fff;font-weight:800;font-size:.9rem;line-height:1}
+  .t.adm tr.chrow td.c-num{flex:0 0 34px;display:flex;align-items:center;justify-content:center;width:34px;min-width:34px;height:34px;padding:0;border-radius:50%;text-align:center;box-shadow:0 3px 8px rgba(135,0,0,.3);background:linear-gradient(135deg,#190A05,#870000);color:#fff;font-weight:800;font-size:.9rem;line-height:1}
   .t.adm td.c-title{flex:1 1 0;white-space:normal;font-size:1.02rem;line-height:1.3;color:#190A05}
   .t.adm td.lk{flex:0 0 100%;width:auto;min-width:0;background:#f6f8fc;border:1px solid var(--line);border-radius:12px;padding:10px}
   .t.adm .lkc{display:flex;flex-direction:column;align-items:stretch;gap:10px}
@@ -898,7 +898,9 @@ details.acc .acc-b h3{margin-top:18px}
   .t.adm td.c-pdf{flex:1 1 calc(50% - 5px);min-width:0}
   .t.adm .dl,.t.adm .dash{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:8px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:.88rem;line-height:1.2;text-align:left;box-shadow:0 1px 0 rgba(0,0,0,.04)}
   .t.adm .dl:active{background:#f3f7ff}
-  .t.adm .dl-i{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0;border-radius:8px;background:#f1e6e1;color:#870000;font-size:.95rem}
+  .t.adm .dl-i{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:34px;height:34px;margin:0;border-radius:10px;background:var(--g);color:#fff;box-shadow:0 3px 8px var(--gs)}
+  .t.adm .dl{text-decoration:none!important}
+  .t.adm .dl:hover .dl-l{text-decoration:none}
   .t.adm .dl-t{display:flex;flex-direction:column;min-width:0;font-size:.7rem;font-weight:700;letter-spacing:.06em;color:#7a869f}
   .t.adm .dl-l{display:block;font-size:.86rem;letter-spacing:0;color:#190A05;font-weight:800;white-space:nowrap}
   .t.adm .dash{justify-content:center;color:#b3bfd6}
@@ -961,3 +963,17 @@ html:not(.ready){overflow:hidden}
 .ft-legal a{color:#fff;opacity:.85;text-decoration:none}
 .ft-legal a:hover{opacity:1;text-decoration:underline}
 @media (max-width:760px){.doc-grid,.contact-grid{grid-template-columns:1fr}}
+
+/* download button colours: one gradient per file type, all from the brown / maroon theme */
+.t.adm .dl.g1{--g:linear-gradient(135deg,#190A05,#870000);--gs:rgba(135,0,0,.35);--c:#870000}
+.t.adm .dl.g2{--g:linear-gradient(135deg,#870000,#e0533d);--gs:rgba(224,83,61,.35);--c:#c0392b}
+.t.adm .dl.g3{--g:linear-gradient(135deg,#3b2a22,#a08779);--gs:rgba(110,80,66,.35);--c:#6e5042}
+.t.adm .dl.g4{--g:linear-gradient(135deg,#6b3410,#e0a040);--gs:rgba(200,130,40,.35);--c:#b8741a}
+.t.adm .dl-i{color:var(--c)}
+.t.adm .dl-i svg{display:block}
+@media (max-width:640px){
+  .t.adm .dl.g1{border-color:#e6d3cd}.t.adm .dl.g2{border-color:#f1d2cb}.t.adm .dl.g3{border-color:#e3d9d3}.t.adm .dl.g4{border-color:#f0dcb9}
+  .t.adm .dl-i{color:#fff}
+}
+.t.adm .dl{display:inline-flex;align-items:center;gap:4px}
+.t.adm .dl-t{white-space:nowrap}
