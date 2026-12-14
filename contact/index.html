@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact us – Prepify</title>
+<meta name="description" content="We would love to hear from you.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../assets/js/tw.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<section class="page-head"><div class="container"><h1>Contact us</h1><p>We would love to hear from you.</p></div></section>
+<main class="container"><article class="doc">
+<p>Found a wrong answer, want a chapter added, or need help logging in? Send us a message.</p>
+<div class="contact-grid">
+<div class="card">
+<h3>Send a message</h3>
+<div class="field"><label for="c-name">Your name</label><input id="c-name" autocomplete="name"></div>
+<div class="field"><label for="c-topic">Topic</label><select id="c-topic"><option>General question</option><option>Report a mistake</option><option>Request a chapter / subject</option><option>Login help</option></select></div>
+<div class="field"><label for="c-msg">Message</label><textarea id="c-msg" placeholder="Write your message here"></textarea></div>
+<div class="contact-btns" id="c-btns"></div>
+<p id="c-none" class="meta" hidden>Contact details are being set up. Please check back soon.</p>
+</div>
+<div class="card">
+<h3>Details</h3>
+<p id="c-email-row" hidden>📧 <b>Email:</b> <a id="c-email"></a></p>
+<p id="c-wa-row" hidden>💬 <b>WhatsApp:</b> <a id="c-wa" target="_blank" rel="noopener"></a></p>
+<p>📍 <b>Based in:</b> <span id="c-city">Pakistan</span></p>
+<p>🕒 We usually reply within a few days.</p>
+<div class="callout">Please do not send passwords or private information in your message.</div>
+</div>
+</div>
+</article></main>
+<footer id="site-footer"></footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/app.js" data-root="../"></script>
+<script>App.header(""); App.footer();
+(function () {
+  var c = (window.PREPIFY_CONFIG || {}).contact || {};
+  var wa = ' <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>';
+  if (c.city) document.getElementById("c-city").textContent = c.city;
+  function body() { var n = document.getElementById("c-name").value.trim(), t = document.getElementById("c-topic").value, m = document.getElementById("c-msg").value.trim(); return { t: t, text: "Prepify – " + t + (n ? "\nFrom: " + n : "") + "\n\n" + m }; }
+  var box = document.getElementById("c-btns");
+  if (c.email) {
+    var e = document.getElementById("c-email"); e.textContent = c.email; e.href = "mailto:" + c.email; document.getElementById("c-email-row").hidden = false;
+    var b = document.createElement("a"); b.className = "btn btn-primary"; b.href = "#"; b.textContent = "Send by email";
+    b.onclick = function (ev) { ev.preventDefault(); var x = body(); location.href = "mailto:" + c.email + "?subject=" + encodeURIComponent("Prepify – " + x.t) + "&body=" + encodeURIComponent(x.text); };
+    box.appendChild(b);
+  }
+  if (c.whatsapp) {
+    var w = document.getElementById("c-wa"); w.textContent = "+" + c.whatsapp; w.href = "https://wa.me/" + c.whatsapp; document.getElementById("c-wa-row").hidden = false;
+    var b2 = document.createElement("a"); b2.className = "btn btn-wa"; b2.target = "_blank"; b2.rel = "noopener"; b2.href = "#"; b2.innerHTML = "Send on WhatsApp" + wa;
+    b2.onclick = function (ev) { ev.preventDefault(); window.open("https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent(body().text), "_blank", "noopener"); };
+    box.appendChild(b2);
+  }
+  if (!c.email && !c.whatsapp) document.getElementById("c-none").hidden = false;
+})();</script>
+</body>
+</html>

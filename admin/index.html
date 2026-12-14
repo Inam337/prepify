@@ -51,10 +51,13 @@
         h += '<details class="acc" data-k="' + key + '"' + (isOpen ? " open" : "") + '><summary><span class="acc-t">' + k.name + " – " + s.name + '</span><span class="acc-m"><span class="tag live">' + list.length + " of " + s.chapters.length + ' open</span><button type="button" class="btn btn-outline btn-sm copyall" data-k="' + key + '">Copy all form links</button></span></summary><div class="acc-b">' +
           '<div class="table-wrap" style="overflow-x:auto"><table class="t adm"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Form link</th><th>MCQ paper</th><th>MCQ key</th><th>Subjective</th><th>Marking scheme</th></tr></thead><tbody>';
         s.chapters.forEach(function (c) {
-          var dl = function (href) { return href ? '<a class="dl" href="../' + href + '" download>⬇ PDF</a>' : '<span class="dash">–</span>'; };
-          h += '<tr><td><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num">' + c.n + "</td><td><b>" + App.esc(c.title) + "</b></td>" +
-            '<td class="lk"><div class="lkc"><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form.replace("https://", "")) + '</a><button type="button" class="cp copy" data-u="' + App.esc(c.form) + '">Copy</button></div></td>' +
-            "<td>" + dl(c.paper) + "</td><td>" + dl(c.key) + "</td><td>" + dl(c.subj) + "</td><td>" + dl(c.subjKey) + "</td></tr>";
+          var dl = function (href, lbl) { return href ? '<a class="dl" href="../' + href + '" download><span class="dl-i">⬇</span><span class="dl-t"><span class="dl-l">' + lbl + '</span> PDF</span></a>' : '<span class="dash">–</span>'; };
+          var wa = "https://wa.me/?text=" + encodeURIComponent("Chapter " + c.n + " – " + c.title + "\n" + c.form);
+          var waIc = '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>';
+          var cpIc = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
+          h += '<tr class="chrow"><td class="c-open"><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num c-num">' + c.n + '</td><td class="c-title"><b>' + App.esc(c.title) + "</b></td>" +
+            '<td class="lk"><div class="lkc"><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form.replace("https://", "")) + '</a><span class="lk-btns"><button type="button" class="cp copy" data-u="' + App.esc(c.form) + '">' + cpIc + '<span>Copy</span></button><a class="cp wa" target="_blank" rel="noopener" href="' + wa + '">' + waIc + '<span>WhatsApp</span></a></span></div></td>' +
+            '<td class="c-pdf">' + dl(c.paper, "MCQ Paper") + '</td><td class="c-pdf">' + dl(c.key, "MCQ Key") + '</td><td class="c-pdf">' + dl(c.subj, "Subjective") + '</td><td class="c-pdf">' + dl(c.subjKey, "Marking Scheme") + "</td></tr>";
         });
         h += "</tbody></table></div>";
         h += '<h3 style="margin:22px 0 10px;color:var(--navy)">Model papers</h3><div class="table-wrap"><table class="t"><tbody>' + (s.modelPapers || []).map(function (m) {
@@ -74,7 +77,8 @@
     });
     document.addEventListener("toggle", function (e) { var d = e.target; if (d.classList && d.classList.contains("acc")) openState[d.dataset.k] = d.open; }, true);
     function copyText(t, btn) {
-      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { var o = btn.textContent; btn.textContent = "Copied ✓"; setTimeout(function () { btn.textContent = o; }, 1500); }, function () { window.prompt("Copy:", t); });
+      var lab = btn.querySelector("span") || btn;
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { var o = lab.textContent; lab.textContent = "Copied ✓"; setTimeout(function () { lab.textContent = o; }, 1500); }, function () { window.prompt("Copy:", t); });
     }
     document.addEventListener("click", function (e) {
       var b = e.target.closest(".copy"); if (b) return copyText(b.dataset.u, b);

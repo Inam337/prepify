@@ -11,5 +11,8 @@ window.PREPIFY_CONFIG = {
   ],
   // show these logins at the bottom of the login page. Set show:false before going public.
   demo: { show: true, student: { email: "student@prepify.pk", password: "Student@Demo26" }, admin: { email: "admin@prepify.pk", password: "Prepify@Admin26" } },
+  // public contact details shown on the Contact page. Leave a value empty to hide that channel.
+  // whatsapp: digits only with country code, e.g. "923001234567"
+  contact: { email: "", whatsapp: "", city: "Rawalpindi, Pakistan" },
   current: { "9-physics": [1], "9-maths": [1] }
 };

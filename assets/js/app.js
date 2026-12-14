@@ -3,6 +3,18 @@
  * It gates the pages for students but is NOT real server security. */
 (function () {
   var USERS = "prepify_users", SESSION = "prepify_session";
+  // ---- full-screen loader: CSS shows it instantly; we add html.ready once the page has loaded (min 600ms so it never flashes) ----
+  var de = document.documentElement, t0 = Date.now();
+  function ready() { setTimeout(function () { de.classList.add("ready"); }, Math.max(0, 600 - (Date.now() - t0))); }
+  if (document.readyState === "complete") ready(); else window.addEventListener("load", ready);
+  window.addEventListener("pageshow", function (e) { if (e.persisted) de.classList.add("ready"); });
+  document.addEventListener("click", function (e) { // show the loader again when leaving for another page
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank" || a.hasAttribute("download")) return;
+    if (a.origin !== location.origin || (a.pathname === location.pathname && a.search === location.search)) return;
+    de.classList.remove("ready");
+    setTimeout(function () { de.classList.add("ready"); }, 8000);
+  });
   var ROOT = (document.currentScript && document.currentScript.getAttribute("data-root")) || "./";
 
   function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
@@ -143,12 +155,13 @@
         '<div class="ft-brand"><span class="ft-logo"><img src="' + ROOT + 'assets/img/logo-full-light.png" alt="Prepify"></span>' +
           '<p>Chapter-wise MCQ tests, printable board-style papers and books for 9th and 10th class.</p>' +
           '<div class="ft-badges"><span>9th Class</span><span>10th Class</span><span>BISE Rawalpindi pattern</span></div></div>' +
-        '<div><h4>Explore</h4><a href="' + ROOT + '">Home</a><a href="' + ROOT + my[0] + '">' + my[1] + '</a>' + (u ? '<a href="' + ROOT + 'books/">Books</a>' : "") + (u ? "" : '<a href="' + ROOT + 'login/#signup">Create account</a>') + '</div>' +
+        '<div><h4>Explore</h4><a href="' + ROOT + '">Home</a><a href="' + ROOT + 'about/">About us</a><a href="' + ROOT + 'contact/">Contact us</a><a href="' + ROOT + my[0] + '">' + my[1] + '</a>' + (u ? '<a href="' + ROOT + 'books/">Books</a>' : "") + (u ? "" : '<a href="' + ROOT + 'login/#signup">Create account</a>') + '</div>' +
         '<div><h4>Subjects</h4><a href="' + ROOT + (u ? (admin ? "tests/" : "student/") : "login/") + '">Physics · 9th</a><span class="soon">Chemistry · soon</span><span class="soon">Biology · soon</span><span class="soon">Mathematics · soon</span></div>' +
         '<div class="ft-cta"><h4>Learn · Practice · Excel</h4><p>Pick your chapter, take the test and check your paper.</p><a class="btn btn-gold btn-sm" href="' + ROOT + my[0] + '">' + (u ? "Go to " + my[1].toLowerCase() : "Get started") + '</a></div>' +
       '</div>' +
       '<div class="ft-bottom"><div class="container"><span>© ' + new Date().getFullYear() + ' <b>Prepify</b>. All rights reserved.</span>' +
         '<span class="ft-note">Practice material prepared on the BISE Rawalpindi paper pattern. Not an official board publication; not affiliated with any examination board.</span>' +
+        '<span class="ft-legal"><a href="' + ROOT + 'about/">About</a><a href="' + ROOT + 'contact/">Contact</a><a href="' + ROOT + 'privacy/">Privacy</a><a href="' + ROOT + 'terms/">Terms</a></span>' +
         '<span class="ft-visits" id="ft-visits" hidden>👁 Visitors: <b id="ft-vcount">–</b></span>' +
         '<a href="#" class="ft-top" id="ft-top" aria-label="Back to top">↑ Top</a></div></div>';
     visitCount();
