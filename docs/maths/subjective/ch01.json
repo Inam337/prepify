@@ -8,12 +8,12 @@
   {
    "q": "Define rational numbers. Give one example.",
    "a": "A number that can be written as p/q, where p and q are integers and q ≠ 0, is a rational number. Example: 3/4.",
-   "src": "Section 1.1"
+   "src": "Section 1.1.1"
   },
   {
    "q": "Define irrational numbers. Give one example.",
    "a": "A number that cannot be written as p/q (p, q integers, q ≠ 0) is an irrational number; its decimal form is non-terminating and non-recurring. Example: √2.",
-   "src": "Section 1.1"
+   "src": "Section 1.1.1"
   },
   {
    "q": "Identify as rational or irrational: 0.6",

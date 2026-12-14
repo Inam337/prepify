@@ -44,8 +44,8 @@ json.dump({"chapter":1,"title":T,"questions":qs},open("docs/maths/mcqs/ch01.json
 from collections import Counter; print(Counter(q["a"] for q in qs))
 
 short=[
-('Define rational numbers. Give one example.','A number that can be written as p/q, where p and q are integers and q ≠ 0, is a rational number. Example: 3/4.','Section 1.1'),
-('Define irrational numbers. Give one example.','A number that cannot be written as p/q (p, q integers, q ≠ 0) is an irrational number; its decimal form is non-terminating and non-recurring. Example: √2.','Section 1.1'),
+('Define rational numbers. Give one example.','A number that can be written as p/q, where p and q are integers and q ≠ 0, is a rational number. Example: 3/4.','Section 1.1.1'),
+('Define irrational numbers. Give one example.','A number that cannot be written as p/q (p, q integers, q ≠ 0) is an irrational number; its decimal form is non-terminating and non-recurring. Example: √2.','Section 1.1.1'),
 ('Identify as rational or irrational: 0.6','Rational. 0.6 is a terminating decimal, 0.6 = 6/10 = 3/5.','Exercise 1.1, Q1'),
 ('Identify as rational or irrational: (2 − √2)(2 + √2)','(2 − √2)(2 + √2) = 2² − (√2)² = 4 − 2 = 2, which is a rational number.','Exercise 1.1, Q1'),
 ('Represent √2 on the number line.','Mark 0 and 1 on the number line. At 1 draw a perpendicular of length 1 to get a right triangle with legs 1 and 1; its hypotenuse is √(1² + 1²) = √2. With centre 0 and radius √2, draw an arc to cut the number line; the cut point represents √2.','Exercise 1.1, Q2'),
