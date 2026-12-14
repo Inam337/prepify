@@ -54,12 +54,12 @@ C. 3 m s^-2
 D. 4 m s^-2
 Answer: C
 
-9. Compared with rolling friction, sliding friction is generally:
-A. smaller
-B. equal
-C. zero
-D. greater
-Answer: D
+9. The force of friction always acts:
+A. in the direction of motion
+B. opposite to the relative motion
+C. perpendicular to the surface only
+D. at 45 degrees to the motion
+Answer: B
 
 10. Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:
 A. it is heavy
@@ -180,12 +180,12 @@ C. kinetic friction
 D. drag
 Answer: B
 
-27. Rolling friction is about ____ times smaller than sliding friction.
-A. ten
-B. one hundred
-C. one thousand
-D. two
-Answer: B
+27. The weight of a body of mass 5 kg (g = 10 m s^-2) is:
+A. 0.5 N
+B. 5 N
+C. 50 N
+D. 500 N
+Answer: C
 
 28. Which of the following is a method to reduce friction?
 A. Making surfaces rough

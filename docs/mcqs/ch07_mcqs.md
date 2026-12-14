@@ -35,12 +35,12 @@
 - C) direction of flow of thermal energy
 - D) colour of an object
 
-**Q6.** Heat is best described as:
+**Q6.** Heat flows from one body to another when the two bodies have different:
 
-- A) energy in transit due to a temperature difference
-- B) total kinetic energy of molecules
-- C) the internal energy of a body
-- D) work done by the molecules
+- A) masses
+- B) volumes
+- C) temperatures
+- D) shapes
 
 **Q7.** Heat flows from one body to another because of a difference in their:
 
@@ -290,7 +290,7 @@
 | 3 | B | Chapter - 7.2 | Heat is energy in transit and is measured in joules. |
 | 4 | B | Exercise MCQ 7.3 | Temperature measures hotness or coldness. |
 | 5 | C | Chapter - 7.2 | Heat flows from higher to lower temperature. |
-| 6 | A | Exercise MCQ 7.4 | Heat is energy in transit. |
+| 6 | C | Chapter - 7.2 | Heat flows from the body at higher temperature to the body at lower temperature. |
 | 7 | B | Chapter - 7.2 | A temperature difference drives heat flow. |
 | 8 | D | Chapter - 7.2 | Definition of internal energy. |
 | 9 | A | Chapter - 7.2 | Molecular motion becomes more vigorous. |

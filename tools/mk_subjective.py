@@ -127,10 +127,10 @@ def _make(n,k):
         el=[ch,Spacer(1,5),info]
         if not key:
             el.append(Spacer(1,sp(6)))
-            rb=Table([['']*8],colWidths=[6.2*mm]*8,rowHeights=[6.5*mm]); rb.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.7,NAVY)]))
-            left=[Paragraph('Candidate Name: ______________________________',P('c',fontSize=9.5,leading=15)),Paragraph('School: __________________________________',P('c',fontSize=9.5,leading=15))]
-            right=[Paragraph('<b>Roll No.</b>',P('r',fontSize=8.5,leading=10,textColor=NAVY)),rb]
-            box=Table([[left,right]],colWidths=[120*mm,60*mm]); box.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),0)]))
+            rb=Table([['']*8],colWidths=[6.2*mm]*8,rowHeights=[6.5*mm]); rb.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.7,NAVY)])); rb.hAlign='RIGHT'
+            left=Table([[Paragraph('<b>Candidate Name:</b>',P('c',fontSize=9.5,leading=12)),''],[Paragraph('<b>School:</b>',P('c',fontSize=9.5,leading=12)),'']],colWidths=[38*mm,76*mm],rowHeights=[8*mm,8*mm]); left.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.8,NAVY),('BACKGROUND',(0,0),(0,-1),colors.HexColor('#faf5f3')),('VALIGN',(0,0),(-1,-1),'MIDDLE')]))
+            right=[Paragraph('<b>Roll No.</b>',P('r',fontSize=8.5,leading=10,textColor=NAVY,alignment=0)),rb]
+            box=Table([[left,right]],colWidths=[130.4*mm,49.6*mm]); box.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(1,0),(1,0),0),('ALIGN',(1,0),(1,0),'RIGHT')]))
             el+=[box,Spacer(1,4),Paragraph('<b>Instructions:</b> Write your answers on separate answer sheets. Attempt all questions as directed. Write correct SI units with every numerical answer and show all steps. Marks are shown against each question.',NOTE)]
         return el+[Spacer(1,sp(6))]
     def long_block(i,L,key):

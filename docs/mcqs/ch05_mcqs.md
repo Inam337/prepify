@@ -112,12 +112,12 @@
 - C) electrical and sound
 - D) kinetic energy and potential energy
 
-**Q17.** The energy possessed by a body by virtue of its motion is called:
+**Q17.** Water stored behind a dam possesses:
 
 - A) kinetic energy
 - B) potential energy
-- C) chemical energy
-- D) elastic energy
+- C) no energy
+- D) sound energy
 
 **Q18.** The kinetic energy of a body of mass m moving with velocity v is:
 
@@ -154,12 +154,12 @@
 - C) temperature
 - D) position or deformation
 
-**Q23.** The gravitational potential energy of a body of mass m at height h is:
+**Q23.** The work done is zero when the angle between the force and the displacement is:
 
-- A) 1/2 mgh
-- B) mg / h
-- C) mgh
-- D) m h / g
+- A) 0 degrees
+- B) 45 degrees
+- C) 90 degrees
+- D) 180 degrees
 
 **Q24.** A 0.18 kg ball is thrown vertically upward to a height of 12 m (g = 10 m/s^2). The potential energy gained is:
 
@@ -280,7 +280,6 @@
 - C) some energy is always lost as heat
 - D) energy is created inside it
 
-
 ---
 ## Answer key (do not share before the test)
 
@@ -302,13 +301,13 @@
 | 14 | C | Chapter - 5.2 | Definition of energy. |
 | 15 | B | Numerical Problem 5.10 | Output = mgh = 500 J, input = 80 x 15 = 1200 J, so 500/1200 = 41.7%. |
 | 16 | D | Chapter - 5.2 | Their sum is mechanical energy. |
-| 17 | A | Chapter - 5.2 | Definition of kinetic energy. |
+| 17 | B | Chapter - 5.2 | Water at a height has energy due to its position, which is potential energy. |
 | 18 | C | Chapter - 5.2 | KE = 1/2 m v^2. |
 | 19 | D | Chapter - Example 5.3 | KE = 1/2 x 3000 x 225 = 337 500 J. |
 | 20 | B | Exercise MCQ 5.6 | KE is proportional to v^2. |
 | 21 | A | Exercise MCQ 5.5 | KE = 1/2 x 0.05 x 90000 = 2250 J. |
 | 22 | D | Chapter - 5.2 | Definition of potential energy. |
-| 23 | C | Chapter - 5.2 | E = mgh. |
+| 23 | C | Chapter - 5.1 | W = F d cos(theta) and cos 90 = 0. |
 | 24 | B | Chapter - Example 5.4 | E = 0.18 x 10 x 12 = 21.6 J. |
 | 25 | D | Chapter - 5.2 | Elastic (strain) potential energy. |
 | 26 | A | Numerical Problem 5.6 | h = v^2 / 2g = 1225 / 20 = 61.25 m. |

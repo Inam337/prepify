@@ -238,12 +238,12 @@
 - C) 200 kN
 - D) 500 kN
 
-**Q35.** Pascal's law states that pressure applied at one point of an enclosed fluid is:
+**Q35.** A force of 600 N acts on an area of 0.3 m^2. The pressure is:
 
-- A) decreased as it travels
-- B) transmitted only downward
-- C) transmitted equally to all parts of the fluid without loss
-- D) absorbed by the container
+- A) 180 Pa
+- B) 2000 Pa
+- C) 200 Pa
+- D) 1800 Pa
 
 **Q36.** The principle of a hydraulic press is based on:
 
@@ -266,12 +266,12 @@
 - C) 4000 N
 - D) 40 000 N
 
-**Q39.** In a hydraulic brake system, a force of 500 N acts on a piston of area 5 cm^2. The pressure transferred to the brake oil is:
+**Q39.** A solid of mass 200 g has a volume of 50 cm^3. Its density is:
 
-- A) 1.0 x 10^4 N m^-2
-- B) 2.5 x 10^3 N m^-2
-- C) 1.0 x 10^5 N m^-2
-- D) 1.0 x 10^6 N m^-2
+- A) 0.25 g cm^-3
+- B) 4 g cm^-3
+- C) 10 g cm^-3
+- D) 150 g cm^-3
 
 **Q40.** In the same brake system, the force on a second piston of area 20 cm^2 is:
 
@@ -279,7 +279,6 @@
 - B) 500 N
 - C) 2000 N
 - D) 10 000 N
-
 
 ---
 ## Answer key (do not share before the test)
@@ -320,9 +319,9 @@
 | 32 | C | Chapter - 6.6 | About 101 kPa. |
 | 33 | B | Chapter - 6.6 | Air becomes less dense with altitude. |
 | 34 | A | Exercise MCQ 6.8 | F = PA = 100 000 x 0.2 = 20 000 N. |
-| 35 | C | Chapter - 6.9 | Statement of Pascal's law. |
+| 35 | B | Chapter - 6.4 | P = F / A = 600 / 0.3 = 2000 Pa. |
 | 36 | D | Exercise MCQ 6.6 | Hydraulic systems use Pascal's law. |
 | 37 | B | Chapter - 6.9 | F2 = F1 x (A2 / A1). |
 | 38 | A | Numerical Problem 6.9 | F1 = 4000 x 10 / 100 = 400 N. |
-| 39 | D | Numerical Problem 6.7 | P = 500 / (5 x 10^-4) = 10^6 Pa. |
+| 39 | B | Chapter - 6.2 | Density = mass / volume = 200 / 50 = 4 g cm^-3. |
 | 40 | C | Numerical Problem 6.7 | F2 = P x A2 = 10^6 x 20 x 10^-4 = 2000 N. |

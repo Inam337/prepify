@@ -236,12 +236,12 @@ C. 200 kN
 D. 500 kN
 Answer: A
 
-35. Pascal's law states that pressure applied at one point of an enclosed fluid is:
-A. decreased as it travels
-B. transmitted only downward
-C. transmitted equally to all parts of the fluid without loss
-D. absorbed by the container
-Answer: C
+35. A force of 600 N acts on an area of 0.3 m^2. The pressure is:
+A. 180 Pa
+B. 2000 Pa
+C. 200 Pa
+D. 1800 Pa
+Answer: B
 
 36. The principle of a hydraulic press is based on:
 A. Hooke's law
@@ -264,12 +264,12 @@ C. 4000 N
 D. 40 000 N
 Answer: A
 
-39. In a hydraulic brake system, a force of 500 N acts on a piston of area 5 cm^2. The pressure transferred to the brake oil is:
-A. 1.0 x 10^4 N m^-2
-B. 2.5 x 10^3 N m^-2
-C. 1.0 x 10^5 N m^-2
-D. 1.0 x 10^6 N m^-2
-Answer: D
+39. A solid of mass 200 g has a volume of 50 cm^3. Its density is:
+A. 0.25 g cm^-3
+B. 4 g cm^-3
+C. 10 g cm^-3
+D. 150 g cm^-3
+Answer: B
 
 40. In the same brake system, the force on a second piston of area 20 cm^2 is:
 A. 125 N

@@ -63,16 +63,16 @@
    "why": "Heat flows from higher to lower temperature."
   },
   {
-   "q": "Heat is best described as:",
+   "q": "Heat flows from one body to another when the two bodies have different:",
    "o": [
-    "energy in transit due to a temperature difference",
-    "total kinetic energy of molecules",
-    "the internal energy of a body",
-    "work done by the molecules"
+    "masses",
+    "volumes",
+    "temperatures",
+    "shapes"
    ],
-   "a": 0,
-   "src": "Exercise MCQ 7.4",
-   "why": "Heat is energy in transit."
+   "a": 2,
+   "src": "Chapter - 7.2",
+   "why": "Heat flows from the body at higher temperature to the body at lower temperature."
   },
   {
    "q": "Heat flows from one body to another because of a difference in their:",

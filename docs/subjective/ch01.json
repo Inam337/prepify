@@ -73,9 +73,9 @@
      "a": "The screw gauge has a U-shaped frame with an anvil and a spindle, a sleeve with a main scale (1 mm steps) and a thimble with a circular scale of 100 divisions (least count 0.01 mm). First find the zero error. Place the wire between the anvil and the spindle and close the gap with the ratchet until it clicks. Reading = sleeve (main scale) reading + circular scale division x 0.01 mm. Apply the zero error correction to get the true diameter."
     },
     {
-     "q": "What is meant by least count? How is it found for a Vernier Callipers and for a micrometer screw gauge? Explain with an example.",
+     "q": "What are significant figures? State the rules for counting them with examples.",
      "m": 4,
-     "a": "Least count is the smallest value an instrument can measure accurately. Vernier Callipers: least count = smallest main-scale division ÷ number of Vernier divisions = 1 mm ÷ 10 = 0.1 mm (0.01 cm). Micrometer screw gauge: least count = pitch ÷ number of circular-scale divisions = 1 mm ÷ 100 = 0.01 mm (0.001 cm). Example: a Vernier reading with main-scale reading 2.3 cm and the 4th Vernier division in line gives 2.3 cm + 4 × 0.01 cm = 2.34 cm."
+     "a": "Significant figures are all the digits in a measurement that are known reliably plus the first uncertain digit. Rules: (i) all non-zero digits are significant (345 has 3); (ii) zeros between non-zero digits are significant (2005 has 4); (iii) leading zeros are not significant (0.0045 has 2); (iv) trailing zeros after the decimal point are significant (3.20 has 3); (v) trailing zeros in a whole number without a decimal point are not counted unless stated (1500 has 2)."
     }
    ]
   }

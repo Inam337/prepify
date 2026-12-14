@@ -110,12 +110,12 @@ C. electrical and sound
 D. kinetic energy and potential energy
 Answer: D
 
-17. The energy possessed by a body by virtue of its motion is called:
+17. Water stored behind a dam possesses:
 A. kinetic energy
 B. potential energy
-C. chemical energy
-D. elastic energy
-Answer: A
+C. no energy
+D. sound energy
+Answer: B
 
 18. The kinetic energy of a body of mass m moving with velocity v is:
 A. m v^2
@@ -152,11 +152,11 @@ C. temperature
 D. position or deformation
 Answer: D
 
-23. The gravitational potential energy of a body of mass m at height h is:
-A. 1/2 mgh
-B. mg / h
-C. mgh
-D. m h / g
+23. The work done is zero when the angle between the force and the displacement is:
+A. 0 degrees
+B. 45 degrees
+C. 90 degrees
+D. 180 degrees
 Answer: C
 
 24. A 0.18 kg ball is thrown vertically upward to a height of 12 m (g = 10 m/s^2). The potential energy gained is:

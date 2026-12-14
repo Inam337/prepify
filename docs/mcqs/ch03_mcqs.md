@@ -56,12 +56,12 @@
 - C) 3 m s^-2
 - D) 4 m s^-2
 
-**Q9.** Compared with rolling friction, sliding friction is generally:
+**Q9.** The force of friction always acts:
 
-- A) smaller
-- B) equal
-- C) zero
-- D) greater
+- A) in the direction of motion
+- B) opposite to the relative motion
+- C) perpendicular to the surface only
+- D) at 45 degrees to the motion
 
 **Q10.** Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:
 
@@ -182,12 +182,12 @@
 - C) kinetic friction
 - D) drag
 
-**Q27.** Rolling friction is about ____ times smaller than sliding friction.
+**Q27.** The weight of a body of mass 5 kg (g = 10 m s^-2) is:
 
-- A) ten
-- B) one hundred
-- C) one thousand
-- D) two
+- A) 0.5 N
+- B) 5 N
+- C) 50 N
+- D) 500 N
 
 **Q28.** Which of the following is a method to reduce friction?
 
@@ -293,7 +293,7 @@
 | 6 | C | Chapter - Concept of force | Force can start, stop or change the speed or direction of a body. |
 | 7 | D | Exercise Short Q 3.2 | Friction acts at the point of contact between two surfaces. |
 | 8 | C | Chapter - Newton's second law | a = F / m = 6 / 2 = 3 m s^-2. |
-| 9 | D | Chapter - Friction | Rolling friction is much smaller than sliding friction. |
+| 9 | B | Chapter - Friction | Friction opposes the relative motion between the surfaces. |
 | 10 | B | Exercise Comprehensive Q 3.2 | Statement of the first law. |
 | 11 | C | Chapter - Inertia | This is the definition of inertia. |
 | 12 | B | Chapter - Newton's first law | Passengers want to continue their state of motion. |
@@ -311,7 +311,7 @@
 | 24 | B | Chapter - Mass and weight | Weight varies with g, but mass remains the same everywhere. |
 | 25 | B | Chapter - Friction | Friction resists motion between surfaces in contact. |
 | 26 | B | Chapter - Static friction / Key points | Limiting friction is the maximum static friction. |
-| 27 | B | Chapter - Rolling friction | The book states rolling friction is about one hundred times smaller. |
+| 27 | C | Chapter - Weight | w = m g = 5 x 10 = 50 N. |
 | 28 | B | Chapter - Methods to reduce friction | Oil, grease, polishing, ball bearings and streamlining reduce friction. |
 | 29 | A | Exercise Short Q 3.9 | Terminal velocity is attained when upward air resistance equals the downward force of gravity. |
 | 30 | C | Exercise Comprehensive Q 3.3 | p = mv. |

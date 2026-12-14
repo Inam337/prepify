@@ -91,14 +91,14 @@
    "src": "Section 5.2.1"
   },
   {
-   "q": "Define a feasible region.",
-   "a": "A region restricted to the first quadrant for a set of given constraints is called the feasible region; each point of it is a feasible solution.",
-   "src": "Section 5.3"
+   "q": "Solve the inequality: 2x + 3 < 9",
+   "a": "2x < 6, so x < 3; the solution set is (−∞, 3).",
+   "src": "Section 5.2"
   },
   {
-   "q": "Define a corner point (vertex) of a solution region.",
-   "a": "A point of a solution region where two of its boundary lines intersect is called a corner point or vertex of the region.",
-   "src": "Section 5.3"
+   "q": "Write the solution of x ≤ −2 in interval notation.",
+   "a": "The solution set is all real numbers less than or equal to −2, i.e. (−∞, −2].",
+   "src": "Section 5.2"
   },
   {
    "q": "Define a linear inequality in one variable and give an example.",

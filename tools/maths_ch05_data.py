@@ -27,9 +27,9 @@ M=[
 ("The point usually chosen as the test point is:","(0, 0)",["(1, 1)","(6, 0)","(0, 6)"],"The origin is usually taken as the test point if it is not on the line.","Section 5.2.1, Do you know"),
 ("The graph of 2x ≥ −3 in the xy-plane is the line x = −3/2 together with the half plane to its:","right",["left","top","bottom"],"x ≥ −3/2 lies on the right of the vertical line.","Example 4(i)"),
 ("The common region of the graphs of a system of inequalities is called the:","solution region",["boundary line","vertex","test region"],"The common region is the solution region of the system.","Section 5.2.2"),
-("The non-negative variables used in the constraints of a real-life problem are called:","decision variables",["fixed variables","imaginary variables","objective constants"],"These non-negative constraints are called decision variables.","Section 5.3"),
-("Each point of the feasible region is called a:","feasible solution",["objective function","vertex only","test point"],"Each point of the feasible region is a feasible solution of the system.","Section 5.3"),
-("A point where two boundary lines of a solution region intersect is called a:","corner point (vertex)",["test point","decision variable","constraint"],"It is called a corner point or vertex of the solution region.","Section 5.3"),
+("The solution of 2(x − 3) = 8 is:","7",["1","5","11"],"2x − 6 = 8, so 2x = 14 and x = 7.","Section 5.1"),
+("The solution of 5 − 2x > 1 is:","x < 2",["x > 2","x < −2","x > −2"],"−2x > −4; dividing by −2 reverses the sign, so x < 2.","Section 5.2"),
+("Which of the following points lies in the solution region of x + y ≤ 4?","(1, 1)",["(3, 3)","(4, 2)","(5, 0)"],"1 + 1 = 2 ≤ 4 is true, while the other points give sums greater than 4.","Section 5.2.1"),
 ("A vertical line divides the plane into:","two half planes",["a left half plane only","a right half plane only","the full plane"],"Every line divides the plane into two half planes.","Review Exercise 5, Q1(iv)"),
 ("The equation formed from a linear inequality is called the:","associated equation",["cubic equation","quadratic equation","feasible region"],"Replacing the inequality sign by = gives the associated (boundary) equation.","Review Exercise 5, Q1(v)"),
 ("The expression 3x + 4 < 0 is a(n):","inequality",["equation","not an inequality","identity"],"It uses the sign <, so it is a linear inequality.","Review Exercise 5, Q1(vi)"),
@@ -52,8 +52,8 @@ short=[
 ("Find the vertex of the solution region of the system 2x − 3y ≤ 6 and 2x + 3y ≤ 12.","The boundary lines are 2x − 3y = 6 and 2x + 3y = 12. Adding: 4x = 18, so x = 9/2; then 3y = 12 − 9 = 3, so y = 1. The vertex is (9/2, 1); the region lies on the origin side of both lines.","Exercise 5.1, Q4"),
 ("What is the solution region of a system of linear inequalities?","It is the common region obtained by taking the intersection of the graphs of all the inequalities of the system, drawn on the same axes.","Section 5.2.2"),
 ("What is a test point? Why is the origin usually used?","A test point not on the boundary line is substituted in the inequality to decide which half plane is the solution. The origin (0, 0) is usually used because it is easy to substitute.","Section 5.2.1"),
-("Define a feasible region.","A region restricted to the first quadrant for a set of given constraints is called the feasible region; each point of it is a feasible solution.","Section 5.3"),
-("Define a corner point (vertex) of a solution region.","A point of a solution region where two of its boundary lines intersect is called a corner point or vertex of the region.","Section 5.3"),
+("Solve the inequality: 2x + 3 < 9","2x < 6, so x < 3; the solution set is (−∞, 3).","Section 5.2"),
+("Write the solution of x ≤ −2 in interval notation.","The solution set is all real numbers less than or equal to −2, i.e. (−∞, −2].","Section 5.2"),
 ("Define a linear inequality in one variable and give an example.","An inequality that contains a linear expression in one variable and uses one of the symbols <, >, ≤, ≥ is called a linear inequality in one variable. Example: 3x + 7 < 16.","Section 5.2"),
 ]
 assert len(short)==20

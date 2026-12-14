@@ -411,16 +411,16 @@
    "why": "F = PA = 100 000 x 0.2 = 20 000 N."
   },
   {
-   "q": "Pascal's law states that pressure applied at one point of an enclosed fluid is:",
+   "q": "A force of 600 N acts on an area of 0.3 m^2. The pressure is:",
    "o": [
-    "decreased as it travels",
-    "transmitted only downward",
-    "transmitted equally to all parts of the fluid without loss",
-    "absorbed by the container"
+    "180 Pa",
+    "2000 Pa",
+    "200 Pa",
+    "1800 Pa"
    ],
-   "a": 2,
-   "src": "Chapter - 6.9",
-   "why": "Statement of Pascal's law."
+   "a": 1,
+   "src": "Chapter - 6.4",
+   "why": "P = F / A = 600 / 0.3 = 2000 Pa."
   },
   {
    "q": "The principle of a hydraulic press is based on:",
@@ -459,16 +459,16 @@
    "why": "F1 = 4000 x 10 / 100 = 400 N."
   },
   {
-   "q": "In a hydraulic brake system, a force of 500 N acts on a piston of area 5 cm^2. The pressure transferred to the brake oil is:",
+   "q": "A solid of mass 200 g has a volume of 50 cm^3. Its density is:",
    "o": [
-    "1.0 x 10^4 N m^-2",
-    "2.5 x 10^3 N m^-2",
-    "1.0 x 10^5 N m^-2",
-    "1.0 x 10^6 N m^-2"
+    "0.25 g cm^-3",
+    "4 g cm^-3",
+    "10 g cm^-3",
+    "150 g cm^-3"
    ],
-   "a": 3,
-   "src": "Numerical Problem 6.7",
-   "why": "P = 500 / (5 x 10^-4) = 10^6 Pa."
+   "a": 1,
+   "src": "Chapter - 6.2",
+   "why": "Density = mass / volume = 200 / 50 = 4 g cm^-3."
   },
   {
    "q": "In the same brake system, the force on a second piston of area 20 cm^2 is:",

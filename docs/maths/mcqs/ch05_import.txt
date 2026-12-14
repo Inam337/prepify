@@ -166,25 +166,25 @@ C. solution region
 D. test region
 Answer: C
 
-25. The non-negative variables used in the constraints of a real-life problem are called:
-A. fixed variables
-B. imaginary variables
-C. objective constants
-D. decision variables
+25. The solution of 2(x − 3) = 8 is:
+A. 1
+B. 5
+C. 11
+D. 7
 Answer: D
 
-26. Each point of the feasible region is called a:
-A. objective function
-B. feasible solution
-C. vertex only
-D. test point
+26. The solution of 5 − 2x > 1 is:
+A. x > 2
+B. x < 2
+C. x < −2
+D. x > −2
 Answer: B
 
-27. A point where two boundary lines of a solution region intersect is called a:
-A. test point
-B. decision variable
-C. corner point (vertex)
-D. constraint
+27. Which of the following points lies in the solution region of x + y ≤ 4?
+A. (3, 3)
+B. (4, 2)
+C. (1, 1)
+D. (5, 0)
 Answer: C
 
 28. A vertical line divides the plane into:

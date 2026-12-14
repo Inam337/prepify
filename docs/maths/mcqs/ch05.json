@@ -291,40 +291,40 @@
    "why": "The common region is the solution region of the system."
   },
   {
-   "q": "The non-negative variables used in the constraints of a real-life problem are called:",
+   "q": "The solution of 2(x − 3) = 8 is:",
    "o": [
-    "fixed variables",
-    "imaginary variables",
-    "objective constants",
-    "decision variables"
+    "1",
+    "5",
+    "11",
+    "7"
    ],
    "a": 3,
-   "src": "Section 5.3",
-   "why": "These non-negative constraints are called decision variables."
+   "src": "Section 5.1",
+   "why": "2x − 6 = 8, so 2x = 14 and x = 7."
   },
   {
-   "q": "Each point of the feasible region is called a:",
+   "q": "The solution of 5 − 2x > 1 is:",
    "o": [
-    "objective function",
-    "feasible solution",
-    "vertex only",
-    "test point"
+    "x > 2",
+    "x < 2",
+    "x < −2",
+    "x > −2"
    ],
    "a": 1,
-   "src": "Section 5.3",
-   "why": "Each point of the feasible region is a feasible solution of the system."
+   "src": "Section 5.2",
+   "why": "−2x > −4; dividing by −2 reverses the sign, so x < 2."
   },
   {
-   "q": "A point where two boundary lines of a solution region intersect is called a:",
+   "q": "Which of the following points lies in the solution region of x + y ≤ 4?",
    "o": [
-    "test point",
-    "decision variable",
-    "corner point (vertex)",
-    "constraint"
+    "(3, 3)",
+    "(4, 2)",
+    "(1, 1)",
+    "(5, 0)"
    ],
    "a": 2,
-   "src": "Section 5.3",
-   "why": "It is called a corner point or vertex of the solution region."
+   "src": "Section 5.2.1",
+   "why": "1 + 1 = 2 ≤ 4 is true, while the other points give sums greater than 4."
   },
   {
    "q": "A vertical line divides the plane into:",

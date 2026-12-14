@@ -195,16 +195,16 @@
    "why": "Their sum is mechanical energy."
   },
   {
-   "q": "The energy possessed by a body by virtue of its motion is called:",
+   "q": "Water stored behind a dam possesses:",
    "o": [
     "kinetic energy",
     "potential energy",
-    "chemical energy",
-    "elastic energy"
+    "no energy",
+    "sound energy"
    ],
-   "a": 0,
+   "a": 1,
    "src": "Chapter - 5.2",
-   "why": "Definition of kinetic energy."
+   "why": "Water at a height has energy due to its position, which is potential energy."
   },
   {
    "q": "The kinetic energy of a body of mass m moving with velocity v is:",
@@ -267,16 +267,16 @@
    "why": "Definition of potential energy."
   },
   {
-   "q": "The gravitational potential energy of a body of mass m at height h is:",
+   "q": "The work done is zero when the angle between the force and the displacement is:",
    "o": [
-    "1/2 mgh",
-    "mg / h",
-    "mgh",
-    "m h / g"
+    "0 degrees",
+    "45 degrees",
+    "90 degrees",
+    "180 degrees"
    ],
    "a": 2,
-   "src": "Chapter - 5.2",
-   "why": "E = mgh."
+   "src": "Chapter - 5.1",
+   "why": "W = F d cos(theta) and cos 90 = 0."
   },
   {
    "q": "A 0.18 kg ball is thrown vertically upward to a height of 12 m (g = 10 m/s^2). The potential energy gained is:",

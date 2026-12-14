@@ -25,10 +25,10 @@ def info_table(time,marks,paper,n,title):
     info.setStyle(TableStyle([('BOX',(0,0),(-1,-1),1,NAVY),('INNERGRID',(0,0),(-1,-1),.5,colors.HexColor('#d9c8c2')),('BACKGROUND',(0,0),(-1,-1),colors.HexColor('#faf5f3')),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),5),('LEFTPADDING',(0,0),(-1,-1),7)]))
     return [ch,Spacer(1,5),info,Spacer(1,6)]
 def id_box():
-    rb=Table([['']*8],colWidths=[6.2*mm]*8,rowHeights=[6.5*mm]); rb.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.7,NAVY)]))
-    left=[Paragraph('Candidate Name: ______________________________',P('c',fontSize=9.5,leading=15)),Paragraph('School: __________________________________',P('c',fontSize=9.5,leading=15))]
-    right=[Paragraph('<b>Roll No.</b>',P('r',fontSize=8.5,leading=10,textColor=NAVY)),rb]
-    box=Table([[left,right]],colWidths=[120*mm,60*mm]); box.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),0)]))
+    rb=Table([['']*8],colWidths=[6.2*mm]*8,rowHeights=[6.5*mm]); rb.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.7,NAVY)])); rb.hAlign='RIGHT'
+    left=Table([[Paragraph('<b>Candidate Name:</b>',P('c',fontSize=9.5,leading=12)),''],[Paragraph('<b>School:</b>',P('c',fontSize=9.5,leading=12)),'']],colWidths=[38*mm,76*mm],rowHeights=[8*mm,8*mm]); left.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.8,NAVY),('BACKGROUND',(0,0),(0,-1),colors.HexColor('#faf5f3')),('VALIGN',(0,0),(-1,-1),'MIDDLE')]))
+    right=[Paragraph('<b>Roll No.</b>',P('r',fontSize=8.5,leading=10,textColor=NAVY,alignment=0)),rb]
+    box=Table([[left,right]],colWidths=[130.4*mm,49.6*mm]); box.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(1,0),(1,0),0),('ALIGN',(1,0),(1,0),'RIGHT')]))
     return [box,Spacer(1,4)]
 
 def make_mcq(n):

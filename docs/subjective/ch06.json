@@ -68,9 +68,9 @@
   {
    "parts": [
     {
-     "q": "State Hooke's law and explain it with the help of a force-extension graph.",
+     "q": "Derive an expression for the pressure at a depth h in a liquid of density rho.",
      "m": 4,
-     "a": "Hooke's law: within the elastic limit, the extension produced in a spring is directly proportional to the applied force, F = k x, where k is the spring constant (N m^-1). The force-extension graph is a straight line through the origin; its slope gives k. Beyond the elastic limit the graph curves and the spring does not return to its original length."
+     "a": "Consider a vertical column of liquid of height h and base area A. Its volume is V = A h, so its mass is m = rho A h and its weight is F = m g = rho A h g. This weight acts on the base area A, so the pressure is P = F / A = rho g h. Hence pressure in a liquid increases with depth and with density, and is the same at all points at the same depth."
     },
     {
      "q": "What is pressure? How does it depend on force and area? Give two examples.",
@@ -94,10 +94,10 @@
    "a": "V = 60 cm^3 = 60 × 10^-6 m^3.\nm = ρ V = 8 × 10^3 × 60 × 10^-6 = 0.48 kg."
   },
   {
-   "q": "Find the pressure of water at a depth of 10 m. (Density of water = 1000 kg m^-3, g = 10 m s^-2.)",
+   "q": "A force of 600 N acts normally on an area of 0.3 m^2. Calculate the pressure.",
    "m": 4,
    "src": "Chapter - 6.5",
-   "a": "P = h rho g = 10 x 1000 x 10 = 1.0 x 10^5 Pa."
+   "a": "P = F / A = 600 / 0.3 = 2000 Pa = 2.0 x 10^3 Pa."
   },
   {
    "q": "What will be the height of the column in a barometer at sea level if mercury is replaced by water of density 1000 kg m^-3, where density of mercury is 13.6 × 10^3 kg m^-3?",

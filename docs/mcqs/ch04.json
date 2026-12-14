@@ -39,16 +39,16 @@
    "why": "The net force depends on the angle between the forces: minimum 1 N, maximum 7 N."
   },
   {
-   "q": "A force that must always act perpendicular to the velocity to keep a body moving in a circle with uniform speed is the:",
+   "q": "The centre of gravity of a uniform metre rule lies at its:",
    "o": [
-    "frictional force",
-    "gravitational force only",
-    "centripetal force",
-    "tangential force"
+    "one end",
+    "50 cm mark",
+    "25 cm mark",
+    "75 cm mark"
    ],
-   "a": 2,
-   "src": "Chapter - 4.13",
-   "why": "A force perpendicular to velocity changes only the direction, not the speed."
+   "a": 1,
+   "src": "Chapter - 4.9",
+   "why": "For a uniform rod the centre of gravity is at its midpoint, the 50 cm mark."
   },
   {
    "q": "The turning effect of a force depends on the:",

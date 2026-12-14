@@ -41,8 +41,8 @@ def head(title,sub,meta,key=False):
     el.append(t)
     if not key:
         el.append(Spacer(1,5))
-        b=Table([['Candidate Name: ______________________________','Roll No: ______________','School: ______________________________']],colWidths=[70*mm,40*mm,70*mm])
-        b.setStyle(TableStyle([('FONT',(0,0),(-1,-1),'A',9.5)])); el.append(b)
+        b=Table([['Candidate Name:','','Roll No:','','School:','']],colWidths=[34*mm,36*mm,17*mm,21*mm,16*mm,36*mm],rowHeights=[8*mm])
+        b.setStyle(TableStyle([('FONT',(0,0),(-1,-1),'AB',9.5),('GRID',(0,0),(-1,-1),.8,NAVY),('VALIGN',(0,0),(-1,-1),'MIDDLE'),('BACKGROUND',(0,0),(0,0),colors.HexColor('#faf5f3')),('BACKGROUND',(2,0),(2,0),colors.HexColor('#faf5f3')),('BACKGROUND',(4,0),(4,0),colors.HexColor('#faf5f3'))])); el.append(b)
         el.append(Spacer(1,4))
         el.append(Paragraph('<b>Note:</b> Four options are given for each question. Circle the correct option (A, B, C or D) with a black/blue pen. Cutting or overwriting is not allowed. Each question carries 1 mark.',N))
     el.append(Spacer(1,7)); return el

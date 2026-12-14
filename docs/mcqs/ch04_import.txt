@@ -19,12 +19,12 @@ C. 5 N
 D. 7 N
 Answer: A
 
-4. A force that must always act perpendicular to the velocity to keep a body moving in a circle with uniform speed is the:
-A. frictional force
-B. gravitational force only
-C. centripetal force
-D. tangential force
-Answer: C
+4. The centre of gravity of a uniform metre rule lies at its:
+A. one end
+B. 50 cm mark
+C. 25 cm mark
+D. 75 cm mark
+Answer: B
 
 5. The turning effect of a force depends on the:
 A. magnitude of force only

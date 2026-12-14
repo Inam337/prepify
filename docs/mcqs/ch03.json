@@ -99,16 +99,16 @@
    "why": "a = F / m = 6 / 2 = 3 m s^-2."
   },
   {
-   "q": "Compared with rolling friction, sliding friction is generally:",
+   "q": "The force of friction always acts:",
    "o": [
-    "smaller",
-    "equal",
-    "zero",
-    "greater"
+    "in the direction of motion",
+    "opposite to the relative motion",
+    "perpendicular to the surface only",
+    "at 45 degrees to the motion"
    ],
-   "a": 3,
+   "a": 1,
    "src": "Chapter - Friction",
-   "why": "Rolling friction is much smaller than sliding friction."
+   "why": "Friction opposes the relative motion between the surfaces."
   },
   {
    "q": "Newton's first law of motion states that a body continues its state of rest or of uniform motion in a straight line unless:",
@@ -315,16 +315,16 @@
    "why": "Limiting friction is the maximum static friction."
   },
   {
-   "q": "Rolling friction is about ____ times smaller than sliding friction.",
+   "q": "The weight of a body of mass 5 kg (g = 10 m s^-2) is:",
    "o": [
-    "ten",
-    "one hundred",
-    "one thousand",
-    "two"
+    "0.5 N",
+    "5 N",
+    "50 N",
+    "500 N"
    ],
-   "a": 1,
-   "src": "Chapter - Rolling friction",
-   "why": "The book states rolling friction is about one hundred times smaller."
+   "a": 2,
+   "src": "Chapter - Weight",
+   "why": "w = m g = 5 x 10 = 50 N."
   },
   {
    "q": "Which of the following is a method to reduce friction?",

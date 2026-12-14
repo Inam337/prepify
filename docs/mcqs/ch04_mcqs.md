@@ -21,12 +21,12 @@
 - C) 5 N
 - D) 7 N
 
-**Q4.** A force that must always act perpendicular to the velocity to keep a body moving in a circle with uniform speed is the:
+**Q4.** The centre of gravity of a uniform metre rule lies at its:
 
-- A) frictional force
-- B) gravitational force only
-- C) centripetal force
-- D) tangential force
+- A) one end
+- B) 50 cm mark
+- C) 25 cm mark
+- D) 75 cm mark
 
 **Q5.** The turning effect of a force depends on the:
 
@@ -280,7 +280,6 @@
 - C) m r / v^2
 - D) mv^2 / r
 
-
 ---
 ## Answer key (do not share before the test)
 
@@ -289,7 +288,7 @@
 | 1 | B | Chapter - 4.1 | Same-direction parallel forces are like parallel forces. |
 | 2 | D | Chapter - 4.1 | Opposite-direction parallel forces are unlike parallel forces. |
 | 3 | A | Exercise MCQ 4.1 | The net force depends on the angle between the forces: minimum 1 N, maximum 7 N. |
-| 4 | C | Chapter - 4.13 | A force perpendicular to velocity changes only the direction, not the speed. |
+| 4 | B | Chapter - 4.9 | For a uniform rod the centre of gravity is at its midpoint, the 50 cm mark. |
 | 5 | D | Chapter - 4.3 | Greater force and larger moment arm give greater turning effect. |
 | 6 | A | Chapter - 4.3 | This distance is the moment arm. |
 | 7 | C | Short Question 4.3 | Definition of line of action. |
