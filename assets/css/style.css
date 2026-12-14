@@ -977,3 +977,4 @@ html:not(.ready){overflow:hidden}
 }
 .t.adm .dl{display:inline-flex;align-items:center;gap:4px}
 .t.adm .dl-t{white-space:nowrap}
+@media (max-width:640px){.t.adm .dl{gap:12px}.t.adm .dl-i{margin-right:0}}
