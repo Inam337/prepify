@@ -1,0 +1,38 @@
+TITLE = 'The Science of Biology'
+S = [
+    # Exercise MCQs 1-8 (MCQs 9 and 10 are deleted in the ALP)
+    ("Which branch of Biology focuses on the study of the structure and function of cells?", "Cytology", ["Microbiology", "Histology", "Ecology"], "Exercise MCQ 1", "Cytology is the study of cells, the building blocks of life."),
+    ("The study of the processes of heredity and variation in living organisms is known as:", "Genetics", ["Ecology", "Anatomy", "Embryology"], "Exercise MCQ 2", "Genetics deals with the transfer of characteristics from parents to offspring."),
+    ("Insulin made through bacteria is an example of the technique of:", "Biotechnology", ["Parasitology", "Biochemistry", "Histology"], "Exercise MCQ 3", "Biotechnology uses biological processes to make products such as insulin."),
+    ("Heart pumps blood, stomach digests food, and kidneys excrete wastes. The statement comes from:", "Physiology", ["Anatomy", "Morphology", "Histology"], "Exercise MCQ 4", "Physiology deals with the functioning of body parts."),
+    ("Which branch of Biology involves the study of the classification of organisms?", "Taxonomy", ["Physiology", "Palaeontology", "Biogeography"], "Exercise MCQ 5", "Taxonomy classifies organisms into groups on the basis of similarities and differences."),
+    ("Which step comes between making hypothesis and doing experiments?", "Making deductions", ["Making observations", "Summarizing results", "Analysing data"], "Exercise MCQ 6", "Order: problem, observation, hypothesis, deduction, experiments, results."),
+    ("Which of the following is NOT a characteristic of the scientific method?", "Hypothesis will always be correct", ["It relies on evidence", "It involves formulating hypotheses", "It requires rigorous testing"], "Exercise MCQ 7", "A hypothesis can be disproved; it is not always correct."),
+    ("Choose the correct sequence of steps of scientific method.", "Observations - hypothesis - deduction - experiments", ["Observations - hypothesis - law - theory", "Hypothesis - observations - deduction - experiments", "Law - theory - deduction - observations"], "Exercise MCQ 8", "Sequence in 1.6: problem, observation, hypothesis, deduction, experiments, results."),
+    # 1.1 Biology and its branches
+    ("The word 'Biology' comes from the Greek words 'bios' and 'logos', which mean respectively:", "life and study", ["study and life", "cell and study", "animal and plant"], "1.1 (p. 6)", "'Bios' means life and 'logos' means study."),
+    ("Which of the following are the three main fields of Biology?", "Zoology, Botany and Microbiology", ["Zoology, Botany and Ecology", "Botany, Anatomy and Pathology", "Zoology, Genetics and Microbiology"], "1.1 Major Fields (p. 6)", "Biology is divided into Zoology, Botany and Microbiology."),
+    ("The microscopic study of tissues is called:", "Histology", ["Cytology", "Anatomy", "Morphology"], "1.1 (p. 7)", "Histology is the microscopic study of tissues, groups of cells with similar functions."),
+    ("The branch of Biology that deals with biological molecules such as carbohydrates, proteins, lipids and nucleic acids is:", "Molecular Biology", ["Embryology", "Taxonomy", "Immunology"], "1.1 (p. 7)", "Molecular Biology studies biological molecules and fundamental life processes."),
+    ("The study of the development of an organism from a fertilized egg is called:", "Embryology", ["Genetics", "Cytology", "Palaeontology"], "1.1 (p. 7)", "Embryology studies tissue and organ formation, birth defects and medical treatments."),
+    ("The oldest known fossil, estimated to be 3.5 billion years old, is a:", "Cyanobacterium", ["dinosaur", "trilobite", "fern"], "1.1 box (p. 7)", "The text box on Palaeontology names a Cyanobacterium as the oldest known fossil."),
+    ("Which branch of Biology deals with the relationships between organisms and their environment?", "Ecology", ["Marine Biology", "Pathology", "Morphology"], "1.1 (p. 8)", "Ecology also explains the food chain, the interconnectedness of organisms."),
+    ("The branch in which the components of the immune system and their role against diseases are studied is:", "Immunology", ["Pathology", "Pharmacology", "Physiology"], "1.1 (p. 8)", "Immunologists develop vaccines and treat autoimmune diseases."),
+    ("The branch of Biology that studies drugs and their effects on the body is:", "Pharmacology", ["Pathology", "Immunology", "Biochemistry"], "1.1 (p. 8)", "Pharmacology helps develop new drugs such as antibiotics."),
+    # 1.4 Quranic instructions
+    ("According to Surah Al-Anbiya (verse 30), every living thing was made from:", "water", ["clay", "air", "light"], "1.4 (p. 12)", "'We made every living thing from water.'"),
+    ("The average water content in different organisms ranges between:", "60% to 90%", ["10% to 30%", "30% to 50%", "95% to 100%"], "1.4 (p. 12)", "The text states the average water content of organisms is 60% to 90%."),
+    ("'He made man from clay like the potter' is the verse of Surah:", "Al-Rehman", ["Al-Anbiya", "Al-Nur", "Al-Mominoon"], "1.4 (p. 12)", "Sura Al-Rehman, verse 14."),
+    # 1.6 Scientific method
+    ("The specific steps followed by scientists in biological research are called:", "biological method", ["theory", "law", "hypothesis"], "1.6 (p. 14)", "For biological research the steps of scientific method are called biological method."),
+    ("Which of the following is an example of a qualitative observation?", "colour and texture of a flower", ["number of birds in a tree", "height of a plant in centimetres", "mass of a seed in grams"], "1.6 (p. 15)", "Qualitative observations cannot be measured with numbers."),
+    ("Quantitative observations are more accurate than qualitative observations because they are:", "invariable, measurable and recorded in numbers", ["based on the five senses only", "taken only in a laboratory", "different for every observer"], "1.6 (p. 15)", "Quantitative observations are invariable, measurable and can be recorded in numbers."),
+    ("A tentative answer to a scientific problem is called a:", "hypothesis", ["deduction", "theory", "law"], "1.6 (p. 15)", "A hypothesis is a proposed statement to answer the problem under study."),
+    ("Logical results developed from a hypothesis, usually in the pattern of 'if-then' statements, are called:", "deductions", ["observations", "results", "theories"], "1.6 (p. 15)", "Deductions follow from assuming that the hypothesis is true."),
+    ("In an experiment to test the necessity of carbon dioxide for photosynthesis, the plant that is NOT given carbon dioxide is the:", "experimental group", ["control group", "observation group", "deduction group"], "1.6 box (p. 16)", "The plant without CO2 is the experimental group; the plant given CO2 is the control group."),
+    # 1.7 Theory and law
+    ("When a hypothesis is repeatedly proved correct by experiments, it becomes a:", "theory", ["problem", "deduction", "observation"], "1.7 (pp. 16-17)", "A theory is supported by extensive evidence and repeatedly validated by researchers."),
+    ("The theory of evolution explains how species change over time through:", "natural selection", ["deduction", "control groups", "quantitative observation"], "1.7 (p. 17)", "Given in the text as an example of a theory."),
+    ("If a theory is proved again and again by experiments, it becomes a:", "law or principle", ["hypothesis", "observation", "problem"], "1.7 (p. 17)", "A scientific law is a uniform or constant fact of nature."),
+    ("Which of the following is an example of a biological law?", "Mendel's laws of inheritance", ["Theory of evolution", "Biological method", "Control group"], "1.7 (p. 17)", "Hardy-Weinberg law and Mendel's laws of inheritance are the examples given."),
+]

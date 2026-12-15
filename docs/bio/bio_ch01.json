@@ -1,0 +1,366 @@
+{
+ "chapter": 1,
+ "title": "The Science of Biology",
+ "questions": [
+  {
+   "q": "Which branch of Biology focuses on the study of the structure and function of cells?",
+   "o": [
+    "Microbiology",
+    "Histology",
+    "Cytology",
+    "Ecology"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 1",
+   "why": "Cytology is the study of cells, the building blocks of life."
+  },
+  {
+   "q": "The study of the processes of heredity and variation in living organisms is known as:",
+   "o": [
+    "Ecology",
+    "Genetics",
+    "Anatomy",
+    "Embryology"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 2",
+   "why": "Genetics deals with the transfer of characteristics from parents to offspring."
+  },
+  {
+   "q": "Insulin made through bacteria is an example of the technique of:",
+   "o": [
+    "Parasitology",
+    "Biotechnology",
+    "Biochemistry",
+    "Histology"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 3",
+   "why": "Biotechnology uses biological processes to make products such as insulin."
+  },
+  {
+   "q": "Heart pumps blood, stomach digests food, and kidneys excrete wastes. The statement comes from:",
+   "o": [
+    "Anatomy",
+    "Morphology",
+    "Physiology",
+    "Histology"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 4",
+   "why": "Physiology deals with the functioning of body parts."
+  },
+  {
+   "q": "Which branch of Biology involves the study of the classification of organisms?",
+   "o": [
+    "Physiology",
+    "Palaeontology",
+    "Biogeography",
+    "Taxonomy"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 5",
+   "why": "Taxonomy classifies organisms into groups on the basis of similarities and differences."
+  },
+  {
+   "q": "Which step comes between making hypothesis and doing experiments?",
+   "o": [
+    "Making deductions",
+    "Making observations",
+    "Summarizing results",
+    "Analysing data"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 6",
+   "why": "Order: problem, observation, hypothesis, deduction, experiments, results."
+  },
+  {
+   "q": "Which of the following is NOT a characteristic of the scientific method?",
+   "o": [
+    "Hypothesis will always be correct",
+    "It relies on evidence",
+    "It involves formulating hypotheses",
+    "It requires rigorous testing"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 7",
+   "why": "A hypothesis can be disproved; it is not always correct."
+  },
+  {
+   "q": "Choose the correct sequence of steps of scientific method.",
+   "o": [
+    "Observations - hypothesis - law - theory",
+    "Hypothesis - observations - deduction - experiments",
+    "Observations - hypothesis - deduction - experiments",
+    "Law - theory - deduction - observations"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 8",
+   "why": "Sequence in 1.6: problem, observation, hypothesis, deduction, experiments, results."
+  },
+  {
+   "q": "The word 'Biology' comes from the Greek words 'bios' and 'logos', which mean respectively:",
+   "o": [
+    "study and life",
+    "life and study",
+    "cell and study",
+    "animal and plant"
+   ],
+   "a": 1,
+   "src": "1.1 (p. 6)",
+   "why": "'Bios' means life and 'logos' means study."
+  },
+  {
+   "q": "Which of the following are the three main fields of Biology?",
+   "o": [
+    "Zoology, Botany and Microbiology",
+    "Zoology, Botany and Ecology",
+    "Botany, Anatomy and Pathology",
+    "Zoology, Genetics and Microbiology"
+   ],
+   "a": 0,
+   "src": "1.1 Major Fields (p. 6)",
+   "why": "Biology is divided into Zoology, Botany and Microbiology."
+  },
+  {
+   "q": "The microscopic study of tissues is called:",
+   "o": [
+    "Cytology",
+    "Anatomy",
+    "Histology",
+    "Morphology"
+   ],
+   "a": 2,
+   "src": "1.1 (p. 7)",
+   "why": "Histology is the microscopic study of tissues, groups of cells with similar functions."
+  },
+  {
+   "q": "The branch of Biology that deals with biological molecules such as carbohydrates, proteins, lipids and nucleic acids is:",
+   "o": [
+    "Embryology",
+    "Molecular Biology",
+    "Taxonomy",
+    "Immunology"
+   ],
+   "a": 1,
+   "src": "1.1 (p. 7)",
+   "why": "Molecular Biology studies biological molecules and fundamental life processes."
+  },
+  {
+   "q": "The study of the development of an organism from a fertilized egg is called:",
+   "o": [
+    "Genetics",
+    "Cytology",
+    "Palaeontology",
+    "Embryology"
+   ],
+   "a": 3,
+   "src": "1.1 (p. 7)",
+   "why": "Embryology studies tissue and organ formation, birth defects and medical treatments."
+  },
+  {
+   "q": "The oldest known fossil, estimated to be 3.5 billion years old, is a:",
+   "o": [
+    "Cyanobacterium",
+    "dinosaur",
+    "trilobite",
+    "fern"
+   ],
+   "a": 0,
+   "src": "1.1 box (p. 7)",
+   "why": "The text box on Palaeontology names a Cyanobacterium as the oldest known fossil."
+  },
+  {
+   "q": "Which branch of Biology deals with the relationships between organisms and their environment?",
+   "o": [
+    "Marine Biology",
+    "Ecology",
+    "Pathology",
+    "Morphology"
+   ],
+   "a": 1,
+   "src": "1.1 (p. 8)",
+   "why": "Ecology also explains the food chain, the interconnectedness of organisms."
+  },
+  {
+   "q": "The branch in which the components of the immune system and their role against diseases are studied is:",
+   "o": [
+    "Pathology",
+    "Pharmacology",
+    "Immunology",
+    "Physiology"
+   ],
+   "a": 2,
+   "src": "1.1 (p. 8)",
+   "why": "Immunologists develop vaccines and treat autoimmune diseases."
+  },
+  {
+   "q": "The branch of Biology that studies drugs and their effects on the body is:",
+   "o": [
+    "Pathology",
+    "Pharmacology",
+    "Immunology",
+    "Biochemistry"
+   ],
+   "a": 1,
+   "src": "1.1 (p. 8)",
+   "why": "Pharmacology helps develop new drugs such as antibiotics."
+  },
+  {
+   "q": "According to Surah Al-Anbiya (verse 30), every living thing was made from:",
+   "o": [
+    "water",
+    "clay",
+    "air",
+    "light"
+   ],
+   "a": 0,
+   "src": "1.4 (p. 12)",
+   "why": "'We made every living thing from water.'"
+  },
+  {
+   "q": "The average water content in different organisms ranges between:",
+   "o": [
+    "60% to 90%",
+    "10% to 30%",
+    "30% to 50%",
+    "95% to 100%"
+   ],
+   "a": 0,
+   "src": "1.4 (p. 12)",
+   "why": "The text states the average water content of organisms is 60% to 90%."
+  },
+  {
+   "q": "'He made man from clay like the potter' is the verse of Surah:",
+   "o": [
+    "Al-Anbiya",
+    "Al-Nur",
+    "Al-Rehman",
+    "Al-Mominoon"
+   ],
+   "a": 2,
+   "src": "1.4 (p. 12)",
+   "why": "Sura Al-Rehman, verse 14."
+  },
+  {
+   "q": "The specific steps followed by scientists in biological research are called:",
+   "o": [
+    "biological method",
+    "theory",
+    "law",
+    "hypothesis"
+   ],
+   "a": 0,
+   "src": "1.6 (p. 14)",
+   "why": "For biological research the steps of scientific method are called biological method."
+  },
+  {
+   "q": "Which of the following is an example of a qualitative observation?",
+   "o": [
+    "number of birds in a tree",
+    "height of a plant in centimetres",
+    "mass of a seed in grams",
+    "colour and texture of a flower"
+   ],
+   "a": 3,
+   "src": "1.6 (p. 15)",
+   "why": "Qualitative observations cannot be measured with numbers."
+  },
+  {
+   "q": "Quantitative observations are more accurate than qualitative observations because they are:",
+   "o": [
+    "based on the five senses only",
+    "taken only in a laboratory",
+    "invariable, measurable and recorded in numbers",
+    "different for every observer"
+   ],
+   "a": 2,
+   "src": "1.6 (p. 15)",
+   "why": "Quantitative observations are invariable, measurable and can be recorded in numbers."
+  },
+  {
+   "q": "A tentative answer to a scientific problem is called a:",
+   "o": [
+    "deduction",
+    "hypothesis",
+    "theory",
+    "law"
+   ],
+   "a": 1,
+   "src": "1.6 (p. 15)",
+   "why": "A hypothesis is a proposed statement to answer the problem under study."
+  },
+  {
+   "q": "Logical results developed from a hypothesis, usually in the pattern of 'if-then' statements, are called:",
+   "o": [
+    "observations",
+    "results",
+    "theories",
+    "deductions"
+   ],
+   "a": 3,
+   "src": "1.6 (p. 15)",
+   "why": "Deductions follow from assuming that the hypothesis is true."
+  },
+  {
+   "q": "In an experiment to test the necessity of carbon dioxide for photosynthesis, the plant that is NOT given carbon dioxide is the:",
+   "o": [
+    "control group",
+    "observation group",
+    "deduction group",
+    "experimental group"
+   ],
+   "a": 3,
+   "src": "1.6 box (p. 16)",
+   "why": "The plant without CO2 is the experimental group; the plant given CO2 is the control group."
+  },
+  {
+   "q": "When a hypothesis is repeatedly proved correct by experiments, it becomes a:",
+   "o": [
+    "theory",
+    "problem",
+    "deduction",
+    "observation"
+   ],
+   "a": 0,
+   "src": "1.7 (pp. 16-17)",
+   "why": "A theory is supported by extensive evidence and repeatedly validated by researchers."
+  },
+  {
+   "q": "The theory of evolution explains how species change over time through:",
+   "o": [
+    "deduction",
+    "control groups",
+    "quantitative observation",
+    "natural selection"
+   ],
+   "a": 3,
+   "src": "1.7 (p. 17)",
+   "why": "Given in the text as an example of a theory."
+  },
+  {
+   "q": "If a theory is proved again and again by experiments, it becomes a:",
+   "o": [
+    "hypothesis",
+    "observation",
+    "problem",
+    "law or principle"
+   ],
+   "a": 3,
+   "src": "1.7 (p. 17)",
+   "why": "A scientific law is a uniform or constant fact of nature."
+  },
+  {
+   "q": "Which of the following is an example of a biological law?",
+   "o": [
+    "Theory of evolution",
+    "Mendel's laws of inheritance",
+    "Biological method",
+    "Control group"
+   ],
+   "a": 1,
+   "src": "1.7 (p. 17)",
+   "why": "Hardy-Weinberg law and Mendel's laws of inheritance are the examples given."
+  }
+ ]
+}
