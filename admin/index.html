@@ -52,13 +52,22 @@
           '<div class="table-wrap" style="overflow-x:auto"><table class="t adm"><thead><tr><th>Open</th><th>#</th><th>Chapter</th><th>Form link</th><th>MCQ paper</th><th>MCQ key</th><th>Subjective</th><th>Marking scheme</th></tr></thead><tbody>';
         s.chapters.forEach(function (c) {
           var dlIc = '<svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M15.5 16a.5.5 0 0 1 .09.992L15.5 17h-11a.5.5 0 0 1-.09-.992L4.5 16h11ZM10 2.5a.5.5 0 0 1 .492.41l.008.09v9.793l2.646-2.647a.5.5 0 0 1 .638-.058l.07.058a.5.5 0 0 1 .058.638l-.058.07-3.5 3.5a.5.5 0 0 1-.638.058l-.07-.058-3.5-3.5a.5.5 0 0 1 .638-.765l.07.058L9.5 12.793V3a.5.5 0 0 1 .5-.5Z"/></svg>';
-          var dl = function (href, lbl, g) { return href ? '<a class="dl ' + g + '" href="../' + href + '" download><span class="dl-i">' + dlIc + '</span><span class="dl-t"><span class="dl-l">' + lbl + '</span> PDF</span></a>' : '<span class="dash">–</span>'; };
-          var wa = "https://wa.me/?text=" + encodeURIComponent("Chapter " + c.n + " – " + c.title + "\n" + c.form);
+          var waIc2 = '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>';
+          // share = true adds a WhatsApp button (only for the MCQ paper and the subjective paper, never for keys or marking schemes)
+          var dl = function (href, lbl, g, share) {
+            if (!href) return '<span class="dash">–</span>';
+            var a = '<a class="dl ' + g + '" href="../' + href + '" download><span class="dl-i">' + dlIc + '</span><span class="dl-t"><span class="dl-l">' + lbl + '</span> PDF</span></a>';
+            if (!share) return a;
+            var abs = new URL("../" + href, location.href).href;
+            var msg = "Chapter " + c.n + " – " + c.title + " (" + lbl + ")\n" + abs;
+            return '<div class="dlw">' + a + '<a class="dl-wa" target="_blank" rel="noopener" title="Share ' + lbl + ' on WhatsApp" aria-label="Share ' + lbl + ' on WhatsApp" href="https://wa.me/?text=' + encodeURIComponent(msg) + '">' + waIc2 + '</a></div>';
+          };
+          var wa ="https://wa.me/?text=" + encodeURIComponent("Chapter " + c.n + " – " + c.title + "\n" + c.form);
           var waIc = '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>';
           var cpIc = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
           h += '<tr class="chrow"><td class="c-open"><input type="checkbox" class="done-box pub" data-k="' + key + '" data-n="' + c.n + '"' + (list.indexOf(c.n) > -1 ? " checked" : "") + '></td><td class="num c-num">' + c.n + '</td><td class="c-title"><b>' + App.esc(c.title) + "</b></td>" +
             '<td class="lk"><div class="lkc"><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form.replace("https://", "")) + '</a><span class="lk-btns"><button type="button" class="cp copy" data-u="' + App.esc(c.form) + '">' + cpIc + '<span>Copy</span></button><a class="cp wa" target="_blank" rel="noopener" href="' + wa + '">' + waIc + '<span>WhatsApp</span></a></span></div></td>' +
-            '<td class="c-pdf">' + dl(c.paper, "MCQ Paper", "g1") + '</td><td class="c-pdf">' + dl(c.key, "MCQ Key", "g2") + '</td><td class="c-pdf">' + dl(c.subj, "Subjective", "g3") + '</td><td class="c-pdf">' + dl(c.subjKey, "Marking Scheme", "g4") + "</td></tr>";
+            '<td class="c-pdf">' + dl(c.paper, "MCQ Paper", "g1", true) + '</td><td class="c-pdf">' + dl(c.key, "MCQ Key", "g2") + '</td><td class="c-pdf">' + dl(c.subj, "Subjective", "g3", true) + '</td><td class="c-pdf">' + dl(c.subjKey, "Marking Scheme", "g4") + "</td></tr>";
         });
         h += "</tbody></table></div>";
         h += '<h3 style="margin:22px 0 10px;color:var(--navy)">Model papers</h3><div class="table-wrap"><table class="t"><tbody>' + (s.modelPapers || []).map(function (m) {
