@@ -1,0 +1,246 @@
+{
+ "chapter": 3,
+ "title": "Chemical Bonding",
+ "questions": [
+  {
+   "q": "When molten copper and molten zinc are mixed together, they give rise to brass. What type of bond is formed between copper and zinc?",
+   "o": [
+    "Coordinate covalent bond",
+    "Ionic bond",
+    "Metallic bond",
+    "Covalent bond"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ i",
+   "why": "Metal atoms are held together by a sea of mobile electrons."
+  },
+  {
+   "q": "Which element is capable of forming all the three types of bonds: covalent, coordinate covalent and ionic?",
+   "o": [
+    "Oxygen",
+    "Carbon",
+    "Magnesium",
+    "Silicon"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ ii",
+   "why": "Oxygen forms ionic oxides, covalent H2O and coordinate H3O+."
+  },
+  {
+   "q": "Why is H2O a liquid while H2S is a gas?",
+   "o": [
+    "Because in water, the atomic size of oxygen is smaller than that of sulphur",
+    "Because H2O molecule is lighter than H2S",
+    "Because water is a polar compound and there exists strong forces of attraction between its molecules",
+    "Because water can easily freeze into ice"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ iii; 3.7 (p. 45)",
+   "why": "Strong hydrogen bonding acts between water molecules."
+  },
+  {
+   "q": "Keeping in view the intermolecular forces of attraction, which compound has the highest boiling point?",
+   "o": [
+    "H2O",
+    "H2S",
+    "HF",
+    "NH3"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ vi; 3.7 (p. 45)",
+   "why": "Hydrogen bonding in water is the strongest of these."
+  },
+  {
+   "q": "Which metal has the lowest melting point?",
+   "o": [
+    "Li",
+    "Na",
+    "K",
+    "Rb"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ vii",
+   "why": "Melting points of alkali metals fall down the group, and Rb is lowest of these."
+  },
+  {
+   "q": "Which ionic compound has the highest melting point?",
+   "o": [
+    "KCl",
+    "NaCl",
+    "LiCl",
+    "RbCl"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ viii",
+   "why": "NaCl melts at 801 degrees C, higher than the other chlorides listed."
+  },
+  {
+   "q": "Which among the following has a double covalent bond?",
+   "o": [
+    "Ethane",
+    "Ethylene",
+    "Methane",
+    "Acetylene"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ x; 3.2.2 (p. 38)",
+   "why": "Ethene (ethylene) has a C=C double bond."
+  },
+  {
+   "q": "How many electrons does a helium atom have in its outermost shell?",
+   "o": [
+    "Eight",
+    "One",
+    "Zero",
+    "Two"
+   ],
+   "a": 3,
+   "src": "3.1 (p. 33)",
+   "why": "Helium has a complete duplet, so it is stable and unreactive."
+  },
+  {
+   "q": "According to the text, atoms form chemical bonds because they tend to:",
+   "o": [
+    "increase their energy",
+    "decrease their energy",
+    "gain protons",
+    "lose neutrons"
+   ],
+   "a": 1,
+   "src": "3.1 (p. 33)",
+   "why": "Combining with other atoms increases the stability of atoms."
+  },
+  {
+   "q": "A chemical bond is best defined as:",
+   "o": [
+    "a force of repulsion between atoms",
+    "the arrangement of electrons in shells",
+    "a force of attraction between molecules only",
+    "a force of attraction between atoms which holds them together in a molecule or compound"
+   ],
+   "a": 3,
+   "src": "3.2 (p. 33)",
+   "why": "Bond formation lowers the energy of the system."
+  },
+  {
+   "q": "An ionic bond is formed by:",
+   "o": [
+    "the mutual sharing of an electron pair",
+    "an electron pair donated by one atom only",
+    "mobile electrons among positive ions",
+    "the complete transference of electron(s) from one atom to another"
+   ],
+   "a": 3,
+   "src": "3.2.1 (p. 36)",
+   "why": "Atoms lose or gain electrons to get the configuration of the nearest noble gas."
+  },
+  {
+   "q": "When calcium forms calcium chloride (CaCl2), each calcium atom:",
+   "o": [
+    "gains two electrons to form Ca2-",
+    "loses one electron to form Ca+",
+    "loses two electrons to form Ca2+",
+    "shares two electrons with chlorine"
+   ],
+   "a": 2,
+   "src": "3.2.1 (p. 35)",
+   "why": "Two chlorine atoms each gain one electron to form Cl-."
+  },
+  {
+   "q": "A triple covalent bond contains how many mutually shared electron pairs?",
+   "o": [
+    "Two",
+    "One",
+    "Three",
+    "Six"
+   ],
+   "a": 2,
+   "src": "3.2.2 (p. 36)",
+   "why": "It is represented by three lines."
+  },
+  {
+   "q": "In a polar covalent bond such as that in HCl, the shared electron pair bends towards the atom which has:",
+   "o": [
+    "more electronegativity",
+    "less electronegativity",
+    "a larger number of neutrons",
+    "a positive charge"
+   ],
+   "a": 0,
+   "src": "3.2.2 (p. 39)",
+   "why": "Chlorine acquires a partial negative charge."
+  },
+  {
+   "q": "In a coordinate covalent bond, the shared electron pair is donated by:",
+   "o": [
+    "both atoms equally",
+    "one atom only",
+    "neither atom",
+    "a third atom"
+   ],
+   "a": 1,
+   "src": "3.2.3 (p. 39)",
+   "why": "The donor gives the pair and the acceptor accepts it."
+  },
+  {
+   "q": "The hydroxonium ion (H3O+) is formed when a water molecule combines with:",
+   "o": [
+    "a proton (H+)",
+    "a hydroxide ion",
+    "a hydrogen molecule",
+    "a chloride ion"
+   ],
+   "a": 0,
+   "src": "3.2.3 (p. 40)",
+   "why": "An oxygen lone pair is donated to the empty outer shell of H+."
+  },
+  {
+   "q": "A metallic bond is a type of chemical bond in which:",
+   "o": [
+    "positively charged ions are bound together by mobile electrons",
+    "oppositely charged ions attract each other",
+    "atoms share an electron pair",
+    "one atom donates an electron pair"
+   ],
+   "a": 0,
+   "src": "3.3 (p. 42)",
+   "why": "The metal appears to have a sea of electrons around its nuclei."
+  },
+  {
+   "q": "Why does magnesium metal melt at a higher temperature than sodium metal?",
+   "o": [
+    "Magnesium atoms are lighter than sodium atoms",
+    "Sodium atoms release two electrons",
+    "Each magnesium atom releases two electrons, giving a stronger metallic bond",
+    "Magnesium has covalent bonds"
+   ],
+   "a": 2,
+   "src": "3.3 (p. 42)",
+   "why": "Metallic bond strength depends on charge on the ions and number of mobile electrons."
+  },
+  {
+   "q": "Which is the most electronegative element?",
+   "o": [
+    "Oxygen",
+    "Nitrogen",
+    "Chlorine",
+    "Fluorine"
+   ],
+   "a": 3,
+   "src": "3.5 (p. 43)",
+   "why": "It is followed by oxygen, nitrogen and chlorine."
+  },
+  {
+   "q": "Hydrogen bonding is observed when hydrogen is covalently bonded to highly electronegative elements like:",
+   "o": [
+    "C, Si or P",
+    "F, O or N",
+    "Na, K or Li",
+    "Cl, S or C"
+   ],
+   "a": 1,
+   "src": "3.7 (p. 45)",
+   "why": "The large electronegativity difference makes the bond highly polar."
+  }
+ ]
+}

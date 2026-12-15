@@ -1,0 +1,246 @@
+{
+ "chapter": 8,
+ "title": "Periodic Table and Periodicity",
+ "questions": [
+  {
+   "q": "In which period and group will you place the element which is an important part of the solar cell?",
+   "o": [
+    "Second period and 14th group",
+    "Third period and 15th group",
+    "Third period and 16th group",
+    "Third period and 14th group"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ i",
+   "why": "Silicon, the solar cell element, is in period 3 and group 14."
+  },
+  {
+   "q": "Identify the electronic configuration of the outermost shell of a transition metal.",
+   "o": [
+    "ns^2 np^4",
+    "ns^2 np^6",
+    "(n-1)d^1-10 ns^2",
+    "ns^2 np^5"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ ii",
+   "why": "Transition metals (groups 3 to 12) have the configuration nd ns2 in Table 8.2."
+  },
+  {
+   "q": "Which is the softest metal?",
+   "o": [
+    "Na",
+    "Ca",
+    "Al",
+    "Zn"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ iii",
+   "why": "Sodium is a soft alkali metal."
+  },
+  {
+   "q": "A yellow solid element exists in allotropic forms and is also present in fossil fuels. Its name is:",
+   "o": [
+    "Carbon",
+    "Iodine",
+    "Aluminium",
+    "Sulphur"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ iv",
+   "why": "Sulphur is a yellow solid non-metal with allotropes."
+  },
+  {
+   "q": "How many electrons can nitrogen accept in its outermost shell?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ v",
+   "why": "Nitrogen needs three electrons to complete its octet, forming N3-."
+  },
+  {
+   "q": "Which element is the most reactive element?",
+   "o": [
+    "Fluorine",
+    "Oxygen",
+    "Chlorine",
+    "Nitrogen"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ vi",
+   "why": "Fluorine is the most reactive non-metal."
+  },
+  {
+   "q": "Which element has the highest melting point?",
+   "o": [
+    "K",
+    "Na",
+    "Rb",
+    "Cs"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ vii",
+   "why": "In group 1 the melting point decreases down the group."
+  },
+  {
+   "q": "The element having less value of ionization energy and less value of electron affinity is likely to belong to:",
+   "o": [
+    "Group 1",
+    "Group 13",
+    "Group 16",
+    "Group 17"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ x",
+   "why": "Alkali metals easily lose electrons and have little tendency to gain them."
+  },
+  {
+   "q": "The modern periodic table is based upon the arrangement of elements according to increasing:",
+   "o": [
+    "atomic mass",
+    "number of neutrons",
+    "atomic number",
+    "atomic radius"
+   ],
+   "a": 2,
+   "src": "8.1 (p. 105)",
+   "why": "Elements are arranged in ascending order of atomic number."
+  },
+  {
+   "q": "Who arranged the elements in ascending order of their atomic numbers?",
+   "o": [
+    "Moseley",
+    "Mendeleev",
+    "Dalton",
+    "Rutherford"
+   ],
+   "a": 0,
+   "src": "8.2 Interesting Information (p. 107)",
+   "why": "Mendeleev had used atomic masses."
+  },
+  {
+   "q": "How many periods are there in the modern periodic table?",
+   "o": [
+    "Seven",
+    "Six",
+    "Eight",
+    "Eighteen"
+   ],
+   "a": 0,
+   "src": "8.2 Periods (p. 106)",
+   "why": "There are seven periods in total."
+  },
+  {
+   "q": "Each period except the first starts with an:",
+   "o": [
+    "alkaline earth metal",
+    "halogen",
+    "alkali metal",
+    "transition metal"
+   ],
+   "a": 2,
+   "src": "8.2 Periods (p. 106)",
+   "why": "Each period ends with a noble gas."
+  },
+  {
+   "q": "How many elements are present in the 4th period?",
+   "o": [
+    "8",
+    "2",
+    "32",
+    "18"
+   ],
+   "a": 3,
+   "src": "8.2 Table 8.1 (p. 106)",
+   "why": "The 4th and 5th periods are long periods of 18 elements."
+  },
+  {
+   "q": "The first series of fourteen elements placed at the bottom of the periodic table starts after:",
+   "o": [
+    "actinium",
+    "barium",
+    "lanthanum",
+    "hafnium"
+   ],
+   "a": 2,
+   "src": "8.2 Periods (p. 106)",
+   "why": "This series is called lanthanides."
+  },
+  {
+   "q": "What is the family name of group 17 elements?",
+   "o": [
+    "Alkali metals",
+    "Halogens",
+    "Noble gases",
+    "Oxygen family"
+   ],
+   "a": 1,
+   "src": "8.2 Table 8.2 (p. 107)",
+   "why": "Their outermost configuration is ns2 np5."
+  },
+  {
+   "q": "Alkali metals react with water to produce:",
+   "o": [
+    "oxygen and an acid",
+    "hydrogen and an acid",
+    "oxygen and an alkali",
+    "hydrogen and an alkali"
+   ],
+   "a": 3,
+   "src": "8.3 (p. 109)",
+   "why": "For example 2Na + 2H2O gives 2NaOH + H2."
+  },
+  {
+   "q": "How does the reactivity of halogens change down the group?",
+   "o": [
+    "It increases",
+    "It decreases",
+    "It remains the same",
+    "It first increases and then decreases"
+   ],
+   "a": 1,
+   "src": "8.3 (p. 110)",
+   "why": "Unlike alkali metals, halogen reactivity decreases down the group."
+  },
+  {
+   "q": "Group 16 elements tend to form ions with a charge of:",
+   "o": [
+    "2+",
+    "2-",
+    "1-",
+    "6+"
+   ],
+   "a": 1,
+   "src": "8.3 (p. 110)",
+   "why": "They need two electrons to complete their octets."
+  },
+  {
+   "q": "Atomic radius is defined as:",
+   "o": [
+    "the distance from the nucleus to the outermost electron cloud",
+    "the total distance between the nuclei of two bonded atoms",
+    "half the diameter of the nucleus",
+    "half the distance between the nuclei of two identical bonded atoms"
+   ],
+   "a": 3,
+   "src": "8.4 Atomic Radius (p. 111)",
+   "why": "The covalent radius of carbon is 77 pm."
+  },
+  {
+   "q": "The amount of energy required to remove the most loosely bound electron from the valence shell of an isolated gaseous atom is called:",
+   "o": [
+    "electron affinity",
+    "electronegativity",
+    "ionization energy",
+    "atomic radius"
+   ],
+   "a": 2,
+   "src": "8.4 Ionization Energy (p. 112)",
+   "why": "It is expressed in kJ per mole."
+  }
+ ]
+}

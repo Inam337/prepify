@@ -1,0 +1,246 @@
+{
+ "chapter": 2,
+ "title": "Atomic Structure",
+ "questions": [
+  {
+   "q": "How many electrons can be accommodated at the most in the third shell of the elements?",
+   "o": [
+    "8",
+    "18",
+    "10",
+    "32"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ i (2n² rule, 2.1, p. 22)",
+   "why": "The third (M) shell holds 2 × 3² = 18 electrons."
+  },
+  {
+   "q": "What information was obtained from discharge tube experiments?",
+   "o": [
+    "Presence of nucleus in an atom was discovered.",
+    "Neutrons and protons were discovered.",
+    "Electrons and protons were discovered.",
+    "Structure of atom was discovered."
+   ],
+   "a": 2,
+   "src": "Exercise MCQ ii (2.1, pp. 19-20)",
+   "why": "Discharge tube experiments revealed electrons (cathode rays) and protons (canal rays); the neutron was found later and the nucleus by Rutherford's foil experiment."
+  },
+  {
+   "q": "In which isotope of oxygen are there equal numbers of protons, electrons and neutrons?",
+   "o": [
+    "17O",
+    "18O",
+    "16O",
+    "None of these"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ v (2.2, p. 23)",
+   "why": "Oxygen-16 has 8 protons, 8 electrons and 16 - 8 = 8 neutrons."
+  },
+  {
+   "q": "What will be the relative atomic mass of nitrogen given the abundances of its two isotopes, 14N and 15N, are 99.64 and 0.35 respectively?",
+   "o": [
+    "14.0021",
+    "14.0210",
+    "14.2100",
+    "14.1200"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ vi (2.4, p. 27)",
+   "why": "(14 × 99.64 + 15 × 0.35) / 100 = 14.0021."
+  },
+  {
+   "q": "What keeps the particles present in the nucleus intact?",
+   "o": [
+    "Particles are held together by weak nuclear force.",
+    "Particles are held together by electrostatic force.",
+    "Particles are held together by strong nuclear force.",
+    "Particles are held together by dipolar force."
+   ],
+   "a": 2,
+   "src": "Exercise MCQ viii (2.1, p. 21)",
+   "why": "Protons and neutrons in the nucleus are held together by a strong nuclear force."
+  },
+  {
+   "q": "How do electrons keep themselves away from the oppositely charged nucleus?",
+   "o": [
+    "By keeping themselves stationary",
+    "By revolving around the nucleus",
+    "Due to their wave-like nature",
+    "A magnetic field around the nucleus keeps them away"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ ix (2.1, p. 21)",
+   "why": "Electrons revolve around the nucleus in fixed orbits or shells."
+  },
+  {
+   "q": "Which Greek philosopher declared that all matter is made of tiny particles and named them atoms?",
+   "o": [
+    "John Dalton",
+    "Democritus",
+    "Rutherford",
+    "Bohr"
+   ],
+   "a": 1,
+   "src": "2.1 (p. 19)",
+   "why": "Democritus named the indivisible particle 'atom'."
+  },
+  {
+   "q": "How many times heavier than an electron is a proton?",
+   "o": [
+    "About 18 times",
+    "About 183 times",
+    "About 100,000 times",
+    "About 1836 times"
+   ],
+   "a": 3,
+   "src": "2.1 (p. 19)",
+   "why": "A proton is about 1836 times heavier than an electron."
+  },
+  {
+   "q": "Who studied cathode rays in 1897 and showed that they are negatively charged particles?",
+   "o": [
+    "J. J. Thomson",
+    "E. Goldstein",
+    "Rutherford",
+    "John Dalton"
+   ],
+   "a": 0,
+   "src": "2.1 (p. 19)",
+   "why": "Thomson found that cathode rays bend towards the positive plate and calculated their mass to charge ratio; they were named electrons."
+  },
+  {
+   "q": "What name did E. Goldstein give to the rays produced from the anode that moved towards the cathode?",
+   "o": [
+    "Cathode rays",
+    "Gamma rays",
+    "X-rays",
+    "Canal rays or anode rays"
+   ],
+   "a": 3,
+   "src": "2.1 (p. 20)",
+   "why": "Goldstein discovered these positive rays in 1886 using a perforated cathode."
+  },
+  {
+   "q": "Which fundamental particle carries no charge and has almost the same mass as a proton?",
+   "o": [
+    "Neutron",
+    "Electron",
+    "Positron",
+    "Anion"
+   ],
+   "a": 0,
+   "src": "2.1 (p. 20)",
+   "why": "The neutron was discovered in 1933 and is electrically neutral."
+  },
+  {
+   "q": "In Rutherford's experiment a stream of particles was directed at a thin foil of which metal?",
+   "o": [
+    "Silver",
+    "Copper",
+    "Gold",
+    "Aluminium"
+   ],
+   "a": 2,
+   "src": "2.1 (p. 20)",
+   "why": "Rutherford hit a very thin gold foil and concluded that the atom has a nucleus."
+  },
+  {
+   "q": "Who proposed an atomic model in 1913 in which the electron revolves around the nucleus in specific paths called orbits or shells?",
+   "o": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "Niels Bohr",
+    "John Dalton"
+   ],
+   "a": 2,
+   "src": "2.1 (p. 21)",
+   "why": "Bohr proposed his atomic model for the hydrogen atom in 1913."
+  },
+  {
+   "q": "What is the term for the lowest energy state of an electron in the orbit closest to the nucleus?",
+   "o": [
+    "Excited state",
+    "Valence state",
+    "Ionized state",
+    "Ground state"
+   ],
+   "a": 3,
+   "src": "2.1 (p. 21)",
+   "why": "In Bohr's model the electron in the orbit nearest the nucleus has minimum energy, called the ground state."
+  },
+  {
+   "q": "Which shell has three sub-shells, s, p and d?",
+   "o": [
+    "First shell (n = 1)",
+    "Second shell (n = 2)",
+    "Fourth shell (n = 4)",
+    "Third shell (n = 3)"
+   ],
+   "a": 3,
+   "src": "2.1 (p. 21)",
+   "why": "The number of sub-shells in a shell equals the value of n."
+  },
+  {
+   "q": "What is the maximum number of electrons that can be accommodated in a d sub-shell?",
+   "o": [
+    "2",
+    "10",
+    "6",
+    "14"
+   ],
+   "a": 1,
+   "src": "2.1 (p. 22)",
+   "why": "s, p, d and f sub-shells hold 2, 6, 10 and 14 electrons respectively."
+  },
+  {
+   "q": "Which symbol represents the atomic number, the number of protons in an atom?",
+   "o": [
+    "Z",
+    "A",
+    "N",
+    "M"
+   ],
+   "a": 0,
+   "src": "2.2 (p. 23)",
+   "why": "Atomic number is represented by Z; A is the mass number and N the number of neutrons."
+  },
+  {
+   "q": "How many neutrons are present in an atom of barium, 137Ba (atomic number 56)?",
+   "o": [
+    "56",
+    "137",
+    "193",
+    "81"
+   ],
+   "a": 3,
+   "src": "2.2 (p. 23)",
+   "why": "N = A - Z = 137 - 56 = 81."
+  },
+  {
+   "q": "What are atoms of the same element having different numbers of neutrons called?",
+   "o": [
+    "Isobars",
+    "Isotopes",
+    "Ions",
+    "Allotropes"
+   ],
+   "a": 1,
+   "src": "2.3 (p. 24)",
+   "why": "Isotopes have the same atomic number but different mass numbers."
+  },
+  {
+   "q": "One atomic mass unit (amu) is defined as:",
+   "o": [
+    "One-twelfth the mass of an atom of carbon-12",
+    "The mass of one hydrogen atom",
+    "One-twelfth the mass of an atom of oxygen-16",
+    "The mass of one proton plus one electron"
+   ],
+   "a": 0,
+   "src": "2.4 (p. 27)",
+   "why": "The relative atomic mass scale uses 1/12th of the mass of a carbon-12 atom as its unit."
+  }
+ ]
+}

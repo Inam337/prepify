@@ -1,0 +1,246 @@
+{
+ "chapter": 5,
+ "title": "Energetics",
+ "questions": [
+  {
+   "q": "The reaction H2 + Cl2 -> 2HCl (in sunlight) is exothermic. From where does the energy come to break the bonds of H2 and Cl2?",
+   "o": [
+    "From sunlight",
+    "From the surroundings",
+    "By collisions between the molecules",
+    "By collisions of the molecules with the walls of the container"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ i",
+   "why": "Sunlight is shown on the reaction arrow as the energy source."
+  },
+  {
+   "q": "Formation of which hydrogen halide from the elements is an endothermic reaction?",
+   "o": [
+    "HCl",
+    "HF",
+    "HBr",
+    "HI"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ iii (5.3, p. 71)",
+   "why": "H2 + I2 -> 2HI absorbs 53.08 kJ (positive enthalpy change)."
+  },
+  {
+   "q": "The average bond dissociation energy of the C-H bond is 412 kJ/mol. Which process has an enthalpy change close to 412 kJ/mol?",
+   "o": [
+    "CH4(g) -> C(g) + 4H(g)",
+    "CH4(g) -> C(g) + 2H2(g)",
+    "CH4(g) -> CH3(g) + H(g)",
+    "CH4(g) -> CH2(g) + H2(g)"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ viii (5.3)",
+   "why": "Only one C-H bond is broken in this process."
+  },
+  {
+   "q": "In chemical energetics, the energy stored in a molecule in which atoms are bonded to each other is called:",
+   "o": [
+    "heat energy",
+    "kinetic energy",
+    "nuclear energy",
+    "chemical energy"
+   ],
+   "a": 3,
+   "src": "Introduction (p. 67)",
+   "why": "Chemical energy is stored in the bonds between atoms."
+  },
+  {
+   "q": "According to the text, heat energy is released when a bond is formed and:",
+   "o": [
+    "released when a bond is broken",
+    "absorbed when a bond is broken",
+    "absorbed when a bond is formed",
+    "neither absorbed nor released"
+   ],
+   "a": 1,
+   "src": "Introduction (p. 67)",
+   "why": "Bond formation releases heat and bond breaking absorbs it."
+  },
+  {
+   "q": "The unit of measurement of enthalpy is:",
+   "o": [
+    "K",
+    "mol dm-3",
+    "g cm-3",
+    "kJ mol-1"
+   ],
+   "a": 3,
+   "src": "Introduction (p. 68)",
+   "why": "Enthalpy is the total thermal energy stored in a compound."
+  },
+  {
+   "q": "Who was the first to use the word 'energy' in the field of physics in 1802?",
+   "o": [
+    "Robert Boyle",
+    "James Joule",
+    "Thomas Young",
+    "Isaac Newton"
+   ],
+   "a": 2,
+   "src": "Introduction (p. 68)",
+   "why": "The book records this in a side note."
+  },
+  {
+   "q": "When energy is transferred from the surroundings to the system, the change is called:",
+   "o": [
+    "endothermic and has a negative sign",
+    "exothermic and has a positive sign",
+    "endothermic and has a positive sign",
+    "exothermic and has a negative sign"
+   ],
+   "a": 2,
+   "src": "5.1 (p. 68)",
+   "why": "Energy transferred from the system to the surroundings is exothermic with a negative sign."
+  },
+  {
+   "q": "The standard conditions for enthalpy are stated in the book as:",
+   "o": [
+    "25 degrees C temperature and 1 mm pressure",
+    "100 degrees C temperature and 760 mm pressure",
+    "0 degrees C temperature and 100 mm pressure",
+    "0 degrees C temperature and 760 mm pressure"
+   ],
+   "a": 3,
+   "src": "5.2 (p. 69)",
+   "why": "The heat content is taken under these standard conditions."
+  },
+  {
+   "q": "Which quantity of a system cannot be measured directly?",
+   "o": [
+    "Change in enthalpy (delta H)",
+    "Temperature",
+    "Total enthalpy (H)",
+    "Pressure"
+   ],
+   "a": 2,
+   "src": "5.2 (p. 69)",
+   "why": "Only the change in enthalpy can be measured comparatively easily."
+  },
+  {
+   "q": "The reaction 2CO + O2 -> 2CO2 has delta H = -566.0 kJ. This reaction is:",
+   "o": [
+    "endothermic",
+    "neither exothermic nor endothermic",
+    "exothermic",
+    "reversible only"
+   ],
+   "a": 2,
+   "src": "5.2 (p. 69)",
+   "why": "A negative delta H means 566 kJ of heat is given to the surroundings."
+  },
+  {
+   "q": "At constant pressure, the enthalpy change is equal to the:",
+   "o": [
+    "activation energy",
+    "heat evolved or absorbed",
+    "bond length",
+    "volume of reactants"
+   ],
+   "a": 1,
+   "src": "5.2 (p. 70)",
+   "why": "Heat leaving or entering a system results in a change of enthalpy."
+  },
+  {
+   "q": "The formation of NO from N2 and O2 in air due to lightning has delta H = +180.6 kJ. This reaction is:",
+   "o": [
+    "exothermic",
+    "a combustion reaction",
+    "a neutralization reaction",
+    "endothermic"
+   ],
+   "a": 3,
+   "src": "5.3 (p. 71)",
+   "why": "Heat is absorbed, so the enthalpy change is positive."
+  },
+  {
+   "q": "When solid carbon burns in oxygen to give carbon dioxide, the enthalpy change is:",
+   "o": [
+    "-393.5 kJ mol-1",
+    "+393.5 kJ mol-1",
+    "-571.6 kJ mol-1",
+    "+53.08 kJ mol-1"
+   ],
+   "a": 0,
+   "src": "5.3 (p. 71)",
+   "why": "It is an exothermic reaction evolving 393.5 kJ of heat."
+  },
+  {
+   "q": "The minimum energy needed by reactant particles to change into the transition state is called:",
+   "o": [
+    "enthalpy change",
+    "activation energy",
+    "bond energy",
+    "heat of reaction"
+   ],
+   "a": 1,
+   "src": "5.4 (pp. 76, 78)",
+   "why": "It is the energy absorbed to convert reactants into the transition state."
+  },
+  {
+   "q": "On an energy profile diagram, the energy of the transition state is:",
+   "o": [
+    "lower than that of the reactants",
+    "higher than that of the reactants and the products",
+    "equal to that of the products",
+    "lower than that of the products"
+   ],
+   "a": 1,
+   "src": "5.4 (p. 76)",
+   "why": "Bonds are being cleaved progressively in the transition state."
+  },
+  {
+   "q": "A catalyst increases the rate of a reaction by:",
+   "o": [
+    "decreasing the activation energy",
+    "increasing the activation energy",
+    "changing the enthalpy of the products",
+    "being permanently consumed"
+   ],
+   "a": 0,
+   "src": "5.4 (pp. 76-77)",
+   "why": "It changes the path of the reaction so more reactants can form products."
+  },
+  {
+   "q": "Glycogen is the primary storage form of glucose. It is stored in:",
+   "o": [
+    "the lungs and kidneys",
+    "the liver and muscles",
+    "the brain and skin",
+    "adipose cells"
+   ],
+   "a": 1,
+   "src": "5.5 (p. 78)",
+   "why": "Lipids, not glycogen, are stored in adipose cells."
+  },
+  {
+   "q": "During anaerobic respiration in yeast, glucose is converted into carbon dioxide and:",
+   "o": [
+    "ethanol",
+    "pyruvic acid only",
+    "water",
+    "lactose"
+   ],
+   "a": 0,
+   "src": "5.5 (p. 78)",
+   "why": "Energy is evolved in the absence of oxygen."
+  },
+  {
+   "q": "Aerobic respiration, which occurs in the presence of oxygen, is:",
+   "o": [
+    "an exothermic process",
+    "an endothermic process",
+    "a process with no energy change",
+    "a process that produces ethanol"
+   ],
+   "a": 0,
+   "src": "5.5 (p. 77)",
+   "why": "Glucose is oxidised to CO2 and water with the release of energy."
+  }
+ ]
+}

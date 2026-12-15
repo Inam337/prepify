@@ -1,0 +1,246 @@
+{
+ "chapter": 1,
+ "title": "States of Matter and Phase Changes",
+ "questions": [
+  {
+   "q": "Hazardous effects of shopping bags are studied in:",
+   "o": [
+    "Geochemistry",
+    "Environmental Chemistry",
+    "Inorganic Chemistry",
+    "Analytical Chemistry"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ ii (p. 14)",
+   "why": "Environmental chemistry studies the effects of chemicals and pollution on air, soil and water."
+  },
+  {
+   "q": "The man-made polymer is:",
+   "o": [
+    "Starch",
+    "Protein",
+    "Polystyrene",
+    "Cellulose"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ iii (p. 14)",
+   "why": "Starch, protein and cellulose are natural polymers; polystyrene is synthetic."
+  },
+  {
+   "q": "Which liquid among the following is a colloidal solution?",
+   "o": [
+    "Milk",
+    "Slaked lime used for white wash",
+    "Vinegar solution",
+    "Mixture of AgCl in water"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ v (p. 14)",
+   "why": "Milk is a colloid, while vinegar is a true solution and the other two are suspensions."
+  },
+  {
+   "q": "Which of the following is a heterogeneous mixture?",
+   "o": [
+    "A solution of potassium nitrate in water",
+    "A solution of calcium hydroxide in water",
+    "Concrete mixture",
+    "Hot chocolate"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ vi (p. 14)",
+   "why": "Concrete has a different composition in different parts of the sample."
+  },
+  {
+   "q": "When the tiny visible particles of a substance are dispersed through a medium, the mixture is named as:",
+   "o": [
+    "Colloid",
+    "Suspension",
+    "True solution",
+    "Saturated solution"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ viii (p. 14)",
+   "why": "Suspension particles are large enough to be seen and settle down on standing."
+  },
+  {
+   "q": "Chemistry is the branch of science which deals with:",
+   "o": [
+    "Only the structure of living organisms",
+    "Only the motion of bodies",
+    "Only the study of the Earth's crust",
+    "The properties, composition and structure of substances"
+   ],
+   "a": 3,
+   "src": "1.1 (p. 2)",
+   "why": "Chemistry also deals with physical and chemical changes in matter and the laws governing them."
+  },
+  {
+   "q": "Which branch of chemistry deals with substances that contain little or no carbon?",
+   "o": [
+    "Organic chemistry",
+    "Biochemistry",
+    "Inorganic chemistry",
+    "Nuclear chemistry"
+   ],
+   "a": 2,
+   "src": "1.1 (p. 2)",
+   "why": "Inorganic chemistry studies elements and compounds that contain little or no carbon."
+  },
+  {
+   "q": "Which branch of chemistry deals with hydrocarbons and their derivatives?",
+   "o": [
+    "Inorganic chemistry",
+    "Geochemistry",
+    "Analytical chemistry",
+    "Organic chemistry"
+   ],
+   "a": 3,
+   "src": "1.1 (p. 2)",
+   "why": "Organic chemistry studies carbon compounds other than simple salts like carbonates."
+  },
+  {
+   "q": "Which branch of chemistry investigates how substances behave at atomic and molecular levels and helps optimize reaction conditions on industrial scale?",
+   "o": [
+    "Organic chemistry",
+    "Medicinal chemistry",
+    "Astrochemistry",
+    "Physical chemistry"
+   ],
+   "a": 3,
+   "src": "1.1 (p. 2)",
+   "why": "Physical chemistry explains the laws behind atomic and molecular behaviour and reaction rates."
+  },
+  {
+   "q": "Which branch of chemistry deals with the separation, identification and determination of the concentration of components in material things?",
+   "o": [
+    "Analytical chemistry",
+    "Polymer chemistry",
+    "Geochemistry",
+    "Nuclear chemistry"
+   ],
+   "a": 0,
+   "src": "1.1 (p. 3)",
+   "why": "Analytical chemistry deals with the analysis of different substances."
+  },
+  {
+   "q": "Which branch of chemistry deals with reactions taking place in the nucleus of an atom?",
+   "o": [
+    "Nuclear chemistry",
+    "Physical chemistry",
+    "Environmental chemistry",
+    "Biochemistry"
+   ],
+   "a": 0,
+   "src": "1.1 (p. 3)",
+   "why": "Nuclear chemistry deals with radioactivity and transformation in the nuclei of atoms."
+  },
+  {
+   "q": "The study of the chemical composition of the Earth and its minerals is called:",
+   "o": [
+    "Astrochemistry",
+    "Geochemistry",
+    "Biochemistry",
+    "Medicinal chemistry"
+   ],
+   "a": 1,
+   "src": "1.1 (p. 3)",
+   "why": "Geochemistry studies the chemical composition of Earth and its sources and minerals."
+  },
+  {
+   "q": "Which branch of chemistry is the study of molecules and ions occurring in space and interstellar space?",
+   "o": [
+    "Geochemistry",
+    "Astrochemistry",
+    "Nuclear chemistry",
+    "Polymer chemistry"
+   ],
+   "a": 1,
+   "src": "1.1 (p. 3)",
+   "why": "Astrochemistry studies molecules and ions in space and their interaction with radiation."
+  },
+  {
+   "q": "An element is best described as:",
+   "o": [
+    "The simplest form of matter containing the same kind of atoms",
+    "A pure substance made of two or more elements in a fixed ratio",
+    "A mixture of different atoms in any ratio",
+    "A substance that can be broken down by ordinary chemical reactions"
+   ],
+   "a": 0,
+   "src": "1.3 (p. 6)",
+   "why": "An element cannot be broken down into simpler substances by ordinary chemical reactions."
+  },
+  {
+   "q": "A compound is a pure substance made up of:",
+   "o": [
+    "One kind of atom only",
+    "Two or more different elements combined in a fixed ratio",
+    "Different substances mixed in any ratio",
+    "Different elements that are not chemically bonded"
+   ],
+   "a": 1,
+   "src": "1.3 (p. 6)",
+   "why": "Elements in a compound are joined by chemical bonds in a fixed ratio."
+  },
+  {
+   "q": "In water (H2O), hydrogen and oxygen are present in a fixed ratio by weight of:",
+   "o": [
+    "1:2",
+    "2:1",
+    "8:1",
+    "1:8"
+   ],
+   "a": 3,
+   "src": "1.5 (p. 9)",
+   "why": "The book states that hydrogen and oxygen in water are in a fixed ratio of 1:8 by weight."
+  },
+  {
+   "q": "Which of the following is a difference between a mixture and a compound?",
+   "o": [
+    "The components of a mixture are chemically bonded together",
+    "A mixture has fixed composition by weight",
+    "The components of a mixture can be separated by physical methods",
+    "The properties of a mixture are always different from its components"
+   ],
+   "a": 2,
+   "src": "1.5 (p. 9)",
+   "why": "Components of a mixture are not chemically bound, so physical methods can separate them."
+  },
+  {
+   "q": "In a true solution, when the solution is filtered, the solute particles:",
+   "o": [
+    "Remain on the filter paper as a residue",
+    "Settle down at the bottom",
+    "Pass through the pores of the filter paper leaving no residue",
+    "Are visible to the naked eye"
+   ],
+   "a": 2,
+   "src": "1.6 (p. 10)",
+   "why": "True solution particles are too small to be seen or to be retained by filter paper."
+  },
+  {
+   "q": "A solution in which the maximum amount of solute has been dissolved in a particular amount of solvent at a particular temperature is called:",
+   "o": [
+    "An unsaturated solution",
+    "A colloidal solution",
+    "A suspension",
+    "A saturated solution"
+   ],
+   "a": 3,
+   "src": "1.7 (p. 11)",
+   "why": "No more solute can dissolve in a saturated solution at that temperature."
+  },
+  {
+   "q": "A solution which can dissolve more solute at a particular temperature is called:",
+   "o": [
+    "An unsaturated solution",
+    "A saturated solution",
+    "A suspension",
+    "A heterogeneous mixture"
+   ],
+   "a": 0,
+   "src": "1.7 (p. 11)",
+   "why": "An unsaturated solution has not yet reached the maximum amount of dissolved solute."
+  }
+ ]
+}

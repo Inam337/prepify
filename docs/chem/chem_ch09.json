@@ -1,0 +1,246 @@
+{
+ "chapter": 9,
+ "title": "Group Properties and Elements",
+ "questions": [
+  {
+   "q": "Which halogen will have the least reactivity with alkaline earth metals?",
+   "o": [
+    "Chlorine",
+    "Bromine",
+    "Fluorine",
+    "Iodine"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ i (p. 126)",
+   "why": "Reactivity of halogens decreases down the group, so iodine is least reactive."
+  },
+  {
+   "q": "Which compound do you expect to be coloured?",
+   "o": [
+    "KCl",
+    "BaCl2",
+    "NiCl2",
+    "AlCl3"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ ii (p. 126)",
+   "why": "Compounds of transition metals such as nickel are often coloured."
+  },
+  {
+   "q": "In which element do the strongest forces of attraction between atoms exist?",
+   "o": [
+    "Mg",
+    "Ca",
+    "Sr",
+    "Ba"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ iii (p. 126)",
+   "why": "Mg has the smallest atoms in group 2, so its metallic bonding is strongest."
+  },
+  {
+   "q": "Which halogen acid is unstable at room temperature?",
+   "o": [
+    "HBr",
+    "HCl",
+    "HF",
+    "HI"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ v (p. 127)",
+   "why": "Thermal stability of hydrogen halides decreases down the group, so HI is least stable."
+  },
+  {
+   "q": "Which oxide is the most basic oxide?",
+   "o": [
+    "Li2O",
+    "MgO",
+    "CO",
+    "Na2O"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ vi (p. 127)",
+   "why": "Na is the most reactive metal here; CO is not basic."
+  },
+  {
+   "q": "Which group elements are the most reactive elements?",
+   "o": [
+    "Transition metal group",
+    "Second group",
+    "First group",
+    "Third group"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ vii (p. 127)",
+   "why": "Group 1 has a single easily lost outer electron."
+  },
+  {
+   "q": "All elements of group 1 have which outermost electronic configuration?",
+   "o": [
+    "ns^2",
+    "ns^2np^1",
+    "ns^2np^6",
+    "ns^1"
+   ],
+   "a": 3,
+   "src": "9.1 (p. 120)",
+   "why": "Group 1 elements have one electron in the outermost s subshell."
+  },
+  {
+   "q": "Group 1 elements are also called:",
+   "o": [
+    "Halogens",
+    "Alkali metals",
+    "Noble gases",
+    "Transition elements"
+   ],
+   "a": 1,
+   "src": "9.1 (p. 120)",
+   "why": "Group 1 elements are called alkali metals."
+  },
+  {
+   "q": "Which element of group 1 is a gas and a non-metal?",
+   "o": [
+    "Hydrogen",
+    "Lithium",
+    "Sodium",
+    "Potassium"
+   ],
+   "a": 0,
+   "src": "9.1 (p. 120)",
+   "why": "The first element of group 1 is hydrogen, a non-metal gas."
+  },
+  {
+   "q": "When potassium reacts with water, the reaction is:",
+   "o": [
+    "Violent, giving KOH and hydrogen",
+    "Steady, giving KOH and oxygen",
+    "Vigorous, giving K2O and hydrogen",
+    "Very slow, giving no gas"
+   ],
+   "a": 0,
+   "src": "9.1 (p. 120)",
+   "why": "Li reacts steadily, Na vigorously and K violently, giving the hydroxide and H2."
+  },
+  {
+   "q": "Which of the following metals sinks in water?",
+   "o": [
+    "Lithium",
+    "Rubidium",
+    "Sodium",
+    "Potassium"
+   ],
+   "a": 1,
+   "src": "9.1 Interesting Information (p. 120)",
+   "why": "Li, Na and K are lighter than water but rubidium sinks."
+  },
+  {
+   "q": "Going down group 1, the melting points of the metals:",
+   "o": [
+    "Increase",
+    "Remain constant",
+    "Decrease",
+    "First increase, then decrease"
+   ],
+   "a": 2,
+   "src": "9.1 (p. 121)",
+   "why": "Weaker interatomic attraction makes the metals softer with lower melting points (Li 180 °C to Cs 28 °C)."
+  },
+  {
+   "q": "How many electrons are present in the outermost shell of group 17 elements?",
+   "o": [
+    "Five",
+    "Six",
+    "Eight",
+    "Seven"
+   ],
+   "a": 3,
+   "src": "9.2 (p. 121)",
+   "why": "Halogens have the configuration ns^2np^5."
+  },
+  {
+   "q": "The word 'halogen' means:",
+   "o": [
+    "Acid-forming",
+    "Salt-forming",
+    "Colour-forming",
+    "Gas-forming"
+   ],
+   "a": 1,
+   "src": "9.2 (p. 121)",
+   "why": "Halogens react with metals to give salts."
+  },
+  {
+   "q": "Which statement about the reactivity of halogens is correct?",
+   "o": [
+    "It increases from top to bottom in the group",
+    "It is the same for all halogens",
+    "It decreases from top to bottom in the group",
+    "It is highest for iodine"
+   ],
+   "a": 2,
+   "src": "9.2 (p. 121)",
+   "why": "Atomic size increases down the group, so the tendency to accept an electron decreases."
+  },
+  {
+   "q": "What is the colour of bromine at room temperature?",
+   "o": [
+    "Pale yellow gas",
+    "Fuming red-brown liquid",
+    "Yellowish green gas",
+    "Shiny grey solid"
+   ],
+   "a": 1,
+   "src": "9.2 (p. 121)",
+   "why": "Fluorine is pale yellow gas, chlorine yellowish green gas, iodine a shiny grey solid."
+  },
+  {
+   "q": "Which of the following is the strongest oxidising agent?",
+   "o": [
+    "Br2",
+    "Cl2",
+    "I2",
+    "Na"
+   ],
+   "a": 1,
+   "src": "9.2 (p. 122)",
+   "why": "Oxidising power of halogens is Cl2 > Br2 > I2, and Na is a reducing agent."
+  },
+  {
+   "q": "Which is the correct order of thermal stability of hydrogen halides?",
+   "o": [
+    "HI > HBr > HCl > HF",
+    "HCl > HF > HBr > HI",
+    "HF > HCl > HBr > HI",
+    "HF > HI > HBr > HCl"
+   ],
+   "a": 2,
+   "src": "9.2 (p. 122)",
+   "why": "The H-X bond weakens down the group as the halogen atom gets bigger."
+  },
+  {
+   "q": "Which metal is used as a catalyst in the Haber process for the manufacture of ammonia?",
+   "o": [
+    "Iron",
+    "Platinum",
+    "Nickel",
+    "Vanadium"
+   ],
+   "a": 0,
+   "src": "9.3 (p. 123)",
+   "why": "Iron, a transition metal, catalyses N2 + 3H2 to 2NH3."
+  },
+  {
+   "q": "Which noble gas has only two electrons (s²) in its outermost shell?",
+   "o": [
+    "Helium",
+    "Neon",
+    "Argon",
+    "Krypton"
+   ],
+   "a": 0,
+   "src": "9.4 (p. 123)",
+   "why": "All noble gases have eight outer electrons (s²p⁶) except He."
+  }
+ ]
+}

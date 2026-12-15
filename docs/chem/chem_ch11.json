@@ -1,0 +1,246 @@
+{
+ "chapter": 11,
+ "title": "Hydrocarbons",
+ "questions": [
+  {
+   "q": "Which other atom is almost always present along with carbon atom in all organic compounds?",
+   "o": [
+    "Hydrogen",
+    "Oxygen",
+    "Nitrogen",
+    "Halogen"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ i (p. 154)",
+   "why": "Apart from carbon, most organic compounds contain hydrogen and oxygen, but hydrogen is almost always present."
+  },
+  {
+   "q": "Why does a mixture of zinc and hydrochloric acid act as a reducing agent?",
+   "o": [
+    "Zinc itself acts as a reducing agent",
+    "Molecular hydrogen is produced with Zn/HCl which acts as a reducing agent",
+    "Chloride ions are produced with Zn/HCl which act as a reducing agent",
+    "Atomic hydrogen is produced with Zn/HCl which acts as a reducing agent"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ iv (p. 154)",
+   "why": "Zn reacts with HCl to give ZnCl2 and nascent hydrogen [2H], the reducing species."
+  },
+  {
+   "q": "Which hydrocarbon is responsible for explosions in coal mines?",
+   "o": [
+    "Methane",
+    "Butane",
+    "Pentane",
+    "Ethene"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ vii (p. 154)",
+   "why": "Methane is the gas that explodes when mixed with air and ignited."
+  },
+  {
+   "q": "Which product will be formed when ethyl bromide (CH3CH2Br) is treated with Zn/HCl?",
+   "o": [
+    "CH4",
+    "CH3-CH2-CH3",
+    "CH3-CH3",
+    "CH3-CH2-CH2-CH3"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ viii (p. 154)",
+   "why": "Reduction replaces Br with H, giving ethane."
+  },
+  {
+   "q": "The chemistry of carbon compounds is defined as:",
+   "o": [
+    "Inorganic chemistry",
+    "Physical chemistry",
+    "Organic chemistry",
+    "Nuclear chemistry"
+   ],
+   "a": 2,
+   "src": "Introduction (p. 145)",
+   "why": "Organic compounds contain carbon as an essential element."
+  },
+  {
+   "q": "Which of the following is classified as an inorganic compound even though it contains carbon?",
+   "o": [
+    "Protein",
+    "Enzyme",
+    "Vitamin",
+    "Carbonate"
+   ],
+   "a": 3,
+   "src": "Introduction (p. 145)",
+   "why": "Carbonates, cyanides, carbides and oxides of carbon are inorganic."
+  },
+  {
+   "q": "The self-linking property of carbon is called:",
+   "o": [
+    "Saturation",
+    "Catenation",
+    "Substitution",
+    "Hydrogenation"
+   ],
+   "a": 1,
+   "src": "Introduction (p. 146)",
+   "why": "Catenation lets carbon form long, straight and branched chains and rings."
+  },
+  {
+   "q": "How many covalent bonds does a carbon atom generally form?",
+   "o": [
+    "Two",
+    "Four",
+    "Three",
+    "Six"
+   ],
+   "a": 1,
+   "src": "Introduction (p. 146)",
+   "why": "Carbon does not gain or lose electrons easily, so it forms four covalent bonds."
+  },
+  {
+   "q": "Compounds in which carbon forms only single bonds with other atoms are called:",
+   "o": [
+    "Unsaturated compounds",
+    "Ionic compounds",
+    "Saturated compounds",
+    "Aromatic compounds"
+   ],
+   "a": 2,
+   "src": "Introduction (p. 146)",
+   "why": "Single bonds only means the compound is saturated."
+  },
+  {
+   "q": "Hydrocarbons are organic compounds containing:",
+   "o": [
+    "Carbon and oxygen only",
+    "Carbon, hydrogen and oxygen only",
+    "Carbon and halogens only",
+    "Carbon and hydrogen only"
+   ],
+   "a": 3,
+   "src": "11.1 (p. 146)",
+   "why": "Hydrocarbons consist of carbon and hydrogen only."
+  },
+  {
+   "q": "Which of the following is NOT a simple hydrocarbon fuel?",
+   "o": [
+    "Natural gas",
+    "Petrol",
+    "Ethanol",
+    "Kerosene oil"
+   ],
+   "a": 2,
+   "src": "11.1 (p. 146)",
+   "why": "Natural gas, LPG, CNG, petrol, diesel and kerosene are hydrocarbons; ethanol contains oxygen."
+  },
+  {
+   "q": "Alkanes are also called:",
+   "o": [
+    "Saturated hydrocarbons",
+    "Unsaturated hydrocarbons",
+    "Aromatic hydrocarbons",
+    "Alkyl halides"
+   ],
+   "a": 0,
+   "src": "11.2 (p. 147)",
+   "why": "All four valencies of carbon in alkanes are fully used by single bonds."
+  },
+  {
+   "q": "What is the general formula of alkanes?",
+   "o": [
+    "CnH2n",
+    "CnH2n+2",
+    "CnH2n-2",
+    "CnHn"
+   ],
+   "a": 1,
+   "src": "11.2 (p. 147)",
+   "why": "Alkanes are represented by CnH2n+2, where n is an integer."
+  },
+  {
+   "q": "Which alkane is called the parent hydrocarbon?",
+   "o": [
+    "Ethane",
+    "Methane",
+    "Propane",
+    "Butane"
+   ],
+   "a": 1,
+   "src": "11.2 (p. 147)",
+   "why": "Methane is the simplest hydrocarbon and is called the parent hydrocarbon."
+  },
+  {
+   "q": "Which organisation devised the systematic IUPAC nomenclature for organic compounds?",
+   "o": [
+    "International Union of Physics and Applied Chemistry",
+    "International Union of Petroleum and Allied Chemicals",
+    "International Union of Pure and Applied Chemistry",
+    "International Union of Pure and Analytical Chemists"
+   ],
+   "a": 2,
+   "src": "11.2 (p. 147)",
+   "why": "IUPAC stands for International Union of Pure & Applied Chemistry."
+  },
+  {
+   "q": "In the IUPAC name of an organic compound, the root tells us:",
+   "o": [
+    "The number of carbon atoms in the longest continuous chain",
+    "The class of the organic compound",
+    "The groups attached to the longest chain",
+    "The number of hydrogen atoms"
+   ],
+   "a": 0,
+   "src": "11.2 (p. 147)",
+   "why": "Suffix gives the class and prefix gives the attached groups."
+  },
+  {
+   "q": "Which root represents four carbon atoms in the longest chain?",
+   "o": [
+    "But-",
+    "Prop-",
+    "Pent-",
+    "Hex-"
+   ],
+   "a": 0,
+   "src": "11.2, Table 11.1 (p. 147)",
+   "why": "But- stands for 4 carbon atoms."
+  },
+  {
+   "q": "What is the IUPAC name of CH3-CH(CH3)-CH2-CH3?",
+   "o": [
+    "Pentane",
+    "3-Methylbutane",
+    "n-Butane",
+    "2-Methylbutane"
+   ],
+   "a": 3,
+   "src": "11.2 (p. 148)",
+   "why": "The longest chain has four carbons with a methyl branch on carbon 2."
+  },
+  {
+   "q": "Cracking of hydrocarbons is a process in which:",
+   "o": [
+    "Smaller hydrocarbons are joined into larger ones",
+    "Higher hydrocarbons are broken up into smaller hydrocarbons",
+    "Alkanes are converted to alkyl halides",
+    "Alkenes are burnt in oxygen"
+   ],
+   "a": 1,
+   "src": "11.3 (p. 150)",
+   "why": "Heating at high temperature with a catalyst breaks large molecules into more useful smaller ones."
+  },
+  {
+   "q": "Which catalyst is used in the cracking of naphtha at about 500 degrees C?",
+   "o": [
+    "Nickel",
+    "Platinum",
+    "Zinc",
+    "Zeolite"
+   ],
+   "a": 3,
+   "src": "11.3 (p. 150)",
+   "why": "Naphtha is heated with zeolite to give hydrocarbons with five to ten carbon atoms."
+  }
+ ]
+}

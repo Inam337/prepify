@@ -1,0 +1,140 @@
+1. How many electrons can be accommodated at the most in the third shell of the elements?
+A. 8
+B. 18
+C. 10
+D. 32
+Answer: B
+
+2. What information was obtained from discharge tube experiments?
+A. Presence of nucleus in an atom was discovered.
+B. Neutrons and protons were discovered.
+C. Electrons and protons were discovered.
+D. Structure of atom was discovered.
+Answer: C
+
+3. In which isotope of oxygen are there equal numbers of protons, electrons and neutrons?
+A. 17O
+B. 18O
+C. 16O
+D. None of these
+Answer: C
+
+4. What will be the relative atomic mass of nitrogen given the abundances of its two isotopes, 14N and 15N, are 99.64 and 0.35 respectively?
+A. 14.0021
+B. 14.0210
+C. 14.2100
+D. 14.1200
+Answer: A
+
+5. What keeps the particles present in the nucleus intact?
+A. Particles are held together by weak nuclear force.
+B. Particles are held together by electrostatic force.
+C. Particles are held together by strong nuclear force.
+D. Particles are held together by dipolar force.
+Answer: C
+
+6. How do electrons keep themselves away from the oppositely charged nucleus?
+A. By keeping themselves stationary
+B. By revolving around the nucleus
+C. Due to their wave-like nature
+D. A magnetic field around the nucleus keeps them away
+Answer: B
+
+7. Which Greek philosopher declared that all matter is made of tiny particles and named them atoms?
+A. John Dalton
+B. Democritus
+C. Rutherford
+D. Bohr
+Answer: B
+
+8. How many times heavier than an electron is a proton?
+A. About 18 times
+B. About 183 times
+C. About 100,000 times
+D. About 1836 times
+Answer: D
+
+9. Who studied cathode rays in 1897 and showed that they are negatively charged particles?
+A. J. J. Thomson
+B. E. Goldstein
+C. Rutherford
+D. John Dalton
+Answer: A
+
+10. What name did E. Goldstein give to the rays produced from the anode that moved towards the cathode?
+A. Cathode rays
+B. Gamma rays
+C. X-rays
+D. Canal rays or anode rays
+Answer: D
+
+11. Which fundamental particle carries no charge and has almost the same mass as a proton?
+A. Neutron
+B. Electron
+C. Positron
+D. Anion
+Answer: A
+
+12. In Rutherford's experiment a stream of particles was directed at a thin foil of which metal?
+A. Silver
+B. Copper
+C. Gold
+D. Aluminium
+Answer: C
+
+13. Who proposed an atomic model in 1913 in which the electron revolves around the nucleus in specific paths called orbits or shells?
+A. Ernest Rutherford
+B. J. J. Thomson
+C. Niels Bohr
+D. John Dalton
+Answer: C
+
+14. What is the term for the lowest energy state of an electron in the orbit closest to the nucleus?
+A. Excited state
+B. Valence state
+C. Ionized state
+D. Ground state
+Answer: D
+
+15. Which shell has three sub-shells, s, p and d?
+A. First shell (n = 1)
+B. Second shell (n = 2)
+C. Fourth shell (n = 4)
+D. Third shell (n = 3)
+Answer: D
+
+16. What is the maximum number of electrons that can be accommodated in a d sub-shell?
+A. 2
+B. 10
+C. 6
+D. 14
+Answer: B
+
+17. Which symbol represents the atomic number, the number of protons in an atom?
+A. Z
+B. A
+C. N
+D. M
+Answer: A
+
+18. How many neutrons are present in an atom of barium, 137Ba (atomic number 56)?
+A. 56
+B. 137
+C. 193
+D. 81
+Answer: D
+
+19. What are atoms of the same element having different numbers of neutrons called?
+A. Isobars
+B. Isotopes
+C. Ions
+D. Allotropes
+Answer: B
+
+20. One atomic mass unit (amu) is defined as:
+A. One-twelfth the mass of an atom of carbon-12
+B. The mass of one hydrogen atom
+C. One-twelfth the mass of an atom of oxygen-16
+D. The mass of one proton plus one electron
+Answer: A
+

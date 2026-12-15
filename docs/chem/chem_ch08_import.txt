@@ -1,0 +1,140 @@
+1. In which period and group will you place the element which is an important part of the solar cell?
+A. Second period and 14th group
+B. Third period and 15th group
+C. Third period and 16th group
+D. Third period and 14th group
+Answer: D
+
+2. Identify the electronic configuration of the outermost shell of a transition metal.
+A. ns^2 np^4
+B. ns^2 np^6
+C. (n-1)d^1-10 ns^2
+D. ns^2 np^5
+Answer: C
+
+3. Which is the softest metal?
+A. Na
+B. Ca
+C. Al
+D. Zn
+Answer: A
+
+4. A yellow solid element exists in allotropic forms and is also present in fossil fuels. Its name is:
+A. Carbon
+B. Iodine
+C. Aluminium
+D. Sulphur
+Answer: D
+
+5. How many electrons can nitrogen accept in its outermost shell?
+A. 2
+B. 3
+C. 4
+D. 5
+Answer: B
+
+6. Which element is the most reactive element?
+A. Fluorine
+B. Oxygen
+C. Chlorine
+D. Nitrogen
+Answer: A
+
+7. Which element has the highest melting point?
+A. K
+B. Na
+C. Rb
+D. Cs
+Answer: B
+
+8. The element having less value of ionization energy and less value of electron affinity is likely to belong to:
+A. Group 1
+B. Group 13
+C. Group 16
+D. Group 17
+Answer: A
+
+9. The modern periodic table is based upon the arrangement of elements according to increasing:
+A. atomic mass
+B. number of neutrons
+C. atomic number
+D. atomic radius
+Answer: C
+
+10. Who arranged the elements in ascending order of their atomic numbers?
+A. Moseley
+B. Mendeleev
+C. Dalton
+D. Rutherford
+Answer: A
+
+11. How many periods are there in the modern periodic table?
+A. Seven
+B. Six
+C. Eight
+D. Eighteen
+Answer: A
+
+12. Each period except the first starts with an:
+A. alkaline earth metal
+B. halogen
+C. alkali metal
+D. transition metal
+Answer: C
+
+13. How many elements are present in the 4th period?
+A. 8
+B. 2
+C. 32
+D. 18
+Answer: D
+
+14. The first series of fourteen elements placed at the bottom of the periodic table starts after:
+A. actinium
+B. barium
+C. lanthanum
+D. hafnium
+Answer: C
+
+15. What is the family name of group 17 elements?
+A. Alkali metals
+B. Halogens
+C. Noble gases
+D. Oxygen family
+Answer: B
+
+16. Alkali metals react with water to produce:
+A. oxygen and an acid
+B. hydrogen and an acid
+C. oxygen and an alkali
+D. hydrogen and an alkali
+Answer: D
+
+17. How does the reactivity of halogens change down the group?
+A. It increases
+B. It decreases
+C. It remains the same
+D. It first increases and then decreases
+Answer: B
+
+18. Group 16 elements tend to form ions with a charge of:
+A. 2+
+B. 2-
+C. 1-
+D. 6+
+Answer: B
+
+19. Atomic radius is defined as:
+A. the distance from the nucleus to the outermost electron cloud
+B. the total distance between the nuclei of two bonded atoms
+C. half the diameter of the nucleus
+D. half the distance between the nuclei of two identical bonded atoms
+Answer: D
+
+20. The amount of energy required to remove the most loosely bound electron from the valence shell of an isolated gaseous atom is called:
+A. electron affinity
+B. electronegativity
+C. ionization energy
+D. atomic radius
+Answer: C
+

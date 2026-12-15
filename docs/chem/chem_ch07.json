@@ -1,0 +1,246 @@
+{
+ "chapter": 7,
+ "title": "Acid Base Chemistry",
+ "questions": [
+  {
+   "q": "Which acid is not used as a food or mixed with food?",
+   "o": [
+    "Tartaric acid",
+    "Ascorbic acid",
+    "Formic acid",
+    "Citric acid"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ i",
+   "why": "Formic acid is found in ant stings."
+  },
+  {
+   "q": "While baking, which gas is responsible for raising the bread and making it soft?",
+   "o": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Carbon monoxide"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ ii",
+   "why": "Carbon dioxide gas is released and makes the dough rise."
+  },
+  {
+   "q": "Which is a main characteristic of the reactions of metals with acids?",
+   "o": [
+    "Only metals are dissolved",
+    "Only hydrogen gas is evolved",
+    "Metals are converted into bases",
+    "All of these: metals dissolve, form salts and hydrogen gas is evolved"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ iii",
+   "why": "Reactive metals dissolve in acids forming a salt and hydrogen gas."
+  },
+  {
+   "q": "How many hydroxide ions will calcium hydroxide, Ca(OH)2, release in water?",
+   "o": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ iv",
+   "why": "Ca(OH)2 gives one Ca2+ and two OH- ions."
+  },
+  {
+   "q": "In a neutralization reaction between KOH and H3PO4, how many molecules of KOH react with one molecule of H3PO4?",
+   "o": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ v",
+   "why": "H3PO4 has three replaceable hydrogens, so three KOH are needed."
+  },
+  {
+   "q": "Which acid is used in the preparation of soap?",
+   "o": [
+    "Tartaric acid",
+    "Stearic acid",
+    "Citric acid",
+    "Oxalic acid"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ vi",
+   "why": "Stearic acid is a fatty acid used for making soap."
+  },
+  {
+   "q": "Which of the following contains oxalic acid?",
+   "o": [
+    "Orange",
+    "Tamarind",
+    "Sour milk",
+    "Tomato"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ viii (7.1, p. 94)",
+   "why": "Table 7.1 lists tomato as the source of oxalic acid."
+  },
+  {
+   "q": "Which compound is behaving as a conjugate base in CH3COOH + H2O -> CH3COO- + H3O+?",
+   "o": [
+    "CH3COOH",
+    "CH3COO-",
+    "H2O",
+    "H3O+"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ ix (7.3, p. 100)",
+   "why": "CH3COO- is formed when acetic acid donates a proton."
+  },
+  {
+   "q": "Acids change the colour of litmus paper from:",
+   "o": [
+    "red to blue",
+    "blue to green",
+    "red to yellow",
+    "blue to red"
+   ],
+   "a": 3,
+   "src": "7.1 (p. 93)",
+   "why": "Acids have a sour taste and turn blue litmus red."
+  },
+  {
+   "q": "Which of the following is a mineral acid?",
+   "o": [
+    "Acetic acid",
+    "Hydrochloric acid",
+    "Citric acid",
+    "Tartaric acid"
+   ],
+   "a": 1,
+   "src": "7.1 (p. 94)",
+   "why": "Mineral acids such as HCl, H2SO4 and HNO3 are man-made."
+  },
+  {
+   "q": "The natural source of citric acid is:",
+   "o": [
+    "vinegar",
+    "ant sting",
+    "lemon and orange",
+    "sour milk"
+   ],
+   "a": 2,
+   "src": "7.1 Table 7.1 (p. 94)",
+   "why": "Citric acid is found in lemon and orange."
+  },
+  {
+   "q": "An alkali is a base that:",
+   "o": [
+    "does not dissolve in water",
+    "turns blue litmus red",
+    "dissolves in water",
+    "has a sour taste"
+   ],
+   "a": 2,
+   "src": "7.1 (p. 94)",
+   "why": "Bases that are soluble in water are called alkalis."
+  },
+  {
+   "q": "Who suggested that acids and bases may be classified in terms of their behaviour in water?",
+   "o": [
+    "Johannes Bronsted",
+    "Thomas Lowry",
+    "Robert Boyle",
+    "Svante Arrhenius"
+   ],
+   "a": 3,
+   "src": "7.2 (p. 95)",
+   "why": "Arrhenius was a Swedish chemist."
+  },
+  {
+   "q": "According to Arrhenius, a base is a substance that dissociates in water to give:",
+   "o": [
+    "hydroxyl ions",
+    "hydrogen ions",
+    "hydroxonium ions",
+    "chloride ions"
+   ],
+   "a": 0,
+   "src": "7.2 (p. 95)",
+   "why": "Typical Arrhenius bases are NaOH, KOH and Ba(OH)2."
+  },
+  {
+   "q": "Which of the following is a strong acid?",
+   "o": [
+    "Acetic acid",
+    "Formic acid",
+    "Hydrochloric acid",
+    "Ascorbic acid"
+   ],
+   "a": 2,
+   "src": "7.2 (p. 97)",
+   "why": "HCl ionizes completely in water, while organic acids are weak."
+  },
+  {
+   "q": "Which of the following is a weak base?",
+   "o": [
+    "NaOH",
+    "NH4OH",
+    "KOH",
+    "All of these"
+   ],
+   "a": 1,
+   "src": "7.2 (p. 97-98)",
+   "why": "NH4OH only partially ionizes in water."
+  },
+  {
+   "q": "According to Bronsted and Lowry, an acid is a substance that:",
+   "o": [
+    "donates a proton",
+    "accepts a proton",
+    "donates an electron",
+    "produces hydroxide ions"
+   ],
+   "a": 0,
+   "src": "7.3 (p. 99)",
+   "why": "A base is a proton acceptor."
+  },
+  {
+   "q": "A compound that can behave both as an acid and as a base is called:",
+   "o": [
+    "conjugate",
+    "alkaline",
+    "amphoteric",
+    "neutral"
+   ],
+   "a": 2,
+   "src": "7.3 (p. 100)",
+   "why": "Water is an amphoteric compound."
+  },
+  {
+   "q": "When zinc reacts with dilute sulphuric acid, the gas evolved is:",
+   "o": [
+    "oxygen",
+    "hydrogen",
+    "carbon dioxide",
+    "ammonia"
+   ],
+   "a": 1,
+   "src": "7.4 (p. 100)",
+   "why": "Reactive metals react with acids to give a salt and hydrogen gas."
+  },
+  {
+   "q": "Alkalis react with ammonium salts and liberate:",
+   "o": [
+    "hydrogen gas",
+    "carbon dioxide gas",
+    "oxygen gas",
+    "ammonia gas"
+   ],
+   "a": 3,
+   "src": "7.4 (p. 101)",
+   "why": "For example, NaOH reacts with NH4NO3 to give NaNO3, water and NH3."
+  }
+ ]
+}
