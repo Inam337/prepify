@@ -1,0 +1,366 @@
+{
+ "chapter": 3,
+ "title": "The Cell",
+ "questions": [
+  {
+   "q": "The process of cellular respiration occurs in:",
+   "o": [
+    "Nucleus",
+    "Ribosomes",
+    "Golgi apparatus",
+    "Mitochondria"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 1",
+   "why": "Mitochondria perform the reactions of aerobic respiration."
+  },
+  {
+   "q": "The smooth endoplasmic reticulum (SER) is primarily involved in the synthesis of:",
+   "o": [
+    "Proteins",
+    "Lipids",
+    "Carbohydrates",
+    "Nucleic acids"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 2",
+   "why": "SER lacks ribosomes and is involved in lipid metabolism."
+  },
+  {
+   "q": "Ribosomes are composed of:",
+   "o": [
+    "DNA and protein",
+    "Carbohydrates and lipids",
+    "RNA and carbohydrates",
+    "RNA and protein"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 3",
+   "why": "Ribosomes are made of ribosomal RNA (rRNA) and proteins."
+  },
+  {
+   "q": "Which cell organelle is involved in packaging and modifying proteins?",
+   "o": [
+    "Nucleus",
+    "Golgi apparatus",
+    "Mitochondria",
+    "Endoplasmic reticulum"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 5",
+   "why": "The Golgi apparatus modifies proteins from rough ER and packs them in vesicles."
+  },
+  {
+   "q": "Which cell organelle is responsible for breaking down waste materials?",
+   "o": [
+    "Golgi apparatus",
+    "Nucleus",
+    "Mitochondria",
+    "Lysosome"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 6",
+   "why": "Lysosomes contain digestive enzymes."
+  },
+  {
+   "q": "Which of the following cell structures is involved in maintaining cell shape?",
+   "o": [
+    "Cytoskeleton",
+    "Centrioles",
+    "Nucleus",
+    "Lysosome"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 7",
+   "why": "The cytoskeleton is a network of thin tubes and filaments that maintains shape."
+  },
+  {
+   "q": "Which specialized region of the nucleus is responsible for ribosome assembly?",
+   "o": [
+    "Nucleoplasm",
+    "Chromatin",
+    "Nucleolus",
+    "Nuclear envelope"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 8",
+   "why": "Ribosomes are assembled in the nucleolus."
+  },
+  {
+   "q": "What is the main function of the nuclear pores?",
+   "o": [
+    "Control of transport of molecules",
+    "Regulation of cell division",
+    "Control of pH of the cell",
+    "Protein synthesis"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 9",
+   "why": "Nuclear pores let molecules pass between nucleus and cytoplasm."
+  },
+  {
+   "q": "Which of the following cellular structures is found in animal cells and helps in cell division?",
+   "o": [
+    "Centriole",
+    "Cell membrane",
+    "Plasmodesma",
+    "Vacuole"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 10",
+   "why": "Centrioles form spindle fibres that separate chromosomes."
+  },
+  {
+   "q": "In a multicellular plant, which cell type is responsible for the production of glucose?",
+   "o": [
+    "Xylem",
+    "Phloem",
+    "Mesophyll",
+    "Epidermal"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 12",
+   "why": "Mesophyll cells contain many chloroplasts for photosynthesis."
+  },
+  {
+   "q": "Which organelle can double its number by itself?",
+   "o": [
+    "Ribosomes",
+    "Lysosomes",
+    "Golgi apparatus",
+    "Mitochondria"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 13",
+   "why": "Mitochondria contain their own DNA and ribosomes."
+  },
+  {
+   "q": "The basic unit of life is the:",
+   "o": [
+    "tissue",
+    "cell",
+    "organ",
+    "nucleus"
+   ],
+   "a": 1,
+   "src": "3.1 (p. 42)",
+   "why": "Every living thing is made of cells."
+  },
+  {
+   "q": "Robert Hooke in 1665 examined a thin slice of cork and discovered tiny box-like structures that he called:",
+   "o": [
+    "nuclei",
+    "organelles",
+    "tissues",
+    "cells"
+   ],
+   "a": 3,
+   "src": "3.2 (p. 42)",
+   "why": "He used a simple microscope."
+  },
+  {
+   "q": "In 1831 the Scottish scientist Robert Brown observed the:",
+   "o": [
+    "mitochondrion",
+    "ribosome",
+    "nucleus",
+    "cell wall"
+   ],
+   "a": 2,
+   "src": "3.2 (p. 42)",
+   "why": "He was studying plant cells under a microscope."
+  },
+  {
+   "q": "The middle lamella of plant cell wall holds together the primary walls of adjacent cells and contains:",
+   "o": [
+    "magnesium, calcium and pectin",
+    "cellulose and lignin",
+    "chitin and protein",
+    "peptidoglycan only"
+   ],
+   "a": 0,
+   "src": "3.2 Cell Wall (p. 44)",
+   "why": "The middle lamella contains magnesium, calcium and pectin."
+  },
+  {
+   "q": "The primary wall of a plant cell is mainly composed of cellulose, hemicellulose and:",
+   "o": [
+    "pectin",
+    "lignin",
+    "chitin",
+    "peptidoglycan"
+   ],
+   "a": 0,
+   "src": "3.2 Cell Wall (p. 44)",
+   "why": "Cellulose forms fibres that crisscross to make a strong primary wall."
+  },
+  {
+   "q": "The secondary wall of some plant cells is mainly made of cellulose and:",
+   "o": [
+    "pectin",
+    "chitin",
+    "peptidoglycan",
+    "lignin"
+   ],
+   "a": 3,
+   "src": "3.2 Cell Wall (p. 44)",
+   "why": "Xylem cells make a secondary wall on the inner side of the primary wall."
+  },
+  {
+   "q": "The structure of the cell membrane is described by the:",
+   "o": [
+    "cell theory",
+    "lock and key model",
+    "fluid-mosaic model",
+    "binary model"
+   ],
+   "a": 2,
+   "src": "3.2 Cell Membrane (p. 44)",
+   "why": "Lipids form a bilayer in which protein molecules are submerged."
+  },
+  {
+   "q": "Channels in cell walls that allow exchange of molecules between adjacent plant cells are called:",
+   "o": [
+    "nuclear pores",
+    "cristae",
+    "thylakoids",
+    "plasmodesmata"
+   ],
+   "a": 3,
+   "src": "3.2 Cell Wall (p. 44)",
+   "why": "Singular: plasmodesma."
+  },
+  {
+   "q": "Which process is carried out in the cytoplasm as one of its metabolic reactions?",
+   "o": [
+    "Glycolysis",
+    "Photosynthesis",
+    "Protein folding",
+    "Cell division"
+   ],
+   "a": 0,
+   "src": "3.2 Cytoplasm (p. 45)",
+   "why": "Glycolysis is the breakdown of glucose in the cytoplasm."
+  },
+  {
+   "q": "When a cell starts dividing, the chromatin condenses and takes the shape of thick:",
+   "o": [
+    "chromosomes",
+    "nucleoli",
+    "ribosomes",
+    "centrioles"
+   ],
+   "a": 0,
+   "src": "3.2 Nucleus (p. 45)",
+   "why": "Chromatin is made of DNA and proteins."
+  },
+  {
+   "q": "Microtubules are hollow tubes made up of a protein called:",
+   "o": [
+    "actin",
+    "keratin",
+    "tubulin",
+    "vimentin"
+   ],
+   "a": 2,
+   "src": "3.2 Cytoskeleton (p. 46)",
+   "why": "Microfilaments are made of actin."
+  },
+  {
+   "q": "Who discovered the Golgi apparatus in 1898?",
+   "o": [
+    "Robert Hooke",
+    "Camillo Golgi",
+    "Christian de Duve",
+    "Robert Brown"
+   ],
+   "a": 1,
+   "src": "3.2 Golgi Apparatus (p. 48)",
+   "why": "He was an Italian physician."
+  },
+  {
+   "q": "The folds of the inner membrane of mitochondria are called:",
+   "o": [
+    "grana",
+    "cristae",
+    "thylakoids",
+    "cisternae"
+   ],
+   "a": 1,
+   "src": "3.2 Mitochondria (p. 49)",
+   "why": "Cristae increase the surface area for respiration."
+  },
+  {
+   "q": "The stacks of thylakoids in a chloroplast are called:",
+   "o": [
+    "cristae",
+    "stroma",
+    "grana",
+    "cisternae"
+   ],
+   "a": 2,
+   "src": "3.2 Plastids (p. 50)",
+   "why": "The fluid surrounding the thylakoids is the stroma."
+  },
+  {
+   "q": "The membrane of a plant vacuole is called:",
+   "o": [
+    "cell sap",
+    "tonoplast",
+    "plasmalemma",
+    "nuclear envelope"
+   ],
+   "a": 1,
+   "src": "3.2 Vacuoles (p. 51)",
+   "why": "The sap inside is called cell sap."
+  },
+  {
+   "q": "Guard cells in the lower epidermis of leaves regulate the opening and closing of:",
+   "o": [
+    "root hairs",
+    "xylem vessels",
+    "stomata",
+    "nuclear pores"
+   ],
+   "a": 2,
+   "src": "3.4 Epidermal Cells (p. 54)",
+   "why": "Epidermis of roots contains root hair cells instead."
+  },
+  {
+   "q": "Mature red blood cells of mammals do not contain a:",
+   "o": [
+    "nucleus",
+    "haemoglobin",
+    "cell membrane",
+    "cytoplasm"
+   ],
+   "a": 0,
+   "src": "3.4 Red Blood Cell (pp. 55-56)",
+   "why": "This accommodates more haemoglobin."
+  },
+  {
+   "q": "In a neuron, the longer cytoplasmic extension that carries nerve impulses away from the cell body is the:",
+   "o": [
+    "dendrite",
+    "axon",
+    "nucleus",
+    "cilium"
+   ],
+   "a": 1,
+   "src": "3.4 Neurons (p. 55)",
+   "why": "Dendrites are shorter and receive impulses."
+  },
+  {
+   "q": "An unspecialized cell that has the ability to make a variety of specialized cell types is called a:",
+   "o": [
+    "guard cell",
+    "stem cell",
+    "mesophyll cell",
+    "hepatocyte"
+   ],
+   "a": 1,
+   "src": "3.5 (p. 57)",
+   "why": "The zygote is an example of an unspecialized cell."
+  }
+ ]
+}

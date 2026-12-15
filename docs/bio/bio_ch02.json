@@ -1,0 +1,366 @@
+{
+ "chapter": 2,
+ "title": "Biodiversity",
+ "questions": [
+  {
+   "q": "Which of the following taxonomic ranks represents the broadest rank?",
+   "o": [
+    "Species",
+    "Genus",
+    "Kingdom",
+    "Domain"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 1",
+   "why": "Domain is the highest taxonomic rank; species is the lowest."
+  },
+  {
+   "q": "Which characteristic is unique to organisms in the domain Archaea?",
+   "o": [
+    "Cell walls made of peptidoglycan",
+    "Presence of a nucleus",
+    "Ability to live in extreme environments",
+    "Lack of ribosomes"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 2",
+   "why": "Archaea live in hot springs, salt lakes and acidic or alkaline waters."
+  },
+  {
+   "q": "Which of these statements is NOT related to bacteria?",
+   "o": [
+    "Do not have a nucleus",
+    "Cell wall made of peptidoglycan",
+    "Have chlorophyll in their chloroplast",
+    "Most are heterotrophic"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 3",
+   "why": "Bacteria are prokaryotes and have no chloroplasts."
+  },
+  {
+   "q": "Which of these organisms belongs to the domain Eukarya?",
+   "o": [
+    "Escherichia coli",
+    "Coronavirus",
+    "Methanogens",
+    "Yeast"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 4",
+   "why": "Yeast is a unicellular fungus, so it is a eukaryote."
+  },
+  {
+   "q": "Which of the following is a key characteristic that distinguishes eukaryotic cells from prokaryotic cells?",
+   "o": [
+    "Lack of a cell wall",
+    "Presence of a nucleus",
+    "Absence of ribosomes",
+    "Smaller size"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 5",
+   "why": "Eukaryotic cells have a nucleus and membrane-bound organelles."
+  },
+  {
+   "q": "Which kingdom includes organisms that are primarily unicellular, eukaryotic and often heterotrophic?",
+   "o": [
+    "Archaea",
+    "Protista",
+    "Fungi",
+    "Plantae"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 6",
+   "why": "Protista are unicellular or simple multicellular eukaryotes."
+  },
+  {
+   "q": "Why are fungi included in heterotrophic organisms?",
+   "o": [
+    "They have chitin in cell wall",
+    "They reproduce by spores",
+    "They absorb nutrients",
+    "They can prepare food"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 7",
+   "why": "Fungi absorb food from decaying matter; they cannot make their own."
+  },
+  {
+   "q": "Biodiversity of an area is measured by the number of different kinds of organisms and:",
+   "o": [
+    "the size of the area only",
+    "the number of plants only",
+    "the amount of rainfall",
+    "the variation within each kind"
+   ],
+   "a": 3,
+   "src": "2.1 (p. 25)",
+   "why": "Both the number of kinds and the variation within each kind are considered."
+  },
+  {
+   "q": "Biodiversity in a place depends on factors such as:",
+   "o": [
+    "climate, altitude and soil type",
+    "colour, shape and size",
+    "population of humans only",
+    "number of rivers only"
+   ],
+   "a": 0,
+   "src": "2.1 (p. 25)",
+   "why": "Tropical regions have more biodiversity than polar regions."
+  },
+  {
+   "q": "Plants and algae help to balance climate by absorbing:",
+   "o": [
+    "carbon dioxide",
+    "oxygen",
+    "nitrogen",
+    "methane"
+   ],
+   "a": 0,
+   "src": "Importance of Biodiversity (p. 26)",
+   "why": "Plants and algae absorb carbon dioxide and keep the climate balanced."
+  },
+  {
+   "q": "The process in which organisms are divided into groups and subgroups on the basis of similarities and differences is called:",
+   "o": [
+    "evolution",
+    "classification",
+    "nomenclature",
+    "adaptation"
+   ],
+   "a": 1,
+   "src": "2.2 (p. 26)",
+   "why": "This is the definition of classification."
+  },
+  {
+   "q": "Which of the following is an aim of classification?",
+   "o": [
+    "To increase the number of species",
+    "To name organisms after scientists",
+    "To find the age of organisms",
+    "To find the evolutionary relationships among organisms"
+   ],
+   "a": 3,
+   "src": "2.2 Aims (p. 26)",
+   "why": "Classification finds similarities, differences and evolutionary relationships."
+  },
+  {
+   "q": "The groups into which organisms are classified are known as:",
+   "o": [
+    "biomes",
+    "taxonomic ranks or taxa",
+    "habitats",
+    "ecosystems"
+   ],
+   "a": 1,
+   "src": "2.3 (p. 27)",
+   "why": "A single group is called a taxon."
+  },
+  {
+   "q": "The Linnaean system of taxonomic ranks was devised in 1735 by:",
+   "o": [
+    "Carl Linnaeus",
+    "Aristotle",
+    "Robert Whittaker",
+    "Carl Woese"
+   ],
+   "a": 0,
+   "src": "2.3 (p. 27)",
+   "why": "The Swedish botanist Carl Linnaeus devised the system."
+  },
+  {
+   "q": "The rank of domain was added to the Linnaean system in:",
+   "o": [
+    "1735",
+    "1866",
+    "1977",
+    "1969"
+   ],
+   "a": 2,
+   "src": "2.3 (p. 27)",
+   "why": "Domain was added in 1977."
+  },
+  {
+   "q": "The lowest level of classification is the:",
+   "o": [
+    "species",
+    "genus",
+    "family",
+    "order"
+   ],
+   "a": 0,
+   "src": "2.3 (p. 28)",
+   "why": "A species is the lowest taxonomic rank."
+  },
+  {
+   "q": "A species is a group of similar organisms that can:",
+   "o": [
+    "live only in water",
+    "make their own food",
+    "interbreed and produce fertile offspring",
+    "produce spores only"
+   ],
+   "a": 2,
+   "src": "2.3 (p. 28)",
+   "why": "Fertile offspring are capable of reproduction."
+  },
+  {
+   "q": "Who proposed the third kingdom Protista for Euglena-like organisms in 1866?",
+   "o": [
+    "Robert Whittaker",
+    "Carl Woese",
+    "Ernst Haeckel",
+    "Carl Linnaeus"
+   ],
+   "a": 2,
+   "src": "2.4 (b) (p. 30)",
+   "why": "Haeckel, a German zoologist, proposed kingdom Protista."
+  },
+  {
+   "q": "The five-kingdom classification system was introduced in 1969 by:",
+   "o": [
+    "Ernst Haeckel",
+    "Robert Whittaker",
+    "Carl Woese",
+    "Margulis"
+   ],
+   "a": 1,
+   "src": "2.4 (c) (p. 30)",
+   "why": "Whittaker was an American ecologist."
+  },
+  {
+   "q": "Who added the taxon domain above kingdom and divided organisms into three domains?",
+   "o": [
+    "Carl Linnaeus",
+    "Robert Whittaker",
+    "Aristotle",
+    "Carl Woese"
+   ],
+   "a": 3,
+   "src": "2.4 (d) (p. 30)",
+   "why": "Woese's three-domain system is based on differences between Archaea and Bacteria."
+  },
+  {
+   "q": "Which of the following are the three domains of life?",
+   "o": [
+    "Monera, Protista and Fungi",
+    "Archaea, Bacteria and Eukarya",
+    "Plantae, Animalia and Fungi",
+    "Archaea, Protista and Plantae"
+   ],
+   "a": 1,
+   "src": "2.5 (pp. 27, 31-32)",
+   "why": "All organisms are divided into Archaea, Bacteria and Eukarya."
+  },
+  {
+   "q": "The cell wall of Archaea is made of:",
+   "o": [
+    "polypeptides and proteins, not peptidoglycan",
+    "cellulose",
+    "chitin",
+    "peptidoglycan"
+   ],
+   "a": 0,
+   "src": "2.5 Domain Archaea (p. 31)",
+   "why": "Archaeal cell walls lack peptidoglycan."
+  },
+  {
+   "q": "Methanogens, halophiles and thermophiles belong to the kingdom:",
+   "o": [
+    "Archaebacteria",
+    "Eubacteria",
+    "Protista",
+    "Fungi"
+   ],
+   "a": 0,
+   "src": "2.5 (p. 32)",
+   "why": "Methanogens produce methane, halophiles live in salty and thermophiles in hot places."
+  },
+  {
+   "q": "Plant-like protists (algae) have cell walls made of:",
+   "o": [
+    "chitin",
+    "peptidoglycan",
+    "protein",
+    "cellulose"
+   ],
+   "a": 3,
+   "src": "2.6 (a) (p. 33)",
+   "why": "Euglena and diatoms are common examples."
+  },
+  {
+   "q": "Which of the following is an animal-like protist?",
+   "o": [
+    "Euglena",
+    "Paramecium",
+    "Slime mould",
+    "Yeast"
+   ],
+   "a": 1,
+   "src": "2.6 (a) (p. 33)",
+   "why": "Amoeba and Paramecium ingest food and have no cell wall."
+  },
+  {
+   "q": "The cell wall of fungi is made of:",
+   "o": [
+    "cellulose",
+    "peptidoglycan",
+    "lignin",
+    "chitin"
+   ],
+   "a": 3,
+   "src": "2.6 (b) (p. 33)",
+   "why": "Chitin is a polysaccharide."
+  },
+  {
+   "q": "Viruses are not included in the classification system because they:",
+   "o": [
+    "are too large to study",
+    "lack any characteristics of the three domains of life",
+    "are all harmless",
+    "have no genetic material"
+   ],
+   "a": 1,
+   "src": "2.7 (pp. 34-35)",
+   "why": "Viruses are acellular and cannot run metabolism."
+  },
+  {
+   "q": "In the binomial name Homo sapiens, 'Homo' is the:",
+   "o": [
+    "genus",
+    "species",
+    "family",
+    "order"
+   ],
+   "a": 0,
+   "src": "2.8 (p. 36)",
+   "why": "The first part is the genus, the second part is the species."
+  },
+  {
+   "q": "The words used in scientific names are taken from the:",
+   "o": [
+    "Greek language",
+    "Arabic language",
+    "Latin language",
+    "English language"
+   ],
+   "a": 2,
+   "src": "2.8 Rules (p. 37)",
+   "why": "Latin is not spoken by any country, so no country is favoured."
+  },
+  {
+   "q": "Which is the correct way of writing the scientific name of onion when handwritten?",
+   "o": [
+    "Allium cepa, with each part underlined separately",
+    "Allium Cepa in italics",
+    "allium cepa, no underline",
+    "Allium cepa, whole name underlined once"
+   ],
+   "a": 0,
+   "src": "2.8 Rules (p. 37)",
+   "why": "Handwritten names have the two parts underlined separately."
+  }
+ ]
+}

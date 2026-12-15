@@ -1,0 +1,210 @@
+1. Which of the following taxonomic ranks represents the broadest rank?
+A. Species
+B. Genus
+C. Kingdom
+D. Domain
+Answer: D
+
+2. Which characteristic is unique to organisms in the domain Archaea?
+A. Cell walls made of peptidoglycan
+B. Presence of a nucleus
+C. Ability to live in extreme environments
+D. Lack of ribosomes
+Answer: C
+
+3. Which of these statements is NOT related to bacteria?
+A. Do not have a nucleus
+B. Cell wall made of peptidoglycan
+C. Have chlorophyll in their chloroplast
+D. Most are heterotrophic
+Answer: C
+
+4. Which of these organisms belongs to the domain Eukarya?
+A. Escherichia coli
+B. Coronavirus
+C. Methanogens
+D. Yeast
+Answer: D
+
+5. Which of the following is a key characteristic that distinguishes eukaryotic cells from prokaryotic cells?
+A. Lack of a cell wall
+B. Presence of a nucleus
+C. Absence of ribosomes
+D. Smaller size
+Answer: B
+
+6. Which kingdom includes organisms that are primarily unicellular, eukaryotic and often heterotrophic?
+A. Archaea
+B. Protista
+C. Fungi
+D. Plantae
+Answer: B
+
+7. Why are fungi included in heterotrophic organisms?
+A. They have chitin in cell wall
+B. They reproduce by spores
+C. They absorb nutrients
+D. They can prepare food
+Answer: C
+
+8. Biodiversity of an area is measured by the number of different kinds of organisms and:
+A. the size of the area only
+B. the number of plants only
+C. the amount of rainfall
+D. the variation within each kind
+Answer: D
+
+9. Biodiversity in a place depends on factors such as:
+A. climate, altitude and soil type
+B. colour, shape and size
+C. population of humans only
+D. number of rivers only
+Answer: A
+
+10. Plants and algae help to balance climate by absorbing:
+A. carbon dioxide
+B. oxygen
+C. nitrogen
+D. methane
+Answer: A
+
+11. The process in which organisms are divided into groups and subgroups on the basis of similarities and differences is called:
+A. evolution
+B. classification
+C. nomenclature
+D. adaptation
+Answer: B
+
+12. Which of the following is an aim of classification?
+A. To increase the number of species
+B. To name organisms after scientists
+C. To find the age of organisms
+D. To find the evolutionary relationships among organisms
+Answer: D
+
+13. The groups into which organisms are classified are known as:
+A. biomes
+B. taxonomic ranks or taxa
+C. habitats
+D. ecosystems
+Answer: B
+
+14. The Linnaean system of taxonomic ranks was devised in 1735 by:
+A. Carl Linnaeus
+B. Aristotle
+C. Robert Whittaker
+D. Carl Woese
+Answer: A
+
+15. The rank of domain was added to the Linnaean system in:
+A. 1735
+B. 1866
+C. 1977
+D. 1969
+Answer: C
+
+16. The lowest level of classification is the:
+A. species
+B. genus
+C. family
+D. order
+Answer: A
+
+17. A species is a group of similar organisms that can:
+A. live only in water
+B. make their own food
+C. interbreed and produce fertile offspring
+D. produce spores only
+Answer: C
+
+18. Who proposed the third kingdom Protista for Euglena-like organisms in 1866?
+A. Robert Whittaker
+B. Carl Woese
+C. Ernst Haeckel
+D. Carl Linnaeus
+Answer: C
+
+19. The five-kingdom classification system was introduced in 1969 by:
+A. Ernst Haeckel
+B. Robert Whittaker
+C. Carl Woese
+D. Margulis
+Answer: B
+
+20. Who added the taxon domain above kingdom and divided organisms into three domains?
+A. Carl Linnaeus
+B. Robert Whittaker
+C. Aristotle
+D. Carl Woese
+Answer: D
+
+21. Which of the following are the three domains of life?
+A. Monera, Protista and Fungi
+B. Archaea, Bacteria and Eukarya
+C. Plantae, Animalia and Fungi
+D. Archaea, Protista and Plantae
+Answer: B
+
+22. The cell wall of Archaea is made of:
+A. polypeptides and proteins, not peptidoglycan
+B. cellulose
+C. chitin
+D. peptidoglycan
+Answer: A
+
+23. Methanogens, halophiles and thermophiles belong to the kingdom:
+A. Archaebacteria
+B. Eubacteria
+C. Protista
+D. Fungi
+Answer: A
+
+24. Plant-like protists (algae) have cell walls made of:
+A. chitin
+B. peptidoglycan
+C. protein
+D. cellulose
+Answer: D
+
+25. Which of the following is an animal-like protist?
+A. Euglena
+B. Paramecium
+C. Slime mould
+D. Yeast
+Answer: B
+
+26. The cell wall of fungi is made of:
+A. cellulose
+B. peptidoglycan
+C. lignin
+D. chitin
+Answer: D
+
+27. Viruses are not included in the classification system because they:
+A. are too large to study
+B. lack any characteristics of the three domains of life
+C. are all harmless
+D. have no genetic material
+Answer: B
+
+28. In the binomial name Homo sapiens, 'Homo' is the:
+A. genus
+B. species
+C. family
+D. order
+Answer: A
+
+29. The words used in scientific names are taken from the:
+A. Greek language
+B. Arabic language
+C. Latin language
+D. English language
+Answer: C
+
+30. Which is the correct way of writing the scientific name of onion when handwritten?
+A. Allium cepa, with each part underlined separately
+B. Allium Cepa in italics
+C. allium cepa, no underline
+D. Allium cepa, whole name underlined once
+Answer: A
+

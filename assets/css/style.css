@@ -1006,3 +1006,15 @@ html.ready #skel{opacity:0;visibility:hidden;transition:opacity .35s ease,visibi
 .hero h1 em{color:#fff;-webkit-text-fill-color:#fff}
 .band{background:#000;border-bottom:3px solid #333}
 .band i{color:#ccc}
+
+/* ---- first-visit full-screen splash (black) + black skeleton hero/page-head to match the theme ---- */
+#splash{position:fixed;inset:0;z-index:2147483300;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;pointer-events:none;animation:skAway .4s ease 7s forwards}
+#splash img{width:min(260px,62vw);height:auto}
+#splash .sp-ring{width:46px;height:46px;border-radius:50%;border:4px solid rgba(255,255,255,.18);border-top-color:#fff;animation:spSpin .9s linear infinite}
+#splash .sp-tag{font:700 .74rem/1 "Inter",system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.6);text-align:center;padding:0 16px}
+html.ready #splash{opacity:0;visibility:hidden;transition:opacity .5s ease,visibility .5s ease}
+@keyframes spSpin{to{transform:rotate(360deg)}}
+#skel .sk-hero{background:#000}
+#skel .sk-hero .sk{background:linear-gradient(90deg,rgba(255,255,255,.12) 25%,rgba(255,255,255,.26) 50%,rgba(255,255,255,.12) 75%);background-size:220% 100%}
+#skel .sk-ph{background:#000}
+@media (prefers-reduced-motion:reduce){#splash .sp-ring{animation:none}}

@@ -9,15 +9,15 @@
     if (done) return; done = true;
     setTimeout(function () {
       de.classList.add("ready");
-      setTimeout(function () { var k = document.getElementById("skel"); if (k && k.parentNode) k.parentNode.removeChild(k); }, 700);
-    }, Math.max(0, 450 - (Date.now() - t0))); // keep the skeleton at least 450 ms so it never flashes
+      setTimeout(function () { ["skel", "splash"].forEach(function (id) { var k = document.getElementById(id); if (k && k.parentNode) k.parentNode.removeChild(k); }); }, 900);
+    }, Math.max(0, (document.getElementById("splash") ? 1400 : 450) - (Date.now() - t0))); // splash (first visit) at least 1.4 s, skeleton at least 450 ms, so neither flashes
   }
   // ready on window load, or 1.5 s after the DOM is ready if a slow resource (e.g. the Tailwind CDN) is still loading
   if (document.readyState === "complete") finish(); else {
     window.addEventListener("load", finish);
     document.addEventListener("DOMContentLoaded", function () { setTimeout(finish, 1500); });
   }
-  window.addEventListener("pageshow", function (e) { if (e.persisted) { de.classList.add("ready"); var k = document.getElementById("skel"); if (k && k.parentNode) k.parentNode.removeChild(k); } });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) { de.classList.add("ready"); ["skel", "splash"].forEach(function (id) { var k = document.getElementById(id); if (k && k.parentNode) k.parentNode.removeChild(k); }); } });
   document.addEventListener("click", function (e) { // leaving for another page: restart only the slim top bar (the next page paints its own skeleton)
     var a = e.target.closest && e.target.closest("a[href]");
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank" || a.hasAttribute("download")) return;

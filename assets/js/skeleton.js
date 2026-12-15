@@ -1,5 +1,6 @@
 /* Prepify skeleton loader. Include as the FIRST script right after <body>.
  * Writes a page-shaped skeleton (home, list, form or document layout) plus a top progress bar.
+ * On the first page of a browser session it also shows a black full-screen splash (#splash).
  * assets/js/app.js adds html.ready when the page is ready, which fades the skeleton out and removes it. */
 (function () {
   var s = document.currentScript, src = (s && s.src) || "";
@@ -36,5 +37,9 @@
     body = '<div class="sk-ph"><div class="container">' + b("min(260px,70%)", 32, "d") + b("min(420px,90%)", 14, "d") + "</div></div>" +
       '<div class="sk-doc">' + b("34%", 24) + b("100%", 14) + b("96%", 14) + b("90%", 14) + b("30%", 24, "", "margin-top:30px") + b("100%", 14) + b("84%", 14) + b("92%", 14) + b("98%", 14) + "</div>";
   }
-  document.write('<div id="topbar"></div><div id="skel" aria-hidden="true">' + head + body + "</div>");
+  // first visit of the session: black full-screen splash on top of the skeleton; later pages show only the skeleton
+  var first = false;
+  try { first = !sessionStorage.getItem("prepify_splash"); sessionStorage.setItem("prepify_splash", "1"); } catch (e) {}
+  var splash = first ? '<div id="splash" aria-hidden="true"><img src="' + root + 'assets/img/logo-full-light.png" alt=""><span class="sp-ring"></span><span class="sp-tag">Prepare Smarter. Perform Better.</span></div>' : "";
+  document.write('<div id="topbar"></div><div id="skel" aria-hidden="true">' + head + body + "</div>" + splash);
 })();
