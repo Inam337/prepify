@@ -1,0 +1,210 @@
+1. Which best defines an enzyme?
+A. A chemical that breaks down food
+B. A protein that speeds up reactions
+C. A hormone that regulates metabolism
+D. A molecule that stores energy
+Answer: B
+
+2. What can happen if an enzyme is exposed to a temperature higher than its optimal temperature?
+A. Enzyme activity rate will increase
+B. Enzyme will speed up the reaction and remain stable
+C. Enzyme's shape will change, potentially reducing its activity
+D. Enzyme will become a substrate itself
+Answer: C
+
+3. Prosthetic groups are:
+A. required by all enzymes
+B. proteins in nature
+C. loosely attached with enzymes
+D. tightly bound to enzyme
+Answer: D
+
+4. How does increasing temperature affect enzyme activity?
+A. Always decreases activity
+B. Increases activity to a point
+C. Makes enzymes non-functional
+D. No effect on enzyme
+Answer: B
+
+5. How does a competitive inhibitor affect enzyme action?
+A. Attaches with the substrate
+B. Changes enzyme shape
+C. Blocks the cofactors
+D. Attaches and blocks the active site
+Answer: D
+
+6. An enzyme works best at a pH of 7.4. It is placed in an acidic solution with a pH of 4.0. How will this affect the enzyme?
+A. The enzyme will catalyse reactions faster due to increased H ions
+B. The active site will be modified, reducing substrate binding
+C. The enzyme will gain additional active sites
+D. The substrate will become inactive in an acidic environment
+Answer: B
+
+7. What is TRUE according to the induced fit model of enzyme action?
+A. Enzyme's active site changes shape to bind the substrate
+B. Substrate changes shape to bind active site
+C. No shape changes occur in active site or substrate
+D. Substrate attaches the enzyme at a site other than active site
+Answer: A
+
+8. What is TRUE about the optimum pH values of pepsin and trypsin?
+A. Both work at high pH
+B. Both work at low pH
+C. Pepsin works at low pH while trypsin works at high pH
+D. Pepsin works at high pH while trypsin works at low pH
+Answer: C
+
+9. The sum of all chemical reactions that occur within an organism to sustain life is called:
+A. catalysis
+B. metabolism
+C. digestion
+D. respiration
+Answer: B
+
+10. The breakdown of complex molecules into simpler ones, releasing energy, is called:
+A. anabolism
+B. photosynthesis
+C. protein synthesis
+D. catabolism
+Answer: D
+
+11. Which of the following is an example of anabolism?
+A. Cellular respiration
+B. Lipolysis
+C. Photosynthesis
+D. Breakdown of glucose to CO2 and H2O
+Answer: C
+
+12. In lipolysis, lipid (fat) is broken down into:
+A. amino acids and glucose
+B. CO2 and H2O
+C. fatty acids and glycerol
+D. glucose and oxygen
+Answer: C
+
+13. Which birds have one of the highest metabolic rates of any animal and need to eat constantly?
+A. Hummingbirds
+B. Sparrows
+C. Eagles
+D. Penguins
+Answer: A
+
+14. Enzymes are biological catalysts that speed up chemical reactions:
+A. without being consumed in the process
+B. by being used up in the reaction
+C. only outside living organisms
+D. by acting as substrates
+Answer: A
+
+15. Typically, an enzyme contains about how many amino acids?
+A. 2 to 10
+B. 100 to 1,000
+C. 10 to 50
+D. 10,000 to 100,000
+Answer: B
+
+16. An RNA molecule that acts as an enzyme is called a:
+A. coenzyme
+B. zymogen
+C. ribozyme
+D. holoenzyme
+Answer: C
+
+17. Which enzyme specifically catalyses the breakdown of starch into simple sugars?
+A. Amylase
+B. Pepsin
+C. Trypsin
+D. Protease
+Answer: A
+
+18. Enzymes secreted by the cells of stomach walls into the stomach cavity for digestion of food are:
+A. intracellular enzymes
+B. coenzymes
+C. prosthetic groups
+D. extracellular enzymes
+Answer: D
+
+19. Which of the following are inorganic cofactors?
+A. Iron and magnesium ions
+B. Biotin and haem group
+C. NAD and NADP
+D. Vitamins and nucleotides
+Answer: A
+
+20. Which of the following is an example of a coenzyme?
+A. NAD
+B. Iron ion
+C. Magnesium ion
+D. Amylase
+Answer: A
+
+21. Which enzymes are used in a biological detergent for removal of protein stains from clothes?
+A. Amylase
+B. Lipase
+C. Pepsin
+D. Protease
+Answer: D
+
+22. The pockets or clefts on an enzyme surface that are directly involved in catalysis are called:
+A. cofactors
+B. active sites
+C. substrates
+D. inhibitors
+Answer: B
+
+23. The lock and key model of enzyme action was proposed in 1894 by:
+A. Emil Fischer
+B. Daniel Koshland
+C. Robert Hooke
+D. Walther Flemming
+Answer: A
+
+24. Who proposed the induced fit model of enzyme action in 1958?
+A. Emil Fischer
+B. Oscar Hertwig
+C. Daniel Koshland
+D. Robert Brown
+Answer: C
+
+25. The optimum temperature for most human enzymes is:
+A. 25 degrees C
+B. 37 degrees C
+C. 50 degrees C
+D. 100 degrees C
+Answer: B
+
+26. Which enzyme works in an acidic medium of pH 1.5 to 2.0 in the stomach?
+A. Trypsin
+B. Pepsin
+C. Amylase
+D. Protease
+Answer: B
+
+27. The loss of the globular structure of an enzyme due to high temperature is called:
+A. denaturation
+B. saturation
+C. inhibition
+D. catalysis
+Answer: A
+
+28. At high substrate concentration, the state in which all active sites of the enzymes are occupied is called:
+A. denaturation
+B. competitive inhibition
+C. optimum pH
+D. saturation of active sites
+Answer: D
+
+29. Which of the following are examples of competitive inhibitors?
+A. Heavy metals like mercury
+B. Drugs used in cancer therapy
+C. Antibiotics
+D. Vitamins
+Answer: C
+
+30. A non-competitive inhibitor attaches to:
+A. the active site of the enzyme
+B. the substrate
+C. the product
+D. a location of the enzyme other than the active site
+Answer: D
+

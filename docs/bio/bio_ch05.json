@@ -1,0 +1,366 @@
+{
+ "chapter": 5,
+ "title": "Tissues, Organs and Organ Systems",
+ "questions": [
+  {
+   "q": "Which of the following demonstrates the levels of organization of the body, from simplest to most complex?",
+   "o": [
+    "Organelle → Cell → Tissue → Organ → Organ system",
+    "Cell → Organ → Tissue → Organelle → Organ system",
+    "Tissue → Cell → Organelle → Organ → Organ system",
+    "Organ system → Tissue → Cell → Organelle → Organ"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 2",
+   "why": "Organelles make cells, cells make tissues, tissues make organs and organs make organ systems."
+  },
+  {
+   "q": "The epithelial tissue in the stomach wall is responsible for producing:",
+   "o": [
+    "Mucus",
+    "Pepsinogen",
+    "All of these",
+    "Hydrochloric acid"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 4",
+   "why": "It secretes mucus and gastric juice containing pepsinogen and HCl."
+  },
+  {
+   "q": "In the wall of stomach, which tissue also contains blood vessels and nerves?",
+   "o": [
+    "Inner connective",
+    "Epithelial",
+    "Muscle",
+    "Outer connective"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 5",
+   "why": "Connective tissue beneath the epithelium contains blood vessels, nerves and lymphatics."
+  },
+  {
+   "q": "In a leaf, which tissue is responsible for photosynthesis?",
+   "o": [
+    "Xylem",
+    "Epidermis",
+    "Phloem",
+    "Mesophyll"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 6",
+   "why": "Mesophyll cells are rich in chloroplasts."
+  },
+  {
+   "q": "Which of these is a function of the human skeletal system?",
+   "o": [
+    "Removing carbon dioxide from blood",
+    "Filtering blood to remove waste products",
+    "Storing minerals and producing blood cells",
+    "Breaking down food for energy"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 8",
+   "why": "The skeletal system also gives structure, support and protection."
+  },
+  {
+   "q": "Which structures are responsible for the transport of food in plant body?",
+   "o": [
+    "Xylem tissue",
+    "Palisade mesophyll",
+    "Spongy mesophyll",
+    "Phloem tissue"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 9",
+   "why": "Phloem transports the products of photosynthesis."
+  },
+  {
+   "q": "In a plant, which of the following is the primary function of the flower?",
+   "o": [
+    "Transporting water and minerals",
+    "Supporting leaf growth",
+    "Regulating gas exchange",
+    "Facilitating reproduction through pollination"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 10",
+   "why": "The flower is the reproductive part of a plant."
+  },
+  {
+   "q": "The levels of organization in multicellular organisms begin with the simplest and smallest level, the:",
+   "o": [
+    "molecule",
+    "atom",
+    "organelle",
+    "cell"
+   ],
+   "a": 1,
+   "src": "5.1 (p. 79)",
+   "why": "The organism is the largest and most complex level."
+  },
+  {
+   "q": "Mitochondria are responsible for:",
+   "o": [
+    "protein synthesis",
+    "cellular respiration",
+    "photosynthesis",
+    "digestion of proteins"
+   ],
+   "a": 1,
+   "src": "5.1 Organelle (p. 80)",
+   "why": "Ribosomes are specialized for protein synthesis."
+  },
+  {
+   "q": "A group of similar cells that work together to perform one or more specific functions is called a:",
+   "o": [
+    "organ",
+    "organelle",
+    "tissue",
+    "organ system"
+   ],
+   "a": 2,
+   "src": "5.1 Tissue (p. 80)",
+   "why": "Epithelial and muscle tissues are examples in animals."
+  },
+  {
+   "q": "Which of the following is an example of a plant tissue?",
+   "o": [
+    "Epithelial tissue",
+    "Vascular tissue",
+    "Muscle tissue",
+    "Nervous tissue"
+   ],
+   "a": 1,
+   "src": "5.1 Tissue (p. 80)",
+   "why": "Xylem and phloem form the vascular tissue."
+  },
+  {
+   "q": "A structure made up of related tissues working together to perform specific functions is called a(n):",
+   "o": [
+    "organelle",
+    "organ",
+    "organ system",
+    "organism"
+   ],
+   "a": 1,
+   "src": "5.1 Organ (p. 80)",
+   "why": "Heart and lungs are examples in animals."
+  },
+  {
+   "q": "In plants, which organ absorbs water and nutrients from the soil?",
+   "o": [
+    "Leaves",
+    "Flowers",
+    "Stems",
+    "Roots"
+   ],
+   "a": 3,
+   "src": "5.1 Organ (p. 80)",
+   "why": "Leaves conduct photosynthesis."
+  },
+  {
+   "q": "Which of the following is an example of an organ system in plants?",
+   "o": [
+    "Digestive system",
+    "Circulatory system",
+    "Skeletal system",
+    "Root system"
+   ],
+   "a": 3,
+   "src": "5.1 Organ System (p. 81)",
+   "why": "Plants have the root system and the shoot system."
+  },
+  {
+   "q": "Transpiration in leaves is the loss of water vapour through small pores called:",
+   "o": [
+    "xylem vessels",
+    "veins",
+    "stomata",
+    "cuticles"
+   ],
+   "a": 2,
+   "src": "5.2 Leaves (p. 83)",
+   "why": "Leaves are the primary sites of photosynthesis and transpiration."
+  },
+  {
+   "q": "The outermost layer of a leaf is made of:",
+   "o": [
+    "mesophyll tissue",
+    "epidermal tissue",
+    "vascular tissue",
+    "connective tissue"
+   ],
+   "a": 1,
+   "src": "5.2 Leaf as an Organ (p. 83)",
+   "why": "The upper epidermis is usually covered by waxy cuticle that reduces water loss."
+  },
+  {
+   "q": "The two guard cells surround a tiny pore called the:",
+   "o": [
+    "midrib",
+    "vein",
+    "cuticle",
+    "stoma"
+   ],
+   "a": 3,
+   "src": "5.2 Leaf as an Organ (p. 83)",
+   "why": "Stomata control gas exchange and the loss of water vapours."
+  },
+  {
+   "q": "Mesophyll tissue is present between the:",
+   "o": [
+    "upper and lower epidermis",
+    "xylem and phloem",
+    "cuticle and upper epidermis",
+    "veins and midrib"
+   ],
+   "a": 0,
+   "src": "5.2 Leaf as an Organ (p. 83)",
+   "why": "It is the site of photosynthesis."
+  },
+  {
+   "q": "In a leaf, the palisade mesophyll consists of:",
+   "o": [
+    "tightly packed elongated cells",
+    "loosely arranged cells with air spaces",
+    "guard cells",
+    "xylem and phloem vessels"
+   ],
+   "a": 0,
+   "src": "5.2 Leaf as an Organ (p. 83)",
+   "why": "It is located just beneath the upper epidermis."
+  },
+  {
+   "q": "The air spaces in spongy mesophyll facilitate:",
+   "o": [
+    "transport of sugars",
+    "absorption of water",
+    "diffusion of gases throughout the leaf",
+    "reduction of water loss"
+   ],
+   "a": 2,
+   "src": "5.2 Leaf as an Organ (p. 83)",
+   "why": "Spongy mesophyll is composed of loosely arranged cells."
+  },
+  {
+   "q": "Vascular tissue of a leaf is called a complex tissue because it consists of:",
+   "o": [
+    "palisade and spongy mesophyll",
+    "epidermis and cuticle",
+    "xylem and phloem",
+    "guard cells and stomata"
+   ],
+   "a": 2,
+   "src": "5.2 Leaf as an Organ (p. 83)",
+   "why": "It is located in the midrib and veins of the leaf."
+  },
+  {
+   "q": "The shoot system of a plant includes:",
+   "o": [
+    "stems, branches, leaves and flowers",
+    "roots only",
+    "roots and stems",
+    "only leaves and fruits"
+   ],
+   "a": 0,
+   "src": "5.2 Organ Systems in Plants (p. 84)",
+   "why": "The root system anchors the plant and absorbs water and salts."
+  },
+  {
+   "q": "Which organ produces bile, filters blood and stores glucose?",
+   "o": [
+    "Kidney",
+    "Pancreas",
+    "Stomach",
+    "Liver"
+   ],
+   "a": 3,
+   "src": "5.3 Organs in Human Body (p. 85)",
+   "why": "The liver performs many vital functions."
+  },
+  {
+   "q": "The pancreas produces digestive enzymes and hormones such as:",
+   "o": [
+    "pepsin and bile",
+    "insulin and glucagon",
+    "mucus and urine",
+    "oxygen and carbon dioxide"
+   ],
+   "a": 1,
+   "src": "5.3 Organs in Human Body (p. 85)",
+   "why": "These hormones regulate blood glucose."
+  },
+  {
+   "q": "Which tissue of the stomach contains blood vessels, nerves and lymphatics?",
+   "o": [
+    "Connective tissue",
+    "Epithelial tissue",
+    "Muscle tissue",
+    "Vascular tissue"
+   ],
+   "a": 0,
+   "src": "5.3 Stomach as an Organ (p. 86)",
+   "why": "It lies beneath the epithelial tissue and provides structural support."
+  },
+  {
+   "q": "The skeletal system consists of:",
+   "o": [
+    "brain, spinal cord and nerves",
+    "bones, cartilages and tendons",
+    "heart, blood vessels and blood",
+    "lungs, trachea and bronchi"
+   ],
+   "a": 1,
+   "src": "5.3 Organ Systems in Human Body (p. 86)",
+   "why": "It provides structure, support and protection to the body."
+  },
+  {
+   "q": "The ability of an organism to maintain a stable internal environment of the body is called:",
+   "o": [
+    "metabolism",
+    "homeostasis",
+    "transpiration",
+    "emergent property"
+   ],
+   "a": 1,
+   "src": "5.4 (pp. 87-88)",
+   "why": "Examples include regulating temperature, blood pressure, blood sugar and pH."
+  },
+  {
+   "q": "When we do hard work, the temperature regulating centre in the brain sends message to sweat glands, resulting in:",
+   "o": [
+    "sweating that brings body temperature back to normal",
+    "shivering that generates heat",
+    "increased blood glucose",
+    "slower breathing"
+   ],
+   "a": 0,
+   "src": "5.4 Importance of Homeostasis (p. 88)",
+   "why": "Evaporation of sweat removes heat from the body."
+  },
+  {
+   "q": "When the body temperature falls, the temperature regulatory centre sends message to muscles and causes:",
+   "o": [
+    "shivering",
+    "sweating",
+    "release of insulin",
+    "faster breathing"
+   ],
+   "a": 0,
+   "src": "5.4 Importance of Homeostasis (p. 88)",
+   "why": "Shivering generates heat."
+  },
+  {
+   "q": "After drinking juice, blood glucose level rises and the pancreas releases a hormone that lowers it. This hormone is:",
+   "o": [
+    "glucagon",
+    "pepsinogen",
+    "insulin",
+    "bile"
+   ],
+   "a": 2,
+   "src": "5.4 Importance of Homeostasis (p. 89)",
+   "why": "Insulin lowers the blood glucose level to normal."
+  }
+ ]
+}

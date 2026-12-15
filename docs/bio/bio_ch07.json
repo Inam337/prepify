@@ -1,0 +1,366 @@
+{
+ "chapter": 7,
+ "title": "Enzymes",
+ "questions": [
+  {
+   "q": "Which best defines an enzyme?",
+   "o": [
+    "A chemical that breaks down food",
+    "A protein that speeds up reactions",
+    "A hormone that regulates metabolism",
+    "A molecule that stores energy"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 2",
+   "why": "Enzymes are proteins that catalyse biochemical reactions."
+  },
+  {
+   "q": "What can happen if an enzyme is exposed to a temperature higher than its optimal temperature?",
+   "o": [
+    "Enzyme activity rate will increase",
+    "Enzyme will speed up the reaction and remain stable",
+    "Enzyme's shape will change, potentially reducing its activity",
+    "Enzyme will become a substrate itself"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 3",
+   "why": "Excess heat breaks bonds in the enzyme and causes denaturation."
+  },
+  {
+   "q": "Prosthetic groups are:",
+   "o": [
+    "required by all enzymes",
+    "proteins in nature",
+    "loosely attached with enzymes",
+    "tightly bound to enzyme"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 5",
+   "why": "Prosthetic groups are organic cofactors that bind tightly to enzymes."
+  },
+  {
+   "q": "How does increasing temperature affect enzyme activity?",
+   "o": [
+    "Always decreases activity",
+    "Increases activity to a point",
+    "Makes enzymes non-functional",
+    "No effect on enzyme"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 6",
+   "why": "Activity rises up to the optimum temperature, then falls."
+  },
+  {
+   "q": "How does a competitive inhibitor affect enzyme action?",
+   "o": [
+    "Attaches with the substrate",
+    "Changes enzyme shape",
+    "Blocks the cofactors",
+    "Attaches and blocks the active site"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 7",
+   "why": "It resembles the substrate and competes for the active site."
+  },
+  {
+   "q": "An enzyme works best at a pH of 7.4. It is placed in an acidic solution with a pH of 4.0. How will this affect the enzyme?",
+   "o": [
+    "The enzyme will catalyse reactions faster due to increased H ions",
+    "The active site will be modified, reducing substrate binding",
+    "The enzyme will gain additional active sites",
+    "The substrate will become inactive in an acidic environment"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 8",
+   "why": "pH change alters ionization of amino acids at the active site."
+  },
+  {
+   "q": "What is TRUE according to the induced fit model of enzyme action?",
+   "o": [
+    "Enzyme's active site changes shape to bind the substrate",
+    "Substrate changes shape to bind active site",
+    "No shape changes occur in active site or substrate",
+    "Substrate attaches the enzyme at a site other than active site"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 9",
+   "why": "The active site is reshaped when the substrate interacts with it."
+  },
+  {
+   "q": "What is TRUE about the optimum pH values of pepsin and trypsin?",
+   "o": [
+    "Both work at high pH",
+    "Both work at low pH",
+    "Pepsin works at low pH while trypsin works at high pH",
+    "Pepsin works at high pH while trypsin works at low pH"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 10",
+   "why": "Pepsin works in the acidic stomach, trypsin in the alkaline small intestine."
+  },
+  {
+   "q": "The sum of all chemical reactions that occur within an organism to sustain life is called:",
+   "o": [
+    "catalysis",
+    "metabolism",
+    "digestion",
+    "respiration"
+   ],
+   "a": 1,
+   "src": "7.1 (p. 109)",
+   "why": "Metabolism has two sub-sets: catabolism and anabolism."
+  },
+  {
+   "q": "The breakdown of complex molecules into simpler ones, releasing energy, is called:",
+   "o": [
+    "anabolism",
+    "photosynthesis",
+    "protein synthesis",
+    "catabolism"
+   ],
+   "a": 3,
+   "src": "7.1 (p. 109)",
+   "why": "Cellular respiration is an example."
+  },
+  {
+   "q": "Which of the following is an example of anabolism?",
+   "o": [
+    "Cellular respiration",
+    "Lipolysis",
+    "Photosynthesis",
+    "Breakdown of glucose to CO2 and H2O"
+   ],
+   "a": 2,
+   "src": "7.1 (p. 110)",
+   "why": "Anabolism builds complex molecules from simpler ones and consumes energy."
+  },
+  {
+   "q": "In lipolysis, lipid (fat) is broken down into:",
+   "o": [
+    "amino acids and glucose",
+    "CO2 and H2O",
+    "fatty acids and glycerol",
+    "glucose and oxygen"
+   ],
+   "a": 2,
+   "src": "7.1 (pp. 109-110)",
+   "why": "Lipolysis is an example of catabolism."
+  },
+  {
+   "q": "Which birds have one of the highest metabolic rates of any animal and need to eat constantly?",
+   "o": [
+    "Hummingbirds",
+    "Sparrows",
+    "Eagles",
+    "Penguins"
+   ],
+   "a": 0,
+   "src": "7.1 (p. 109)",
+   "why": "They must keep up their energy levels."
+  },
+  {
+   "q": "Enzymes are biological catalysts that speed up chemical reactions:",
+   "o": [
+    "without being consumed in the process",
+    "by being used up in the reaction",
+    "only outside living organisms",
+    "by acting as substrates"
+   ],
+   "a": 0,
+   "src": "7.2 (p. 110)",
+   "why": "Most enzymes can speed up reactions millions of times."
+  },
+  {
+   "q": "Typically, an enzyme contains about how many amino acids?",
+   "o": [
+    "2 to 10",
+    "100 to 1,000",
+    "10 to 50",
+    "10,000 to 100,000"
+   ],
+   "a": 1,
+   "src": "7.2 Characteristics (p. 110)",
+   "why": "Enzymes are predominantly proteins."
+  },
+  {
+   "q": "An RNA molecule that acts as an enzyme is called a:",
+   "o": [
+    "coenzyme",
+    "zymogen",
+    "ribozyme",
+    "holoenzyme"
+   ],
+   "a": 2,
+   "src": "7.2 Characteristics (p. 110)",
+   "why": "Ribozymes are primarily found in ribosomes."
+  },
+  {
+   "q": "Which enzyme specifically catalyses the breakdown of starch into simple sugars?",
+   "o": [
+    "Amylase",
+    "Pepsin",
+    "Trypsin",
+    "Protease"
+   ],
+   "a": 0,
+   "src": "7.2 Specificity (p. 111)",
+   "why": "It shows enzymes are specific to the nature of the substrate."
+  },
+  {
+   "q": "Enzymes secreted by the cells of stomach walls into the stomach cavity for digestion of food are:",
+   "o": [
+    "intracellular enzymes",
+    "coenzymes",
+    "prosthetic groups",
+    "extracellular enzymes"
+   ],
+   "a": 3,
+   "src": "7.2 (p. 111)",
+   "why": "Extracellular enzymes are secreted outside the cells."
+  },
+  {
+   "q": "Which of the following are inorganic cofactors?",
+   "o": [
+    "Iron and magnesium ions",
+    "Biotin and haem group",
+    "NAD and NADP",
+    "Vitamins and nucleotides"
+   ],
+   "a": 0,
+   "src": "7.2 Cofactors (p. 111)",
+   "why": "Inorganic cofactors include metal ions."
+  },
+  {
+   "q": "Which of the following is an example of a coenzyme?",
+   "o": [
+    "NAD",
+    "Iron ion",
+    "Magnesium ion",
+    "Amylase"
+   ],
+   "a": 0,
+   "src": "7.2 Cofactors (p. 111)",
+   "why": "Coenzymes loosely bind to the enzyme and may be released during the reaction."
+  },
+  {
+   "q": "Which enzymes are used in a biological detergent for removal of protein stains from clothes?",
+   "o": [
+    "Amylase",
+    "Lipase",
+    "Pepsin",
+    "Protease"
+   ],
+   "a": 3,
+   "src": "7.2 Industries (p. 112)",
+   "why": "Amylase is used in dish washing to remove starch residues."
+  },
+  {
+   "q": "The pockets or clefts on an enzyme surface that are directly involved in catalysis are called:",
+   "o": [
+    "cofactors",
+    "active sites",
+    "substrates",
+    "inhibitors"
+   ],
+   "a": 1,
+   "src": "7.3 (p. 112)",
+   "why": "They bind specifically to the substrate."
+  },
+  {
+   "q": "The lock and key model of enzyme action was proposed in 1894 by:",
+   "o": [
+    "Emil Fischer",
+    "Daniel Koshland",
+    "Robert Hooke",
+    "Walther Flemming"
+   ],
+   "a": 0,
+   "src": "7.3 (p. 112)",
+   "why": "He was a German chemist."
+  },
+  {
+   "q": "Who proposed the induced fit model of enzyme action in 1958?",
+   "o": [
+    "Emil Fischer",
+    "Oscar Hertwig",
+    "Daniel Koshland",
+    "Robert Brown"
+   ],
+   "a": 2,
+   "src": "7.3 (p. 113)",
+   "why": "He was an American biologist."
+  },
+  {
+   "q": "The optimum temperature for most human enzymes is:",
+   "o": [
+    "25 degrees C",
+    "37 degrees C",
+    "50 degrees C",
+    "100 degrees C"
+   ],
+   "a": 1,
+   "src": "7.4 Temperature (p. 113)",
+   "why": "Fig. 7.5 shows the peak rate at 37 degrees C."
+  },
+  {
+   "q": "Which enzyme works in an acidic medium of pH 1.5 to 2.0 in the stomach?",
+   "o": [
+    "Trypsin",
+    "Pepsin",
+    "Amylase",
+    "Protease"
+   ],
+   "a": 1,
+   "src": "7.4 pH (p. 114)",
+   "why": "Trypsin works in the small intestine at pH 7 to 8."
+  },
+  {
+   "q": "The loss of the globular structure of an enzyme due to high temperature is called:",
+   "o": [
+    "denaturation",
+    "saturation",
+    "inhibition",
+    "catalysis"
+   ],
+   "a": 0,
+   "src": "7.4 Temperature (pp. 113-114)",
+   "why": "It results in a rapid decrease in the rate of enzyme action."
+  },
+  {
+   "q": "At high substrate concentration, the state in which all active sites of the enzymes are occupied is called:",
+   "o": [
+    "denaturation",
+    "competitive inhibition",
+    "optimum pH",
+    "saturation of active sites"
+   ],
+   "a": 3,
+   "src": "7.4 Substrate Concentration (p. 114)",
+   "why": "After this point the reaction rate does not increase."
+  },
+  {
+   "q": "Which of the following are examples of competitive inhibitors?",
+   "o": [
+    "Heavy metals like mercury",
+    "Drugs used in cancer therapy",
+    "Antibiotics",
+    "Vitamins"
+   ],
+   "a": 2,
+   "src": "7.5 (p. 115)",
+   "why": "Antibiotic molecules compete with substrates of bacterial enzymes."
+  },
+  {
+   "q": "A non-competitive inhibitor attaches to:",
+   "o": [
+    "the active site of the enzyme",
+    "the substrate",
+    "the product",
+    "a location of the enzyme other than the active site"
+   ],
+   "a": 3,
+   "src": "7.5 (p. 115)",
+   "why": "This changes the shape of the enzyme and its active site."
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+1. In which phase of cell cycle, maximum growth occurs in cell?
+A. M phase
+B. S phase
+C. G1 phase
+D. G2 phase
+Answer: C
+
+2. In which phase of cell cycle, the chromosomes duplicate?
+A. S phase
+B. Mitosis
+C. G1 phase
+D. G2 phase
+Answer: A
+
+3. At which stage of mitosis chromosomes line up in the centre?
+A. Prophase
+B. Anaphase
+C. Telophase
+D. Metaphase
+Answer: D
+
+4. If you observe a cell in which nuclear membrane is reforming around two sets of chromosomes, what stage of cell cycle is this?
+A. Telophase
+B. Anaphase
+C. Prophase
+D. Metaphase
+Answer: A
+
+5. How does the centrosome contribute to mitosis?
+A. Makes mitotic spindle
+B. Initiates DNA replication
+C. Forms the nuclear envelope
+D. Duplicates organelles
+Answer: A
+
+6. Centrosomes make mitotic spindle in:
+A. Plant cells
+B. Prokaryotic cells
+C. All of these
+D. Animal cells
+Answer: D
+
+7. Which event is unique to meiosis but not mitosis?
+A. DNA replication
+B. Crossing over
+C. Chromosome alignment
+D. Nuclear division
+Answer: B
+
+8. Why is meiosis-II necessary after meiosis-I?
+A. To replicate chromosomes
+B. To reduce chromosome number
+C. To separate sister chromatids
+D. To ensure genetic recombination
+Answer: C
+
+9. Interphase lasts for about what percentage of the total time of the cell cycle?
+A. 10%
+B. 25%
+C. 50%
+D. 90%
+Answer: D
+
+10. The two main phases of the cell cycle are:
+A. G1 and G2
+B. prophase and telophase
+C. meiosis I and meiosis II
+D. interphase and the mitosis phase
+Answer: D
+
+11. During which phase does the cell check for any DNA damage that occurred during replication?
+A. G2 phase
+B. G1 phase
+C. S phase
+D. Telophase
+Answer: A
+
+12. During the S phase, the total number of chromosomes in the cell:
+A. is doubled
+B. is halved
+C. remains the same
+D. becomes zero
+Answer: C
+
+13. Division in prokaryotes that is different from mitosis is called:
+A. meiosis
+B. budding
+C. binary fission
+D. regeneration
+Answer: C
+
+14. The events of mitosis were discovered in the 1880s by:
+A. Oscar Hertwig
+B. Robert Hooke
+C. Robert Brown
+D. Walther Flemming
+Answer: D
+
+15. Karyokinesis means the division of the:
+A. cytoplasm
+B. nucleus
+C. cell wall
+D. organelles
+Answer: B
+
+16. During which phase of mitosis do the nuclear envelope and nucleolus break down?
+A. Metaphase
+B. Prophase
+C. Anaphase
+D. Telophase
+Answer: B
+
+17. In plant cells, the mitotic spindle is formed by:
+A. centrosomes
+B. the Golgi apparatus
+C. the cell plate
+D. aggregation of spindle fibres present in the cytoplasm
+Answer: D
+
+18. In metaphase, the chromosomes attached with spindle fibres arrange themselves along the equator to form the:
+A. cell plate
+B. phragmoplast
+C. metaphase plate
+D. cleavage furrow
+Answer: C
+
+19. At the end of telophase, both sets of chromosomes:
+A. unfold back into chromatin
+B. condense into thicker chromosomes
+C. separate into single chromatids
+D. line up at the equator
+Answer: A
+
+20. During which phase do the sister chromatids separate and move towards the poles?
+A. Anaphase
+B. Prophase
+C. Metaphase
+D. Telophase
+Answer: A
+
+21. In animal cells, cytokinesis occurs by a furrow containing a ring of:
+A. microtubules
+B. cell plate vesicles
+C. chromatids
+D. microfilaments
+Answer: D
+
+22. In plant cells, Golgi vesicles fuse in the middle to form a plate called:
+A. cleavage furrow
+B. phragmoplast
+C. metaphase plate
+D. mitotic spindle
+Answer: B
+
+23. Hydra reproduces asexually by:
+A. binary fission
+B. budding
+C. meiosis
+D. spore formation
+Answer: B
+
+24. The spreading of cancer cells to other tissues is called:
+A. regeneration
+B. non-disjunction
+C. metastasis
+D. synapsis
+Answer: C
+
+25. In meiosis, a diploid parent cell divides to produce:
+A. two diploid daughter cells
+B. four haploid daughter cells
+C. two haploid daughter cells
+D. four diploid daughter cells
+Answer: B
+
+26. Meiosis was discovered in 1876 by the German biologist:
+A. Walther Flemming
+B. Oscar Hertwig
+C. Carl Woese
+D. Robert Brown
+Answer: B
+
+27. Each pair of homologous chromosomes during synapsis is called a:
+A. tetrad
+B. chiasma
+C. centromere
+D. chromatin
+Answer: A
+
+28. The X-shaped structures formed where non-sister chromatids are zipped together are called:
+A. tetrads
+B. chiasmata
+C. kinetochores
+D. centrosomes
+Answer: B
+
+29. In flowering plants, the daughter cells produced by meiosis are called:
+A. spores
+B. gametes
+C. zygotes
+D. buds
+Answer: A
+
+30. The failure of chromosomes or sister chromatids to separate properly in meiosis is called:
+A. crossing over
+B. synapsis
+C. non-disjunction
+D. binary fission
+Answer: C
+

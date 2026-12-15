@@ -1,0 +1,366 @@
+{
+ "chapter": 4,
+ "title": "Cell Cycle",
+ "questions": [
+  {
+   "q": "In which phase of cell cycle, maximum growth occurs in cell?",
+   "o": [
+    "M phase",
+    "S phase",
+    "G1 phase",
+    "G2 phase"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 1",
+   "why": "G1 is also called the growth phase."
+  },
+  {
+   "q": "In which phase of cell cycle, the chromosomes duplicate?",
+   "o": [
+    "S phase",
+    "Mitosis",
+    "G1 phase",
+    "G2 phase"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 2",
+   "why": "DNA of each chromosome is replicated in the S (synthesis) phase."
+  },
+  {
+   "q": "At which stage of mitosis chromosomes line up in the centre?",
+   "o": [
+    "Prophase",
+    "Anaphase",
+    "Telophase",
+    "Metaphase"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 4",
+   "why": "Chromosomes arrange along the equator forming the metaphase plate."
+  },
+  {
+   "q": "If you observe a cell in which nuclear membrane is reforming around two sets of chromosomes, what stage of cell cycle is this?",
+   "o": [
+    "Telophase",
+    "Anaphase",
+    "Prophase",
+    "Metaphase"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 5",
+   "why": "In telophase a new nuclear envelope forms around each set of chromosomes."
+  },
+  {
+   "q": "How does the centrosome contribute to mitosis?",
+   "o": [
+    "Makes mitotic spindle",
+    "Initiates DNA replication",
+    "Forms the nuclear envelope",
+    "Duplicates organelles"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 6",
+   "why": "Centrosomes migrate to opposite sides and make spindle fibres."
+  },
+  {
+   "q": "Centrosomes make mitotic spindle in:",
+   "o": [
+    "Plant cells",
+    "Prokaryotic cells",
+    "All of these",
+    "Animal cells"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 7",
+   "why": "In plant cells there is no centrosome."
+  },
+  {
+   "q": "Which event is unique to meiosis but not mitosis?",
+   "o": [
+    "DNA replication",
+    "Crossing over",
+    "Chromosome alignment",
+    "Nuclear division"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 9",
+   "why": "Crossing over occurs in prophase-I of meiosis."
+  },
+  {
+   "q": "Why is meiosis-II necessary after meiosis-I?",
+   "o": [
+    "To replicate chromosomes",
+    "To reduce chromosome number",
+    "To separate sister chromatids",
+    "To ensure genetic recombination"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 10",
+   "why": "In anaphase-II spindle fibres pull sister chromatids apart."
+  },
+  {
+   "q": "Interphase lasts for about what percentage of the total time of the cell cycle?",
+   "o": [
+    "10%",
+    "25%",
+    "50%",
+    "90%"
+   ],
+   "a": 3,
+   "src": "4.1 Interphase (p. 63)",
+   "why": "The cell performs its life functions and prepares for division."
+  },
+  {
+   "q": "The two main phases of the cell cycle are:",
+   "o": [
+    "G1 and G2",
+    "prophase and telophase",
+    "meiosis I and meiosis II",
+    "interphase and the mitosis phase"
+   ],
+   "a": 3,
+   "src": "4.1 (p. 63)",
+   "why": "Interphase has G1, S and G2."
+  },
+  {
+   "q": "During which phase does the cell check for any DNA damage that occurred during replication?",
+   "o": [
+    "G2 phase",
+    "G1 phase",
+    "S phase",
+    "Telophase"
+   ],
+   "a": 0,
+   "src": "4.1 (p. 64)",
+   "why": "In G2 the cell makes necessary repairs and reorganizes its contents."
+  },
+  {
+   "q": "During the S phase, the total number of chromosomes in the cell:",
+   "o": [
+    "is doubled",
+    "is halved",
+    "remains the same",
+    "becomes zero"
+   ],
+   "a": 2,
+   "src": "4.1 (p. 64)",
+   "why": "Each chromosome only consists of two sister chromatids after replication."
+  },
+  {
+   "q": "Division in prokaryotes that is different from mitosis is called:",
+   "o": [
+    "meiosis",
+    "budding",
+    "binary fission",
+    "regeneration"
+   ],
+   "a": 2,
+   "src": "4.2 (p. 65)",
+   "why": "Prokaryotes divide to make identical cells by binary fission."
+  },
+  {
+   "q": "The events of mitosis were discovered in the 1880s by:",
+   "o": [
+    "Oscar Hertwig",
+    "Robert Hooke",
+    "Robert Brown",
+    "Walther Flemming"
+   ],
+   "a": 3,
+   "src": "4.2 (p. 65)",
+   "why": "He was a German biologist."
+  },
+  {
+   "q": "Karyokinesis means the division of the:",
+   "o": [
+    "cytoplasm",
+    "nucleus",
+    "cell wall",
+    "organelles"
+   ],
+   "a": 1,
+   "src": "4.2 (p. 65)",
+   "why": "Cytokinesis is the division of cytoplasm."
+  },
+  {
+   "q": "During which phase of mitosis do the nuclear envelope and nucleolus break down?",
+   "o": [
+    "Metaphase",
+    "Prophase",
+    "Anaphase",
+    "Telophase"
+   ],
+   "a": 1,
+   "src": "4.2 Prophase (p. 66)",
+   "why": "Chromatin also condenses into visible chromosomes."
+  },
+  {
+   "q": "In plant cells, the mitotic spindle is formed by:",
+   "o": [
+    "centrosomes",
+    "the Golgi apparatus",
+    "the cell plate",
+    "aggregation of spindle fibres present in the cytoplasm"
+   ],
+   "a": 3,
+   "src": "4.2 Prophase (p. 66)",
+   "why": "Plant cells have no centrosome."
+  },
+  {
+   "q": "In metaphase, the chromosomes attached with spindle fibres arrange themselves along the equator to form the:",
+   "o": [
+    "cell plate",
+    "phragmoplast",
+    "metaphase plate",
+    "cleavage furrow"
+   ],
+   "a": 2,
+   "src": "4.2 Metaphase (p. 66)",
+   "why": "Spindle fibres attach at the kinetochore of the centromere."
+  },
+  {
+   "q": "At the end of telophase, both sets of chromosomes:",
+   "o": [
+    "unfold back into chromatin",
+    "condense into thicker chromosomes",
+    "separate into single chromatids",
+    "line up at the equator"
+   ],
+   "a": 0,
+   "src": "4.2 Telophase (p. 67)",
+   "why": "A new nuclear envelope forms and the nucleolus reforms."
+  },
+  {
+   "q": "During which phase do the sister chromatids separate and move towards the poles?",
+   "o": [
+    "Anaphase",
+    "Prophase",
+    "Metaphase",
+    "Telophase"
+   ],
+   "a": 0,
+   "src": "4.2 Anaphase (p. 67)",
+   "why": "Spindle fibres pull the sister chromatids apart."
+  },
+  {
+   "q": "In animal cells, cytokinesis occurs by a furrow containing a ring of:",
+   "o": [
+    "microtubules",
+    "cell plate vesicles",
+    "chromatids",
+    "microfilaments"
+   ],
+   "a": 3,
+   "src": "4.2 Cytokinesis (p. 67)",
+   "why": "The ring contracts and pinches the parent cell into two."
+  },
+  {
+   "q": "In plant cells, Golgi vesicles fuse in the middle to form a plate called:",
+   "o": [
+    "cleavage furrow",
+    "phragmoplast",
+    "metaphase plate",
+    "mitotic spindle"
+   ],
+   "a": 1,
+   "src": "4.2 Cytokinesis (p. 67)",
+   "why": "The plate grows outward and fuses with the cell membrane."
+  },
+  {
+   "q": "Hydra reproduces asexually by:",
+   "o": [
+    "binary fission",
+    "budding",
+    "meiosis",
+    "spore formation"
+   ],
+   "a": 1,
+   "src": "4.2 Significance (p. 68)",
+   "why": "Mitosis forms a mass of cells called a bud."
+  },
+  {
+   "q": "The spreading of cancer cells to other tissues is called:",
+   "o": [
+    "regeneration",
+    "non-disjunction",
+    "metastasis",
+    "synapsis"
+   ],
+   "a": 2,
+   "src": "4.2 Errors in Mitosis (pp. 68-69)",
+   "why": "Malignant tumours migrate and invade other tissues."
+  },
+  {
+   "q": "In meiosis, a diploid parent cell divides to produce:",
+   "o": [
+    "two diploid daughter cells",
+    "four haploid daughter cells",
+    "two haploid daughter cells",
+    "four diploid daughter cells"
+   ],
+   "a": 1,
+   "src": "4.3 (p. 69)",
+   "why": "Each daughter cell receives half the number of chromosomes."
+  },
+  {
+   "q": "Meiosis was discovered in 1876 by the German biologist:",
+   "o": [
+    "Walther Flemming",
+    "Oscar Hertwig",
+    "Carl Woese",
+    "Robert Brown"
+   ],
+   "a": 1,
+   "src": "4.3 (p. 69)",
+   "why": "Meiosis has two divisions: meiosis-I and meiosis-II."
+  },
+  {
+   "q": "Each pair of homologous chromosomes during synapsis is called a:",
+   "o": [
+    "tetrad",
+    "chiasma",
+    "centromere",
+    "chromatin"
+   ],
+   "a": 0,
+   "src": "4.3 Prophase-I (p. 69)",
+   "why": "A tetrad consists of four chromatids."
+  },
+  {
+   "q": "The X-shaped structures formed where non-sister chromatids are zipped together are called:",
+   "o": [
+    "tetrads",
+    "chiasmata",
+    "kinetochores",
+    "centrosomes"
+   ],
+   "a": 1,
+   "src": "4.3 Prophase-I (p. 69)",
+   "why": "Each chiasma is the site of crossing over."
+  },
+  {
+   "q": "In flowering plants, the daughter cells produced by meiosis are called:",
+   "o": [
+    "spores",
+    "gametes",
+    "zygotes",
+    "buds"
+   ],
+   "a": 0,
+   "src": "4.3 Significance (p. 72)",
+   "why": "Spores grow into a generation that produces gametes by mitosis."
+  },
+  {
+   "q": "The failure of chromosomes or sister chromatids to separate properly in meiosis is called:",
+   "o": [
+    "crossing over",
+    "synapsis",
+    "non-disjunction",
+    "binary fission"
+   ],
+   "a": 2,
+   "src": "4.3 Errors in Meiosis (p. 73)",
+   "why": "Gametes then receive more or fewer chromosomes than normal."
+  }
+ ]
+}

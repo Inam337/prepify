@@ -1,0 +1,366 @@
+{
+ "chapter": 6,
+ "title": "Biomolecules",
+ "questions": [
+  {
+   "q": "How will you differentiate between monosaccharides and polysaccharides?",
+   "o": [
+    "Polysaccharides are sweet in taste",
+    "Monosaccharides are single sugars",
+    "Monosaccharides are present in plant cell wall",
+    "Polysaccharides dissolve easily"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 2",
+   "why": "Monosaccharides are single sugar molecules while polysaccharides are large, insoluble and tasteless."
+  },
+  {
+   "q": "What is true about cellulose?",
+   "o": [
+    "It is sweet in taste",
+    "It provides structural support in plants",
+    "It is digestible by human digestive system",
+    "It is soluble in water"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 3",
+   "why": "Cellulose forms the cell walls of plants."
+  },
+  {
+   "q": "Which of the following proteins is involved in oxygen transport?",
+   "o": [
+    "Haemoglobin",
+    "Insulin",
+    "Collagen",
+    "Keratin"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 4",
+   "why": "Haemoglobin transports oxygen in the blood."
+  },
+  {
+   "q": "Which component of an amino acid determines its unique properties?",
+   "o": [
+    "R group (side group)",
+    "Amino group",
+    "Carboxyl group",
+    "Hydrogen group"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 5",
+   "why": "Different amino acids contain different side groups."
+  },
+  {
+   "q": "Which proteins are involved in defence against pathogens?",
+   "o": [
+    "Myosin",
+    "Fibrinogen",
+    "Haemoglobin",
+    "Antibodies"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 6",
+   "why": "Antibodies are part of the immune system."
+  },
+  {
+   "q": "Which of the following are the units of most lipids?",
+   "o": [
+    "Amino acids",
+    "Nucleotides",
+    "Fatty acids and glycerol",
+    "Simple sugars"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 7",
+   "why": "Lipids are composed of glycerol and fatty acids."
+  },
+  {
+   "q": "Which of the following is NOT a function of proteins?",
+   "o": [
+    "Transport oxygen in the blood",
+    "Help in digesting food",
+    "Fight against pathogens",
+    "Carry genetic information"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 9",
+   "why": "Genetic information is carried by DNA and RNA."
+  },
+  {
+   "q": "Which components make up a nucleotide?",
+   "o": [
+    "Amino acid, sugar, nitrogenous base",
+    "Fatty acid, phosphate, nitrogenous base",
+    "Protein, sugar, nitrogenous base",
+    "Sugar, phosphate, nitrogenous base"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 10",
+   "why": "A nucleotide has a pentose sugar, a nitrogenous base and a phosphate group."
+  },
+  {
+   "q": "Which nitrogenous base is found in RNA but not in DNA?",
+   "o": [
+    "Adenine",
+    "Uracil",
+    "Thymine",
+    "Guanine"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 11",
+   "why": "RNA has uracil in place of thymine."
+  },
+  {
+   "q": "Biomolecules make up what percentage of the dry mass of protoplasm?",
+   "o": [
+    "50%",
+    "75%",
+    "7%",
+    "93%"
+   ],
+   "a": 3,
+   "src": "6.1 (p. 94)",
+   "why": "The remaining 7% is vitamins and inorganic substances."
+  },
+  {
+   "q": "The type of metabolism in which simpler substances are combined to form complex ones is called:",
+   "o": [
+    "catabolism",
+    "anabolism",
+    "transcription",
+    "translation"
+   ],
+   "a": 1,
+   "src": "6.1 (p. 94)",
+   "why": "Energy is used in anabolic reactions."
+  },
+  {
+   "q": "The type of metabolism in which complex molecules are broken down into simpler ones, releasing energy, is called:",
+   "o": [
+    "anabolism",
+    "translation",
+    "catabolism",
+    "transcription"
+   ],
+   "a": 2,
+   "src": "6.1 (p. 94)",
+   "why": "Catabolism releases energy."
+  },
+  {
+   "q": "In carbohydrates the ratio of hydrogen to oxygen is:",
+   "o": [
+    "1:2",
+    "1:1",
+    "2:1",
+    "3:1"
+   ],
+   "a": 2,
+   "src": "6.2 (p. 95)",
+   "why": "This is the same ratio as in water."
+  },
+  {
+   "q": "Sucrose (table sugar) is made of which two monosaccharides?",
+   "o": [
+    "Two glucose molecules",
+    "Glucose and fructose",
+    "Glucose and galactose",
+    "Fructose and ribose"
+   ],
+   "a": 1,
+   "src": "6.2 Disaccharides (p. 96)",
+   "why": "Maltose, in contrast, is made of two glucose molecules."
+  },
+  {
+   "q": "Maltose is a disaccharide made of:",
+   "o": [
+    "two glucose molecules",
+    "glucose and fructose",
+    "glucose and galactose",
+    "two fructose molecules"
+   ],
+   "a": 0,
+   "src": "6.2 Disaccharides (p. 96)",
+   "why": "Both subunits of maltose are glucose."
+  },
+  {
+   "q": "Glycogen, the animal starch, is mainly stored in:",
+   "o": [
+    "skin and bones",
+    "liver and muscles",
+    "kidneys and lungs",
+    "blood and brain"
+   ],
+   "a": 1,
+   "src": "6.2 Polysaccharides (p. 96)",
+   "why": "Glycogen has highly branched glucose chains that are broken down when energy is needed."
+  },
+  {
+   "q": "The cell wall of fungi is made of:",
+   "o": [
+    "chitin",
+    "cellulose",
+    "starch",
+    "glycogen"
+   ],
+   "a": 0,
+   "src": "6.2 Polysaccharides (p. 96)",
+   "why": "Chitin is a modified form of cellulose."
+  },
+  {
+   "q": "Lactose, a disaccharide, is found in:",
+   "o": [
+    "sugar beet",
+    "cereals",
+    "sugar cane",
+    "milk and dairy products"
+   ],
+   "a": 3,
+   "src": "6.2 Sources (p. 97)",
+   "why": "Maltose is found in cereals and sucrose in sugar beet and sugar cane."
+  },
+  {
+   "q": "How many amino acids does the insulin protein contain?",
+   "o": [
+    "574",
+    "20",
+    "170",
+    "51"
+   ],
+   "a": 3,
+   "src": "6.3 (p. 98)",
+   "why": "Haemoglobin has 574 amino acids."
+  },
+  {
+   "q": "The number of essential amino acids, which cannot be synthesized by our body, is:",
+   "o": [
+    "11",
+    "20",
+    "9",
+    "170"
+   ],
+   "a": 2,
+   "src": "6.3 Amino acids (p. 98)",
+   "why": "The 11 non-essential amino acids can be synthesized in our bodies."
+  },
+  {
+   "q": "In the amino acid glycine the side group is:",
+   "o": [
+    "H",
+    "CH3",
+    "COOH",
+    "NH2"
+   ],
+   "a": 0,
+   "src": "6.3 Amino acids (p. 98)",
+   "why": "In alanine the side group is CH3."
+  },
+  {
+   "q": "Fibrin is a protein that:",
+   "o": [
+    "transports oxygen in the blood",
+    "makes blood clot to prevent loss of blood after an injury",
+    "makes up the muscle cells",
+    "catalyses biochemical reactions"
+   ],
+   "a": 1,
+   "src": "6.3 Functions (p. 99)",
+   "why": "Fibrin is a blood clotting protein."
+  },
+  {
+   "q": "A phospholipid molecule consists of:",
+   "o": [
+    "glycerol, two fatty acids and a phosphate group",
+    "glycerol and three fatty acids",
+    "glycerol and one fatty acid",
+    "two glycerols and a phosphate group"
+   ],
+   "a": 0,
+   "src": "6.4 Main Groups (p. 100)",
+   "why": "Phospholipids make the core of all membranes."
+  },
+  {
+   "q": "Lipids help in the absorption of which vitamins in the digestive system?",
+   "o": [
+    "B and C",
+    "A, B and C",
+    "A, D, E and K",
+    "C, D and K only"
+   ],
+   "a": 2,
+   "src": "6.4 Functions (p. 101)",
+   "why": "These are the fat-soluble vitamins."
+  },
+  {
+   "q": "Steroid hormones are derived from which lipid?",
+   "o": [
+    "Glycerol",
+    "Phospholipid",
+    "Cholesterol",
+    "Haemoglobin"
+   ],
+   "a": 2,
+   "src": "6.4 Functions (p. 101)",
+   "why": "Some lipids help in the synthesis of hormones."
+  },
+  {
+   "q": "The double helix model of DNA was proposed in 1953 by:",
+   "o": [
+    "Flemming and Hertwig",
+    "Hooke and Brown",
+    "Woese and Watson",
+    "Watson and Crick"
+   ],
+   "a": 3,
+   "src": "6.5 (p. 102)",
+   "why": "They received the Nobel prize in 1962."
+  },
+  {
+   "q": "In DNA, cytosine forms a pair with guanine through how many hydrogen bonds?",
+   "o": [
+    "Two",
+    "Three",
+    "One",
+    "Four"
+   ],
+   "a": 1,
+   "src": "6.5 (p. 103)",
+   "why": "Adenine and thymine are joined by two hydrogen bonds."
+  },
+  {
+   "q": "The segment of DNA that determines the synthesis of a polypeptide chain is called a:",
+   "o": [
+    "nucleotide",
+    "codon",
+    "gene",
+    "ribosome"
+   ],
+   "a": 2,
+   "src": "6.5 Function of DNA (p. 103)",
+   "why": "Its nucleotide sequence determines the order of amino acids."
+  },
+  {
+   "q": "Which type of RNA transfers specific amino acids to the ribosomes?",
+   "o": [
+    "tRNA",
+    "mRNA",
+    "rRNA",
+    "DNA"
+   ],
+   "a": 0,
+   "src": "6.5 RNA (p. 103)",
+   "why": "This ensures the correct sequence during protein synthesis."
+  },
+  {
+   "q": "The process of making an mRNA copy of the DNA sequence of a gene is called:",
+   "o": [
+    "transcription",
+    "translation",
+    "replication",
+    "metabolism"
+   ],
+   "a": 0,
+   "src": "6.6 (p. 104)",
+   "why": "In translation the ribosome reads the mRNA to form a protein."
+  }
+ ]
+}

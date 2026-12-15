@@ -1,0 +1,366 @@
+{
+ "chapter": 9,
+ "title": "Plant Physiology",
+ "questions": [
+  {
+   "q": "Which of the following plant nutrients is required in large amount?",
+   "o": [
+    "Iron",
+    "Potassium",
+    "Zinc",
+    "Boron"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 1",
+   "why": "Potassium is a macronutrient; iron, zinc and boron are micronutrients."
+  },
+  {
+   "q": "Which element is required by plants for the formation of chlorophyll?",
+   "o": [
+    "Phosphorus",
+    "Calcium",
+    "Magnesium",
+    "Sulphur"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 2",
+   "why": "Magnesium is a component of chlorophyll."
+  },
+  {
+   "q": "The primary function of root hairs is:",
+   "o": [
+    "Transport of nutrients",
+    "Storage of food",
+    "Increase surface area for absorption",
+    "Synthesis of proteins"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 3",
+   "why": "Root hairs have a large surface area for absorbing water and salts."
+  },
+  {
+   "q": "Water moves from the soil into root cells by:",
+   "o": [
+    "Active transport",
+    "Diffusion",
+    "Bulk flow",
+    "Osmosis"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 5",
+   "why": "Water moves by osmosis, a passive transport."
+  },
+  {
+   "q": "The transpiration is regulated by:",
+   "o": [
+    "Guard cells",
+    "Mesophyll",
+    "Xylem",
+    "Phloem"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 6",
+   "why": "Guard cells open and close the stomata."
+  },
+  {
+   "q": "Which ion plays a role in the opening of stomata?",
+   "o": [
+    "Sodium (Na+)",
+    "Calcium (Ca2+)",
+    "Potassium (K+)",
+    "Magnesium (Mg2+)"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 8",
+   "why": "Guard cells take in potassium ions, so water enters them by osmosis."
+  },
+  {
+   "q": "In most plants the food is transported in the form of:",
+   "o": [
+    "Glucose",
+    "Sucrose",
+    "Starch",
+    "Maltose"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 9",
+   "why": "Glucose is converted into sucrose for transport."
+  },
+  {
+   "q": "What is TRUE according to the pressure flow mechanism of food transport?",
+   "o": [
+    "Water is pulled from the sink",
+    "Movement of food in phloem is due to gravity",
+    "Solutes move from low to high concentration",
+    "Water enters the source, creating pressure"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 10",
+   "why": "Water enters the sieve tubes at the source by osmosis and raises fluid pressure."
+  },
+  {
+   "q": "Succulent organs are present in:",
+   "o": [
+    "Hydrophytes",
+    "Mesophytes",
+    "Xerophytes",
+    "Halophytes"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 11",
+   "why": "Xerophytes store water in soft, juicy stems or roots."
+  },
+  {
+   "q": "Which of the following organisms is an autotroph?",
+   "o": [
+    "Fungi",
+    "Algae",
+    "Protozoans",
+    "Animals"
+   ],
+   "a": 1,
+   "src": "Chapter 9 introduction (p. 133)",
+   "why": "All algae and all plants prepare their own food."
+  },
+  {
+   "q": "Which macronutrient is a component of ATP and nucleic acids?",
+   "o": [
+    "Phosphorus",
+    "Potassium",
+    "Calcium",
+    "Sulphur"
+   ],
+   "a": 0,
+   "src": "9.1 (p. 134)",
+   "why": "It is also necessary for seed germination and photosynthesis."
+  },
+  {
+   "q": "Which macronutrient is a structural component of cell walls?",
+   "o": [
+    "Phosphorus",
+    "Sulphur",
+    "Potassium",
+    "Calcium"
+   ],
+   "a": 3,
+   "src": "9.1 (p. 134)",
+   "why": "Calcium also activates enzymes and influences water movement in cells."
+  },
+  {
+   "q": "Which micronutrient is a component of the enzyme that converts nitrates to ammonia?",
+   "o": [
+    "Boron",
+    "Zinc",
+    "Molybdenum",
+    "Chlorine"
+   ],
+   "a": 2,
+   "src": "9.1 (p. 135)",
+   "why": "Listed in the micronutrient table of the book."
+  },
+  {
+   "q": "Which tissue is responsible for the transport of food in plants?",
+   "o": [
+    "Xylem",
+    "Phloem",
+    "Epidermis",
+    "Cortex"
+   ],
+   "a": 1,
+   "src": "9.2 (p. 136)",
+   "why": "Xylem transports water and salts."
+  },
+  {
+   "q": "Xylem and phloem are absent in:",
+   "o": [
+    "mosses and liverworts",
+    "all land plants",
+    "ferns",
+    "conifers"
+   ],
+   "a": 0,
+   "src": "9.2 (p. 136)",
+   "why": "In all land plants except mosses and liverworts, xylem and phloem transport materials."
+  },
+  {
+   "q": "Root hairs are extensions of the cells of the:",
+   "o": [
+    "cortex",
+    "endodermis",
+    "epidermis",
+    "pericycle"
+   ],
+   "a": 2,
+   "src": "9.2 Root hair (p. 137)",
+   "why": "Root hairs are tiny hair-like extensions of epidermal cells."
+  },
+  {
+   "q": "The innermost boundary of the cortex of a root is the:",
+   "o": [
+    "endodermis",
+    "epidermis",
+    "pericycle",
+    "phloem"
+   ],
+   "a": 0,
+   "src": "9.2 (p. 138)",
+   "why": "The endodermis receives water from the cortex."
+  },
+  {
+   "q": "The narrow layer of cells present on the inner side of the endodermis is the:",
+   "o": [
+    "epidermis",
+    "cortex",
+    "root hair",
+    "pericycle"
+   ],
+   "a": 3,
+   "src": "9.2 (p. 138)",
+   "why": "Water from the pericycle moves into the xylem of the root."
+  },
+  {
+   "q": "Most of the transpiration in plants occurs through the:",
+   "o": [
+    "stomata",
+    "lenticels",
+    "cuticle",
+    "root hairs"
+   ],
+   "a": 0,
+   "src": "9.3 (p. 138)",
+   "why": "This is called stomatal transpiration."
+  },
+  {
+   "q": "Which are the only epidermal cells that contain chloroplasts?",
+   "o": [
+    "Root hair cells",
+    "Guard cells",
+    "Mesophyll cells",
+    "Companion cells"
+   ],
+   "a": 1,
+   "src": "9.3 Stomata (p. 139)",
+   "why": "Sausage-shaped guard cells carry out photosynthesis."
+  },
+  {
+   "q": "During the day, guard cells take in potassium ions from surrounding cells by:",
+   "o": [
+    "osmosis",
+    "diffusion",
+    "filtration",
+    "active transport"
+   ],
+   "a": 3,
+   "src": "9.3 Stomata (p. 139)",
+   "why": "This raises the solute concentration of the guard cells."
+  },
+  {
+   "q": "At evening the stoma closes because guard cells:",
+   "o": [
+    "gain turgor as water enters",
+    "lose turgor as water moves out",
+    "take in more potassium ions",
+    "make more glucose"
+   ],
+   "a": 1,
+   "src": "9.3 Stomata (p. 140)",
+   "why": "Their inner sides touch each other and the stoma closes."
+  },
+  {
+   "q": "Wind speeds up transpiration by:",
+   "o": [
+    "closing the stomata",
+    "lowering the temperature of the leaf",
+    "increasing humidity near the leaf",
+    "carrying away humid air around the leaves"
+   ],
+   "a": 3,
+   "src": "9.3 Factors (p. 140)",
+   "why": "More water can then evaporate."
+  },
+  {
+   "q": "In most plants the number of stomata is greater on the:",
+   "o": [
+    "lower leaf surface",
+    "upper leaf surface",
+    "stem only",
+    "roots"
+   ],
+   "a": 0,
+   "src": "9.3 Factors (p. 140)",
+   "why": "So transpiration from the lower surface is greater."
+  },
+  {
+   "q": "The pulling force in leaves, created by transpiration of water from their surfaces, is called:",
+   "o": [
+    "osmotic pressure",
+    "root pressure",
+    "pressure flow",
+    "transpirational pull"
+   ],
+   "a": 3,
+   "src": "9.4 (p. 140)",
+   "why": "Leaves pull water up because roots cannot push it."
+  },
+  {
+   "q": "According to the pressure flow mechanism, dissolved food flows from a:",
+   "o": [
+    "sink to a source",
+    "source to a sink",
+    "xylem to a phloem",
+    "root to a leaf only"
+   ],
+   "a": 1,
+   "src": "9.5 (p. 141)",
+   "why": "Sources are photosynthetic or storage tissues."
+  },
+  {
+   "q": "Which cells provide energy for the active transport of sucrose into the sieve tubes?",
+   "o": [
+    "Companion cells",
+    "Guard cells",
+    "Root hair cells",
+    "Mesophyll cells"
+   ],
+   "a": 0,
+   "src": "9.5 (p. 142)",
+   "why": "Companion cells are present beside the sieve tubes of phloem."
+  },
+  {
+   "q": "In woody stems, gaseous exchange takes place through special pores in the bark called:",
+   "o": [
+    "lenticels",
+    "stomata",
+    "guard cells",
+    "root hairs"
+   ],
+   "a": 0,
+   "src": "9.6 (p. 143)",
+   "why": "Bark otherwise prevents gaseous exchange."
+  },
+  {
+   "q": "Guttation involves the release of water droplets through small pores at the:",
+   "o": [
+    "roots",
+    "tips or edges of leaves",
+    "bark of stems",
+    "surface of flowers"
+   ],
+   "a": 1,
+   "src": "9.7 (p. 145)",
+   "why": "It occurs at night when stomata are closed."
+  },
+  {
+   "q": "Which plant excretes latex as a metabolic waste?",
+   "o": [
+    "Acacia (keekar)",
+    "Coniferous tree",
+    "Rubber plant",
+    "Ladyfinger"
+   ],
+   "a": 2,
+   "src": "9.7 (p. 145)",
+   "why": "Keekar excretes gums, conifers resins and ladyfinger mucilage."
+  }
+ ]
+}

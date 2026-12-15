@@ -1,0 +1,366 @@
+{
+ "chapter": 8,
+ "title": "Bioenergetics",
+ "questions": [
+  {
+   "q": "When we get energy from ATP, which bonds are broken?",
+   "o": [
+    "P-P bonds",
+    "C-H bonds",
+    "C-N bonds",
+    "C-O bonds"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 1",
+   "why": "The bond between two phosphates is a high-energy bond."
+  },
+  {
+   "q": "Light reactions of photosynthesis occur in:",
+   "o": [
+    "Plasma membrane of cell",
+    "Thylakoids of chloroplasts",
+    "Cytoplasm of cell",
+    "Stroma of chloroplasts"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 2",
+   "why": "Light reactions take place on the thylakoid membranes."
+  },
+  {
+   "q": "Which wavelengths of light are absorbed to maximum by chlorophylls?",
+   "o": [
+    "Green and blue",
+    "Green and red",
+    "Only green",
+    "Red and blue"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 4",
+   "why": "Chlorophyll-a absorbs blue and red wavelengths."
+  },
+  {
+   "q": "When yeast ferments glucose, the products are:",
+   "o": [
+    "Alcohol and water",
+    "Lactic acid",
+    "Alcohol and CO2",
+    "CO2 and H2O"
+   ],
+   "a": 2,
+   "src": "Exercise MCQ 5",
+   "why": "Pyruvic acid is broken down into ethyl alcohol and CO2."
+  },
+  {
+   "q": "Where do the dark reactions of photosynthesis occur?",
+   "o": [
+    "Stroma of chloroplast",
+    "Thylakoids of chloroplast",
+    "Outer membrane",
+    "Cytoplasm"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 6",
+   "why": "Dark reactions take place in the stroma."
+  },
+  {
+   "q": "Which molecule donates electrons in the light-dependent reactions of photosynthesis?",
+   "o": [
+    "NADPH",
+    "Water",
+    "Oxygen",
+    "Carbon dioxide"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 7",
+   "why": "Light breaks water; hydrogen atoms give electrons to chlorophyll."
+  },
+  {
+   "q": "Which process in aerobic respiration produces the most ATP?",
+   "o": [
+    "Glycolysis",
+    "Krebs cycle",
+    "Fermentation",
+    "Electron transport chain"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 8",
+   "why": "The electron transport chain yields the largest number of ATP."
+  },
+  {
+   "q": "What is a common byproduct of anaerobic respiration in animal cells?",
+   "o": [
+    "Lactic acid",
+    "Oxygen",
+    "Water",
+    "Carbon dioxide"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 10",
+   "why": "Pyruvic acid is converted into lactic acid in muscles."
+  },
+  {
+   "q": "Bioenergetics is the study of:",
+   "o": [
+    "structure of cell organelles",
+    "energy transformations in living organisms",
+    "digestion of food",
+    "inheritance of traits"
+   ],
+   "a": 1,
+   "src": "Introduction (pp. 119-120)",
+   "why": "It covers processes like respiration and photosynthesis."
+  },
+  {
+   "q": "In oxidation, a molecule:",
+   "o": [
+    "gains electrons",
+    "gains hydrogen only",
+    "loses protons only",
+    "loses electrons"
+   ],
+   "a": 3,
+   "src": "Introduction (p. 119)",
+   "why": "In reduction a molecule gains electrons."
+  },
+  {
+   "q": "The special energy currency used by cells is a nucleotide called:",
+   "o": [
+    "adenosine monophosphate",
+    "adenosine triphosphate",
+    "nicotinamide adenine dinucleotide",
+    "flavin adenine dinucleotide"
+   ],
+   "a": 1,
+   "src": "8.1 (p. 120)",
+   "why": "It is abbreviated as ATP."
+  },
+  {
+   "q": "The three subunits of an ATP molecule are:",
+   "o": [
+    "guanine, ribose and two phosphate groups",
+    "adenine, glucose and three phosphate groups",
+    "adenine, ribose and three phosphate groups",
+    "thymine, deoxyribose and three phosphate groups"
+   ],
+   "a": 2,
+   "src": "8.1 (p. 120)",
+   "why": "Adenine is a nitrogenous base and ribose is a five-carbon sugar."
+  },
+  {
+   "q": "The scientist who proposed in 1941 that ATP is the main energy-transfer molecule was:",
+   "o": [
+    "Melvin Calvin",
+    "Hans Krebs",
+    "Robert Hooke",
+    "Fritz Lipmann"
+   ],
+   "a": 3,
+   "src": "8.1 (p. 120)",
+   "why": "He was a Nobel prize winner."
+  },
+  {
+   "q": "About how much energy is released by breaking one phosphate bond per mole of ATP?",
+   "o": [
+    "3.6 kcal",
+    "36 kcal",
+    "7.3 kcal",
+    "73 kcal"
+   ],
+   "a": 2,
+   "src": "8.1 (p. 121)",
+   "why": "This equals about 7,300 calories."
+  },
+  {
+   "q": "When the outer high-energy bond of ATP breaks, ATP becomes:",
+   "o": [
+    "AMP and two phosphates",
+    "NADP and phosphate",
+    "ADP and inorganic phosphate",
+    "glucose and phosphate"
+   ],
+   "a": 2,
+   "src": "8.1 (p. 121)",
+   "why": "ADP is adenosine diphosphate."
+  },
+  {
+   "q": "Which of these is the by-product of photosynthesis?",
+   "o": [
+    "Carbon dioxide",
+    "Glucose",
+    "ATP",
+    "Oxygen"
+   ],
+   "a": 3,
+   "src": "8.2 (p. 121)",
+   "why": "Glucose is the main product and oxygen the by-product."
+  },
+  {
+   "q": "The two phases of photosynthesis are:",
+   "o": [
+    "glycolysis and Krebs cycle",
+    "aerobic and anaerobic reactions",
+    "light reactions and dark reactions",
+    "oxidation and fermentation"
+   ],
+   "a": 2,
+   "src": "8.2 Mechanism (p. 121)",
+   "why": "Light reactions occur in thylakoids and dark reactions in stroma."
+  },
+  {
+   "q": "Dark reactions of photosynthesis were discovered by:",
+   "o": [
+    "Melvin Calvin",
+    "Hans Krebs",
+    "Fritz Lipmann",
+    "Walther Flemming"
+   ],
+   "a": 0,
+   "src": "8.2 Dark Reactions (p. 123)",
+   "why": "They are also called the Calvin cycle."
+  },
+  {
+   "q": "In dark reactions, CO2 combines with 5-carbon compounds to form an unstable compound of how many carbons?",
+   "o": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ],
+   "a": 2,
+   "src": "8.2 Dark Reactions (p. 123)",
+   "why": "This 6-carbon compound splits into two 3-carbon compounds."
+  },
+  {
+   "q": "The main photosynthetic pigment in the thylakoid membranes is:",
+   "o": [
+    "chlorophyll-b",
+    "carotenoids",
+    "chlorophyll-a",
+    "pyruvic acid"
+   ],
+   "a": 2,
+   "src": "8.2 Role of Chlorophyll (p. 124)",
+   "why": "Others are called accessory pigments."
+  },
+  {
+   "q": "The most common food used by cells to get energy is:",
+   "o": [
+    "fructose",
+    "starch",
+    "protein",
+    "glucose"
+   ],
+   "a": 3,
+   "src": "8.3 (p. 124)",
+   "why": "Cells oxidize glucose in cellular respiration."
+  },
+  {
+   "q": "In aerobic respiration, a molecule of glucose is first broken down into two molecules of:",
+   "o": [
+    "lactic acid",
+    "pyruvic acid",
+    "ethyl alcohol",
+    "acetyl coenzyme-A"
+   ],
+   "a": 1,
+   "src": "8.3 Aerobic respiration (p. 124)",
+   "why": "Glucose (6-C) gives two pyruvic acid (3-C) molecules."
+  },
+  {
+   "q": "Anaerobic respiration is also called:",
+   "o": [
+    "glycolysis",
+    "fermentation",
+    "photosynthesis",
+    "oxidation"
+   ],
+   "a": 1,
+   "src": "8.3 Anaerobic respiration (p. 125)",
+   "why": "It occurs in the absence of oxygen."
+  },
+  {
+   "q": "Lactic acid fermentation occurs in:",
+   "o": [
+    "skeletal muscles of humans and other animals",
+    "yeast cells",
+    "chloroplasts",
+    "plant roots only"
+   ],
+   "a": 0,
+   "src": "8.3 Lactic Acid Fermentation (p. 125)",
+   "why": "Pyruvic acid is converted into lactic acid."
+  },
+  {
+   "q": "Glycolysis takes place in the:",
+   "o": [
+    "cytoplasm",
+    "mitochondrial matrix",
+    "inner membrane of mitochondria",
+    "stroma of chloroplast"
+   ],
+   "a": 0,
+   "src": "8.3 Glycolysis (p. 126)",
+   "why": "Oxygen is not required for glycolysis."
+  },
+  {
+   "q": "Krebs cycle takes place in the:",
+   "o": [
+    "cytoplasm",
+    "matrix of mitochondria",
+    "inner membrane of mitochondria",
+    "thylakoids"
+   ],
+   "a": 1,
+   "src": "8.3 Krebs Cycle (p. 126)",
+   "why": "It occurs when oxygen is available."
+  },
+  {
+   "q": "Glycolysis of one glucose molecule results in two pyruvic acid molecules, two ATPs and two:",
+   "o": [
+    "NADH",
+    "FADH2",
+    "NADPH",
+    "acetyl CoA"
+   ],
+   "a": 0,
+   "src": "8.3 Glycolysis (p. 126)",
+   "why": "Two NADH are formed along with the ATPs."
+  },
+  {
+   "q": "The series of reactions called Krebs cycle was discovered by the British scientist:",
+   "o": [
+    "Melvin Calvin",
+    "Fritz Lipmann",
+    "Robert Brown",
+    "Sir Hans Krebs"
+   ],
+   "a": 3,
+   "src": "8.3 Krebs Cycle (p. 126)",
+   "why": "Krebs cycle takes place in the mitochondrial matrix."
+  },
+  {
+   "q": "Before the Krebs cycle, each pyruvic acid is converted into carbon dioxide, NADH and:",
+   "o": [
+    "lactic acid",
+    "acetyl coenzyme-A",
+    "ethyl alcohol",
+    "FADH2"
+   ],
+   "a": 1,
+   "src": "8.3 Krebs Cycle (p. 126)",
+   "why": "Acetyl coenzyme-A is then completely oxidized to carbon dioxide."
+  },
+  {
+   "q": "In the electron transport chain, electrons and hydrogen ions finally combine with oxygen to form:",
+   "o": [
+    "water",
+    "carbon dioxide",
+    "glucose",
+    "pyruvic acid"
+   ],
+   "a": 0,
+   "src": "8.3 Electron Transport Chain (p. 127)",
+   "why": "NADH and FADH2 change back to NAD and FAD."
+  }
+ ]
+}

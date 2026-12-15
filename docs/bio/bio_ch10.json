@@ -1,0 +1,366 @@
+{
+ "chapter": 10,
+ "title": "Reproduction in Plants",
+ "questions": [
+  {
+   "q": "Which of the following organisms commonly reproduce by binary fission?",
+   "o": [
+    "Yeast",
+    "Rhizopus",
+    "Plants",
+    "Bacteria"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 1",
+   "why": "Binary fission is the usual method of reproduction in bacteria."
+  },
+  {
+   "q": "What is the primary method of reproduction in yeast?",
+   "o": [
+    "Budding",
+    "Binary fission",
+    "Spore formation",
+    "Fragmentation"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 2",
+   "why": "A part of the parent grows out as a bud."
+  },
+  {
+   "q": "Which of the following statements is true about spore formation in fungi?",
+   "o": [
+    "They produce spores during sexual reproduction",
+    "Spores are produced to withstand harsh conditions",
+    "They produce two kinds of spores",
+    "Spores can only grow into new fungi in dry environments"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 3",
+   "why": "Thick-walled spores tolerate unfavourable conditions."
+  },
+  {
+   "q": "Which of the following is an example of vegetative propagation through runners?",
+   "o": [
+    "Strawberry",
+    "Potato",
+    "Onion",
+    "Ginger"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 5",
+   "why": "Strawberry reproduces by using its stolon."
+  },
+  {
+   "q": "Which plant propagates through tubers?",
+   "o": [
+    "Onion",
+    "Ginger",
+    "Garlic",
+    "Potato"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 6",
+   "why": "Potatoes reproduce by tubers."
+  },
+  {
+   "q": "The horizontal aboveground stem, which produces leaves and roots at its nodes, is:",
+   "o": [
+    "bulb",
+    "stolon",
+    "rhizome",
+    "corm"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 7",
+   "why": "A stolon is also called a runner."
+  },
+  {
+   "q": "Which of these does NOT help a plant for vegetative propagation?",
+   "o": [
+    "Flower",
+    "Rhizome",
+    "Corm",
+    "Runner"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 8",
+   "why": "Rhizome, corm and runner are vegetative parts."
+  },
+  {
+   "q": "Which part of the flower is responsible for producing pollen?",
+   "o": [
+    "Stigma",
+    "Anther",
+    "Ovary",
+    "Petal"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 9",
+   "why": "The anther contains pollen sacs."
+  },
+  {
+   "q": "Which structure forms the female gametophyte in flowering plants?",
+   "o": [
+    "Ovule",
+    "Pollen grain",
+    "Anther",
+    "Sepal"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 11",
+   "why": "The embryo sac develops inside the ovule."
+  },
+  {
+   "q": "The male gametophyte in flowering plants is known as:",
+   "o": [
+    "embryo sac",
+    "ovary",
+    "carpel",
+    "pollen grain"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 12",
+   "why": "A pollen grain develops from a microspore."
+  },
+  {
+   "q": "In the life cycle of flowering plants, which structure is triploid (3n)?",
+   "o": [
+    "Egg",
+    "Fusion nucleus",
+    "Sperm",
+    "Endosperm nucleus"
+   ],
+   "a": 3,
+   "src": "Exercise MCQ 13",
+   "why": "A sperm fuses with the diploid fusion nucleus."
+  },
+  {
+   "q": "Embryo sac is formed inside:",
+   "o": [
+    "ovule",
+    "filament",
+    "anther",
+    "style"
+   ],
+   "a": 0,
+   "src": "Exercise MCQ 14",
+   "why": "The ovule acts as megasporangium."
+  },
+  {
+   "q": "Double fertilization involves:",
+   "o": [
+    "fertilization of the egg by two male gametes",
+    "fertilization of the egg and the fusion nucleus by two sperms",
+    "fertilization of two eggs in the same embryo sac by two sperms",
+    "fertilization of the egg and the tube cell by two sperms"
+   ],
+   "a": 1,
+   "src": "Exercise MCQ 15",
+   "why": "One sperm fuses with the egg, the other with the fusion nucleus."
+  },
+  {
+   "q": "The offspring produced by asexual reproduction are:",
+   "o": [
+    "different from each other",
+    "produced by fusion of gametes",
+    "genetically identical to the parent",
+    "always haploid"
+   ],
+   "a": 2,
+   "src": "10.1 (p. 151)",
+   "why": "Asexual reproduction does not involve the fusion of gametes."
+  },
+  {
+   "q": "In binary fission of Amoeba, the nucleus of the parent divides and this is followed by the division of the:",
+   "o": [
+    "cell wall",
+    "cytoplasm",
+    "cell membrane only",
+    "bud"
+   ],
+   "a": 1,
+   "src": "10.1 Binary Fission (p. 152)",
+   "why": "Two daughter amoebae are formed."
+  },
+  {
+   "q": "Most fungi such as Rhizopus produce spores in special sac-like structures called:",
+   "o": [
+    "endospores",
+    "buds",
+    "sporangia",
+    "tubers"
+   ],
+   "a": 2,
+   "src": "10.1 Spore Formation (p. 153)",
+   "why": "The sporangium bursts and spores are released."
+  },
+  {
+   "q": "Endospores are spores produced:",
+   "o": [
+    "inside the sporangium",
+    "inside the bacterial cell",
+    "on the outside of the cell wall",
+    "by fusion of two cells"
+   ],
+   "a": 1,
+   "src": "10.1 Spore Formation (p. 153)",
+   "why": "They form in unfavourable environmental conditions."
+  },
+  {
+   "q": "The new plant formed through a stolon develops at the:",
+   "o": [
+    "eye",
+    "sucker",
+    "node",
+    "corm"
+   ],
+   "a": 2,
+   "src": "10.1 Vegetative Propagation (p. 154)",
+   "why": "Leaves grow upwards and roots grow down at the node."
+  },
+  {
+   "q": "The \"eyes\" of a potato tuber are actually its:",
+   "o": [
+    "buds",
+    "roots",
+    "nodes of a rhizome",
+    "flowers"
+   ],
+   "a": 0,
+   "src": "10.1 Vegetative Propagation (p. 154)",
+   "why": "Eyes can grow into new plants."
+  },
+  {
+   "q": "Which of the following reproduces by bulbs?",
+   "o": [
+    "Potato",
+    "Ginger",
+    "Tulip",
+    "Garlic"
+   ],
+   "a": 2,
+   "src": "10.1 Vegetative Propagation (p. 155)",
+   "why": "Tulips, onions and lilies reproduce by bulbs."
+  },
+  {
+   "q": "Which plant reproduces through suckers?",
+   "o": [
+    "Banana",
+    "Strawberry",
+    "Onion",
+    "Potato"
+   ],
+   "a": 0,
+   "src": "10.1 Suckers (p. 155)",
+   "why": "Banana and raspberry plants form suckers."
+  },
+  {
+   "q": "In Bryophyllum, the buds that grow into new plants are present at the:",
+   "o": [
+    "tip of roots",
+    "base of the stem",
+    "margins of leaves",
+    "nodes of the runner"
+   ],
+   "a": 2,
+   "src": "10.1 Modified Leaves (p. 156)",
+   "why": "When the leaf falls on the ground, the buds grow into new plants."
+  },
+  {
+   "q": "Roses and grapevines are grown from:",
+   "o": [
+    "stem cuttings",
+    "root cuttings",
+    "grafting of roots only",
+    "bulbs"
+   ],
+   "a": 0,
+   "src": "10.2 Cutting (p. 156)",
+   "why": "Sweet potato, on the other hand, is grown from root cuttings."
+  },
+  {
+   "q": "The joining of a bud or small stem of one plant to the roots or stem of a second plant is called:",
+   "o": [
+    "cutting",
+    "budding",
+    "grafting",
+    "layering"
+   ],
+   "a": 2,
+   "src": "10.2 Grafting (p. 157)",
+   "why": "It combines the beneficial characteristics of two plants."
+  },
+  {
+   "q": "A disadvantage of vegetative propagation is that all the offspring:",
+   "o": [
+    "are genetically different",
+    "are equally sensitive to the same diseases",
+    "take a long time to grow",
+    "have no parent characters"
+   ],
+   "a": 1,
+   "src": "10.2 Disadvantages (p. 158)",
+   "why": "There are no genetic differences among the offspring."
+  },
+  {
+   "q": "The sporophyte generation of a plant is:",
+   "o": [
+    "haploid and produces spores by mitosis",
+    "diploid and produces gametes by mitosis",
+    "haploid and produces gametes by meiosis",
+    "diploid and produces spores by meiosis"
+   ],
+   "a": 3,
+   "src": "10.3 (p. 158)",
+   "why": "Gametophyte generation is haploid and produces gametes by mitosis."
+  },
+  {
+   "q": "The outermost whorl of a flower, made of green leaf-like sepals, is the:",
+   "o": [
+    "corolla",
+    "calyx",
+    "androecium",
+    "gynoecium"
+   ],
+   "a": 1,
+   "src": "10.3 Parts of a Flower (p. 159)",
+   "why": "Sepals protect the inner parts of a developing flower."
+  },
+  {
+   "q": "The transfer of pollen grains from an anther to a stigma is called:",
+   "o": [
+    "fertilization",
+    "germination",
+    "double fertilization",
+    "pollination"
+   ],
+   "a": 3,
+   "src": "10.3 Pollination (p. 161)",
+   "why": "Then the sperms can fertilize the egg."
+  },
+  {
+   "q": "In a pollen grain, the cell that forms the pollen tube is the:",
+   "o": [
+    "generative cell",
+    "microspore mother cell",
+    "egg cell",
+    "tube cell"
+   ],
+   "a": 3,
+   "src": "10.3 Development of Male Gametophyte (p. 161)",
+   "why": "The generative cell forms two sperms."
+  },
+  {
+   "q": "After fertilization in a flowering plant, the ovule matures and is called a seed, while the ovary changes into a:",
+   "o": [
+    "embryo",
+    "endosperm",
+    "fruit",
+    "zygote"
+   ],
+   "a": 2,
+   "src": "10.3 Seed and Fruit Formation (p. 162)",
+   "why": "The zygote develops into the embryo."
+  }
+ ]
+}
