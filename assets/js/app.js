@@ -3,12 +3,22 @@
  * It gates the pages for students but is NOT real server security. */
 (function () {
   var USERS = "prepify_users", SESSION = "prepify_session";
-  // ---- full-screen loader: CSS shows it instantly; we add html.ready once the page has loaded (min 600ms so it never flashes) ----
-  var de = document.documentElement, t0 = Date.now();
-  function ready() { setTimeout(function () { de.classList.add("ready"); }, Math.max(0, 600 - (Date.now() - t0))); }
-  if (document.readyState === "complete") ready(); else window.addEventListener("load", ready);
-  window.addEventListener("pageshow", function (e) { if (e.persisted) de.classList.add("ready"); });
-  document.addEventListener("click", function (e) { // show the loader again when leaving for another page
+  // ---- loading: skeleton.js paints a page-shaped skeleton + top bar at once; here we add html.ready when the page is usable ----
+  var de = document.documentElement, t0 = Date.now(), done = false;
+  function finish() {
+    if (done) return; done = true;
+    setTimeout(function () {
+      de.classList.add("ready");
+      setTimeout(function () { var k = document.getElementById("skel"); if (k && k.parentNode) k.parentNode.removeChild(k); }, 700);
+    }, Math.max(0, 450 - (Date.now() - t0))); // keep the skeleton at least 450 ms so it never flashes
+  }
+  // ready on window load, or 1.5 s after the DOM is ready if a slow resource (e.g. the Tailwind CDN) is still loading
+  if (document.readyState === "complete") finish(); else {
+    window.addEventListener("load", finish);
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(finish, 1500); });
+  }
+  window.addEventListener("pageshow", function (e) { if (e.persisted) { de.classList.add("ready"); var k = document.getElementById("skel"); if (k && k.parentNode) k.parentNode.removeChild(k); } });
+  document.addEventListener("click", function (e) { // leaving for another page: restart only the slim top bar (the next page paints its own skeleton)
     var a = e.target.closest && e.target.closest("a[href]");
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank" || a.hasAttribute("download")) return;
     if (a.origin !== location.origin || (a.pathname === location.pathname && a.search === location.search)) return;
