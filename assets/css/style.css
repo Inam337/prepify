@@ -997,3 +997,12 @@ html.ready #skel{opacity:0;visibility:hidden;transition:opacity .35s ease,visibi
   .t.adm .dl-l{font-size:.74rem;white-space:normal;line-height:1.15;overflow-wrap:anywhere}
   .t.adm .dl-wa{width:44px;height:auto;min-height:50px;border-radius:12px}
 }
+
+/* ---- theme v10: hero fully black (no red/brown tint) ---- */
+.hero{background:#000!important}
+.hero::before{background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.10),transparent 68%)!important}
+.hero-wave .w1{fill:rgba(255,255,255,.10)}
+.hero-wave .w2{fill:#000}
+.hero h1 em{color:#fff;-webkit-text-fill-color:#fff}
+.band{background:#000;border-bottom:3px solid #333}
+.band i{color:#ccc}
