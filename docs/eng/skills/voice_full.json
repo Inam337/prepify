@@ -1,0 +1,174 @@
+{
+ "title": "Change the Voice – Full Test (Attempt 30 out of 40)",
+ "marks": 30,
+ "time": "40 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Change the voice of any thirty of the following sentences.",
+   "marks": "1 × 30 = 30",
+   "items": [
+    {
+     "q": "The teacher praises the students.",
+     "a": "The students are praised by the teacher.  [Active -> Passive; Simple present]"
+    },
+    {
+     "q": "The door was opened by the servant.",
+     "a": "The servant opened the door.  [Passive -> Active; Simple past]"
+    },
+    {
+     "q": "Farmers grow wheat in Punjab.",
+     "a": "Wheat is grown by farmers in Punjab.  [Active -> Passive; Simple present]"
+    },
+    {
+     "q": "English is spoken all over the world.",
+     "a": "People speak English all over the world.  [Passive -> Active; Simple present]"
+    },
+    {
+     "q": "My mother cooked dinner last night.",
+     "a": "Dinner was cooked by my mother last night.  [Active -> Passive; Simple past]"
+    },
+    {
+     "q": "The letter will be posted by Zain.",
+     "a": "Zain will post the letter.  [Passive -> Active; Simple future]"
+    },
+    {
+     "q": "The boys broke the window.",
+     "a": "The window was broken by the boys.  [Active -> Passive; Simple past]"
+    },
+    {
+     "q": "The lesson is being explained by the teacher.",
+     "a": "The teacher is explaining the lesson.  [Passive -> Active; Present continuous]"
+    },
+    {
+     "q": "The manager will sign the letter.",
+     "a": "The letter will be signed by the manager.  [Active -> Passive; Simple future]"
+    },
+    {
+     "q": "The match was being watched by thousands of fans.",
+     "a": "Thousands of fans were watching the match.  [Passive -> Active; Past continuous]"
+    },
+    {
+     "q": "They are building a new bridge.",
+     "a": "A new bridge is being built by them.  [Active -> Passive; Present continuous]"
+    },
+    {
+     "q": "The room has been cleaned by the maid.",
+     "a": "The maid has cleaned the room.  [Passive -> Active; Present perfect]"
+    },
+    {
+     "q": "The children were flying kites.",
+     "a": "Kites were being flown by the children.  [Active -> Passive; Past continuous]"
+    },
+    {
+     "q": "The tree had been cut down by the villagers.",
+     "a": "The villagers had cut down the tree.  [Passive -> Active; Past perfect]"
+    },
+    {
+     "q": "Ali has written an essay.",
+     "a": "An essay has been written by Ali.  [Active -> Passive; Present perfect]"
+    },
+    {
+     "q": "The homework should be finished by tonight.",
+     "a": "You should finish the homework by tonight.  [Passive -> Active; Modal]"
+    },
+    {
+     "q": "The police had arrested the thief.",
+     "a": "The thief had been arrested by the police.  [Active -> Passive; Past perfect]"
+    },
+    {
+     "q": "Was the car repaired by the mechanic?",
+     "a": "Did the mechanic repair the car?  [Passive -> Active; Interrogative]"
+    },
+    {
+     "q": "You must obey the rules.",
+     "a": "The rules must be obeyed by you.  [Active -> Passive; Modal]"
+    },
+    {
+     "q": "Is the report written by Bilal?",
+     "a": "Does Bilal write the report?  [Passive -> Active; Interrogative]"
+    },
+    {
+     "q": "Do they sell fresh fruit here?",
+     "a": "Is fresh fruit sold here by them?  [Active -> Passive; Interrogative]"
+    },
+    {
+     "q": "By whom was the Quaid's tomb designed?",
+     "a": "Who designed the Quaid's tomb?  [Passive -> Active; Wh-question]"
+    },
+    {
+     "q": "Did Sara break the glass?",
+     "a": "Was the glass broken by Sara?  [Active -> Passive; Interrogative]"
+    },
+    {
+     "q": "The song was not sung by her.",
+     "a": "She did not sing the song.  [Passive -> Active; Negative]"
+    },
+    {
+     "q": "Who wrote this poem?",
+     "a": "By whom was this poem written?  [Active -> Passive; Wh-question]"
+    },
+    {
+     "q": "The poor are helped by kind people.",
+     "a": "Kind people help the poor.  [Passive -> Active; Simple present]"
+    },
+    {
+     "q": "He did not finish the work.",
+     "a": "The work was not finished by him.  [Active -> Passive; Negative]"
+    },
+    {
+     "q": "The fort was built by Shah Jahan.",
+     "a": "Shah Jahan built the fort.  [Passive -> Active; Simple past]"
+    },
+    {
+     "q": "The principal gave Ahmad a prize.",
+     "a": "Ahmad was given a prize by the principal.  [Active -> Passive; Two objects]"
+    },
+    {
+     "q": "A new school will be opened by the Chief Minister.",
+     "a": "The Chief Minister will open a new school.  [Passive -> Active; Simple future]"
+    },
+    {
+     "q": "The workers are painting the wall.",
+     "a": "The wall is being painted by the workers.  [Active -> Passive; present continuous]"
+    },
+    {
+     "q": "The window was broken by a stone.",
+     "a": "A stone broke the window.  [Passive -> Active; simple past]"
+    },
+    {
+     "q": "She will invite all her friends.",
+     "a": "All her friends will be invited by her.  [Active -> Passive; simple future]"
+    },
+    {
+     "q": "The bill has been paid by my uncle.",
+     "a": "My uncle has paid the bill.  [Passive -> Active; present perfect]"
+    },
+    {
+     "q": "The cat has eaten the fish.",
+     "a": "The fish has been eaten by the cat.  [Active -> Passive; present perfect]"
+    },
+    {
+     "q": "This book is read by many students.",
+     "a": "Many students read this book.  [Passive -> Active; simple present]"
+    },
+    {
+     "q": "We should respect our elders.",
+     "a": "Our elders should be respected by us.  [Active -> Passive; modal]"
+    },
+    {
+     "q": "The prize will be given by the chief guest.",
+     "a": "The chief guest will give the prize.  [Passive -> Active; simple future]"
+    },
+    {
+     "q": "The students were cleaning the classroom.",
+     "a": "The classroom was being cleaned by the students.  [Active -> Passive; past continuous]"
+    },
+    {
+     "q": "The lights are being switched off by the guard.",
+     "a": "The guard is switching off the lights.  [Passive -> Active; present continuous]"
+    }
+   ],
+   "style": "num"
+  }
+ ]
+}

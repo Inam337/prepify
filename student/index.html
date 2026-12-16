@@ -53,10 +53,18 @@
               '<div class="chap-row"><div><b>Part 1 – ' + c.mcqs + ' MCQs (online)</b><div class="meta" style="margin:2px 0 0">Microsoft Forms link:</div><a class="url" target="_blank" rel="noopener" href="' + c.form + '">' + App.esc(c.form) + '</a></div>' +
               '<div class="acts"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="' + c.form + '">Start test</a><button type="button" class="btn btn-outline btn-sm copy" data-u="' + App.esc(c.form) + '">Copy link</button></div></div>' +
               '<div class="chap-row"><div><b>MCQ paper – PDF</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · printable</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + c.paper + '" download>⬇ Download</a></div></div>' +
-              (c.subj ? '<div class="chap-row"><div><b>Part 2 – Subjective paper (40 marks)</b><div class="meta" style="margin:2px 0 0">Chapter ' + c.n + ' · ' + (s.subjNote || "short, long and numerical") + '</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + c.subj + '" download>⬇ Download</a></div></div>' : "") +
+              (c.subj ? '<div class="chap-row"><div><b>Part 2 – Subjective paper (' + (c.subjMarks || 40) + ' marks)</b><div class="meta" style="margin:2px 0 0">' + (s.unit || "Chapter") + ' ' + c.n + ' · ' + (c.subjNote || s.subjNote || "short, long and numerical") + '</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + c.subj + '" download>⬇ Download</a></div></div>' : "") +
               '<label style="display:flex;gap:8px;align-items:center;margin-top:14px;color:var(--muted);font-size:.9rem"><input class="done-box" type="checkbox" data-id="' + id + '"' + (prog[id] ? " checked" : "") + '> I have finished this test</label></div>';
           }).join("");
         }).join("");
+        var skills = subs.map(function (s) {
+          if (!(s.skillTests || []).length) return "";
+          return '<h2 class="subj-title" style="margin:30px 0 10px;color:var(--navy)">' + s.icon + " " + s.name + ' – Skill Tests</h2><div class="card live chap">' +
+            s.skillTests.map(function (t) {
+              return '<div class="chap-row"><div><b>' + App.esc(t.title) + '</b><div class="meta" style="margin:2px 0 0">' + t.marks + ' marks · ' + App.esc(t.time) + ' · printable</div></div><div class="acts"><a class="btn btn-outline btn-sm" href="../' + t.paper + '" download>⬇ Download</a></div></div>';
+            }).join("") + "</div>";
+        }).join("");
+        html += skills;
         out.innerHTML = html + '<p class="notice" style="margin-top:22px">Answer every MCQ, fill Candidate Name, Roll No and School at the end, then submit. Your teacher will share your marks.</p>';
       }
       document.addEventListener("click", function (e) {

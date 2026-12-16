@@ -64,8 +64,8 @@
       k.subjects.forEach(function (s) {
         s.chapters.filter(function (c) { return isCur(k, s, c); }).forEach(function (c) {
           var id = k.id + "-" + s.id + "-" + c.n;
-          cards += '<div class="card live"><span class="tag live">Open now</span><h3 style="margin-top:8px">' + k.short + " " + s.name + " – Chapter " + c.n + "</h3><p>" + App.esc(c.title) + "</p>" +
-            '<div class="meta">Part 1: ' + c.mcqs + " MCQs (online) &nbsp;·&nbsp; Part 2: subjective paper (40 marks)</div>" +
+          cards += '<div class="card live"><span class="tag live">Open now</span><h3 style="margin-top:8px">' + k.short + " " + s.name + " – " + (s.unit || "Chapter") + " " + c.n + "</h3><p>" + App.esc(c.title) + "</p>" +
+            '<div class="meta">Part 1: ' + c.mcqs + " MCQs (online) &nbsp;·&nbsp; Part 2: subjective paper (" + (c.subjMarks || 40) + " marks)</div>" +
             '<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-primary" target="_blank" rel="noopener" href="' + c.form + '">Start online MCQ test</a>' + pdfBtns(c, false) + "</div>" +
             '<label style="display:flex;gap:8px;align-items:center;margin-top:14px;color:var(--muted);font-size:.9rem"><input class="done-box" type="checkbox" data-id="' + id + '"' + (prog[id] ? " checked" : "") + "> I have finished this test</label></div>";
         });
@@ -161,6 +161,12 @@
         if (m.subj) b += '<a class="btn btn-gold btn-sm" href="../' + m.subj + '" target="_blank">Subjective</a><a class="btn btn-outline btn-sm" href="../' + m.subjKey + '" target="_blank">Marking scheme</a>';
         h += '<div class="card"><h3>' + App.esc(m.label || "Set " + m.set) + "</h3><p>" + App.esc(m.title) + '</p><div style="display:flex;gap:8px;flex-wrap:wrap">' + b + "</div></div>";
       });
+      if ((s.skillTests || []).length) {
+        h += '</div><h2 style="margin:34px 0 8px;color:var(--navy)">Skill tests (separate from chapter tests)</h2><div class="grid c3">';
+        s.skillTests.forEach(function (t) {
+          h += '<div class="card"><h3>' + App.esc(t.title) + '</h3><p>' + t.marks + ' marks · ' + App.esc(t.time) + '</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-gold btn-sm" href="../' + t.paper + '" target="_blank">Paper</a><a class="btn btn-outline btn-sm" href="../' + t.key + '" target="_blank">Marking scheme</a></div></div>';
+        });
+      }
       out.innerHTML = h + '</div><p class="notice" style="margin-top:24px">To change which test students see, use the <a href="../admin/">Admin</a> page.</p>';
     }
 

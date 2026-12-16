@@ -1,0 +1,43 @@
+{
+ "title": "Letter / Story / Dialogue – Set A",
+ "marks": 8,
+ "time": "20 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Write a letter",
+   "marks": "8",
+   "items": [
+    {
+     "q": "Write a letter to your friend Hamza who lives in Multan, inviting him to spend the summer vacation with you in Lahore. Mention the places you will visit together.",
+     "a": "House No. 14, Model Town\nLahore\n10 June 2027\n\nDear Hamza,\n\nAssalam-o-Alaikum! I hope you and your family are well. My annual examinations have just finished, and I am happy that the summer vacation has begun.\n\nI am writing to invite you to spend two weeks with me in Lahore. My parents will be very pleased to see you. We can visit the Badshahi Mosque, the Lahore Fort and the Shalimar Gardens. We can also go to the Lahore Museum and enjoy the delicious food of Food Street. In the evenings we can play cricket in the nearby park.\n\nPlease ask your parents' permission and tell me the date of your arrival. I shall come to the railway station to receive you.\n\nGive my regards to your parents.\n\nYour sincere friend,\nBilal"
+    }
+   ],
+   "style": "none",
+   "or": false
+  },
+  {
+   "head": "Write a story",
+   "marks": "8",
+   "items": [
+    {
+     "q": "Write a story with the title 'The Honest Woodcutter' using these hints: a poor woodcutter - his axe falls into a river - a fairy appears and shows a golden axe - he refuses it and asks for his own - the fairy rewards him. Moral: Honesty is the best policy.",
+     "a": "Once there lived a poor woodcutter near a river. He worked hard every day to feed his family. One morning he was cutting a tree on the bank when his old iron axe slipped from his hand and fell into the deep water. He sat down and began to cry, because he had no money to buy another axe.\n\nSuddenly a fairy appeared. She asked why he was weeping. He told her the sad story. The fairy dived into the river and came back with a shining golden axe. 'Is this yours?' she asked. 'No,' said the woodcutter, 'mine was an old iron axe.' The fairy brought a silver axe, but he again refused. At last she brought his own axe, and he accepted it with joy.\n\nThe fairy was pleased with his honesty and gave him the golden and silver axes as a gift. The woodcutter became rich and lived happily.\n\nMoral: Honesty is the best policy."
+    }
+   ],
+   "style": "none",
+   "or": true
+  },
+  {
+   "head": "Write a dialogue",
+   "marks": "8",
+   "items": [
+    {
+     "q": "Write a dialogue between two friends, Ali and Usman, on the importance of reading newspapers daily.",
+     "a": "Ali: Assalam-o-Alaikum, Usman! What are you reading?\nUsman: Walaikum Assalam, Ali. I am reading the morning newspaper.\nAli: Do you read it every day?\nUsman: Yes, I do. It keeps me informed about what is happening in the world.\nAli: But I think it is a waste of time. I get news from my mobile phone.\nUsman: Mobile news is often not reliable. Newspapers check facts before printing them.\nAli: That is true. Are there any other benefits?\nUsman: Certainly. It improves my vocabulary and my English writing.\nAli: I had not thought about that. Which page do you like most?\nUsman: I like the editorial and the sports page.\nAli: Then I will also start reading a newspaper from tomorrow.\nUsman: Excellent! It will be a good habit. Khuda Hafiz."
+    }
+   ],
+   "style": "none",
+   "or": true
+  }
+ ]
+}

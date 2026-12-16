@@ -1,0 +1,73 @@
+{
+ "chapter": 1,
+ "title": "The Science of Biology",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Define Biology. From which Greek words is the term derived?",
+   "a": "Biology is the science of life. It explores the structures, functions and interactions of living organisms. The word comes from two Greek words: 'bios' meaning life and 'logos' meaning study."
+  },
+  {
+   "q": "Define the following branches of Biology: Genetics, Anatomy, Palaeontology, Marine Biology, Pathology.",
+   "a": "Genetics is the study of transfer of characteristics from parents to offspring. Anatomy is the study of the internal physical structure of organisms. Palaeontology is the study of fossils. Marine Biology is the study of life in the oceans. Pathology is the study of diseases, their causes and effects."
+  },
+  {
+   "q": "Which branch of Biology involves the study of the development of organisms from fertilization to birth or hatching?",
+   "a": "Embryology. It is the study of the process of development of an organism from the fertilized egg. Scientists study tissue and organ formation, identify birth defects and develop medical treatments."
+  },
+  {
+   "q": "Differentiate between Morphology and Physiology.",
+   "a": "Morphology is the study of the form and structure (outward appearance such as shape, colour and pattern, and also internal structures like organs) of organisms. Physiology is the study of the functioning of body parts, for example how the blood circulatory system transports vital substances throughout the body."
+  },
+  {
+   "q": "What is the role of observation and experimentation in the scientific method?",
+   "a": "Observation (using the five senses and previous research, qualitative or quantitative) identifies facts about the problem and leads to a hypothesis. Experimentation is the most basic step; it tests the hypothesis, so that wrong hypotheses are rejected and the correct one is accepted and confirmed."
+  },
+  {
+   "q": "What are the characteristics of a good hypothesis?",
+   "a": "A hypothesis is a proposed statement to answer the problem. It always matches the available observations, it can be tested through experiments, and there is always a way to disprove it."
+  },
+  {
+   "q": "Differentiate between qualitative and quantitative observations with one example each.",
+   "a": "Qualitative observations cannot be measured with numbers, e.g. the colour and texture of a flower. Quantitative observations involve measurements or numerical data, e.g. the number of birds in a tree. Quantitative observations are more accurate because they are measurable and can be recorded in numbers."
+  },
+  {
+   "q": "What is the difference between an experimental group and a control group?",
+   "a": "In an experiment two similar settings are arranged. The experimental group receives the factor being tested, while the control group does not. For example, to test the need of carbon dioxide for photosynthesis, the plant without CO_{2} is the experimental group and the plant with CO_{2} is the control group."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Define the three major fields of Biology.",
+     "m": 4,
+     "a": "Biology is divided into three main fields. (i) Zoology: the study of animals, including their structure, function, behaviour and diversity. (ii) Botany: the study of plants, including their structure, growth, reproduction and interactions with their environment. (iii) Microbiology: the study of microorganisms such as bacteria and microscopic fungi, including their structures, functions, habitats, reproduction and their impact on health and environment."
+    },
+    {
+     "q": "Describe any four sub-fields (branches) of Biology with examples.",
+     "m": 4,
+     "a": "Morphology: study of form and structure of organisms. Anatomy: internal structure, e.g. organs of the digestive system; helps in disease diagnosis. Physiology: functioning of body parts, e.g. transport of substances by blood. Histology: microscopic study of tissues. Cytology: study of cells, their structure and division. Ecology: relationships between organisms and environment, e.g. a food chain. Pharmacology: study of drugs and their effects on the body, e.g. development of new antibiotics. Immunology: study of the immune system and its role against diseases, helps to develop vaccines."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "How is a hypothesis converted to a theory, law and principle?",
+     "m": 8,
+     "a": "A hypothesis is a tentative answer to a scientific problem. When experiments prove a hypothesis correct, scientists use it for making further hypotheses. When these new hypotheses are again proved by experiments, the original hypothesis becomes a theory. A theory is supported by extensive evidence and is repeatedly validated by multiple researchers; for example, the theory of evolution explains how species change over time through natural selection. Scientists keep testing the theory by experiments and try their best to disprove it. If it is proved again and again, it becomes a law or principle. A scientific law is a uniform or constant fact of nature. Examples of biological laws are the Hardy-Weinberg law and Mendel's laws of inheritance. The sequence is: hypothesis → (tested by experiments) → theory → (further testing) → law / principle. In all branches of science new things are being discovered and old theories are modified or replaced by better ones."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What are the basic steps a scientist adopts in order to solve a scientific problem?",
+     "m": 8,
+     "a": "The steps of the scientific (biological) method are: 1. Recognition of a problem: identifying and defining the specific issue, e.g. a biologist notices that plants in an area grow taller than usual and asks what factors are responsible. 2. Observation: using five senses and previous research to collect qualitative (not measurable, e.g. colour) and quantitative (numerical) data. 3. Hypothesis: a tentative, testable answer based on observations; many hypotheses may be made for one problem. 4. Deduction: logical results of the hypothesis, usually in 'if-then' form, e.g. if iron deficiency causes stunted growth then adding iron will improve growth. 5. Experiments: the most basic step; hypotheses are tested using an experimental group and a control group; incorrect hypotheses are rejected and the proved one is accepted, then further deductions and experiments confirm it. 6. Results: data are summarized using statistics and graphs, references are listed, and findings are published in journals and books or presented in meetings and seminars. A proved hypothesis leads to a theory and finally a law or principle."
+    }
+   ]
+  }
+ ]
+}

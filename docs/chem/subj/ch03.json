@@ -1,0 +1,83 @@
+{
+  "chapter": 3,
+  "title": "Chemical Bonding",
+  "time": "60 Minutes",
+  "short": [
+    {
+      "q": "What type of elements lose their outer electrons easily and what type of elements gain electrons easily?",
+      "a": "Metals (e.g. Na, K, Mg) lose their outer electrons easily and form positive ions; this is their electropositive character. Non-metals (e.g. F, O, Cl) have an affinity for electrons and gain them to form negative ions; this is their electronegative character."
+    },
+    {
+      "q": "Give one example of an element which exists as a crystalline solid and has covalent bonds between its atoms.",
+      "a": "Diamond (carbon) is a crystalline solid in which each carbon atom is linked to four other carbon atoms by strong covalent bonds. Graphite is another crystalline form of carbon with covalent bonds."
+    },
+    {
+      "q": "Is a coordinate covalent bond a strong bond?",
+      "a": "Yes. Once a coordinate covalent bond is formed, it behaves exactly like an ordinary covalent bond and there remains no difference between them. For example, all four N-H bonds in the ammonium ion behave alike."
+    },
+    {
+      "q": "Write down the dot and cross structure of HNO_{3} in words.",
+      "a": "In nitric acid, hydrogen is covalently bonded to one oxygen, which is bonded to nitrogen (H-O-N). Nitrogen is also joined to a second oxygen by a double covalent bond (N=O) and to a third oxygen by a coordinate covalent bond (N -> O), in which nitrogen donates the lone pair."
+    },
+    {
+      "q": "State the duplet and octet rule.",
+      "a": "Atoms are stable and unreactive when their outermost shell has two electrons (duplet, as in helium; H and He have only the first shell) or eight electrons (octet, as in other noble gases). Atoms form bonds to complete their duplet or octet."
+    },
+    {
+      "q": "How is an ionic bond formed between sodium and chlorine?",
+      "a": "A sodium atom (2, 8, 1) loses its one outer electron to form Na^+, and a chlorine atom (2, 8, 7) accepts it to form Cl^-. Both ions acquire the electronic configuration of the nearest noble gas, and the oppositely charged ions are held together by electrostatic attraction as NaCl."
+    },
+    {
+      "q": "How is the hydroxonium ion (H_{3}O^+) formed?",
+      "a": "Acids give protons (H^+) in water. The proton has an empty outer shell and accepts one of the two lone pairs of electrons on the oxygen atom of a water molecule, forming a coordinate covalent bond and giving H_{3}O^+."
+    },
+    {
+      "q": "Differentiate between polar and non-polar covalent bonds with an example of each.",
+      "a": "A non-polar covalent bond is formed between two identical atoms; the shared pair lies in the middle, e.g. H_{2} or Cl_{2}. A polar covalent bond is formed between two non-identical atoms; the shared pair bends towards the more electronegative atom, creating partial charges, e.g. HCl."
+    }
+  ],
+  "long": [
+    {
+      "parts": [
+        {
+          "q": "Explain the formation of an ionic bond.",
+          "m": 4,
+          "a": "An ionic bond is formed by the complete transfer of one or more electrons from one atom to another so that both attain the electronic configuration of the nearest noble gas. Sodium (2, 8, 1) loses one electron to form Na^+, chlorine (2, 8, 7) gains it to form Cl^-. The oppositely charged ions are held by strong electrostatic attraction; the compound is NaCl. Calcium loses two electrons (Ca^(2+)) which are accepted by two chlorine atoms, giving CaCl_{2}. The ions surround each other in a crystal lattice."
+        },
+        {
+          "q": "Explain the formation of a covalent bond, including single, double and triple bonds.",
+          "m": 4,
+          "a": "A covalent bond is formed by the mutual sharing of an electron pair between the bonded atoms. Attractive forces between the nucleus of one atom and the electrons of the other dominate repulsion, so the energy is lowered and a stable molecule forms. Single bond: one pair shared, e.g. H-H, Cl-Cl. Double bond: two pairs shared, e.g. O=O, CO_{2}. Triple bond: three pairs shared, e.g. N≡N. Water, ammonia and methane are also formed by sharing electrons."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "What is a metallic bond? On what factors does its strength depend? Why does magnesium melt at a higher temperature than sodium?",
+          "m": 4,
+          "a": "A metallic bond is a type of chemical bond which has positively charged ions bound together by mobile electrons (sea of electrons). The strength depends on the number of positive charges on the ions and the number of mobile electrons set free by each atom. A sodium atom releases only one electron, so its bond is not very strong. A magnesium atom releases two electrons and becomes Mg^(2+), so its metallic bond is stronger and it melts at a higher temperature."
+        },
+        {
+          "q": "Why are metals usually hard and heavy, and why can they be drawn into wires and sheets?",
+          "m": 4,
+          "a": "In metals the atoms are strongly held and arranged in rows one above the other, closely packed. This strong bonding and close packing makes metals hard and heavy. When pressure is applied, the upper rows of atoms slip past the lower rows and the shape changes without breaking because the sea of electrons keeps holding the ions. So metals can be drawn into wires (ductile) and sheets (malleable). Free electrons also make them good conductors of heat and electricity."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "Why is HF a liquid while HCl is a gas?",
+          "m": 4,
+          "a": "Fluorine is far more electronegative than chlorine, so in HF hydrogen is covalently bonded to a highly electronegative element and the bond is highly polar. This gives strong dipole-dipole attraction among HF molecules known as hydrogen bonding (observed when hydrogen is bonded to F, O or N). Strong intermolecular forces give HF a high boiling point, so it is a liquid. In HCl the polarity is lower and only weak dipole-dipole forces exist, so HCl is a gas."
+        },
+        {
+          "q": "What is a coordinate covalent bond? Explain with two examples.",
+          "m": 4,
+          "a": "A coordinate covalent bond is a covalent bond in which the shared electron pair is donated by one atom only. The species giving the pair is the donor and the one accepting it is the acceptor; it is shown by an arrow pointing to the acceptor. Example 1: a water molecule donates a lone pair of oxygen to H^+ giving the hydroxonium ion H_{3}O^+. Example 2: nitrogen of ammonia donates its lone pair to boron of BF_{3}, which has an empty outer shell, forming H_{3}N -> BF_{3}."
+        }
+      ]
+    }
+  ]
+}

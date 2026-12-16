@@ -1,0 +1,83 @@
+{
+ "chapter": 6,
+ "title": "Biomolecules",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "How do the three groups of carbohydrates differ in taste?",
+   "a": "Monosaccharides (simple sugars) are easily soluble in water and have a sweet taste. Disaccharides are less soluble and less sweet than monosaccharides. Polysaccharides are insoluble in water and are tasteless."
+  },
+  {
+   "q": "Name two common monosaccharides and two disaccharides.",
+   "a": "Monosaccharides: glucose and fructose (also galactose, ribose, deoxyribose). Disaccharides: sucrose (table sugar) and maltose."
+  },
+  {
+   "q": "Give an example of a storage polysaccharide in plants. Which polysaccharide stores food in animals?",
+   "a": "Starch is the storage polysaccharide of plants; it is found in cereal crops such as wheat, barley, maize and rice. In animals, glycogen (animal starch) is stored mainly in the liver and muscles."
+  },
+  {
+   "q": "Define amino acid and draw its general structure.",
+   "a": "An amino acid is an organic molecule that joins with others in a specific number and sequence to make proteins. It has a central carbon atom attached to four groups: an amino group (NH_{2}), a carboxyl group (COOH), a hydrogen atom (H) and a side group (R). Structure: R is written above the central C, H below it, H_{2}N- on the left and -COOH on the right. Different amino acids differ in the side group R."
+  },
+  {
+   "q": "What are the basic components of lipids? Draw their structures.",
+   "a": "Lipids are composed of glycerol and fatty acids. Glycerol is a 3-carbon alcohol; each carbon bears a hydroxyl (-OH) group (H-C-OH repeated three times). A fatty acid is a long hydrocarbon chain with a carboxyl group (COOH) at its end."
+  },
+  {
+   "q": "What are the types of RNA? Write their functions.",
+   "a": "There are three types of RNA. Messenger RNA (mRNA) carries genetic information from DNA to the ribosomes during protein synthesis. Transfer RNA (tRNA) carries specific amino acids to the ribosome and ensures the correct sequence of protein synthesis. Ribosomal RNA (rRNA) forms the structural and functional part of ribosomes, the machinery of protein synthesis."
+  },
+  {
+   "q": "Briefly describe the function of DNA.",
+   "a": "DNA contains the hereditary information in the form of a sequence of nucleotides. This sequence determines the order of amino acids in protein synthesis; a segment of DNA that codes for a polypeptide is called a gene. During reproduction DNA is passed from one generation to the next."
+  },
+  {
+   "q": "Differentiate between saturated and unsaturated fatty acids.",
+   "a": "Saturated fatty acids have no double bonds between carbon atoms and carry the maximum number of hydrogen atoms; they are solid at room temperature (animal fats). Unsaturated fatty acids have one or more double bonds between carbon atoms and are liquid at room temperature (plant oils such as olive and corn oil)."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Write a comprehensive note on the structures and roles of monosaccharides and disaccharides.",
+     "m": 4,
+     "a": "Carbohydrates are organic compounds with general formula C_{n}(H_{2}O)_{n}, in which H and O occur in the ratio 2:1.\n1. Monosaccharides (simple sugars): made of a single sugar molecule with 3 to 7 carbon atoms; easily soluble in water and sweet. Pentoses (5C) are ribose (C_{5}H_{10}O_{5}) and deoxyribose (C_{5}H_{10}O_{4}); hexoses (6C) are glucose, fructose and galactose (C_{6}H_{12}O_{6}). Sources: fruits, vegetables, honey, cereals. Roles: glucose is the primary source of energy through cellular respiration; ribose and deoxyribose are essential parts of RNA and DNA.\n2. Disaccharides: made of two monosaccharide units; less soluble and less sweet. Sucrose = glucose + fructose; maltose = glucose + glucose. Sources: sucrose in sugar beet, sugar cane and fruits; lactose in milk; maltose in cereals. Role: plants convert monosaccharides to sucrose to transport them between parts of the body.\nDiagram (in words): glucose is drawn as a six-sided ring (five C and one O) with CH_{2}OH on carbon 5 and -OH/-H groups on the other carbons; sucrose is a glucose ring joined through an oxygen bridge to a five-sided fructose ring."
+    },
+    {
+     "q": "Write a comprehensive note on the structures and roles of polysaccharides.",
+     "m": 4,
+     "a": "Polysaccharides are large molecules composed of hundreds to thousands of monosaccharide units; they are insoluble in water and tasteless. They are the most abundant carbohydrates in nature.\n1. Starch: storage polysaccharide of plants made of straight and branched chains of glucose; found in cereal crops (wheat, barley, maize, rice).\n2. Glycogen: animal starch, highly branched chains of glucose stored in liver and muscles and broken down when energy is needed.\n3. Cellulose: straight chains of glucose units found in plant cell walls; the most abundant carbohydrate, it gives support to plant cells and the whole plant. As dietary fibre it helps proper bowel movement.\n4. Chitin: modified form of cellulose found in the exoskeleton of crabs, lobsters and insects and in the cell wall of fungi.\nDiagram (in words): starch is drawn as long branched chains of circles (glucose units), glycogen as highly branched chains, cellulose as parallel unbranched chains."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Discuss the functions of proteins.",
+     "m": 4,
+     "a": "Proteins are polymers of amino acids and are the most abundant biomolecules in the cell. Functions:\n1. They are an important part of all cell membranes.\n2. Structural proteins such as collagen and keratin form cartilage, hair and nails.\n3. Enzymes are proteins that catalyse all biochemical reactions in organisms.\n4. Some proteins are hormones that regulate body processes.\n5. Haemoglobin transports oxygen in the blood.\n6. Actin and myosin are the main components of muscle cells and cause contraction.\n7. Fibrin is a blood-clotting protein that prevents loss of blood after injury.\n8. Antibodies defend the body against pathogens."
+    },
+    {
+     "q": "Describe the basic structure of fats and oils. Explain how lipids play a role in energy storage.",
+     "m": 4,
+     "a": "Structure: a fat or oil contains one glycerol molecule joined to three fatty acids. Diagram (in words): a vertical glycerol of three carbons, each carbon linked to one fatty acid chain. Fats contain saturated fatty acids and are solid at room temperature (animal fats); oils contain unsaturated fatty acids and are liquid at room temperature (olive, corn, coconut oil).\nEnergy storage: lipids are the most energy-rich biomolecules and serve as a long-term energy reserve in the form of fats in adipose tissue. When the body needs energy, the stored lipids are broken down to fatty acids and glycerol, which are used as fuel. Adipose tissue also insulates the body and cushions vital organs."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Explain the double helix structure of DNA and discuss the base pairing in this structure.",
+     "m": 4,
+     "a": "In 1953 James Watson and Francis Crick proposed the double helix model of DNA.\n1. DNA is a double-stranded helix; the two strands of nucleotides are coiled around each other.\n2. Each nucleotide has a deoxyribose sugar, a phosphate group and one nitrogenous base: adenine (A), thymine (T), cytosine (C) or guanine (G).\n3. The bases of one strand form hydrogen bonds with the bases of the opposite strand, like the rungs of a twisted ladder.\n4. Base pairing is specific: adenine pairs with thymine (two hydrogen bonds) and cytosine pairs with guanine (three hydrogen bonds).\nDiagram (in words): two spiral strands; A-T and C-G pairs drawn as rungs between them, with one nucleotide marked as phosphate, pentose sugar and N-base."
+    },
+    {
+     "q": "Explain how the information in DNA is converted to RNA and then to proteins.",
+     "m": 4,
+     "a": "The DNA of a chromosome has segments called genes; each gene is a specific sequence of nucleotides carrying the information for one protein.\n1. Transcription: the sequence of a gene is copied into a molecule of messenger RNA (mRNA). RNA is single-stranded, has ribose sugar and uracil (U) in place of thymine.\n2. The mRNA carries the sequence of its nucleotides to the ribosome in the cytoplasm.\n3. Translation: the ribosome reads the nucleotide sequence of mRNA and joins specific amino acids in the sequence it specifies to form a protein.\nSo information flows DNA -> mRNA -> protein (the central dogma)."
+    }
+   ]
+  }
+ ]
+}

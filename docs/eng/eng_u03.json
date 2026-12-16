@@ -1,0 +1,234 @@
+{
+ "chapter": 3,
+ "title": "Daffodils",
+ "questions": [
+  {
+   "q": "What is the primary theme of the poem 'Daffodils'?",
+   "o": [
+    "The power of love",
+    "The importance of friendship",
+    "The beauty of nature",
+    "The struggle of life"
+   ],
+   "a": 2,
+   "src": "Exercise B Q1",
+   "why": "The poem celebrates the beauty of the natural world (Theme section)."
+  },
+  {
+   "q": "To which natural element does the poet compare himself in the beginning of the poem?",
+   "o": [
+    "A cloud",
+    "A tree",
+    "A river",
+    "A mountain"
+   ],
+   "a": 0,
+   "src": "Exercise B Q2",
+   "why": "'I wandered lonely as a cloud'."
+  },
+  {
+   "q": "Where does the poet see the daffodils?",
+   "o": [
+    "Beside a river",
+    "Beside a lake",
+    "In a garden",
+    "On a mountain"
+   ],
+   "a": 1,
+   "src": "Exercise B Q3",
+   "why": "'Beside the lake, beneath the trees'."
+  },
+  {
+   "q": "How does the poet describe the movement of the daffodils?",
+   "o": [
+    "Swaying in the wind",
+    "Fluttering and dancing",
+    "Standing still",
+    "Falling to the ground"
+   ],
+   "a": 1,
+   "src": "Exercise B Q4",
+   "why": "'Fluttering and dancing in the breeze'."
+  },
+  {
+   "q": "To what does the poet compare the daffodils in terms of their continuous stretch?",
+   "o": [
+    "A flowing river",
+    "A long road",
+    "An endless forest",
+    "A starry night"
+   ],
+   "a": 3,
+   "src": "Exercise B Q5",
+   "why": "'Continuous as the stars that shine and twinkle on the milky way'."
+  },
+  {
+   "q": "How many daffodils does the poet estimate he saw at a glance?",
+   "o": [
+    "Tens of thousands",
+    "Hundreds",
+    "Thousands",
+    "Hundreds of thousands"
+   ],
+   "a": 0,
+   "src": "Exercise B Q6",
+   "why": "'Ten thousand saw I at a glance'."
+  },
+  {
+   "q": "Which word best describes the poet's initial feeling before he sees the daffodils?",
+   "o": [
+    "Happy",
+    "Excited",
+    "Lonely",
+    "Angry"
+   ],
+   "a": 2,
+   "src": "Exercise B Q7",
+   "why": "He wandered 'lonely as a cloud'."
+  },
+  {
+   "q": "What effect do the daffodils have on the poet's mood when he later recalls them?",
+   "o": [
+    "They make him sad",
+    "They make him anxious",
+    "They bring him joy",
+    "They make him tired"
+   ],
+   "a": 2,
+   "src": "Exercise B Q8",
+   "why": "'And then my heart with pleasure fills and dances with the daffodils'."
+  },
+  {
+   "q": "What phrase does the poet use to describe his reflective moments about the daffodils?",
+   "o": [
+    "In a cheerful mood",
+    "In a vacant or in pensive mood",
+    "In a thoughtful moment",
+    "In a joyous state"
+   ],
+   "a": 1,
+   "src": "Exercise B Q9",
+   "why": "'For oft, when on my couch I lie in vacant or in pensive mood'."
+  },
+  {
+   "q": "Which line from the poem best conveys the lasting impact of the daffodils on the poet?",
+   "o": [
+    "I wandered lonely as a cloud",
+    "They stretched in never-ending line",
+    "The waves beside them danced",
+    "And then my heart with pleasure fills"
+   ],
+   "a": 3,
+   "src": "Exercise B Q10",
+   "why": "The closing lines show the lasting pleasure the memory brings."
+  },
+  {
+   "q": "Where was William Wordsworth born?",
+   "o": [
+    "Cockermouth, England",
+    "Ullswater, England",
+    "London, England",
+    "Grasmere, England"
+   ],
+   "a": 0,
+   "src": "About the Poem and the Poet",
+   "why": "The book says he was born in Cockermouth, England."
+  },
+  {
+   "q": "Who was with Wordsworth on the walk that inspired 'Daffodils'?",
+   "o": [
+    "His sister, Dorothy",
+    "His brother",
+    "His wife",
+    "His friend Coleridge"
+   ],
+   "a": 0,
+   "src": "About the Poem and the Poet",
+   "why": "The walk with his sister Dorothy near Ullswater took place on April 15, 1802."
+  },
+  {
+   "q": "In the glossary, 'jocund' means ________ .",
+   "o": [
+    "empty",
+    "thinking deeply",
+    "cheerful",
+    "full of life and energy"
+   ],
+   "a": 2,
+   "src": "Glossary",
+   "why": "Jocund: cheerful."
+  },
+  {
+   "q": "In the glossary, 'vales' means ________ .",
+   "o": [
+    "lakes",
+    "valleys",
+    "hills",
+    "flowers"
+   ],
+   "a": 1,
+   "src": "Glossary",
+   "why": "Vales: valleys."
+  },
+  {
+   "q": "The word 'lonely' often carries a ________ connotation, while 'solitary' is generally neutral or positive.",
+   "o": [
+    "positive",
+    "humorous",
+    "formal",
+    "negative"
+   ],
+   "a": 3,
+   "src": "Vocabulary: Connotations and Nuances",
+   "why": "Lonely implies sadness, desolation and abandonment."
+  },
+  {
+   "q": "Which figure of speech is 'Ten thousand saw I at a glance'?",
+   "o": [
+    "Simile",
+    "Hyperbole",
+    "Alliteration",
+    "Metaphor"
+   ],
+   "a": 1,
+   "src": "Figurative Language in the Poem",
+   "why": "The book calls it an exaggeration of the number of daffodils."
+  },
+  {
+   "q": "The phrase 'inward eye' is a metaphor for the poet's ________ .",
+   "o": [
+    "memory or imagination",
+    "eyesight",
+    "loneliness",
+    "sleep"
+   ],
+   "a": 0,
+   "src": "Figurative Language in the Poem",
+   "why": "The book explains it as the poet's memory or imagination."
+  },
+  {
+   "q": "Which compound preposition means 'despite'?",
+   "o": [
+    "due to",
+    "according to",
+    "in spite of",
+    "in addition to"
+   ],
+   "a": 2,
+   "src": "Compound Prepositions 6",
+   "why": "In spite of: despite."
+  },
+  {
+   "q": "Which compound preposition means 'representing someone'?",
+   "o": [
+    "in front of",
+    "due to",
+    "according to",
+    "on behalf of"
+   ],
+   "a": 3,
+   "src": "Compound Prepositions 4",
+   "why": "On behalf of: representing someone."
+  }
+ ]
+}

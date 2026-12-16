@@ -1,0 +1,59 @@
+{
+ "chapter": 3,
+ "title": "Daffodils",
+ "time": "45 Minutes",
+ "short": [
+  {
+   "q": "Identify the simile in the first line of the poem. How does it help convey the poet's mood?",
+   "a": "The simile is 'I wandered lonely as a cloud', where the poet compares himself to a drifting cloud using 'as'. It shows that he is alone and aimless at the start of the poem."
+  },
+  {
+   "q": "What is the central idea of the poem 'Daffodils'?",
+   "a": "The poem celebrates the beauty of nature and the power of memory. The sight of the daffodils turns the poet's loneliness into joy, and the memory of them keeps giving him happiness later."
+  },
+  {
+   "q": "Describe the setting where the poet saw the daffodils. How does it add to the mood of the poem?",
+   "a": "The poet saw the daffodils beside a lake and beneath the trees, stretching along the edge of a bay. This open, lively natural scene fills the poem with joy and movement."
+  },
+  {
+   "q": "Identify and explain the use of personification in the poem.",
+   "a": "In 'Fluttering and dancing in the breeze', the daffodils are described as dancing like human beings. This makes the scene lively and conveys joy and movement."
+  },
+  {
+   "q": "Why does the poet describe the daffodils as 'jocund company'? What impact do they have on him?",
+   "a": "'Jocund' means cheerful, and the daffodils seem like happy companions as they dance beside the lake. Their joy even outdoes the sparkling waves, so the poet cannot help feeling gay."
+  },
+  {
+   "q": "What does the poet mean by the 'bliss of solitude'? How do the daffodils contribute to this feeling?",
+   "a": "It means the deep happiness he feels when he is alone and remembers the daffodils. Their memory flashes upon his 'inward eye' and fills his heart with pleasure."
+  },
+  {
+   "q": "What is the purpose of the hyperbole 'Ten thousand saw I at a glance'?",
+   "a": "It is an exaggeration, as nobody can count ten thousand flowers at a glance. It shows the overwhelming number and beauty of the daffodils and the deep impression they made on the poet."
+  },
+  {
+   "q": "Explain the metaphor 'They flash upon that inward eye'. What does it tell you about the poet's memory of the daffodils?",
+   "a": "The 'inward eye' stands for the poet's memory or imagination. It shows that the picture of the daffodils comes back to his mind vividly and suddenly, bringing him lasting happiness."
+  }
+ ],
+ "para": [
+  {
+   "src": "Poem, stanza 1",
+   "text": "I wandered lonely as a cloud That floats on high o'er vales and hills, When all at once I saw a crowd, A host of golden daffodils; Beside the lake, beneath the trees Fluttering and dancing in the breeze.",
+   "urdu": "میں بادل کی طرح تنہا گھومتا پھر رہا تھا، جو وادیوں اور پہاڑیوں کے اوپر بلندی پر تیرتا ہے۔ اچانک مجھے ایک ہجوم نظر آیا، سنہری نرگس کے پھولوں کی ایک بڑی تعداد۔ وہ جھیل کے کنارے، درختوں کے نیچے، ہوا میں لہراتے اور رقص کرتے تھے۔",
+   "simple": "The poet was walking alone, like a cloud floating over valleys and hills. Suddenly he saw a large group of golden daffodils. They were growing by the lake under the trees and dancing in the wind."
+  },
+  {
+   "src": "Poem, stanza 2 and first two lines of stanza 3",
+   "text": "Continuous as the stars that shine And twinkle on the milky way, They stretched in never-ending line Along the margin of a bay: Ten thousand saw I at a glance Tossing their heads in sprightly dance. The waves beside them danced, but they Out-did the sparkling waves in glee:",
+   "urdu": "وہ ان ستاروں کی طرح مسلسل پھیلے ہوئے تھے جو کہکشاں میں چمکتے اور جھلملاتے ہیں۔ وہ کھاڑی کے کنارے ایک نہ ختم ہونے والی قطار میں پھیلے ہوئے تھے۔ میں نے ایک ہی نظر میں دس ہزار پھول دیکھے جو خوشی سے اپنے سر جھٹک کر ناچ رہے تھے۔ ان کے پاس لہریں بھی ناچ رہی تھیں، مگر پھولوں نے خوشی میں چمکتی لہروں کو بھی مات دے دی۔",
+   "simple": "The flowers spread in a long line like the stars in the sky. They ran along the edge of the bay. The poet saw thousands of them at one glance, shaking their heads and dancing. The waves were dancing too, but the flowers were even happier."
+  },
+  {
+   "src": "Poem, stanzas 3 and 4",
+   "text": "I gazed - and gazed - but little thought What wealth the show to me had brought. For oft, when on my couch I lie In vacant or in pensive mood, They flash upon that inward eye Which is the bliss of solitude; And then my heart with pleasure fills And dances with the daffodils.",
+   "urdu": "میں دیکھتا ہی رہا، دیکھتا ہی رہا، مگر مجھے ذرا اندازہ نہ تھا کہ اس منظر نے مجھے کیسی دولت عطا کی ہے۔ کیونکہ اکثر جب میں اپنے بستر پر خالی الذہن یا سوچ میں ڈوبا لیٹا ہوتا ہوں، تو وہ پھول میری باطنی آنکھ کے سامنے چمک اٹھتے ہیں، جو تنہائی کی نعمت ہے۔ تب میرا دل خوشی سے بھر جاتا ہے اور نرگس کے پھولوں کے ساتھ ناچنے لگتا ہے۔",
+   "simple": "The poet kept looking at the flowers. He did not know then how valuable the sight was. Later, when he lies on his couch feeling empty or thoughtful, he remembers the flowers in his mind. This memory makes him feel happy when he is alone, and his heart dances with joy."
+  }
+ ]
+}

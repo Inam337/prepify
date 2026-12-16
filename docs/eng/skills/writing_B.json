@@ -1,0 +1,43 @@
+{
+ "title": "Letter / Story / Dialogue – Set B",
+ "marks": 8,
+ "time": "20 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Write a letter",
+   "marks": "8",
+   "items": [
+    {
+     "q": "Write an application to the Principal of your school for two days' leave because you are suffering from fever.",
+     "a": "The Principal\nGovernment High School\nFaisalabad\n\nDated: 5 March 2027\n\nSubject: Application for two days' leave\n\nRespected Sir,\n\nWith due respect, I beg to state that I am a student of Class IX in your school. Since last night I have been suffering from a high fever, and the doctor has advised me complete rest for two days. Therefore, I cannot attend school.\n\nI shall be very grateful if you kindly grant me leave for two days, from 5 March to 6 March 2027. I shall complete all the missed lessons and homework after I return.\n\nThanking you in anticipation.\n\nYours obediently,\nAhmad Raza\nClass IX, Roll No. 24"
+    }
+   ],
+   "style": "none",
+   "or": false
+  },
+  {
+   "head": "Write a story",
+   "marks": "8",
+   "items": [
+    {
+     "q": "Write a story with the title 'The Thirsty Crow' using these hints: a hot summer day - a thirsty crow looks for water - finds a pitcher with little water - cannot reach it - drops pebbles inside - water rises and he drinks. Moral: Where there is a will, there is a way.",
+     "a": "It was a hot summer day. A crow had been flying for hours and was very thirsty. He looked everywhere for water but could not find any. He was becoming weak and tired.\n\nAt last he saw a pitcher under a tree. He flew down happily and looked inside. There was a little water at the bottom, but his beak could not reach it. He tried to tip the pitcher over, but it was too heavy.\n\nThen the clever crow had an idea. He saw some small pebbles lying nearby. He picked them up one by one and dropped them into the pitcher. Slowly the water came up to the top. The crow drank it to his heart's content and flew away happily.\n\nMoral: Where there is a will, there is a way."
+    }
+   ],
+   "style": "none",
+   "or": true
+  },
+  {
+   "head": "Write a dialogue",
+   "marks": "8",
+   "items": [
+    {
+     "q": "Write a dialogue between a customer and a shopkeeper about buying a school bag.",
+     "a": "Customer: Assalam-o-Alaikum! Do you have school bags?\nShopkeeper: Walaikum Assalam! Yes, we have many kinds. What size do you need?\nCustomer: I need a strong bag for a student of class nine.\nShopkeeper: This blue one is very popular. It has three large pockets.\nCustomer: It looks good. What is its price?\nShopkeeper: It is 1,800 rupees.\nCustomer: That is rather expensive. Can you reduce the price?\nShopkeeper: I can give it to you for 1,600 rupees, which is the lowest price.\nCustomer: Is there any guarantee on it?\nShopkeeper: Yes, it comes with a six-month guarantee.\nCustomer: All right, I will take it. Here is the money.\nShopkeeper: Thank you very much. Please visit us again."
+    }
+   ],
+   "style": "none",
+   "or": true
+  }
+ ]
+}

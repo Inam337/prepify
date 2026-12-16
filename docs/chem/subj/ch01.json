@@ -1,0 +1,83 @@
+{
+  "chapter": 1,
+  "title": "States of Matter and Phase Changes",
+  "time": "60 Minutes",
+  "short": [
+    {
+      "q": "Why is there a need to divide Chemistry into many branches? Give three reasons.",
+      "a": "Chemistry is a vast and complex subject, so it is divided into branches for the following reasons. 1. Each branch has a distinct area of study, which makes the subject easier to understand and teach. 2. Scientists can focus on one area in depth. 3. This focus helps them to achieve breakthroughs and advancements in that area."
+    },
+    {
+      "q": "Reactions may take place due to electrons present outside the nucleus or inside the nucleus. Which branches of Chemistry cover these two types of reactions?",
+      "a": "Reactions involving the electrons outside the nucleus are covered mainly by physical, inorganic and organic chemistry. Reactions taking place inside the nucleus of an atom (radioactivity and nuclear transformations) are covered by nuclear chemistry."
+    },
+    {
+      "q": "Define an element. Give two examples.",
+      "a": "An element is the simplest form of matter. It is a pure substance containing the same kind of atoms and cannot be broken down into simpler substances by ordinary chemical reactions. Examples are sodium and copper."
+    },
+    {
+      "q": "What is a compound? Give two examples.",
+      "a": "A compound is a pure substance formed when two or more different elements combine chemically in a fixed ratio by weight. Examples are water (H_{2}O) and sodium chloride (NaCl)."
+    },
+    {
+      "q": "Differentiate between a homogeneous and a heterogeneous mixture with one example of each.",
+      "a": "In a homogeneous mixture the composition is uniform throughout, e.g. a solution of common salt in water. In a heterogeneous mixture the composition differs in different parts, e.g. a sample of rock."
+    },
+    {
+      "q": "What is a true solution? What happens when it is filtered?",
+      "a": "A true solution is a mixture in which solute particles are completely homogenized in the solvent, e.g. sodium chloride in water. Its particles cannot be seen by the naked eye and pass through the pores of filter paper, leaving no residue."
+    },
+    {
+      "q": "What is a suspension? Give an example.",
+      "a": "A suspension is a mixture in which the solute particles do not dissolve in the solvent. The particles can be seen, settle down when kept for some time and are left as a residue on filtration. A mixture of chalk in water is an example."
+    },
+    {
+      "q": "What is a colloidal solution? Give two examples.",
+      "a": "In a colloidal solution the solute particles do not homogenize with the solvent. They are a little bigger than particles of a true solution but too small to be seen by the naked eye. They do not settle down and pass through filter paper. Starch solution and white of an egg are examples."
+    }
+  ],
+  "long": [
+    {
+      "parts": [
+        {
+          "q": "Mention the name of the branch of Chemistry in which you will study each of the following topics: (a) Rate of a reaction (b) Digestion of food in the human body (c) Ecosystem (d) Measurement of absorption of wavelength with the help of an ultraviolet spectrometer.",
+          "m": 4,
+          "a": "(a) Rate of a reaction: physical chemistry, because it explains how reaction rates are predicted and changed.\n(b) Digestion of food in the human body: biochemistry, the study of chemical substances and vital processes in living organisms.\n(c) Ecosystem: environmental chemistry, which studies chemical species and phenomena in air, soil and water.\n(d) Measurement of absorption of wavelength with a UV spectrometer: analytical chemistry, which uses modern instruments to identify and analyse substances."
+        },
+        {
+          "q": "Differentiate between the areas which are studied under inorganic and organic chemistry.",
+          "m": 4,
+          "a": "Inorganic chemistry is the study of the synthesis, composition, properties and structure of elements and compounds that contain little or no carbon. Such substances may be metals, non-metals, salts, acids and bases and are used as fertilizers, medicines, catalysts, pigments and coatings.\nOrganic chemistry deals with carbon compounds (hydrocarbons and their derivatives) other than simple salts like carbonates, bicarbonates, oxides and carbides. It studies their structure, formation, properties, composition and reactions. Organic compounds are found in all forms of life."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "Differentiate between elements and compounds.",
+          "m": 4,
+          "a": "1. An element is the simplest form of matter, a pure substance with the same kind of atoms; a compound is a pure substance formed by chemical combination of two or more atoms of different elements.\n2. An element cannot be broken down into simpler particles by ordinary chemical reactions; a compound can be broken into its elements by a suitable chemical reaction, e.g. ammonia into nitrogen and hydrogen.\n3. In a compound the atoms combine in a fixed ratio by weight, e.g. hydrogen and oxygen in water are in the ratio 1:8.\n4. The properties of a compound are always different from the elements from which it is formed."
+        },
+        {
+          "q": "Differentiate between compounds and mixtures.",
+          "m": 4,
+          "a": "1. A compound is a pure substance with a fixed composition by weight (water has H:O = 1:8); a mixture is an impure substance made of more than one element or compound mixed in any ratio.\n2. In a compound the components are chemically bound and can be separated only by chemical reactions; in a mixture they are not chemically bound and can be separated by physical methods.\n3. The properties of a compound differ from those of its elements; each component of a mixture retains its own identity and properties, so the properties of a mixture are the sum of those of its components.\n4. A mixture may be homogeneous (salt solution) or heterogeneous (rock)."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "Differentiate between a true solution, a colloidal solution and a suspension.",
+          "m": 4,
+          "a": "True solution: solute particles are completely homogenized in the solvent and cannot be seen even with the eye; they pass through filter paper leaving no residue, e.g. sodium chloride in water.\nColloidal solution: particles are a little bigger than those of a true solution but not big enough to be seen; they do not settle down and pass through filter paper, e.g. starch solution.\nSuspension: particles do not dissolve, can be seen, settle down on standing and are left as residue on the filter paper, e.g. chalk in water."
+        },
+        {
+          "q": "Explain how an unsaturated and a saturated solution are formed. Why does sugar have a greater solubility in water than sodium chloride?",
+          "m": 4,
+          "a": "When 5 g of sugar is stirred into 100 g of water it dissolves; the solution, which can dissolve more solute at that temperature, is an unsaturated solution. On adding more sugar, dissolving becomes harder until a stage comes when no more dissolves and the extra settles at the bottom. The solution is then saturated: it contains the maximum amount of solute dissolved in a particular amount of solvent at a particular temperature.\nAt 20 C, 36 g of NaCl dissolves in 100 g of water but 203.9 g of sugar does. Sugar molecules are larger than salt ions, so more water molecules can surround one sugar molecule, making it dissolve in larger amounts."
+        }
+      ]
+    }
+  ]
+}

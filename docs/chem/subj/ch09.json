@@ -1,0 +1,83 @@
+{
+ "chapter": 9,
+ "title": "Group Properties and Elements",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Why does it become easier to cut an alkali metal as we move from top to bottom in the group?",
+   "a": "Atomic size increases down group 1, which weakens the interatomic attraction between the metal atoms. As a result the metals become softer down the group and their melting points decrease (Li 180 °C to Cs 28 °C), so they are easier to cut."
+  },
+  {
+   "q": "Predict the reactivity of potassium towards halogens.",
+   "a": "Potassium is a very reactive group 1 metal because its atoms lose the single outer electron very easily (reactivity increases down the group), while halogens readily gain an electron. So potassium reacts violently with halogens on heating to form ionic potassium halides, e.g. 2K + Cl_{2} → 2KCl (more violent than the reaction of Li or Na). Its reaction is most vigorous with fluorine and chlorine and less vigorous with bromine and iodine, since the reactivity of halogens decreases down group 17."
+  },
+  {
+   "q": "In the reaction Cl_{2} + 2NaBr → 2NaCl + Br_{2}, chlorine acts as an oxidising agent. Which substance is the reducing agent?",
+   "a": "NaBr is the reducing agent. Its bromide ion (Br^-) loses an electron to form bromine (Br_{2}), so it is oxidised, while chlorine accepts the electrons and is reduced."
+  },
+  {
+   "q": "Why does iodine exist in the solid state at room temperature?",
+   "a": "The size of halogen atoms increases down the group, and the larger iodine molecules (I_{2}) have more electrons, so they attract each other with stronger forces. Hence the melting and boiling points increase down the group, and iodine exists as shiny grey crystals while chlorine and fluorine are gases."
+  },
+  {
+   "q": "Which noble gas should have the lowest boiling point and why?",
+   "a": "Helium has the lowest boiling point (about -269 °C). Noble gases are monatomic and their atoms attract each other only by very weak forces. Helium has the smallest atom and the fewest electrons, so the attraction between its atoms is the weakest and the least energy is needed to separate them; the boiling point rises down the group as atoms get larger."
+  },
+  {
+   "q": "Compare the reactions of alkali metals with chlorine.",
+   "a": "Alkali metals react with chlorine on heating to form metal chlorides (2M + Cl_{2} → 2MCl). The reaction becomes more vigorous down the group: lithium reacts steadily, sodium reacts vigorously and potassium reacts violently, giving LiCl, NaCl and KCl respectively."
+  },
+  {
+   "q": "Why are transition elements different from normal elements?",
+   "a": "Transition elements (d-block elements) are all metals which are hard and have high densities, melting points and boiling points. They show variable oxidation states, form coloured compounds, are malleable and ductile, and their compounds act as catalysts in important industrial reactions."
+  },
+  {
+   "q": "Why are noble gases unreactive?",
+   "a": "Their outermost shells are complete: eight electrons (s^2p^6) in all noble gases except helium, which has two (s^2). Because the outer shells are complete, they show very little chemical reactivity."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Explain the role of a catalytic converter in an automobile.",
+     "m": 4,
+     "a": "A catalytic converter is a device fitted in the exhaust of an automobile. The engine produces harmful gases such as carbon monoxide, oxides of nitrogen and unburnt hydrocarbons. The converter changes these into gases which do not pollute the atmosphere (such as carbon dioxide, nitrogen and water). It works through transition metals as catalysts: platinum, palladium and rhodium are used. Metals absorb gases on their surface and activate them there, so the harmful gases react quickly and are converted into harmless products before leaving the exhaust."
+    },
+    {
+     "q": "V_{2}O_{5} catalyst is preferred over platinum in the oxidation of sulphur dioxide. Give reasons.",
+     "m": 4,
+     "a": "Platinum was originally used as a catalyst in the contact process for the manufacture of sulphuric acid (2SO_{2} + O_{2} → 2SO_{3}). However, this expensive catalyst is rendered inactive (poisoned) by the presence of arsenic as an impurity in the sulphur dioxide. Vanadium pentoxide (V_{2}O_{5}) is therefore preferred: it is cheaper and is not made inactive by this impurity. SO_{3} formed is then dissolved in water to give sulphuric acid (SO_{3} + H_{2}O → H_{2}SO_{4})."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Why do the chemical reactivities of alkali metals increase down the group whereas they decrease down the group in the case of halogens?",
+     "m": 4,
+     "a": "Alkali metals have one electron in the outermost shell, which they lose to react. Down the group the atomic size increases, so the outer electron is farther from the nucleus and is lost more easily; hence reactivity increases (Li reacts steadily with water, Na vigorously, K violently).\nHalogens react by gaining one electron. Down the group the atomic size increases, so the nucleus attracts an incoming electron less strongly; the tendency to accept an electron decreases and reactivity falls from fluorine to iodine."
+    },
+    {
+     "q": "Both alkali metals and halogens are very reactive elements with roles opposite to each other. Explain.",
+     "m": 4,
+     "a": "Alkali metals have one electron in their outermost shell (ns^1) which they lose easily to form positive ions (Na → Na^+ + e^-), so they act as reducing agents. Halogens have seven electrons in their outermost shell (ns^2np^5) and have a strong tendency to accept one electron to form negative ions (Cl_{2} + 2e^- → 2Cl^-), so they act as oxidising agents. Their roles are thus opposite, and when they react together the metal gives and the halogen accepts an electron to form an ionic salt such as NaCl."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the trends in the properties of group 1 elements, including their reactions with water and their physical properties.",
+     "m": 4,
+     "a": "Group 1 elements have ns^1 configuration and are called alkali metals. Atomic size increases down the group, so the single electron is lost more easily and reactivity increases. They react with water giving hydroxide and hydrogen: Li steadily, Na vigorously and K violently (2Na + 2H_{2}O → 2NaOH + H_{2}). Interatomic attraction weakens down the group, so the metals become softer and the melting point decreases (Li 180 °C, Na 98 °C, K 64 °C, Rb 39 °C, Cs 28 °C). Mass increases more than volume, so density increases gradually (Li 0.53 to Cs 1.87 g/cm^3)."
+    },
+    {
+     "q": "Why is hydrogen bromide thermally less stable than hydrogen chloride? Describe the trend in the thermal stability of hydrogen halides.",
+     "m": 4,
+     "a": "Halogens react with hydrogen to give hydrogen halides (H_{2} + X_{2} → 2HX). Going down group 17 the halogen atom gets bigger, so the bonding pair of electrons gets further from the halogen nucleus and the bond length between hydrogen and halogen increases. The bond therefore becomes weaker and needs less heat energy to break. Since bromine is below chlorine, the H-Br bond is weaker than H-Cl, so HBr decomposes more easily. The order of thermal stability is HF > HCl > HBr > HI."
+    }
+   ]
+  }
+ ]
+}

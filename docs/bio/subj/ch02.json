@@ -1,0 +1,83 @@
+{
+ "chapter": 2,
+ "title": "Biodiversity",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "What are the seven taxonomic ranks used in the Linnaean system?",
+   "a": "The seven ranks suggested by Carl Linnaeus in 1735 are kingdom, phylum (division for plants and fungi), class, order, family, genus and species. In 1977 the rank of domain was added above the kingdom."
+  },
+  {
+   "q": "What are the basic differences between archaea and bacteria?",
+   "a": "The cell wall of archaea is made of polypeptides and proteins and has no peptidoglycan, while the cell wall of bacteria is made of peptidoglycan. Archaea mostly live in extreme environments such as hot springs, salt lakes and acidic or alkaline waters, and their rRNA resembles that of eukaryotes more than that of bacteria."
+  },
+  {
+   "q": "Which kingdom includes organisms that are multicellular and heterotrophic, and lack cell walls?",
+   "a": "Kingdom Animalia. Animals are eukaryotic, multicellular heterotrophs that ingest food and digest it inside their bodies; their cells have no cell wall."
+  },
+  {
+   "q": "Enlist the distinguishing characteristics of fungi.",
+   "a": "Fungi are eukaryotic and heterotrophic; they absorb nutrients from decaying matter instead of ingesting food. They have a cell wall made of chitin (a polysaccharide). Most are multicellular (mushrooms, rusts, smuts, moulds) but a few, such as yeast, are unicellular."
+  },
+  {
+   "q": "List the three domains that encompass all living organisms.",
+   "a": "The three domains are Archaea, Bacteria and Eukarya. Archaea and Bacteria contain prokaryotes, while Eukarya contains all unicellular and multicellular eukaryotes (protists, fungi, plants and animals)."
+  },
+  {
+   "q": "Why can we not classify viruses in any kingdom?",
+   "a": "Viruses are acellular: they are not made of cells and have no organelles, and they cannot carry out metabolism on their own. They consist of nucleic acid (DNA or RNA) surrounded by a protein coat and lack any characteristics of the three domains of life, so they are not included in the classification system."
+  },
+  {
+   "q": "How does binomial nomenclature facilitate clear communication about organisms across different languages?",
+   "a": "The scientific name is made of Latin words, so no country is favoured, and each organism has a unique name. The same scientific name is used everywhere in the world, whether the biologist speaks Chinese, Arabic, Spanish or English, which avoids the confusion caused by different local common names."
+  },
+  {
+   "q": "What are the three types of protists? Give one example of each.",
+   "a": "Plant-like protists (algae) have chlorophyll and cellulose cell walls, e.g. Euglena and diatoms. Animal-like protists (protozoans) are heterotrophs with no cell wall, e.g. Amoeba and Paramecium. Fungus-like protists absorb nutrients from decaying matter, e.g. slime moulds and water moulds."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe the Linnaean system of classification in detail, stating the seven taxonomic ranks and their relationships.",
+     "m": 4,
+     "a": "The Swedish botanist Carl Linnaeus devised the system of taxonomic ranks (taxa) in 1735; the rank of domain was added in 1977. Each rank is subdivided into the next lower one:\n(i) Domain: the highest rank; all organisms fall into three domains, Archaea, Bacteria and Eukarya.\n(ii) Kingdom: a domain is divided into kingdoms, e.g. Eukarya into Animalia, Plantae, Fungi and Protista.\n(iii) Phylum (division for plants and fungi): each kingdom is subdivided into related phyla.\n(iv) Class: each phylum is divided into classes.\n(v) Order: each class is divided into orders.\n(vi) Family: each order is divided into families.\n(vii) Genus: each family is divided into related genera.\n(viii) Species: the lowest rank, a group of similar organisms that can interbreed and produce fertile offspring."
+    },
+    {
+     "q": "Compare and contrast the domains Archaea and Bacteria, focusing on their key characteristics.",
+     "m": 4,
+     "a": "Similarities: both domains contain unicellular prokaryotes with no nucleus or membrane-bound organelles, and both are found in many environments.\nArchaea: the most primitive organisms; cell wall is made of polypeptides and proteins and has no peptidoglycan; rRNA resembles that of eukaryotes; membrane has unique lipids that allow life in extreme environments (hot springs, salt lakes, acidic or alkaline waters). Some obtain energy from inorganic compounds such as sulphur or ammonia. The single kingdom is Archaebacteria (methanogens, halophiles, thermophiles, acidophiles).\nBacteria: cell wall is made of peptidoglycan; found in soil, water, air and inside organisms; most are heterotrophic but some have chlorophyll and photosynthesize (cyanobacteria). The kingdom is Eubacteria. Some cause diseases while many, such as decomposers, are beneficial."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the diagnostic characteristics of kingdoms Protista and Fungi of the domain Eukarya.",
+     "m": 4,
+     "a": "Kingdom Protista: eukaryotes that are unicellular, colonial, filamentous or simple multicellular (no multicellular sex organs). There are three types. Plant-like protists (algae) have cellulose cell walls, chlorophyll and are autotrophs, e.g. Euglena and diatoms. Animal-like protists (protozoans) are heterotrophs that ingest food and have no cell wall, e.g. Amoeba and Paramecium. Fungus-like protists absorb nutrients from decaying matter and have cellulose cell walls, e.g. slime moulds. Some are parasites, e.g. Plasmodium causes malaria.\nKingdom Fungi: eukaryotic, heterotrophic organisms that absorb nutrients from decaying matter. Cell wall is made of chitin. Most are multicellular (mushrooms, rusts, smuts, moulds) and a few are unicellular (yeast). Penicillium is the source of the antibiotic penicillin."
+    },
+    {
+     "q": "Describe the diagnostic characteristics of kingdoms Plantae and Animalia of the domain Eukarya.",
+     "m": 4,
+     "a": "Kingdom Plantae: eukaryotic, multicellular organisms with cell walls made of cellulose. They are autotrophs and prepare food by photosynthesis. All plants have multicellular sex organs and form embryos during sexual reproduction. Asexual reproduction through vegetative parts is also common. Examples are mosses, ferns, conifers and flowering plants.\nKingdom Animalia: eukaryotic, multicellular heterotrophs. Their cells have no cell wall. They develop from embryos and ingest food and digest it within their bodies (in specialized cavities). Both vertebrates and invertebrates are included in this kingdom.\nThus plants make their own food and have cell walls, whereas animals ingest food and lack cell walls."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Discuss the challenges of classifying viruses within the traditional three domains of life.",
+     "m": 4,
+     "a": "Viruses are ultramicroscopic creatures at the borderline of living and non-living.\n(i) They are acellular: they are not made of cells and have no organelles, so they cannot be placed among prokaryotes or eukaryotes.\n(ii) A virus consists only of nucleic acid (DNA or RNA) surrounded by a protein coat.\n(iii) They cannot run metabolism on their own; for the synthesis of their proteins and to increase in number they become parasites inside plants, animals and bacteria.\n(iv) They lack any characteristics of the three domains of life, so they are not included in the classification system.\nPrions (protein only) and viroids (circular RNA only) are also acellular particles and are not included. Examples of viruses are the bacteriophage, influenza virus and coronavirus."
+    },
+    {
+     "q": "Explain the rules and guidelines for suggesting scientific names to organisms.",
+     "m": 4,
+     "a": "The scientific naming of an organism follows international rules of binomial nomenclature:\n(i) The words are taken from the Latin language.\n(ii) Every scientific name has two parts; the genus name always comes first, followed by the species name.\n(iii) Every scientific name must be unique, because the same name cannot be used for two different organisms.\n(iv) The genus name begins with a capital letter and the species name begins with a small letter.\n(v) When printed, the scientific name is typed in italics.\n(vi) When handwritten, the two parts are separately underlined.\nExamples are Homo sapiens for human being and Allium cepa for onion."
+    }
+   ]
+  }
+ ]
+}

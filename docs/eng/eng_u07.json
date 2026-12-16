@@ -1,0 +1,234 @@
+{
+ "chapter": 7,
+ "title": "If",
+ "questions": [
+  {
+   "q": "Who is the poet of 'If'?",
+   "o": [
+    "Robert Frost",
+    "William Wordsworth",
+    "Alfred Tennyson",
+    "Rudyard Kipling"
+   ],
+   "a": 3,
+   "src": "About the Poet",
+   "why": "The unit introduces Rudyard Kipling (1865-1936) as the poet."
+  },
+  {
+   "q": "Which of the following is a work of fiction by Rudyard Kipling named in the book?",
+   "o": [
+    "Treasure Island",
+    "Oliver Twist",
+    "The Jungle Book",
+    "Gulliver's Travels"
+   ],
+   "a": 2,
+   "src": "About the Poet",
+   "why": "Kipling is best known for The Jungle Book, Kim and The Man Who Would Be King."
+  },
+  {
+   "q": "In the poem, which two things should a person 'treat just the same'?",
+   "o": [
+    "Dreams and thoughts",
+    "Kings and crowds",
+    "Foes and friends",
+    "Triumph and Disaster"
+   ],
+   "a": 3,
+   "src": "Poem, stanza 2",
+   "why": "'If you can meet with Triumph and Disaster / And treat those two impostors just the same'."
+  },
+  {
+   "q": "In the poem, what should you NOT let your dreams become?",
+   "o": [
+    "Your master",
+    "Your servant",
+    "Your friend",
+    "Your aim"
+   ],
+   "a": 0,
+   "src": "Poem, stanza 2",
+   "why": "'If you can dream - and not make dreams your master'."
+  },
+  {
+   "q": "How does the poem end?",
+   "o": [
+    "you will become a King!",
+    "you'll be a Man, my son!",
+    "you will be free at last!",
+    "you will win every race!"
+   ],
+   "a": 1,
+   "src": "Poem, last line",
+   "why": "The last line is 'And - which is more - you'll be a Man, my son!'"
+  },
+  {
+   "q": "According to the last stanza, what will be yours if you can fill the unforgiving minute with sixty seconds' worth of distance run?",
+   "o": [
+    "A kingdom and a crown",
+    "Gold and silver",
+    "The Earth and everything in it",
+    "A long and easy life"
+   ],
+   "a": 2,
+   "src": "Poem, stanza 4",
+   "why": "'Yours is the Earth and everything that's in it'."
+  },
+  {
+   "q": "The book explains that 'not make dreams your master' stresses the need to ________ .",
+   "o": [
+    "stop having aspirations",
+    "keep control over one's goals",
+    "avoid all dreams",
+    "let goals rule one's life"
+   ],
+   "a": 1,
+   "src": "Contextual Clue",
+   "why": "The stanza stresses keeping control over one's goals and refusing to let them rule one's life."
+  },
+  {
+   "q": "In the glossary, 'imposter' means ________ .",
+   "o": [
+    "a great success or victory",
+    "a person who pretends to be somebody else to trick people",
+    "a dishonest man or a boy",
+    "behaviour showing high moral standards"
+   ],
+   "a": 1,
+   "src": "Glossary",
+   "why": "Imposter: a person who pretends to be somebody else in order to trick people."
+  },
+  {
+   "q": "The word 'knave' means ________ .",
+   "o": [
+    "a dishonest man or a boy",
+    "a strong band of tissue",
+    "a great victory",
+    "a person who tricks others by pretending"
+   ],
+   "a": 0,
+   "src": "Glossary",
+   "why": "Knave: a dishonest man or a boy."
+  },
+  {
+   "q": "The word 'sinew' means ________ .",
+   "o": [
+    "a dishonest man",
+    "to bend your body forwards",
+    "a great success",
+    "a strong band of tissue joining a muscle to a bone"
+   ],
+   "a": 3,
+   "src": "Glossary",
+   "why": "Sinew: a strong band of tissue in the body that joins a muscle to a bone."
+  },
+  {
+   "q": "The word 'stoop' means ________ .",
+   "o": [
+    "to jump high into the air",
+    "to bend your body forwards and downwards",
+    "to stand up straight",
+    "to walk very fast"
+   ],
+   "a": 1,
+   "src": "Glossary",
+   "why": "Stoop: to bend your body forwards and downwards."
+  },
+  {
+   "q": "The word 'virtue' means ________ .",
+   "o": [
+    "behaviour or attitudes that show high moral standards",
+    "a great success or achievement",
+    "a person who pretends to be another",
+    "a strong band of tissue"
+   ],
+   "a": 0,
+   "src": "Glossary",
+   "why": "Virtue: behaviour or attitudes that show high moral standards."
+  },
+  {
+   "q": "The word 'triumph' means ________ .",
+   "o": [
+    "a dishonest man",
+    "to bend downwards",
+    "a trick played on people",
+    "a great success, achievement or victory"
+   ],
+   "a": 3,
+   "src": "Glossary",
+   "why": "Triumph: a great success, achievement or victory."
+  },
+  {
+   "q": "A contextual clue is ________ .",
+   "o": [
+    "information within a text that helps the reader understand a word or passage",
+    "a word with the opposite meaning",
+    "a list of words at the end of a book",
+    "the title of a poem"
+   ],
+   "a": 0,
+   "src": "Vocabulary: Contextual Clue",
+   "why": "It is a piece of information or detail within a text that helps the reader understand a word, phrase or passage."
+  },
+  {
+   "q": "'The water was as cold as ice.' The figure of speech is a ________ .",
+   "o": [
+    "simile",
+    "metaphor",
+    "personification",
+    "hyperbole"
+   ],
+   "a": 0,
+   "src": "Grammar A (figures of speech)",
+   "why": "A comparison using 'as ... as' is a simile."
+  },
+  {
+   "q": "'The alarm clock screamed at me.' The figure of speech is ________ .",
+   "o": [
+    "simile",
+    "metaphor",
+    "personification",
+    "alliteration"
+   ],
+   "a": 2,
+   "src": "Grammar A (figures of speech)",
+   "why": "A thing is given a human action (screaming), so it is personification."
+  },
+  {
+   "q": "'His temper was a volcano, ready to erupt.' The figure of speech is a ________ .",
+   "o": [
+    "simile",
+    "personification",
+    "metaphor",
+    "onomatopoeia"
+   ],
+   "a": 2,
+   "src": "Grammar A (figures of speech)",
+   "why": "It directly says temper 'was' a volcano without 'like' or 'as'."
+  },
+  {
+   "q": "Fill in the blanks: 'She is ________ intelligent ________ hardworking.'",
+   "o": [
+    "either ... or",
+    "both ... and",
+    "neither ... nor",
+    "not only ... or"
+   ],
+   "a": 1,
+   "src": "Grammar exercise A (correlative conjunctions)",
+   "why": "Both/and is a correlative pair listed in the learning outcomes."
+  },
+  {
+   "q": "Which word is a subordinating conjunction? 'He could not attend the meeting because he was sick.'",
+   "o": [
+    "could",
+    "meeting",
+    "because",
+    "not"
+   ],
+   "a": 2,
+   "src": "Learning Outcomes",
+   "why": "The unit gives this sentence as its example of a subordinating conjunction joining a dependent clause."
+  }
+ ]
+}

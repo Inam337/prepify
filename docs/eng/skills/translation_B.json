@@ -1,0 +1,68 @@
+{
+ "title": "Translation – Urdu to English – Set B",
+ "marks": 5,
+ "time": "12 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Translate any five of the following sentences into English.",
+   "marks": "1 × 5 = 5",
+   "items": [
+    {
+     "q": "بارش کی وجہ سے آج اسکول بند ہے۔",
+     "ur": true,
+     "a": "The school is closed today because of the rain."
+    },
+    {
+     "q": "ہم ہر جمعے کو مسجد میں نماز پڑھنے جاتے ہیں۔",
+     "ur": true,
+     "a": "We go to the mosque to offer prayers every Friday."
+    },
+    {
+     "q": "وہ تین سال سے لاہور میں رہ رہا ہے۔",
+     "ur": true,
+     "a": "He has been living in Lahore for three years."
+    },
+    {
+     "q": "استاد نے طلبہ کو سبق یاد کرنے کو کہا۔",
+     "ur": true,
+     "a": "The teacher told the students to learn the lesson."
+    },
+    {
+     "q": "ہمیں صاف پانی کو ضائع نہیں کرنا چاہیے۔",
+     "ur": true,
+     "a": "We should not waste clean water."
+    },
+    {
+     "q": "میری بہن کل رات بازار سے کتابیں خرید کر لائی۔",
+     "ur": true,
+     "a": "My sister bought books from the market last night."
+    },
+    {
+     "q": "اگر آج بارش نہ ہوتی تو ہم پکنک پر چلے جاتے۔",
+     "ur": true,
+     "a": "If it had not rained today, we would have gone on a picnic."
+    },
+    {
+     "q": "کسان صبح سے کھیتوں میں کام کر رہے ہیں۔",
+     "ur": true,
+     "a": "The farmers have been working in the fields since morning."
+    }
+   ],
+   "style": "rom",
+   "or": false
+  },
+  {
+   "head": "Write a paragraph of ten (10) sentences on the following topic: The Importance of Trees",
+   "marks": "5",
+   "items": [
+    {
+     "q": "The Importance of Trees",
+     "ur": false,
+     "a": "Trees are one of the greatest blessings of Allah for human beings. They give us fresh air, shade, fruit and wood. Trees take in carbon dioxide and release oxygen, which we need to breathe. They also keep the environment clean and cool. Their roots hold the soil and stop floods and landslides. In Pakistan, forests are decreasing because people cut trees without planting new ones. This causes pollution and rising temperatures in our cities. Every year, the government and students plant trees in the monsoon season. We should plant at least one tree in our home or school. If we protect trees today, our future generations will live in a green and healthy Pakistan."
+    }
+   ],
+   "style": "none",
+   "or": true
+  }
+ ]
+}

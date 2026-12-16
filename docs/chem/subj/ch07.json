@@ -1,0 +1,83 @@
+{
+ "chapter": 7,
+ "title": "Acid Base Chemistry",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Choose the Arrhenius acids among the following compounds: HF, NH_{4}^+, H_{2}SO_{3}, SO_{3}, H_{2}S, H_{2}O.",
+   "a": "An Arrhenius acid is a substance that dissociates in water to give H^+ (H_{3}O^+) ions. Hence HF, H_{2}SO_{3} and H_{2}S are Arrhenius acids. NH_{4}^+ (a proton donor), SO_{3} (an oxide) and H_{2}O are not Arrhenius acids."
+  },
+  {
+   "q": "How does calcium metal react with dilute H_{2}SO_{4}?",
+   "a": "Calcium is a reactive metal. It reacts with dilute sulphuric acid to form the salt calcium sulphate and evolve hydrogen gas: Ca(s) + H_{2}SO_{4}(aq) → CaSO_{4}(aq) + H_{2}(g)."
+  },
+  {
+   "q": "Which salt is formed when HCl reacts with BaCO_{3}?",
+   "a": "Barium chloride is formed, with water and carbon dioxide gas: BaCO_{3}(s) + 2HCl(aq) → BaCl_{2}(aq) + H_{2}O(l) + CO_{2}(g)."
+  },
+  {
+   "q": "How will you justify that HSO_{4}^- is a Bronsted-Lowry acid?",
+   "a": "A Bronsted-Lowry acid is a proton donor. HSO_{4}^- donates a proton to water: HSO_{4}^-(aq) + H_{2}O(l) ⇌ H_{3}O^+(aq) + SO_{4}^{2-}(aq). Since it donates a proton, it is a Bronsted-Lowry acid and SO_{4}^{2-} is its conjugate base."
+  },
+  {
+   "q": "Why does Na_{2}CO_{3} behave like a base in water although it has no hydroxyl group?",
+   "a": "Na_{2}CO_{3} ionizes in water to give the carbonate ion, CO_{3}^{2-}, which accepts a proton from water to form HCO_{3}^- and OH^- ions. Because it accepts a proton, it is a Bronsted-Lowry base even though it contains no hydroxyl group."
+  },
+  {
+   "q": "What is the difference between a strong acid and a concentrated acid?",
+   "a": "A strong acid is one that ionizes completely in water, e.g. HCl, so it gives a large number of H_{3}O^+ ions. A concentrated acid contains a large amount of acid dissolved per unit volume of solution, whatever its degree of ionization. For example, glacial acetic acid can be concentrated yet it is a weak acid (only 0.132% ionized)."
+  },
+  {
+   "q": "In a neutralization reaction between KOH and H_{3}PO_{4}, how many molecules of KOH will react with one molecule of H_{3}PO_{4}?",
+   "a": "H_{3}PO_{4} is a tribasic acid; it has three replaceable H^+ ions, and each KOH neutralizes one H^+.\n3KOH + H_{3}PO_{4} → K_{3}PO_{4} + 3H_{2}O\nHence 3 molecules of KOH react with one molecule of H_{3}PO_{4}."
+  },
+  {
+   "q": "Glacial acetic acid is only 0.132% ionized. Out of 1000 molecules of acetic acid, how many ionize and how many remain undissociated? Is it a strong or a weak acid?",
+   "a": "Ionized molecules = (0.132 / 100) x 1000 = 1.32 molecules.\nUndissociated molecules = 1000 - 1.32 = 998.68 molecules (about 999).\nSince only a very small fraction ionizes into H_{3}O^+ and CH_{3}COO^-, acetic acid is a weak acid."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Explain the Arrhenius concept of acids and bases.",
+     "m": 4,
+     "a": "According to Arrhenius, an acid is a substance that dissociates in water to give protons (H^+) or hydronium ions (H_{3}O^+), e.g. HCl + H_{2}O → H_{3}O^+ + Cl^-. A base is a substance that dissociates in water to give hydroxyl ions (OH^-), e.g. NaOH → Na^+ + OH^-. Typical Arrhenius acids are HCl, HNO_{3}, H_{2}SO_{4} and HCN, and typical bases are NaOH, KOH and Ba(OH)_{2}. Water plays an essential role, since the proton is surrounded by water molecules to form H_{3}O^+."
+    },
+    {
+     "q": "Differentiate between an acid and its conjugate base.",
+     "m": 4,
+     "a": "An acid is a substance that donates a proton in a reaction. When it has lost the proton, the species left behind can accept a proton again, so it is the conjugate base of that acid. Thus an acid and its conjugate base differ by one proton. Examples: in HCl + H_{2}O ⇌ H_{3}O^+ + Cl^-, HCl is the acid and Cl^- is its conjugate base; in HCN + H_{2}O ⇌ H_{3}O^+ + CN^-, CN^- is the conjugate base of HCN. Water is amphoteric: it accepts a proton from HCl (acting as a base) and donates a proton to NH_{3} (acting as an acid), so it can behave both as an acid and as a base."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Compare the Arrhenius and Bronsted-Lowry concepts of acids and bases.",
+     "m": 4,
+     "a": "Arrhenius: an acid gives H^+ in water and a base gives OH^- in water, so water must be present as solvent. Only compounds having OH^- are bases. Bronsted-Lowry: an acid is a proton donor and a base is a proton acceptor; water is not necessary and the reaction may take place in the gas phase or any solvent. Thus NH_{3}, Na_{2}CO_{3} and CN^- are bases though they have no hydroxyl group. All Arrhenius acids and bases are Bronsted-Lowry acids and bases, but not the reverse (NH_{4}^+ is not an Arrhenius acid)."
+    },
+    {
+     "q": "Describe the three types of reactions of acids with examples.",
+     "m": 4,
+     "a": "(1) With alkalis or metal oxides acids form salts and water: 2HNO_{3} + CaO → Ca(NO_{3})_{2} + H_{2}O; H_{2}SO_{4} + 2KOH → K_{2}SO_{4} + 2H_{2}O. (2) With reactive metals such as Mg and Zn they form salts and evolve hydrogen gas: Mg + 2HCl → MgCl_{2} + H_{2}. Less reactive metals Cu, Ag, Au, Pt do not evolve hydrogen. (3) They decompose metal carbonates and hydrogencarbonates, evolving carbon dioxide: CaCO_{3} + 2HCl → CaCl_{2} + H_{2}O + CO_{2}."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the characteristic properties of bases (alkalis) with equations.",
+     "m": 4,
+     "a": "Bases are bitter in taste, slippery to touch and change red litmus to blue. Alkalis are bases soluble in water, e.g. NaOH, KOH. Bases react with acids in neutralization to form salt and water: NaOH + HCl → NaCl + H_{2}O. Alkalis also react with ammonium salts on heating and liberate ammonia gas: Ca(OH)_{2} + 2NH_{4}Cl → CaCl_{2} + 2H_{2}O + 2NH_{3}; NaOH + NH_{4}NO_{3} → NaNO_{3} + H_{2}O + NH_{3}. Basic oxides react with acids to form salts and water."
+    },
+    {
+     "q": "What are strong and weak acids and bases? Explain with ionization equations.",
+     "m": 4,
+     "a": "A strong acid or base ionizes completely in water, while a weak acid or base ionizes only partially. HCl is a strong acid: HCl + H_{2}O → H_{3}O^+ + Cl^-. Acetic acid is weak (only 0.132% ionized in glacial form): CH_{3}COOH + H_{2}O ⇌ H_{3}O^+ + CH_{3}COO^-. NaOH is a strong base: NaOH → Na^+ + OH^-. NH_{4}OH is a weak base as it ionizes only partially: NH_{4}OH ⇌ NH_{4}^+ + OH^-."
+    }
+   ]
+  }
+ ]
+}

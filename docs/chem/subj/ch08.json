@@ -1,0 +1,85 @@
+{
+ "chapter": 8,
+ "title": "Periodic Table and Periodicity",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Why was atomic number chosen to arrange the elements in the periodic table?",
+   "a": "When elements are arranged in ascending order of atomic number (number of protons), their properties are found to repeat after regular intervals, and elements with similar properties fall in the same vertical column. Moseley therefore preferred atomic number to atomic mass, which Mendeleev had used."
+  },
+  {
+   "q": "An element has the electronic configuration 1s^2 2s^2 2p^6 3s^2 3p^3. Find its period, group and block.",
+   "a": "Period: the highest occupied shell is n = 3, so the element is in period 3.\nGroup: the outermost shell is 3s^2 3p^3 = 5 electrons (ns^2 np^3), so it is in group 15 (nitrogen family).\nBlock: the last electron enters a p subshell, so it is a p-block element (it is phosphorus, atomic number 15)."
+  },
+  {
+   "q": "Why does the size of atoms increase as we move down a group of the periodic table?",
+   "a": "In going down a group a new shell is added in each successive period, so the outer electrons are farther from the nucleus. The inner electrons also shield the outermost electrons from the nuclear charge. Hence the atomic radius increases from top to bottom."
+  },
+  {
+   "q": "An element belongs to group 16 and is a gas at room temperature. To which period does it belong?",
+   "a": "Group 16 elements have the outer configuration ns^2 np^4. The only gas in this group is oxygen (1s^2 2s^2 2p^4), which has two shells, so it belongs to period 2. The other members (S, Se, Te) are solids."
+  },
+  {
+   "q": "Which element has the maximum atomic radius and which has the minimum atomic radius in the third period?",
+   "a": "In a period atomic radius decreases from left to right because the nuclear charge increases while electrons are added to the same shell. Hence sodium (Group 1) has the maximum atomic radius, and chlorine (Group 17), the last element before the noble gas, has the minimum atomic radius in the third period (argon is a noble gas that forms no bonds, so its radius is not compared in the same way)."
+  },
+  {
+   "q": "Why are the most electronegative elements present in the sixth and seventh groups?",
+   "a": "Elements of groups 16 and 17 have six and seven electrons in their outermost shell (ns^2 np^4 and ns^2 np^5) and have a strong tendency to gain two or one electron to complete the octet. They also have small atoms with large nuclear charge, so they attract electrons strongly and are highly electronegative, e.g. F, O."
+  },
+  {
+   "q": "The first ionization energy of magnesium is less than the second one. Give a reason.",
+   "a": "The first electron is removed from the neutral atom Mg, while the second is removed from the positive ion Mg^+. Mg^+ is smaller, with the same nuclear charge but fewer electrons, so the remaining electrons are held more strongly and more energy is needed. The values are +737 and +1450 kJ mol^-1."
+  },
+  {
+   "q": "Atomic radii of boron and aluminium are 88 pm and 125 pm respectively. Which element is expected to lose electrons more easily?",
+   "a": "Aluminium. Its atom is larger, so the attraction of the nucleus for its outermost electrons is weaker (it has a lower ionization energy). Hence aluminium loses electrons more easily than boron."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "What information is needed to locate an element in the periodic table if you do not know its atomic number? Is atomic mass helpful for this purpose?",
+     "m": 4,
+     "a": "The electronic configuration of the element is needed. The number of shells occupied by electrons gives the period number, and the number of electrons in the outermost shell gives the group (ns^1 → group 1, ns^2 np^1 → group 13, and so on). The type of subshell being filled gives the block. Atomic mass is not helpful, because the modern periodic table is arranged by atomic number, not atomic mass."
+    },
+    {
+     "q": "How many blocks of elements are present in the periodic table? Are these blocks helpful in studying the properties of elements?",
+     "m": 4,
+     "a": "There are four blocks: s, p, d and f. Elements of groups 1 and 2 are s-block, groups 13 to 18 are p-block, the transition elements (groups 3 to 12) are d-block, and the lanthanides and actinides at the bottom are f-block. The block tells which subshell is being filled by the last electron, so it helps to predict properties: s-block elements are reactive metals, p-block elements are mostly non-metals, d-block are transition metals."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Explain the variation of atomic radius in a period and give reasons.",
+     "m": 4,
+     "a": "Atomic radius is half the distance between the nuclei of two identical bonded atoms, expressed in pm. It decreases from left to right in a period. Going from lithium to neon in the second period, electrons are added to the same outermost shell while the nuclear charge increases from +3 to +10. The nucleus pulls the electrons closer, so the size decreases. For example, Li = 152 pm, C = 77 pm, Ne = 69 pm."
+    },
+    {
+     "q": "Explain the variation of ionization energy in a period and give reasons.",
+     "m": 4,
+     "a": "Ionization energy is the energy needed to remove the most loosely bound electron from an isolated gaseous atom, e.g. Na → Na^+ + e^-, +496 kJ mol^-1. It increases from left to right in a period. Atomic size decreases and nuclear charge increases along the period, so the attraction between the nucleus and the outer electrons becomes stronger and more energy is needed to remove an electron. In the second period it rises from 520 kJ mol^-1 for Li to 2081 kJ mol^-1 for Ne."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the similarities in the chemical properties of the elements of group 1 (alkali metals).",
+     "m": 4,
+     "a": "All group 1 elements have one electron in their outermost shell (ns^1), so they have a strong tendency to lose it and form cations; they are electropositive metals. They react vigorously with water giving hydrogen and an alkali: 2Na + 2H_{2}O → 2NaOH + H_{2}. Their oxides are strongly basic and dissolve in water to give alkalis: K_{2}O + H_{2}O → 2KOH. They react with halogens to form halides: 2Na + Cl_{2} → 2NaCl. Reactivity increases down the group."
+    },
+    {
+     "q": "An element X has atomic number 12. (i) Write its electronic configuration and find its period, group and block. (ii) Write the equation for the formation of its ion and state the charge. (iii) Using IE_{1} = +737 kJ mol^-1 and IE_{2} = +1450 kJ mol^-1, calculate the energy needed to convert 1 mole of gaseous atoms of X into X^(2+) ions.",
+     "m": 4,
+     "num": true,
+     "src": "Sections 8.2-8.4 (group number and charge of ions; ionization energy of Mg, Book p112)",
+     "a": "(i) Z = 12: 1s^2 2s^2 2p^6 3s^2. Three shells are occupied, so period 3; two electrons in the outermost shell, so group 2; the last electron enters the s subshell, so s-block (X is magnesium).\n(ii) Group 2 metals lose both outer electrons: X → X^(2+) + 2e^-. The charge of the ion (2+) equals the group number.\n(iii) X(g) → X^+(g) + e^-   IE_{1} = +737 kJ mol^-1\nX^+(g) → X^(2+)(g) + e^-   IE_{2} = +1450 kJ mol^-1\nTotal energy = IE_{1} + IE_{2} = 737 + 1450 = 2187 kJ mol^-1.\nIE_{2} is larger because the second electron is removed from the smaller positive ion X^+, which holds its electrons more strongly."
+    }
+   ]
+  }
+ ]
+}

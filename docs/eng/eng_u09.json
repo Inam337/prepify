@@ -1,0 +1,234 @@
+{
+ "chapter": 9,
+ "title": "Quality Education: A Key to Success",
+ "questions": [
+  {
+   "q": "How does quality education contribute to sustainable development?",
+   "o": [
+    "By focusing solely on theoretical knowledge",
+    "By neglecting environmental protection",
+    "By focusing on economic growth, reducing poverty and gender equality",
+    "By limiting education to primary schools only"
+   ],
+   "a": 2,
+   "src": "Exercise B1",
+   "why": "Book answer a: economic growth, poverty reduction and gender equality."
+  },
+  {
+   "q": "Which of the following is NOT mentioned as a benefit of quality education in the text?",
+   "o": [
+    "Economic growth",
+    "Reduction of poverty",
+    "Focus on sports and entertainment",
+    "Promotion of gender equality"
+   ],
+   "a": 2,
+   "src": "Exercise B2",
+   "why": "Book answer d: sports and entertainment is not mentioned."
+  },
+  {
+   "q": "Which subjects are highlighted as important for critical thinking and problem-solving abilities?",
+   "o": [
+    "Mathematics, science and technology",
+    "History, literature and arts",
+    "Physical education, music and drama",
+    "Geography, sociology and philosophy"
+   ],
+   "a": 0,
+   "src": "Exercise B3 / Para 2",
+   "why": "Para 2 names mathematics, science and technology."
+  },
+  {
+   "q": "Which essential skills lay the foundation for lifelong learning and socio-economic advancement?",
+   "o": [
+    "Literacy, numeracy and digital literacy",
+    "Physical strength and endurance",
+    "Artistic and musical talent",
+    "Traditional crafts and trades"
+   ],
+   "a": 0,
+   "src": "Exercise B4 / Para 3",
+   "why": "Para 3: literacy, numeracy and digital literacy."
+  },
+  {
+   "q": "How does education help in understanding conflicts?",
+   "o": [
+    "By encouraging obedience",
+    "By encouraging critical thinking",
+    "By promoting violent solutions",
+    "By ignoring some causes"
+   ],
+   "a": 1,
+   "src": "Exercise B5 / Para 8",
+   "why": "Education encourages critical thinking to understand the root causes of conflicts."
+  },
+  {
+   "q": "What broader impact does education have on society?",
+   "o": [
+    "It strengthens communities",
+    "It benefits individuals only",
+    "It weakens social bonds",
+    "It limits development"
+   ],
+   "a": 0,
+   "src": "Exercise B6 / Para 10",
+   "why": "Education not only empowers individuals but also strengthens communities and societies."
+  },
+  {
+   "q": "What skills does emphasising STEM education aim to develop in students?",
+   "o": [
+    "Artistic abilities",
+    "Technical skills for innovation",
+    "Sports proficiency",
+    "Linguistic aptitude"
+   ],
+   "a": 1,
+   "src": "Exercise B7 / Para 12",
+   "why": "STEM equips students with the technical skills necessary for innovation."
+  },
+  {
+   "q": "What role do higher education institutions play in research and development (R&D)?",
+   "o": [
+    "They discourage research initiatives",
+    "They restrict access to technology",
+    "They focus solely on theoretical learning",
+    "They provide resources and environment for research"
+   ],
+   "a": 3,
+   "src": "Exercise B8 / Para 12",
+   "why": "Universities and colleges provide the resources and environment for research."
+  },
+  {
+   "q": "What does STEM stand for?",
+   "o": [
+    "Study, training, education and management",
+    "Science, teaching, economics and medicine",
+    "Science, technology, engineering and mathematics",
+    "Skills, technology, employment and markets"
+   ],
+   "a": 2,
+   "src": "Text para 12 (margin question)",
+   "why": "Para 12 expands STEM as science, technology, engineering, and mathematics."
+  },
+  {
+   "q": "In paragraph 6, quality education is described as a ________ providing equal opportunities for all.",
+   "o": [
+    "leveller",
+    "barrier",
+    "luxury",
+    "competition"
+   ],
+   "a": 0,
+   "src": "Text para 6",
+   "why": "It serves as a leveller, providing equal opportunities regardless of background, gender or ethnicity."
+  },
+  {
+   "q": "The glossary meaning of 'bedrock' is ________ .",
+   "o": [
+    "a type of hard stone used in roads",
+    "a strong base for something, especially facts or principles",
+    "a sudden change in plans",
+    "a feeling of great fear"
+   ],
+   "a": 1,
+   "src": "Glossary",
+   "why": "Bedrock: a strong base for something, especially the facts or the principles on which it is based."
+  },
+  {
+   "q": "The word 'cohesion' means ________ .",
+   "o": [
+    "a serious argument between groups",
+    "a strong desire to know",
+    "the ability to read and write",
+    "the act or state of keeping together"
+   ],
+   "a": 3,
+   "src": "Glossary",
+   "why": "Cohesion: the act or state of keeping together."
+  },
+  {
+   "q": "According to the glossary, 'literacy' means ________ .",
+   "o": [
+    "a strong desire to know about something",
+    "the ability to read and write",
+    "the state of being successful",
+    "relating to teaching methods"
+   ],
+   "a": 1,
+   "src": "Glossary",
+   "why": "Literacy: the ability to read and write."
+  },
+  {
+   "q": "The word 'prosperity' means ________ .",
+   "o": [
+    "relating to teaching methods",
+    "extremely important",
+    "the state of being successful, especially in making money",
+    "a situation of serious disagreement"
+   ],
+   "a": 2,
+   "src": "Glossary (Reading and Critical Thinking)",
+   "why": "Prosperity: the state of being successful, especially in making money."
+  },
+  {
+   "q": "The word 'pedagogical' means ________ .",
+   "o": [
+    "relating to teaching methods",
+    "relating to money and trade",
+    "considering a whole thing as more than its parts",
+    "completely necessary"
+   ],
+   "a": 0,
+   "src": "Glossary (Reading and Critical Thinking)",
+   "why": "Pedagogical: relating to teaching methods."
+  },
+  {
+   "q": "Fill in the blank using the best word: 'After a long day, he found a ________ spot by the lake to relax.'",
+   "o": [
+    "vibrant",
+    "aromatic",
+    "bustling",
+    "serene"
+   ],
+   "a": 3,
+   "src": "Vocabulary B5 (Contextual Clues)",
+   "why": "The book's answer is 'serene' (calm), fitting a relaxing spot."
+  },
+  {
+   "q": "Prepositional phrases consist of a preposition and the words which follow it. Which is an example given in the book?",
+   "o": [
+    "the + chair",
+    "very + quickly",
+    "on + the chair",
+    "and + the chair"
+   ],
+   "a": 2,
+   "src": "Grammar: Phrases",
+   "why": "Book example of preposition + noun phrase: on + the chair."
+  },
+  {
+   "q": "Adjectival phrases often answer which of these questions?",
+   "o": [
+    "How? When? Where?",
+    "What kind? Which one? How many?",
+    "Who? Whom? Whose?",
+    "Why? What for? How far?"
+   ],
+   "a": 1,
+   "src": "Grammar: Adjectival Phrases",
+   "why": "Adjectival phrases describe a noun or pronoun and answer 'What kind?', 'Which one?', 'How many?'."
+  },
+  {
+   "q": "In the plot summary of a book review, you should summarise the main events and characters ________ .",
+   "o": [
+    "by revealing the ending first",
+    "by copying whole chapters",
+    "without mentioning any characters",
+    "without revealing the ending"
+   ],
+   "a": 3,
+   "src": "Writing Skills: Book Review",
+   "why": "Plot Summary: summarise the main events and characters, without revealing the ending."
+  }
+ ]
+}

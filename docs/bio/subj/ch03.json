@@ -1,0 +1,83 @@
+{
+ "chapter": 3,
+ "title": "The Cell",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "What are the main functions of the cell membrane?",
+   "a": "The cell membrane forms a boundary around the cytoplasm and keeps the cell contents inside. It is selectively permeable, so it controls which substances enter and leave the cell, allowing very few molecules to pass while blocking many others."
+  },
+  {
+   "q": "What key role does the Golgi apparatus play in eukaryotic cells?",
+   "a": "The Golgi apparatus modifies the proteins coming from the rough endoplasmic reticulum and packs them into small membrane-bound sacs called Golgi vesicles. These are either kept in the cell or transported to the exterior as secretions."
+  },
+  {
+   "q": "How do lysosomes contribute to the cell's functioning?",
+   "a": "Lysosomes are membrane-bound vesicles containing digestive enzymes. They fuse with food vacuoles to digest food, break down cellular wastes, and engulf and digest damaged organelles. They can also store certain molecules for later use."
+  },
+  {
+   "q": "What is the smooth endoplasmic reticulum responsible for?",
+   "a": "The smooth ER lacks ribosomes. It is involved in lipid metabolism and in the transport of materials from one part of the cell to the other. It also detoxifies harmful chemicals that have entered the cell and, in muscle cells, takes part in the contraction process."
+  },
+  {
+   "q": "How do the vacuoles in plant cells differ from vacuoles in animal cells?",
+   "a": "Most mature plant cells have a single, large, central vacuole formed by the fusion of many small vacuoles; its membrane is the tonoplast and it contains cell sap. Animal cells have many small, temporary vacuoles containing water and food substances. The plant vacuole also provides turgor pressure."
+  },
+  {
+   "q": "Why are the cristae important for cellular respiration?",
+   "a": "Cristae are the folds of the inner membrane of the mitochondrion. They increase the surface area available for the reactions of aerobic respiration, so more energy (ATP) can be produced."
+  },
+  {
+   "q": "How are chromatin and chromosomes related?",
+   "a": "Chromatin is the fine thread-like material in the nucleoplasm, made of DNA and proteins. When a cell starts dividing, the chromatin condenses and takes the shape of thick chromosomes, which uncoil back into chromatin after division."
+  },
+  {
+   "q": "What do mesophyll cells do in plant leaves?",
+   "a": "Mesophyll cells are green cells specialized for photosynthesis. They contain a large number of chloroplasts with chlorophyll to capture light energy, and their shape and arrangement in the leaf are suitable for maximum absorption of light."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Explain the fluid mosaic model of the cell membrane.",
+     "m": 4,
+     "a": "The cell membrane is a thin, elastic, selectively permeable layer around the cytoplasm. It is composed of proteins and lipids and small quantities of carbohydrates. According to the fluid mosaic model, the lipids form a fluid-like bilayer in which protein molecules are submerged. The lipids and proteins can move laterally, so the pattern or mosaic of lipids and proteins constantly changes. Carbohydrates are joined with proteins (glycoproteins) or with lipids (glycolipids). Another lipid, cholesterol, is attached to the inner sides of the bilayer and is absent in the membranes of most bacteria. Many organelles such as mitochondria, chloroplasts, Golgi apparatus, ER and lysosomes are also bounded by such membranes."
+    },
+    {
+     "q": "Describe the structure and functions of the cell wall.",
+     "m": 4,
+     "a": "The cell wall is a tough, non-living outer layer around the cell membrane of plant cells (also in fungi, algae and prokaryotes).\nStructure: the primary wall lies just above the cell membrane and is mainly cellulose, hemicellulose and pectin; cellulose forms fibres that crisscross to make it strong. The middle lamella holds the primary walls of adjacent cells together and contains magnesium, calcium and pectin. Some cells (e.g. xylem) make a secondary wall of cellulose and lignin on the inner side of the primary wall. Plasmodesmata are channels in the wall for exchange between adjacent cells. The wall is cellulose in plants and algae, chitin in fungi and peptidoglycan in prokaryotes.\nFunctions: it gives mechanical support and protection, maintains cell shape, and allows water and salts to pass."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Discuss the components of the nucleus.",
+     "m": 4,
+     "a": "The nucleus is the control centre of the eukaryotic cell. Its components are:\n(i) Nuclear envelope: a double membrane that bounds the nucleus; it is semi-permeable.\n(ii) Nuclear pores: many small pores in the envelope that control the passage of molecules between nucleus and cytoplasm.\n(iii) Nucleoplasm: the inner jelly-like material of the nucleus.\n(iv) Nucleolus: one or more small bodies in the nucleoplasm where ribosomes are assembled.\n(v) Chromatin: fine thread-like material of DNA and proteins; on cell division it condenses into thick chromosomes. DNA contains the genes that control all the activities of the cell and is the hereditary material passed to the next generation."
+    },
+    {
+     "q": "Describe the formation and function of the Golgi complex.",
+     "m": 4,
+     "a": "Discovery: in 1898 the Italian physician Camillo Golgi discovered the Golgi apparatus. It is found in both plant and animal cells.\nStructure: it is a set of flattened sacs called cisternae stacked over each other. Proteins made on the rough ER are carried in transport vesicles to the Golgi apparatus, which receives them on one face.\nFunction: it modifies the proteins coming from the rough ER and packs them into small membrane-bound sacs called Golgi vesicles. These vesicles are either kept in the cell for internal use or are transported to the exterior of the cell in the form of secretions. Lysosomes also bud off from the Golgi apparatus, and in plant cells its vesicles help form the cell plate during cytokinesis."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the structure and functions of the chloroplast.",
+     "m": 4,
+     "a": "Chloroplasts are green plastids present in the cells of green parts of plants and in algae.\nStructure: like mitochondria they are enclosed by a double membrane. Inside the inner membrane are many sets of stacked membranes called grana (singular granum); each sac-like structure of a granum is a thylakoid. Photosynthetic pigments such as chlorophyll are present on the thylakoid surface. A fluid called stroma surrounds the thylakoids. Chloroplasts also contain their own DNA and ribosomes.\nFunction: with the help of chlorophyll they capture light energy and convert it into chemical energy, which is used to prepare glucose by photosynthesis."
+    },
+    {
+     "q": "Describe the structure and function of lysosome and endoplasmic reticulum.",
+     "m": 4,
+     "a": "Lysosome: a small membrane-bound vesicle, discovered by Christian de Duve, that contains digestive enzymes and is found mainly in animal cells. It buds off from the Golgi apparatus. It fuses with food vacuoles to digest food, breaks down cellular wastes, and digests damaged organelles.\nEndoplasmic reticulum (ER): a network of membrane-bounded channels throughout the cytoplasm of eukaryotic cells. Rough ER has numerous ribosomes attached to its surface and is concerned with protein synthesis. Smooth ER lacks ribosomes; it is involved in lipid metabolism and the transport of materials from one part of the cell to the other, and detoxifies harmful chemicals."
+    }
+   ]
+  }
+ ]
+}

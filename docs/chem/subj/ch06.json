@@ -1,0 +1,83 @@
+{
+ "chapter": 6,
+ "title": "Equilibria",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "How is dynamic equilibrium different from static equilibrium?",
+   "a": "In dynamic equilibrium the forward and backward reactions keep going on at the same rate, so only the concentrations of the species remain constant. In a static equilibrium nothing is going on at all. In a dynamic equilibrium the reaction does not cease; it appears as if nothing is happening."
+  },
+  {
+   "q": "Define a reversible reaction. How is it represented? Give an example.",
+   "a": "A reaction in which the products react among themselves to give back the reactants under the same conditions is called a reversible reaction. It moves in both forward and backward directions and is shown by the symbol ⇌ with two half arrows, one pointing in each direction. Example: N_{2}(g) + 3H_{2}(g) ⇌ 2NH_{3}(g)."
+  },
+  {
+   "q": "What is an irreversible reaction? Give an example.",
+   "a": "A reaction that goes to completion, so that no reactant species are left at the end when the reactants are used in stoichiometric amounts, is called an irreversible reaction. It moves in the forward direction only. Example: NaCl(aq) + AgNO_{3}(aq) → AgCl(s) + NaNO_{3}(aq)."
+  },
+  {
+   "q": "What happens when blue copper sulphate pentahydrate is heated strongly? Can the change be reversed?",
+   "a": "On strong heating, blue CuSO_{4}·5H_{2}O loses its water of crystallisation and turns white (anhydrous CuSO_{4}). When white anhydrous copper sulphate absorbs moisture from the atmosphere it turns blue again, so this physical change is reversible."
+  },
+  {
+   "q": "Describe the colour changes in the reversible reaction of cobalt chloride hexahydrate on heating.",
+   "a": "Pink hydrated cobalt chloride (CoCl_{2}·6H_{2}O) on heating changes to blue anhydrous CoCl_{2}. In the reverse direction the anhydrous salt absorbs limited moisture and becomes the purple dihydrate, and then absorbs four more water molecules to become the pink hexahydrate."
+  },
+  {
+   "q": "State two characteristics of the state of dynamic equilibrium.",
+   "a": "At dynamic equilibrium the rate of the forward reaction becomes equal to the rate of the backward reaction. The concentrations of all the reacting species (reactants and products) remain constant, although the reaction keeps on going in both directions."
+  },
+  {
+   "q": "On what does the time taken by a reaction to reach dynamic equilibrium depend?",
+   "a": "It depends upon the nature of the reaction and the conditions at which the reversible reaction is performed. A very slow reaction may take years, while the formation and decomposition of ammonia at about 400°C in the presence of a catalyst reaches equilibrium within minutes."
+  },
+  {
+   "q": "Dinitrogen tetroxide (N_{2}O_{4}, colourless) slowly changes to brown NO_{2} at 100°C. Predict how the colour changes if N_{2}O_{4} is kept in a sealed flask at 100°C.",
+   "a": "In the sealed flask the colourless N_{2}O_{4} partly changes to brown NO_{2}, and NO_{2} also changes back. When the two rates become equal, equilibrium is reached and the concentrations of both gases stay constant. The colour therefore deepens to brown at first and then stays constant, without turning completely brown."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Why are some reactions irreversible while others are reversible? Explain with examples.",
+     "m": 4,
+     "a": "In an irreversible reaction the products do not react to give back the reactants, so the reaction goes to completion in the forward direction only, e.g. NaCl + AgNO_{3} → AgCl + NaNO_{3}, where AgCl is precipitated. In a reversible reaction the products react among themselves under the same conditions to give back the reactants, so both directions occur and all species stay present, e.g. N_{2} + 3H_{2} ⇌ 2NH_{3}. Ammonia formed decomposes again to nitrogen and hydrogen."
+    },
+    {
+     "q": "Explain with examples that physical changes may also be reversible.",
+     "m": 4,
+     "a": "Like chemical changes, physical changes can be reversible. Blue copper sulphate pentahydrate on strong heating changes to white anhydrous copper sulphate and water vapour: CuSO_{4}·5H_{2}O ⇌ CuSO_{4} + 5H_{2}O. When the white salt absorbs moisture it turns blue again. Similarly pink CoCl_{2}·6H_{2}O on heating gives blue anhydrous CoCl_{2}, and the blue salt turns pink again on absorbing moisture, passing through the purple dihydrate."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Explain how the rates of the forward and backward reactions change as a reversible system approaches equilibrium.",
+     "m": 4,
+     "a": "When a reversible reaction is started by mixing the reactants, the reaction moves in the forward direction only. As products accumulate they react to give back the reactants. The rate of the forward reaction gradually decreases as reactants are used up, while the rate of the backward reaction increases as products build up. Finally the two rates become equal; this is the state of dynamic equilibrium, after which the concentrations of reactants and products do not change."
+    },
+    {
+     "q": "Elaborate an example of dynamic equilibrium that exists between the physical states of water.",
+     "m": 4,
+     "a": "Consider water in a closed vessel. Water molecules at the surface evaporate to form vapour, and vapour molecules condense back to liquid. At first evaporation is faster, but as the vapour builds up condensation speeds up until the rate of evaporation equals the rate of condensation. The amounts of liquid and vapour then remain constant although both processes continue, so it is a dynamic equilibrium H_{2}O(l) ⇌ H_{2}O(g). In the same way ice and water at 0°C are in equilibrium when the rate of melting equals the rate of freezing."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Why are combustion reactions generally irreversible?",
+     "m": 4,
+     "a": "A combustion reaction needs a spark or flame to start (e.g. a burning match with natural gas), after which it continues by itself, giving out a large amount of heat: CH_{4} + 2O_{2} → CO_{2} + 2H_{2}O. The reaction goes on until one or both of the reactants are used up, so it goes to completion in the forward direction. The products CO_{2} and H_{2}O are gases that escape into the air, so they are not available to react back and form the fuel and oxygen again. Hence combustion is an irreversible reaction."
+    },
+    {
+     "q": "How can a reversible reaction be forced to go to completion? Explain with an example.",
+     "m": 4,
+     "a": "A reversible reaction never goes to completion by itself, but it can be forced to do so if one or more of the products is withdrawn from the reaction mixture as soon as it is formed, or if a product is a gas that escapes into the atmosphere. Example: CaCO_{3}(s) ⇌ CaO(s) + CO_{2}(g). In an open container CO_{2} escapes as soon as it is formed, so the reaction goes to completion. In a closed container CO_{2} reacts with CaO to give back CaCO_{3}, so the reaction does not go to completion."
+    }
+   ]
+  }
+ ]
+}

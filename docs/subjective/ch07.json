@@ -1,7 +1,7 @@
 {
  "chapter": 7,
  "title": "Thermal Properties of Matter",
- "time": "90 Minutes",
+ "time": "60 Minutes",
  "short": [
   {
    "q": "What is the effect of raising the temperature of a liquid?",
@@ -40,28 +40,16 @@
   {
    "parts": [
     {
-     "q": "Name the three scales used for measuring temperature and give their fixed points.",
+     "q": "Name the three scales used for measuring temperature, give their fixed points and the relations for converting temperature from one scale to another.",
      "m": 4,
-     "a": "Celsius scale: ice point 0 °C, steam point 100 °C. Fahrenheit scale: ice point 32 °F, steam point 212 °F. Kelvin scale: ice point 273 K, steam point 373 K (absolute zero is 0 K)."
+     "a": "Celsius scale: ice point 0 °C, steam point 100 °C. Fahrenheit scale: ice point 32 °F, steam point 212 °F. Kelvin scale: ice point 273 K, steam point 373 K (absolute zero is 0 K). Number of divisions between fixed points: Celsius 100, Fahrenheit 180, Kelvin 100; 1 K = 1 °C in size. Conversions: °C ÷ 5 = (°F − 32) ÷ 9, i.e. °C = 5/9 (°F − 32); K = °C + 273."
     },
     {
-     "q": "Compare the three scales and give the relations for converting temperature from one scale to another.",
+     "q": "At what temperature would the Celsius and Fahrenheit thermometer readings be the same?",
      "m": 4,
-     "a": "Number of divisions between fixed points: Celsius 100, Fahrenheit 180, Kelvin 100; 1 K = 1 °C in size. Conversions: °C ÷ 5 = (°F − 32) ÷ 9, i.e. °C = 5/9 (°F − 32); K = °C + 273."
-    }
-   ]
-  },
-  {
-   "parts": [
-    {
-     "q": "What is temperature?",
-     "m": 4,
-     "a": "Temperature is the degree of hotness or coldness of a body. It determines the direction of heat flow between bodies in contact and is related to the average kinetic energy of the molecules."
-    },
-    {
-     "q": "How is temperature measured?",
-     "m": 4,
-     "a": "Temperature is measured with a thermometer, which uses a thermometric property (such as the expansion of mercury in a glass tube). The thermometer is calibrated by marking the ice point and the steam point and dividing the interval into equal degrees; it is put in contact with the body and the reading is taken when thermal equilibrium is reached."
+     "src": "Numerical 7.2",
+     "a": "Let the common reading be x. Then F = 9/5 C + 32 gives x = 9/5 x + 32, so x − 1.8 x = 32, −0.8 x = 32, x = −40.\nThe readings are equal at −40° (−40 °C = −40 °F).",
+     "num": true
     }
    ]
   },
@@ -73,31 +61,30 @@
      "a": "A thermocouple consists of two wires of different metals joined at two junctions. One junction is kept at a known (reference) temperature and the other is placed at the temperature to be measured. Because of the temperature difference, a small electric current flows in the circuit; the current (or voltage) is read on a meter that is calibrated to show temperature. It is used for very high and very low temperatures."
     },
     {
+     "q": "Convert 5 °F to Celsius and Kelvin scale.",
+     "m": 4,
+     "src": "Numerical 7.3",
+     "a": "C = 5/9 (F − 32) = 5/9 × (5 − 32) = 5/9 × (−27) = −15 °C.\nK = C + 273 = −15 + 273 = 258 K.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
      "q": "Distinguish between heat and internal energy.",
      "m": 4,
      "a": "Internal energy is the total kinetic and potential energy of the molecules of a body; a body possesses it. Heat is energy in transit that flows between bodies; a body does not contain heat. When a body absorbs heat its internal energy increases."
+    },
+    {
+     "q": "Convert 104 degrees F into the Celsius and Kelvin scales.",
+     "m": 4,
+     "src": "Chapter - Example 7.1",
+     "a": "T(C) = (T(F) - 32) x 5/9 = (104 - 32) x 5/9 = 40 C. T(K) = 40 + 273 = 313 K.",
+     "num": true
     }
    ]
   }
  ],
- "numerical": [
-  {
-   "q": "At what temperature would the Celsius and Fahrenheit thermometer readings be the same?",
-   "m": 4,
-   "src": "Numerical 7.2",
-   "a": "Let the common reading be x. Then F = 9/5 C + 32 gives x = 9/5 x + 32, so x − 1.8 x = 32, −0.8 x = 32, x = −40.\nThe readings are equal at −40° (−40 °C = −40 °F)."
-  },
-  {
-   "q": "Convert 5 °F to Celsius and Kelvin scale.",
-   "m": 4,
-   "src": "Numerical 7.3",
-   "a": "C = 5/9 (F − 32) = 5/9 × (5 − 32) = 5/9 × (−27) = −15 °C.\nK = C + 273 = −15 + 273 = 258 K."
-  },
-  {
-   "q": "Convert 104 degrees F into the Celsius and Kelvin scales.",
-   "m": 4,
-   "src": "Chapter - Example 7.1",
-   "a": "T(C) = (T(F) - 32) x 5/9 = (104 - 32) x 5/9 = 40 C. T(K) = 40 + 273 = 313 K."
-  }
- ]
+ "numerical": []
 }

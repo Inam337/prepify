@@ -1,0 +1,83 @@
+{
+ "chapter": 7,
+ "title": "Enzymes",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Define metabolism. Differentiate between catabolism and anabolism.",
+   "a": "Metabolism is the sum of all chemical reactions that occur within an organism to sustain life. Catabolism is the breakdown of complex molecules into simpler ones with release of energy (e.g. cellular respiration). Anabolism is the building up of complex molecules from simpler ones, which consumes energy (e.g. photosynthesis, protein synthesis)."
+  },
+  {
+   "q": "Define an enzyme. What is its role in metabolism?",
+   "a": "Enzymes are biological catalysts, mostly proteins, that speed up chemical reactions in living organisms without being consumed. They are highly specific to their substrates and make reactions occur millions of times faster than uncatalysed reactions, so metabolic reactions proceed at a rate suitable for life."
+  },
+  {
+   "q": "What is the active site of an enzyme? State its importance in enzyme specificity.",
+   "a": "The active site is a pocket or cleft on the surface of an enzyme where the substrate binds and the reaction is catalysed. Its shape fits only a particular substrate, so each enzyme acts only on a specific substrate or reaction."
+  },
+  {
+   "q": "What is the effect of substrate concentration on enzyme activity?",
+   "a": "Increasing substrate concentration increases the rate of reaction because more active sites are occupied. At high substrate concentration all active sites are occupied (saturation), so any further increase does not raise the reaction rate."
+  },
+  {
+   "q": "Provide two examples of enzymes that operate optimally at specific pH.",
+   "a": "Pepsin works in the acidic medium of the stomach with an optimum pH of 1.5 to 2.0. Trypsin works in the small intestine in an alkaline medium with an optimum pH of about 7 to 8."
+  },
+  {
+   "q": "What do you mean by optimum temperature and pH?",
+   "a": "Optimum temperature is the specific temperature at which an enzyme works at its maximum rate (37 degrees C for most human enzymes). Optimum pH is the specific pH at which an enzyme shows maximum activity. Away from these values the activity decreases."
+  },
+  {
+   "q": "Differentiate between competitive and non-competitive inhibition.",
+   "a": "In competitive inhibition the inhibitor resembles the substrate and competes with it to attach to the active site, blocking it (e.g. antibiotics). In non-competitive inhibition the inhibitor has no similarity with the substrate and attaches to another site, changing the shape of the enzyme and its active site so the substrate cannot fit (e.g. heavy metals like mercury)."
+  },
+  {
+   "q": "What are cofactors? Differentiate between prosthetic groups and coenzymes.",
+   "a": "Cofactors are non-protein molecules required by many enzymes to be fully active; they may be metal ions (iron, magnesium) or organic molecules. Prosthetic groups are organic cofactors that bind tightly to the enzyme (e.g. biotin, haem group). Coenzymes bind loosely to the enzyme and may be released during the reaction (e.g. NAD and NADP)."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe the characteristics of enzymes: chemical nature, structure and specificity.",
+     "m": 4,
+     "a": "1. Chemical nature: enzymes are predominantly proteins, typically containing 100 to 1000 amino acids (some RNA molecules, called ribozymes, also act as enzymes).\n2. Globular structure: enzymes have a three-dimensional globular shape which forms active sites that bind specifically to substrates.\n3. Specificity: enzymes are highly specific for the reaction they catalyse and for the nature of the substrate, e.g. amylase breaks down only starch into simple sugars.\n4. Enzymes are not used up in the reaction and speed up reactions millions of times."
+    },
+    {
+     "q": "Describe the characteristics of enzymes: location, cofactors, sequence of reactions and uses.",
+     "m": 4,
+     "a": "1. Intracellular and extracellular enzymes: intracellular enzymes work inside cells (enzymes of cellular respiration); extracellular enzymes are secreted outside cells (enzymes secreted by the stomach wall into the stomach cavity for digestion).\n2. Cofactors: many enzymes need non-protein cofactors; inorganic (iron, magnesium ions) or organic (prosthetic groups and coenzymes).\n3. In complex metabolic reactions many enzymes work in sequence; each catalyses one step and passes its product to the next enzyme.\n4. Industrial uses: food industry (bread, cheese), paper industry (starch degradation), biological detergents (protease and amylase) and fermentation industry."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe how temperature extremes can inhibit enzyme activity and lead to enzyme denaturation.",
+     "m": 4,
+     "a": "Each enzyme works at maximum rate at an optimum temperature (37 degrees C for most human enzymes). Below this, molecules move slowly, so few enzyme-substrate collisions occur and the rate is low. As temperature rises up to the optimum, heat increases molecular movement and the rate increases. At temperatures well above the optimum, heat breaks the bonds holding the enzyme molecule, the globular structure and active site are lost, and the substrate cannot bind. This loss of structure is denaturation, resulting in a rapid fall in enzyme activity. Graph (in words): rate of reaction on the y-axis, temperature on the x-axis; the curve rises to a peak at 37 degrees C and then falls sharply."
+    },
+    {
+     "q": "How does pH affect enzyme activity?",
+     "m": 4,
+     "a": "Enzymes are sensitive to the hydrogen ion concentration (pH) of the fluid in which they work. Each shows maximum activity at a specific pH, its optimum pH. A change in pH affects the ionization of the amino acids at the active site, which slows down enzyme activity or blocks it completely. Different enzymes have different optimum pH: pepsin in the stomach works at pH 1.5 to 2.0 (acidic) while trypsin in the small intestine works at pH 7 to 8 (alkaline). Graph (in words): two bell-shaped curves, one peaking near pH 2 (pepsin) and one near pH 7.8 (trypsin)."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the lock-and-key model of enzyme action with a labelled diagram.",
+     "m": 4,
+     "a": "Lock-and-key model (Emil Fischer, 1894): the active site of the enzyme has a fixed, rigid structure. The substrate molecule fits precisely into it, like a key into a lock, forming an enzyme-substrate complex. The enzyme catalyses the reaction, the substrate is changed into product(s) and the products leave the active site; the enzyme remains unchanged and can be used again. Diagram (in words): an enzyme with a notch (active site); a substrate of matching shape above it; the enzyme-substrate complex with the substrate fitted in the notch; the enzyme and released products."
+    },
+    {
+     "q": "Describe the induced fit model and state how it differs from the lock-and-key model.",
+     "m": 4,
+     "a": "Induced fit model (Daniel Koshland, 1958): the active site is not rigid. When the substrate interacts with the enzyme, the active site is reshaped around the substrate to perform its function, forming the enzyme-substrate complex; after the reaction the products are released. Difference: in the lock-and-key model the active site has a fixed shape which already matches the substrate, whereas in the induced fit model the shape of the active site changes after the substrate attaches. Diagram (in words): enzyme with active site; substrate approaches; active site changes shape around substrate; products released."
+    }
+   ]
+  }
+ ]
+}

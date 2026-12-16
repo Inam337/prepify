@@ -1,0 +1,85 @@
+{
+  "chapter": 2,
+  "title": "Atomic Structure",
+  "time": "60 Minutes",
+  "short": [
+    {
+      "q": "Why is it said that almost all the mass of an atom is concentrated in its nucleus?",
+      "a": "The nucleus contains the heavy particles, protons and neutrons, held together by the strong nuclear force. The electrons outside have negligible mass, so the nucleus (less than 1/100,000 of the size of the atom) contains more than 99.9% of its mass."
+    },
+    {
+      "q": "Why are elements different from one another?",
+      "a": "An atom of one element differs from an atom of another element because it contains a different number of the fundamental particles (electrons, protons and neutrons). The number of protons, i.e. the atomic number, is unique to each element."
+    },
+    {
+      "q": "How many neutrons are present in Bi-210 (mass number 210, atomic number 83)?",
+      "a": "Number of neutrons N = A - Z = 210 - 83 = 127 neutrons."
+    },
+    {
+      "q": "Calculate the number of protons, neutrons and electrons in a barium atom of mass number 137 and atomic number 56.",
+      "a": "Protons = atomic number = 56. Electrons = 56 (the atom is neutral). Neutrons = A - Z = 137 - 56 = 81."
+    },
+    {
+      "q": "Nitrogen has two isotopes, N-14 (99.64%) and N-15 (0.35%). Calculate the relative atomic mass of nitrogen.",
+      "a": "Relative atomic mass = (14 x 99.64 + 15 x 0.35) / 100\n= (1394.96 + 5.25) / 100\n= 1400.21 / 100\n= 14.0021 amu"
+    },
+    {
+      "q": "Why is it necessary to lower the pressure of the gas inside the discharge tube?",
+      "a": "The discharge tube experiments are done at very low pressure. At such low pressure the gas particles are far apart, so on applying high voltage the gas conducts and the charged rays can travel through the tube, making the glass behind the positive electrode glow."
+    },
+    {
+      "q": "Why do isotopes of an element show the same chemical properties while their physical properties are different?",
+      "a": "Chemical properties are determined by the number of electrons, which is the same in all isotopes of an element. Isotopes differ in the number of neutrons, hence in mass, so physical properties such as density differ."
+    },
+    {
+      "q": "Define relative atomic mass. What is the value of 1 amu in kg?",
+      "a": "Relative atomic mass of an element is the mass of its atom relative to the mass of the carbon-12 atom; it is one-twelfth the mass of an atom of carbon-12 and is expressed in atomic mass units (amu). 1 amu = 1.67377 x 10^(-27) kg."
+    }
+  ],
+  "long": [
+    {
+      "parts": [
+        {
+          "q": "Describe the discovery of the electron.",
+          "m": 4,
+          "a": "A discharge tube is a hard glass tube with two metal electrodes and a vacuum pump to remove gas. At a very high voltage and very low gas pressure the glass behind the positive electrode glowed because of rays emitted from the cathode, named cathode rays. In 1897 J. J. Thomson passed them between charged plates and a magnetic field; they bent towards the positive plate, so they carry negative charge. He calculated their mass to charge ratio and showed they are negatively charged particles, later named electrons, present in all elements."
+        },
+        {
+          "q": "Describe the discovery of the proton and the neutron. How did scientists conclude that the same particles are present in all elements?",
+          "m": 4,
+          "a": "Proton: in 1886 Goldstein used a discharge tube with a perforated cathode and got canal rays moving from the anode. Their properties depended on the gas used; with hydrogen they were hydrogen ions (H^+). In 1917 Rutherford showed that the hydrogen nucleus is present in other nuclei, so the proton is a fundamental particle.\nNeutron: discovered in 1933; it carries no charge and has almost the same mass as a proton.\nCathode rays had the same properties whatever gas was used, so electrons are present in all elements, and protons were found in all nuclei."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "Describe Rutherford's discovery of the nucleus.",
+          "m": 4,
+          "a": "In 1911 Lord Rutherford hit a stream of special particles at a very thin gold foil. He concluded that an atom has two portions: a tiny central portion called the nucleus and a relatively large area surrounding it called the extra-nuclear portion. Almost all the mass of the atom is concentrated in the nucleus because the heavy protons and neutrons lie there, held by the strong nuclear force. The electrons revolve around the nucleus in the extra-nuclear region."
+        },
+        {
+          "q": "State the main points of Bohr's atomic model.",
+          "m": 4,
+          "a": "In 1913 Niels Bohr proposed that electrons revolve around the nucleus in specific paths called orbits or shells. An electron has fixed energy in an orbit; the orbit nearest the nucleus has minimum energy and is the ground state. Orbits farther away possess successively greater energy, and electrons cannot stay between orbits. Shells are called energy levels K, L, M, N. Each shell is divided into sub-shells (s, p, d, f); the number of sub-shells equals the value of n."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "Explain the 2n^2 formula. How many electrons can the K, L and M shells hold? Why does the energy of an electron increase as we move from the first shell to the second shell?",
+          "m": 4,
+          "a": "The maximum number of electrons in a shell is given by 2n^2, where n is the number of the shell (1, 2, 3 ...). For K shell (n = 1): 2 x 1^2 = 2 electrons. For L shell (n = 2): 2 x 2^2 = 8 electrons. For M shell (n = 3): 2 x 3^2 = 18 electrons. The s, p, d and f sub-shells hold at most 2, 6, 10 and 14 electrons.\nAn electron in the first shell (K), nearest the nucleus, has minimum energy; each shell farther out is at a greater distance and has greater energy, so an electron must gain energy to move from the first to the second shell."
+        },
+        {
+          "q": "Krypton (Kr) has five isotopes with relative isotopic masses and abundances: 80 (2.0%), 82 (12.0%), 83 (12.0%), 84 (57.0%) and 85 (17.0%). Calculate the relative atomic mass of krypton.",
+          "m": 4,
+          "num": true,
+          "src": "Sample Example 1 (2.4, p. 28)",
+          "a": "Relative atomic mass = (m1p1 + m2p2 + ...) / 100\n= (80 x 2.0 + 82 x 12.0 + 83 x 12.0 + 84 x 57.0 + 85 x 17.0) / 100\n= (160 + 984 + 996 + 4788 + 1445) / 100\n= 8373 / 100\n= 83.7 amu"
+        }
+      ]
+    }
+  ]
+}

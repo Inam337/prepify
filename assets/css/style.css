@@ -811,28 +811,7 @@ details.acc .acc-b h3{margin-top:18px}
 .band i{color:#d9b8a8}
 .hero-art{display:flex;justify-content:center;align-items:center}
 .hero-art svg{width:100%;max-width:470px;height:auto;overflow:visible;filter:drop-shadow(0 18px 30px rgba(0,0,0,.28))}
-.hero-art .ha-book{animation:haFloat 6s ease-in-out infinite}
-.hero-art .ha-cap{animation:haFloat 5s ease-in-out -1.2s infinite}
-.hero-art .ha-pencil{animation:haWrite 4s ease-in-out infinite;transform-origin:0 0}
-.hero-art .ha-badge{animation:haFloat 5.5s ease-in-out -2s infinite}
-.hero-art .ha-tick{stroke-dasharray:60;stroke-dashoffset:60;animation:haTick 3.6s ease-in-out infinite}
-.hero-art .ha-bars rect{transform-box:fill-box;transform-origin:bottom;animation:haBar 3s ease-in-out infinite}
-.hero-art .ha-bars rect:nth-child(2){animation-delay:.25s}.hero-art .ha-bars rect:nth-child(3){animation-delay:.5s}
-.hero-art .ha-orbit{transform-origin:230px 215px;animation:haSpin 16s linear infinite}
-.hero-art .ha-orbit.o2{animation-duration:11s;animation-direction:reverse}
-.hero-art .ha-ring.r1{transform-origin:230px 215px;animation:haSpin 60s linear infinite}
-.hero-art .ha-chip{animation:haFloat 4.6s ease-in-out infinite}
-.hero-art .ha-chip.c2{animation-delay:-1.5s}.hero-art .ha-chip.c3{animation-delay:-3s}
-.hero-art .ha-dots circle{animation:haTwinkle 2.6s ease-in-out infinite}
-.hero-art .ha-dots circle:nth-child(even){animation-delay:-1.3s}
-@keyframes haFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-@keyframes haWrite{0%,100%{transform:translate(372px,150px) rotate(28deg)}50%{transform:translate(364px,158px) rotate(22deg)}}
-@keyframes haTick{0%,15%{stroke-dashoffset:60}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:60}}
-@keyframes haBar{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.55)}}
-@keyframes haSpin{to{transform:rotate(360deg)}}
-@keyframes haTwinkle{0%,100%{opacity:.25}50%{opacity:1}}
 @media (max-width:991px){.hero-art svg{max-width:340px}}
-@media (prefers-reduced-motion:reduce){.hero-wave .w,.hero-art *{animation:none!important}}
 /* hero: black gradient (was red) */
 .hero{background:#000;background:linear-gradient(160deg,#000 0%,#0f0705 55%,#2a120a 100%)}
 .hero-wave .w1{fill:rgba(135,0,0,.5)}
@@ -1018,3 +997,44 @@ html.ready #splash{opacity:0;visibility:hidden;transition:opacity .5s ease,visib
 #skel .sk-hero .sk{background:linear-gradient(90deg,rgba(255,255,255,.12) 25%,rgba(255,255,255,.26) 50%,rgba(255,255,255,.12) 75%);background-size:220% 100%}
 #skel .sk-ph{background:#000}
 @media (prefers-reduced-motion:reduce){#splash .sp-ring{animation:none}}
+
+/* ---- theme v10: new hero illustration (live MCQ test on laptop + score phone), desktop and mobile ---- */
+.hero-art svg{width:100%;max-width:480px;height:auto;overflow:visible}
+.hero-art .ha-laptop{animation:haFloat 7s ease-in-out infinite}
+.hero-art .ha-phone{animation:haFloat 6s ease-in-out -2.2s infinite}
+.hero-art .ha-b{animation:haFloat 5s ease-in-out infinite}
+.hero-art .ha-b.b2{animation-delay:-1.2s}.hero-art .ha-b.b3{animation-delay:-2.4s}.hero-art .ha-b.b4{animation-delay:-3.1s}.hero-art .ha-b.b5{animation-delay:-4s}
+.hero-art .ha-atom{animation:haSpin 9s linear infinite}
+.hero-art .ha-ring.r1{transform-origin:215px 200px;animation:haSpin 70s linear infinite}
+.hero-art .ha-dots circle{animation:haTwinkle 2.6s ease-in-out infinite}
+.hero-art .ha-dots circle:nth-child(even){animation-delay:-1.3s}
+/* 9 s test loop: cursor moves to "Newton", it is marked correct, progress moves, score ring fills */
+.hero-art .ha-ok{opacity:0;animation:haOk 9s ease-in-out infinite}
+.hero-art .ha-tick{stroke-dasharray:36;stroke-dashoffset:36;animation:haTick 9s ease-in-out infinite}
+.hero-art .ha-prog{transform-box:fill-box;transform-origin:left center;transform:scaleX(.24);animation:haProg 9s ease-in-out infinite}
+.hero-art .ha-cursor{transform:translate(262px,232px);opacity:0;animation:haCursor 9s ease-in-out infinite}
+.hero-art .ha-ring-fill{animation:haRing 9s ease-in-out infinite}
+.hero-art .ha-score,.hero-art .ha-well{opacity:0;animation:haScore 9s ease-in-out infinite}
+.hero-art .ha-well{animation-name:haWell}
+.hero-art .ha-pop circle,.hero-art .ha-pop rect{opacity:0;animation:haPop 9s ease-out infinite}
+.hero-art .ha-pop .p1{--x:-22px;--y:-26px}.hero-art .ha-pop .p2{--x:8px;--y:-32px}.hero-art .ha-pop .p3{--x:26px;--y:-18px}
+.hero-art .ha-pop .p4{--x:-30px;--y:4px}.hero-art .ha-pop .p5{--x:-10px;--y:26px}.hero-art .ha-pop .p6{--x:24px;--y:20px}
+@keyframes haFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes haSpin{to{transform:rotate(360deg)}}
+@keyframes haTwinkle{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes haCursor{0%,10%{transform:translate(262px,236px);opacity:0}16%{opacity:1}30%,36%{transform:translate(206px,184px);opacity:1}33%{transform:translate(206px,184px) scale(.86)}82%{opacity:1}92%,100%{transform:translate(262px,236px);opacity:0}}
+@keyframes haOk{0%,32%{opacity:0}38%,86%{opacity:1}94%,100%{opacity:0}}
+@keyframes haTick{0%,34%{stroke-dashoffset:36}44%,86%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:36}}
+@keyframes haProg{0%,32%{transform:scaleX(.24)}44%,86%{transform:scaleX(.3)}94%,100%{transform:scaleX(.24)}}
+@keyframes haRing{0%,40%{stroke-dashoffset:239}68%,88%{stroke-dashoffset:19}96%,100%{stroke-dashoffset:239}}
+@keyframes haScore{0%,52%{opacity:0}64%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes haWell{0%,66%{opacity:0}74%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes haPop{0%,34%{opacity:0;transform:translate(0,0) scale(.4)}38%{opacity:1}56%,100%{opacity:0;transform:translate(var(--x),var(--y)) scale(1)}}
+@media (max-width:991px){.hero-art svg{max-width:400px;margin-top:6px}}
+@media (max-width:480px){.hero-art svg{max-width:100%}.hero-art .ha-ring{display:none}}
+@media (prefers-reduced-motion:reduce){
+  .hero-wave .w,.hero-art *{animation:none!important}
+  .hero-art .ha-ok,.hero-art .ha-score,.hero-art .ha-well{opacity:1}
+  .hero-art .ha-tick{stroke-dashoffset:0}.hero-art .ha-ring-fill{stroke-dashoffset:19}
+  .hero-art .ha-prog{transform:scaleX(.3)}.hero-art .ha-cursor,.hero-art .ha-pop *{opacity:0}
+}

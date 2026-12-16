@@ -28,10 +28,9 @@ Physics (9th class) is live. Other subjects and 10th class follow the same patte
 ### Tests and papers (9th Physics, chapter-wise)
 - **Online MCQ quiz per chapter** – 40 MCQs each, one Microsoft Form per chapter, scored out of 40, with Candidate Name / Roll No / School at the end.
 - **Printable MCQ paper + answer key** for every chapter.
-- **Printable subjective paper + marking scheme** for every chapter (40 marks, 90 minutes), in BISERWP style, **one page each**:
+- **Printable subjective paper + marking scheme** for every chapter (chapters 1–7: 28 marks, 60 minutes; 8–9: 40 marks, 90 minutes), in BISERWP style, **one page each**:
   - Short questions – attempt any 6 of 8 (chapters 8 and 9: any 12 of 13)
-  - Long questions – attempt any 2 of 3
-  - Numerical problems – attempt all (chapters 1–7; picked from the book's exercises and examples)
+  - Long questions – attempt any 2 of 3 (chapters 1–7: part (a) theory, part (b) numerical from the book's exercises and examples; no separate numerical section)
 - **Model papers** (Set A, B, C) – 12 objective MCQs chosen exactly as the board does (2 each from chapters 3, 4, 6 and 1 each from the others).
 - Papers have a board-style header (logo, title, time/marks strip, roll-number boxes) and a footer with copyright and disclaimer.
 - Deleted topics from the BISERWP smart syllabus are avoided (see `docs/mcqs/00_BISERWP_scheme.md`).

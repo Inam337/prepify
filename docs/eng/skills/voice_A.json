@@ -1,0 +1,40 @@
+{
+ "title": "Change the Voice – Active / Passive – Set A",
+ "marks": 5,
+ "time": "10 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Change the voice of the following sentences.",
+   "marks": "1 × 5 = 5",
+   "items": [
+    {
+     "q": "She writes a letter every day.",
+     "ur": false,
+     "a": "A letter is written by her every day. [Rule: is/am/are + V3]"
+    },
+    {
+     "q": "The boys were playing football.",
+     "ur": false,
+     "a": "Football was being played by the boys. [Rule: was/were + being + V3]"
+    },
+    {
+     "q": "You must obey your parents.",
+     "ur": false,
+     "a": "Your parents must be obeyed by you. [Rule: modal + be + V3]"
+    },
+    {
+     "q": "The window was broken by the thief.",
+     "ur": false,
+     "a": "The thief broke the window. [Rule: Subject + V2 + object]"
+    },
+    {
+     "q": "The homework has been completed by Ali.",
+     "ur": false,
+     "a": "Ali has completed the homework. [Rule: has/have + V3]"
+    }
+   ],
+   "style": "rom",
+   "or": false
+  }
+ ]
+}

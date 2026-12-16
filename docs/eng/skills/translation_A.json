@@ -1,0 +1,68 @@
+{
+ "title": "Translation – Urdu to English – Set A",
+ "marks": 5,
+ "time": "12 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Translate any five of the following sentences into English.",
+   "marks": "1 × 5 = 5",
+   "items": [
+    {
+     "q": "ہمارے اسکول کا سالانہ امتحان اگلے مہینے شروع ہوگا۔",
+     "ur": true,
+     "a": "Our school's annual examination will start next month."
+    },
+    {
+     "q": "میرے والد صاحب روزانہ صبح پانچ بجے اٹھتے ہیں۔",
+     "ur": true,
+     "a": "My father gets up at five o'clock every morning."
+    },
+    {
+     "q": "پاکستان کا قومی دن تئیس مارچ کو منایا جاتا ہے۔",
+     "ur": true,
+     "a": "Pakistan Day is celebrated on 23rd March."
+    },
+    {
+     "q": "بچے اس وقت کھیل کے میدان میں کرکٹ کھیل رہے ہیں۔",
+     "ur": true,
+     "a": "The children are playing cricket in the playground at this time."
+    },
+    {
+     "q": "اگر تم محنت کرو گے تو امتحان میں کامیاب ہو جاؤ گے۔",
+     "ur": true,
+     "a": "If you work hard, you will pass the examination."
+    },
+    {
+     "q": "میں نے کل اپنے دوست کو ایک خط لکھا تھا۔",
+     "ur": true,
+     "a": "I wrote a letter to my friend yesterday."
+    },
+    {
+     "q": "قائداعظم محمد علی جناح نے پاکستان کے لیے بہت جدوجہد کی۔",
+     "ur": true,
+     "a": "Quaid-e-Azam Muhammad Ali Jinnah struggled a great deal for Pakistan."
+    },
+    {
+     "q": "ہمیں اپنے استادوں کی عزت کرنی چاہیے۔",
+     "ur": true,
+     "a": "We should respect our teachers."
+    }
+   ],
+   "style": "rom",
+   "or": false
+  },
+  {
+   "head": "Write a paragraph of ten (10) sentences on the following topic: A Visit to a Historical Place",
+   "marks": "5",
+   "items": [
+    {
+     "q": "A Visit to a Historical Place",
+     "ur": false,
+     "a": "Last summer, our class visited the Badshahi Mosque in Lahore. We went there by bus with our teachers early in the morning. The mosque was built by the Mughal emperor Aurangzeb in 1673. Its huge red sandstone walls and white marble domes looked beautiful. We climbed the steps and entered the large courtyard. Thousands of people can offer prayers there at one time. A guide told us many interesting facts about its history. We also visited the nearby Lahore Fort and took many photographs. In the evening, we ate lunch in a park and rested for a while. That trip taught us to love and protect our national heritage."
+    }
+   ],
+   "style": "none",
+   "or": true
+  }
+ ]
+}

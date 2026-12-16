@@ -1,0 +1,85 @@
+{
+ "chapter": 11,
+ "title": "Hydrocarbons",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Differentiate between an organic and an inorganic compound.",
+   "a": "Organic compounds contain carbon as an essential element (usually with hydrogen and oxygen), are covalent in nature and have generally low melting and boiling points. Inorganic compounds are those of the other elements; carbonates, cyanides, carbides, cyanates and oxides of carbon, though they contain carbon, are classified as inorganic."
+  },
+  {
+   "q": "Why are organic compounds found in large numbers?",
+   "a": "Carbon forms four covalent bonds which are short, strong and stable with itself and with hydrogen, oxygen and nitrogen. The self-linking property of carbon, called catenation, lets it form long straight and branched chains and rings, so the number of carbon compounds is far greater than those of all other elements put together."
+  },
+  {
+   "q": "How is the naphtha fraction decomposed to give lower hydrocarbons?",
+   "a": "Naphtha, a mixture of liquid hydrocarbons obtained by fractional distillation of petroleum, is heated at about 500 °C in the presence of a catalyst called zeolite. This process, cracking, breaks it into smaller hydrocarbons (alkanes and alkenes) containing five to ten carbon atoms."
+  },
+  {
+   "q": "Write down the molecular formula, structural formula and condensed structural formula of iso-butane.",
+   "a": "Iso-butane is the branched isomer of butane (2-methylpropane).\nMolecular formula: C_{4}H_{10}.\nCondensed structural formula: CH_{3}-CH(CH_{3})-CH_{3}.\nStructural formula: a central carbon bonded to one H and to three carbon atoms (three CH_{3} groups), with each CH_{3} carbon carrying three H atoms; all bonds are shown as single lines."
+  },
+  {
+   "q": "Give the general formula of alkanes. Why are they called saturated hydrocarbons?",
+   "a": "The general formula of alkanes is C_{n}H_{2n+2}, where n is an integer (CH_{4}, C_{2}H_{6}, C_{3}H_{8}). They contain only carbon-carbon and carbon-hydrogen single bonds, so all four valencies of each carbon are fully utilised by hydrogen atoms or other carbon atoms; hence they are called saturated hydrocarbons."
+  },
+  {
+   "q": "Calculate the molar masses of ethane and propane (C = 12, H = 1).",
+   "a": "Ethane, C_{2}H_{6}: 2 x 12 + 6 x 1 = 24 + 6 = 30 g mol^-1\nPropane, C_{3}H_{8}: 3 x 12 + 8 x 1 = 36 + 8 = 44 g mol^-1"
+  },
+  {
+   "q": "Name the three parts of the IUPAC name of an organic compound and state what each tells us.",
+   "a": "Root: tells the number of carbon atoms in the longest continuous chain (Meth-, Eth-, Prop-, But-, ...). Suffix: added after the root, tells the class of organic compounds (-ane for alkanes). Prefix: written before the root, tells the group or groups attached to the longest chain (e.g. methyl-)."
+  },
+  {
+   "q": "The general formula of alkanes is C_{n}H_{2n+2}. Write the molecular formulas of the alkanes having 5, 8 and 10 carbon atoms, and find the number of hydrogen atoms in an alkane having 20 carbon atoms.",
+   "a": "Using C_{n}H_{2n+2}:\nn = 5: C_{5}H_{2(5)+2} = C_{5}H_{12} (pentane)\nn = 8: C_{8}H_{18} (octane)\nn = 10: C_{10}H_{22} (decane)\nn = 20: H atoms = 2(20) + 2 = 42, i.e. C_{20}H_{42}."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe the importance of organic compounds in daily life.",
+     "m": 4,
+     "a": "Organic compounds are essential to life and daily needs. The biomolecules of living things, such as proteins, enzymes, carbohydrates, lipids, vitamins and nucleic acids, are organic. Foods, medicines (pharmaceuticals) and synthetic fibres for clothing are organic compounds. Most of the fuels we use every day, such as natural gas, LPG, CNG, petrol, diesel and kerosene, are hydrocarbons, and hydrocarbons are also feedstock for plastics, paints and varnishes. Several million organic compounds are known, found naturally or synthesised in the laboratory."
+    },
+    {
+     "q": "Why is carbon so important an element that a whole branch of chemistry is based on it?",
+     "m": 4,
+     "a": "Carbon is present at the centre of the periodic table and generally cannot gain or lose electrons to form ionic bonds, so it forms four covalent bonds. Because of its small size these bonds are short, strong and stable, with carbon itself and with hydrogen, oxygen and nitrogen. Carbon has the unique self-linking property called catenation, forming long straight and branched chains and rings. Due to this the number of compounds of carbon is far more than that of all the other elements put together, so organic chemistry, the chemistry of carbon compounds, is a separate branch."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Explain the IUPAC system of nomenclature for alkanes.",
+     "m": 4,
+     "a": "The IUPAC (International Union of Pure and Applied Chemistry) system names a compound in three parts: root, suffix and prefix. The root shows the number of carbon atoms in the longest continuous chain (Meth-1, Eth-2, Prop-3, But-4, Pent-5, Hex-6, Hept-7, Oct-8, Non-9, Dec-10). The suffix -ane shows the class (alkanes). The prefix names the branch (substituent). The chain is numbered from the end closest to the branch and the number is placed before the prefix. Example: CH_{3}-CH(CH_{3})-CH_{2}-CH_{3} has a four-carbon chain with one methyl branch on carbon 2, so it is 2-methylbutane; the unbranched chain is n-butane."
+    },
+    {
+     "q": "Write the structural formulae and the electron cross-and-dot structures of methane and ethane.",
+     "m": 4,
+     "a": "Methane (CH_{4}): structural formula has carbon at the centre joined to four H atoms by single lines (H-C-H with H above and below). In the electron cross-and-dot structure, the carbon's four electrons (dots) are shared with one electron (cross) from each of the four hydrogen atoms, forming four shared pairs.\nEthane (C_{2}H_{6}): the two carbons are joined by a single line, and each carbon is joined to three hydrogen atoms (H_{3}C-CH_{3}). In the dot-and-cross diagram the two carbons share one pair of electrons and each shares three pairs with hydrogen atoms, giving seven shared pairs."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the preparation of alkanes by (i) the reduction of alkenes and alkynes and (ii) the reduction of alkyl halides. Give equations.",
+     "m": 4,
+     "a": "(i) Alkenes and alkynes react with hydrogen in the presence of nickel as a catalyst at about 200 °C to give alkanes. This is hydrogenation (reduction), an addition reaction, and it cannot be used to prepare methane.\nCH_{2}=CH_{2} + H_{2} → CH_{3}-CH_{3} (Ni, 200 °C)\nCH≡CH + 2H_{2} → CH_{3}-CH_{3} (Ni, 200 °C)\n(ii) Alkyl halides (R-X) are reduced by the hydrogen generated from zinc and hydrochloric acid: Zn + HCl → ZnCl_{2} + 2[H]; R-X + 2[H] → R-H + H-X. Example: CH_{3}-Cl + Zn/HCl → CH_{4} + HCl (chloromethane to methane)."
+    },
+    {
+     "q": "Ethene is converted to ethane by hydrogenation: CH_{2}=CH_{2} + H_{2} → CH_{3}-CH_{3} (Ni, 200 °C). Calculate (i) the mass of ethane formed and (ii) the mass of hydrogen required when 14 g of ethene is hydrogenated completely (C = 12, H = 1).",
+     "m": 4,
+     "num": true,
+     "src": "Section 11.3 (reduction of alkenes), with mole calculations of Stoichiometry",
+     "a": "Molar masses: C_{2}H_{4} = 2(12) + 4(1) = 28 g mol^-1; C_{2}H_{6} = 2(12) + 6(1) = 30 g mol^-1; H_{2} = 2 g mol^-1.\nMoles of ethene = 14 g / 28 g mol^-1 = 0.5 mol.\nFrom the equation 1 mol C_{2}H_{4} + 1 mol H_{2} → 1 mol C_{2}H_{6}, so 0.5 mol ethene needs 0.5 mol H_{2} and gives 0.5 mol ethane.\n(i) Mass of ethane = 0.5 mol x 30 g mol^-1 = 15 g.\n(ii) Mass of hydrogen = 0.5 mol x 2 g mol^-1 = 1 g.\nCheck: 14 g + 1 g = 15 g (mass is conserved)."
+    }
+   ]
+  }
+ ]
+}

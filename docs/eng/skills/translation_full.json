@@ -1,0 +1,264 @@
+{
+ "title": "Translation – Urdu to English (Attempt 40 out of 50)",
+ "marks": 40,
+ "time": "50 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Translate any forty of the following sentences into English.",
+   "marks": "1 × 40 = 40",
+   "items": [
+    {
+     "q": "میں روزانہ صبح پانچ بجے اٹھتا ہوں۔",
+     "ur": true,
+     "a": "I get up at five o'clock every morning."
+    },
+    {
+     "q": "ہمارا سکول صبح آٹھ بجے شروع ہوتا ہے۔",
+     "ur": true,
+     "a": "Our school starts at eight o'clock in the morning."
+    },
+    {
+     "q": "وہ ہر روز مسجد جاتا ہے۔",
+     "ur": true,
+     "a": "He goes to the mosque every day."
+    },
+    {
+     "q": "میری والدہ بہت مزے دار کھانا پکاتی ہیں۔",
+     "ur": true,
+     "a": "My mother cooks very tasty food."
+    },
+    {
+     "q": "اساتذہ طلبہ کو سبق پڑھا رہے ہیں۔",
+     "ur": true,
+     "a": "The teachers are teaching the lesson to the students."
+    },
+    {
+     "q": "بچے پارک میں کھیل رہے تھے۔",
+     "ur": true,
+     "a": "The children were playing in the park."
+    },
+    {
+     "q": "کل رات بہت تیز بارش ہوئی۔",
+     "ur": true,
+     "a": "It rained very heavily last night."
+    },
+    {
+     "q": "میں نے اپنا ہوم ورک مکمل کر لیا ہے۔",
+     "ur": true,
+     "a": "I have completed my homework."
+    },
+    {
+     "q": "اگر تم محنت کرو گے تو کامیاب ہو جاؤ گے۔",
+     "ur": true,
+     "a": "If you work hard, you will succeed."
+    },
+    {
+     "q": "پاکستان ہمارا پیارا وطن ہے۔",
+     "ur": true,
+     "a": "Pakistan is our beloved homeland."
+    },
+    {
+     "q": "قائداعظم نے پاکستان بنایا۔",
+     "ur": true,
+     "a": "Quaid-e-Azam founded Pakistan."
+    },
+    {
+     "q": "ہمیں اپنے بزرگوں کی عزت کرنی چاہیے۔",
+     "ur": true,
+     "a": "We should respect our elders."
+    },
+    {
+     "q": "سچ بولنا ایک اچھی عادت ہے۔",
+     "ur": true,
+     "a": "Speaking the truth is a good habit."
+    },
+    {
+     "q": "وقت بہت قیمتی چیز ہے۔",
+     "ur": true,
+     "a": "Time is a very precious thing."
+    },
+    {
+     "q": "میرے والد صاحب ایک ڈاکٹر ہیں۔",
+     "ur": true,
+     "a": "My father is a doctor."
+    },
+    {
+     "q": "ہم کل لاہور جائیں گے۔",
+     "ur": true,
+     "a": "We will go to Lahore tomorrow."
+    },
+    {
+     "q": "تم کب سے انتظار کر رہے ہو؟",
+     "ur": true,
+     "a": "Since when have you been waiting?"
+    },
+    {
+     "q": "یہ کتاب میز پر رکھ دو۔",
+     "ur": true,
+     "a": "Put this book on the table."
+    },
+    {
+     "q": "علی نے مجھے ایک خط لکھا۔",
+     "ur": true,
+     "a": "Ali wrote me a letter."
+    },
+    {
+     "q": "سورج مشرق سے نکلتا ہے۔",
+     "ur": true,
+     "a": "The sun rises in the east."
+    },
+    {
+     "q": "پانی زندگی کے لیے بہت ضروری ہے۔",
+     "ur": true,
+     "a": "Water is very necessary for life."
+    },
+    {
+     "q": "درخت ہمیں تازہ ہوا دیتے ہیں۔",
+     "ur": true,
+     "a": "Trees give us fresh air."
+    },
+    {
+     "q": "ہمیں روزانہ ورزش کرنی چاہیے۔",
+     "ur": true,
+     "a": "We should exercise daily."
+    },
+    {
+     "q": "میں نے کبھی جھوٹ نہیں بولا۔",
+     "ur": true,
+     "a": "I have never told a lie."
+    },
+    {
+     "q": "وہ کل سکول نہیں آیا تھا۔",
+     "ur": true,
+     "a": "He had not come to school yesterday."
+    },
+    {
+     "q": "بچوں کو رات کو جلدی سو جانا چاہیے۔",
+     "ur": true,
+     "a": "Children should go to bed early at night."
+    },
+    {
+     "q": "امتحان اگلے ہفتے شروع ہوں گے۔",
+     "ur": true,
+     "a": "The examinations will begin next week."
+    },
+    {
+     "q": "وہ بہت اچھی تقریر کرتا ہے۔",
+     "ur": true,
+     "a": "He delivers a very good speech."
+    },
+    {
+     "q": "مجھے کرکٹ کھیلنا بہت پسند ہے۔",
+     "ur": true,
+     "a": "I like playing cricket very much."
+    },
+    {
+     "q": "لائبریری میں خاموشی رکھنی چاہیے۔",
+     "ur": true,
+     "a": "Silence should be kept in the library."
+    },
+    {
+     "q": "ہمارے ملک میں چار موسم ہوتے ہیں۔",
+     "ur": true,
+     "a": "There are four seasons in our country."
+    },
+    {
+     "q": "محنت کرنے والے کبھی ناکام نہیں ہوتے۔",
+     "ur": true,
+     "a": "Hardworking people never fail."
+    },
+    {
+     "q": "کیا تم نے آج اخبار پڑھا ہے؟",
+     "ur": true,
+     "a": "Have you read the newspaper today?"
+    },
+    {
+     "q": "بارش کی وجہ سے میچ منسوخ ہو گیا۔",
+     "ur": true,
+     "a": "The match was cancelled because of rain."
+    },
+    {
+     "q": "میں نے اپنے دوست کو تحفہ دیا۔",
+     "ur": true,
+     "a": "I gave a gift to my friend."
+    },
+    {
+     "q": "ہمیں اپنے ماحول کو صاف رکھنا چاہیے۔",
+     "ur": true,
+     "a": "We should keep our environment clean."
+    },
+    {
+     "q": "وہ کتاب پڑھ رہی ہے۔",
+     "ur": true,
+     "a": "She is reading a book."
+    },
+    {
+     "q": "ہم نے کل ایک فلم دیکھی۔",
+     "ur": true,
+     "a": "We watched a film yesterday."
+    },
+    {
+     "q": "غریبوں کی مدد کرنا نیکی ہے۔",
+     "ur": true,
+     "a": "Helping the poor is a good deed."
+    },
+    {
+     "q": "اگر بارش نہ ہوتی تو ہم پکنک پر جاتے۔",
+     "ur": true,
+     "a": "If it had not rained, we would have gone on a picnic."
+    },
+    {
+     "q": "استاد نے طالب علم کو شاباش دی۔",
+     "ur": true,
+     "a": "The teacher praised the student."
+    },
+    {
+     "q": "میرا بھائی بہت تیز دوڑتا ہے۔",
+     "ur": true,
+     "a": "My brother runs very fast."
+    },
+    {
+     "q": "دریا کا پانی بہت ٹھنڈا ہے۔",
+     "ur": true,
+     "a": "The water of the river is very cold."
+    },
+    {
+     "q": "ہمیں وقت ضائع نہیں کرنا چاہیے۔",
+     "ur": true,
+     "a": "We should not waste time."
+    },
+    {
+     "q": "تم نے کھانا کھا لیا ہے یا نہیں؟",
+     "ur": true,
+     "a": "Have you eaten your meal or not?"
+    },
+    {
+     "q": "چاند رات کو روشنی دیتا ہے۔",
+     "ur": true,
+     "a": "The moon gives light at night."
+    },
+    {
+     "q": "کسان کھیتوں میں کام کر رہے ہیں۔",
+     "ur": true,
+     "a": "The farmers are working in the fields."
+    },
+    {
+     "q": "میں آپ کی بات سمجھ گیا ہوں۔",
+     "ur": true,
+     "a": "I have understood what you said."
+    },
+    {
+     "q": "علامہ اقبال ہمارے قومی شاعر ہیں۔",
+     "ur": true,
+     "a": "Allama Iqbal is our national poet."
+    },
+    {
+     "q": "صبح کی سیر صحت کے لیے مفید ہے۔",
+     "ur": true,
+     "a": "A morning walk is good for health."
+    }
+   ],
+   "style": "num"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+  "chapter": 5,
+  "title": "Energetics",
+  "time": "60 Minutes",
+  "short": [
+    {
+      "q": "What is the difference between enthalpy and enthalpy change?",
+      "a": "Enthalpy (H) is the total amount of thermal energy stored in a compound or system, also called its heat content; it cannot be measured directly. Enthalpy change (ΔH) is the change in heat content when a system undergoes a reaction, and it can be measured comparatively easily. Both are expressed in kJ mol^-1."
+    },
+    {
+      "q": "Why is breaking of a bond an endothermic process?",
+      "a": "Atoms in a molecule are held together by an attractive force. To break a bond this force must be overcome, so energy has to be supplied and heat is absorbed from the surroundings. Hence bond breaking is endothermic."
+    },
+    {
+      "q": "Depict the transition state for the reaction H_{2} + Cl_{2} → 2HCl.",
+      "a": "In the transition state the H-H and Cl-Cl bonds are only partly broken and the new H-Cl bonds are only partly formed. It is drawn as H···H over Cl···Cl, with dotted lines joining H to H, Cl to Cl and each H to a Cl. It is unstable and quickly changes either back to reactants or on to 2HCl."
+    },
+    {
+      "q": "What is the role of glycogen in our body?",
+      "a": "Glycogen is the primary storage form of glucose in the body and is stored in the liver and muscles. In between meals and during exercise the body relies on it to provide energy."
+    },
+    {
+      "q": "What is meant by system and surrounding? Give an example.",
+      "a": "Any physical or chemical change under study is called the system; everything else that does not fall in the system is called the surrounding. For example, if water is boiled in a beaker, the water molecules are the system, while the beaker, burner and the rest are the surrounding."
+    },
+    {
+      "q": "Why is it not possible to calculate the total enthalpy of a system?",
+      "a": "Enthalpy depends on the number of molecules present in the system, on its chemical composition and on its structure, so the total enthalpy (H) cannot be measured directly. Only the change in enthalpy (ΔH) brought about in the system can be measured."
+    },
+    {
+      "q": "What is the standard enthalpy of a reaction? Give an example.",
+      "a": "It is the enthalpy change when reactants in their standard states undergo reaction to produce products in their standard states; it is also called the heat of reaction at constant pressure. Example: 2CO(g) + O_{2}(g) → 2CO_{2}(g), ΔH° = -566.0 kJ."
+    },
+    {
+      "q": "Define exothermic and endothermic reactions.",
+      "a": "A reaction in which heat is evolved is called exothermic; heat passes to the surroundings and ΔH is negative, e.g. 2H_{2} + O_{2} → 2H_{2}O + 571.6 kJ (ΔH = -571.6 kJ). A reaction in which heat is absorbed is called endothermic; the surroundings get cooler and ΔH is positive."
+    }
+  ],
+  "long": [
+    {
+      "parts": [
+        {
+          "q": "Explain why nitrogen and oxygen of the atmosphere do not react under normal conditions, but react in the presence of lightning to give NO, and why the reaction stops as soon as the lightning stops.",
+          "m": 4,
+          "a": "The reaction N_{2} + O_{2} → 2NO is highly endothermic (ΔH = +180.6 kJ). A large amount of energy must be absorbed to break the strong bonds of N_{2} and O_{2}, and normal conditions cannot supply it, so the gases do not react. Lightning provides this large amount of energy, so the reaction takes place. Since an endothermic reaction continues only while heat is being supplied, it stops as soon as the lightning stops."
+        },
+        {
+          "q": "Explain why the formation of a bond is always an exothermic process.",
+          "m": 4,
+          "a": "When atoms approach each other and form a bond, attractive forces pull them together into a more stable arrangement of lower energy. The extra energy they had before bonding is released, mostly as heat, so heat is evolved whenever a bond is formed. Bond formation is therefore always exothermic, just as bond breaking is always endothermic."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "Explain the difference between the terms heat and enthalpy.",
+          "m": 4,
+          "a": "Heat is a form of energy that flows from a hot body to a cold body because of a difference in temperature; it is measured in joules. It is not an essential part of a system, it just comes and goes. Enthalpy is an essential part of a system because it depends on the number of molecules present, their chemical composition and structure. When heat leaves or enters a system it causes a change in enthalpy; at constant pressure the enthalpy change equals the heat evolved or absorbed."
+        },
+        {
+          "q": "Explain the terms transition state and activation energy.",
+          "m": 4,
+          "a": "A reaction takes place when reactant molecules collide with enough energy to form a transition state, an unstable arrangement in which old bonds are partly broken and new bonds are partly formed. It lies at the peak of the energy profile diagram. Its energy is higher than that of reactants or products. The energy absorbed by the reactants to change into the transition state is called the activation energy (E_{a}). The transition state then changes into the products."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "q": "Explain aerobic and anaerobic respiration with chemical equations.",
+          "m": 4,
+          "a": "Aerobic respiration occurs in the presence of oxygen and is an exothermic process. Glucose is first split into two molecules of pyruvate in the cytoplasm (glycolysis, net 2 ATP), and these are oxidised in mitochondria: C_{6}H_{12}O_{6} + 6O_{2} → 6CO_{2} + 6H_{2}O + energy. Anaerobic respiration occurs in some organisms such as bacteria, algae and yeast in the absence of oxygen; it is also exothermic: glucose → ethanol + CO_{2} + energy."
+        },
+        {
+          "q": "What is a catalyst? Explain with the help of an energy profile how a catalyst increases the rate of a reaction.",
+          "m": 4,
+          "a": "A catalyst is a substance that increases the rate of a chemical reaction without itself undergoing any permanent chemical change, e.g. Ni in the hydrogenation of oil to ghee. On the energy profile, the catalysed path has a lower peak than the uncatalysed path: the catalyst changes the path of the reaction and substantially decreases the activation energy. As a result more reactant molecules can change into products, so the rate increases. The enthalpy change ΔH stays the same."
+        }
+      ]
+    }
+  ]
+}

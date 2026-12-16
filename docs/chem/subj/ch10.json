@@ -1,0 +1,85 @@
+{
+ "chapter": 10,
+ "title": "Environmental Chemistry",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Define environmental chemistry.",
+   "a": "The branch of chemistry which deals with the study of chemicals and other pollutants in the environment is called environmental chemistry. It also covers the adverse effects of these chemicals on living and non-living things."
+  },
+  {
+   "q": "What is the main objective of environmental education?",
+   "a": "Its objective is to enlighten people, particularly students, about the importance of protection and conservation of our environment."
+  },
+  {
+   "q": "How does acid rain affect forests?",
+   "a": "Acid rain makes the soil more acidic and washes away nutrients needed by plants; it can also dissolve toxic substances such as aluminium and mercury. Many trees cannot grow in such soil, so forests are damaged and destroyed, and when trees are lost the soil is washed away and new plants cannot grow."
+  },
+  {
+   "q": "In what way does sulphur present in fossil fuels become dangerous?",
+   "a": "When fossil fuels burn, sulphur is oxidised to sulphur dioxide (S + O_{2} → SO_{2}). SO_{2} is converted to SO_{3} in the presence of oxides of nitrogen, and SO_{3} dissolves in atmospheric moisture to form sulphuric acid. This falls as acid rain, which damages plants, soil, aquatic life and buildings."
+  },
+  {
+   "q": "Dry air contains 21.0% oxygen and 78.0% nitrogen by volume. Calculate the volume of each gas in 500 dm^3 of clean dry air.",
+   "a": "Volume of O_{2} = (21.0 / 100) x 500 = 105 dm^3\nVolume of N_{2} = (78.0 / 100) x 500 = 390 dm^3\n(The remaining 5 dm^3 is argon, carbon dioxide, other noble gases and water vapour.)"
+  },
+  {
+   "q": "Define air pollutant. How is the concentration of a pollutant expressed?",
+   "a": "Any substance (solid, liquid or gas) in the air which has an adverse effect on human health and quality of life is called an air pollutant. Its concentration is expressed in parts per million (ppm); one ppm means one part of pollutant per million parts of the solid, liquid or gas mixture in which it is formed."
+  },
+  {
+   "q": "What is smog? How is ground-level ozone formed?",
+   "a": "In winter the smoke present in the atmosphere mixes with fog to form smog; it is caused by industrial pollution, vehicle emission and crop burning, and can lead to allergies, asthma and lung infections. Ground-level ozone (O_{3}) is formed when heat and sunlight cause a chemical reaction between oxides of nitrogen (NO_{x}) and volatile organic compounds (hydrocarbons)."
+  },
+  {
+   "q": "Carbon dioxide forms 0.04% of air by volume. Express this concentration in ppm.",
+   "a": "1 ppm means one part per million parts, i.e. 1/10^6.\n0.04% = 0.04 / 100 = 4 x 10^-4 parts per part\nIn ppm = 4 x 10^-4 x 10^6 = 400 ppm."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe the harmful effects of the major pollutants present in the air.",
+     "m": 4,
+     "a": "Carbon dioxide: higher levels cause global warming, melting of ice caps, rising sea levels and extreme weather.\nCarbon monoxide: extremely poisonous; it stops red blood cells from carrying oxygen and can cause suffocation and death.\nOxides of nitrogen: damage lungs, irritate the eyes and damage vegetation; they cause acid rain.\nOxides of sulphur: irritate the eyes, cause breathing difficulties and acid rain.\nHydrocarbons: cause pneumonia, coughing and lung diseases.\nParticulates: irritate the eyes, cause breathing problems in asthma patients and reduce visibility.\nOzone: causes chest pain, coughing and throat irritation."
+    },
+    {
+     "q": "Name the seven major air pollutants and describe the sources from which they are released.",
+     "m": 4,
+     "a": "The major pollutants are carbon dioxide, carbon monoxide, oxides of nitrogen (NO_{x}), oxides of sulphur (SO_{x}), hydrocarbons, particulates and ozone. Their major source is the complete and incomplete combustion of fossil fuels (oil, natural gas, coal), which gives CO_{2}, CO, NO_{x}, SO_{x}, ash, smoke and suspended particles. Natural processes also release them: volcanoes release CO_{2}, SO_{2} and particulates, and methane comes from decomposition of vegetation and animal digestion. Rapid population growth, urbanization, industrialization and transportation add to pollution. Ozone is formed when heat and sunlight cause a reaction between oxides of nitrogen and volatile organic compounds."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What is acid rain? Explain how it is formed, with the help of equations.",
+     "m": 4,
+     "a": "When rain water has a pH between 4.2 and 4.4 it is known as acid rain. Burning fossil fuels releases SO_{2} (from sulphur present in the fuel), which is changed to SO_{3} in the presence of oxides of nitrogen: S + O_{2} → SO_{2}; 2SO_{2} + O_{2} → 2SO_{3}; SO_{3} + H_{2}O → H_{2}SO_{4}. Oxides of nitrogen are formed in engines and by lightning: N_{2} + O_{2} → 2NO; 2NO + O_{2} → 2NO_{2}; 2NO_{2} + H_{2}O → HNO_{3} + HNO_{2}. These acids mix with atmospheric moisture, are carried by wind over long distances and return to earth as acid rain."
+    },
+    {
+     "q": "Describe the effects of acid rain on soil, plants and aquatic life.",
+     "m": 4,
+     "a": "Soil: acid rain makes the soil more acidic, dissolves and washes away nutrients needed by plants, and dissolves toxic substances such as aluminium and mercury.\nPlants: many plants cannot live or grow in acidic soil; when trees are destroyed the soil is washed away from hills and new plants cannot grow.\nAquatic life: acid rain falls into drains, streams, lakes and rivers and makes water too acidic for animals to live in, so many lakes and rivers no longer have fish."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the effects of acid rain on human health, agriculture and human-made structures.",
+     "m": 4,
+     "a": "Human health: acidification of surface water does not affect life directly, but toxic substances leached from the soil can pollute land water supplies and damage human health.\nAgriculture: crops are less affected by acid rain than forests. Farmers can prevent damage by monitoring soil conditions and, when necessary, adding crushed lime (CaO) to neutralise the acid.\nHuman-made structures: acid rain and dry deposition of acidic particles damage buildings, statues, automobiles and other structures made of stone and metal. Historical buildings like the Parthenon in Athens and the Taj Mahal in Agra are deteriorating due to acid rain."
+    },
+    {
+     "q": "Using the composition of dry air (N_{2} 78.0%, O_{2} 21.0%, Ar 0.934%, CO_{2} 0.04% by volume): (i) calculate the volume of each gas in 2000 dm^3 of clean dry air; (ii) show that the concentration of CO_{2} is 400 ppm; (iii) how many cm^3 of a pollutant are present in 2000 dm^3 of air if its concentration is 3 ppm?",
+     "m": 4,
+     "num": true,
+     "src": "Table 10.1 and Section 10.2 (concentration in ppm)",
+     "a": "(i) N_{2} = 78.0/100 x 2000 = 1560 dm^3\nO_{2} = 21.0/100 x 2000 = 420 dm^3\nAr = 0.934/100 x 2000 = 18.68 dm^3\nCO_{2} = 0.04/100 x 2000 = 0.8 dm^3\n(ii) ppm of CO_{2} = (0.8 / 2000) x 10^6 = 400 ppm.\n(iii) Pollutant volume = (3 / 10^6) x 2000 dm^3 = 0.006 dm^3 = 6 cm^3."
+    }
+   ]
+  }
+ ]
+}

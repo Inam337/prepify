@@ -1,0 +1,83 @@
+{
+ "chapter": 4,
+ "title": "Cell Cycle",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Enlist the events that occur during the G1 phase of interphase.",
+   "a": "G1 (first gap phase) starts at the end of mitosis and is also called the growth phase. The cell makes proteins and organelles and so grows in size. It also makes the enzymes required for the replication of DNA in the S phase."
+  },
+  {
+   "q": "What is the main purpose of the S phase in the cell cycle?",
+   "a": "In the S (synthesis) phase the DNA of each chromosome is replicated (copied). This duplicates the chromosomes so that each consists of two sister chromatids, although the total number of chromosomes in the cell remains the same."
+  },
+  {
+   "q": "During which phase of mitosis do sister chromatids separate?",
+   "a": "Anaphase. The spindle fibres attached to the chromosomes pull toward the poles, so the sister chromatids of each chromosome separate and two similar sets of chromatids move to opposite poles."
+  },
+  {
+   "q": "How does crossing over contribute to genetic variation in meiosis?",
+   "a": "In prophase-I, non-sister chromatids of homologous chromosomes exchange portions at the chiasmata. This crossing over creates new combinations of genes on the chromosomes, so the gametes, and the zygotes formed from them, are genetically different from the parents."
+  },
+  {
+   "q": "What is the role of spindle fibres in mitosis?",
+   "a": "Spindle fibres (the mitotic spindle) are made of microtubules. They attach to the kinetochores of chromosomes, arrange the chromosomes along the equator to form the metaphase plate, and in anaphase pull the sister chromatids toward opposite poles."
+  },
+  {
+   "q": "How is cytokinesis in an animal cell different from that in a plant cell?",
+   "a": "In animal cells a furrow develops in the cell membrane at the equator; a ring of microfilaments contracts and pinches the parent cell into two. In plant cells Golgi vesicles fuse in the middle to form a plate called the phragmoplast (cell plate), which grows outward and fuses with the cell membrane."
+  },
+  {
+   "q": "What are sister chromatids, and when do they separate in meiosis?",
+   "a": "Sister chromatids are the two identical copies of a chromosome, produced by DNA replication and held together at a single centromere. In meiosis they separate in anaphase-II, when spindle fibres pull them apart toward opposite poles."
+  },
+  {
+   "q": "How is mitosis related to the process of regeneration?",
+   "a": "Some animals can regenerate lost parts of the body. For this purpose they form new cells by mitosis in the cells of the remaining part, e.g. a broken arm of a sea star regenerates by repeated mitotic divisions."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe the events that occur during prophase and metaphase of mitosis.",
+     "m": 4,
+     "a": "Mitosis is the division of a cell into two daughter cells, each with the same number of chromosomes as the parent.\nProphase: the thread-like chromatin condenses and makes thick, visible chromosomes; each consists of two sister chromatids attached by a single centromere. The nuclear envelope and nucleolus break down. The centrosome duplicates and the two centrosomes migrate to opposite sides of the nucleus, making a network of microtubules called spindle fibres (the mitotic spindle). In plant cells there is no centrosome; the spindle forms by aggregation of spindle fibres in the cytoplasm.\nMetaphase: some spindle fibres bind to the kinetochore proteins at the centromeres. Two fibres from opposite sides attach to one chromosome, and the chromosomes arrange themselves along the equator to form the metaphase plate."
+    },
+    {
+     "q": "Describe the events that occur during anaphase and telophase of mitosis.",
+     "m": 4,
+     "a": "Anaphase: the spindle fibres attached to the chromosomes pull toward the poles. Due to this pulling, the sister chromatids of each chromosome separate, so two similar sets of chromatids move toward the opposite poles of the cell.\nTelophase: a new nuclear envelope forms around each set of separated chromosomes and the nucleolus reforms. Both sets of chromosomes unfold back into chromatin.\nThese four phases make up karyokinesis, the division of the nucleus. It is followed by cytokinesis, the division of the cytoplasm: in animal cells by a cleavage furrow with a ring of microfilaments, and in plant cells by a cell plate formed from Golgi vesicles. The result is two daughter cells with the same chromosome number as the parent."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the significance of mitosis.",
+     "m": 4,
+     "a": "Mitosis produces daughter cells identical to the parent cell and is important in several ways:\n(i) Growth: growth means an increase in size due to an increase in the number of cells; mitosis produces new cells identical to the original cells.\n(ii) Cell replacement: many cells die constantly, e.g. red blood cells and the cells of the intestine wall and skin; they are replaced by exact copies formed by mitosis.\n(iii) Regeneration: some animals regenerate lost parts by forming new cells through mitosis, e.g. sea star.\n(iv) Asexual reproduction: e.g. Hydra reproduces by budding, in which mitosis forms a mass of cells called a bud that grows into a new individual."
+    },
+    {
+     "q": "Describe the events that occur during the phases of meiosis-I.",
+     "m": 4,
+     "a": "In meiosis-I the homologous chromosomes of a diploid cell separate, so two haploid daughter cells are produced.\nProphase-I: chromatin condenses into chromosomes, each of two sister chromatids. Homologous chromosomes pair up (synapsis); each pair is a tetrad. Non-sister chromatids become zipped together at X-shaped chiasmata, where crossing over (exchange of portions) occurs. Nucleoli disappear, the nuclear envelope breaks and spindle fibres form.\nMetaphase-I: the tetrads align along the equator, with spindle fibres from both poles attached to one pair of homologous chromosomes.\nAnaphase-I: each spindle fibre pulls a single chromosome to a pole, so the paired chromosomes are separated; each still has two sister chromatids.\nTelophase-I: spindles disappear, nuclear envelopes and nucleoli reform, chromosomes uncoil and cytokinesis forms two cells."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the significance of meiosis.",
+     "m": 4,
+     "a": "(i) Meiosis maintains the number of chromosomes: in animals, special cells in the reproductive organs undergo meiosis and the daughter cells, called gametes, have half the number of chromosomes. When male and female gametes join, the original number is restored in the zygote, which divides by mitosis to form the new animal. In flowering plants meiosis produces spores with half the chromosome number; they grow into a generation that makes gametes by mitosis.\n(ii) Meiosis brings genetic diversity: crossing over creates new combinations of genes, and each gamete carries a unique set of genes, so the zygote is genetically different from both parents.\nErrors such as non-disjunction give gametes with abnormal chromosome numbers."
+    },
+    {
+     "q": "Describe the phases of interphase in the eukaryotic cell cycle.",
+     "m": 4,
+     "a": "Interphase is the period during which the cell performs its life functions and prepares itself for the next division. It has three phases:\n(i) G1 (first gap) phase: starts at the end of mitosis; also called the growth phase. The cell makes proteins and organelles and grows in size, and makes enzymes required for DNA replication.\n(ii) S (synthesis) phase: the DNA of each chromosome is replicated, so each chromosome consists of two sister chromatids; the total number of chromosomes remains the same.\n(iii) G2 (second gap) phase: the cell continues to grow and produces proteins necessary for division. It checks for any DNA damage that occurred during replication and makes the necessary repairs, and begins to reorganize its contents for mitosis.\nSome cells leave the cycle and enter the G0 phase, in which they stop dividing."
+    }
+   ]
+  }
+ ]
+}

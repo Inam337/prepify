@@ -1,0 +1,83 @@
+{
+ "chapter": 8,
+ "title": "Bioenergetics",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Write the importance of oxidation-reduction reactions.",
+   "a": "In oxidation-reduction (redox) reactions electrons are transferred between molecules: the molecule that loses electrons is oxidised and the one that gains electrons is reduced. This electron flow is essential for generating energy in the form of ATP during processes such as cellular respiration and photosynthesis."
+  },
+  {
+   "q": "What do ATP and ADP mean? What are the roles of these molecules for cellular metabolism?",
+   "a": "ATP is adenosine triphosphate and ADP is adenosine diphosphate. ATP is the energy currency of the cell: energy released from food is stored by combining ADP with inorganic phosphate to form ATP, and breaking the terminal high-energy phosphate bond of ATP to form ADP and Pi releases energy for cell activities. In this way ATP transfers energy between metabolic reactions."
+  },
+  {
+   "q": "Why is chlorophyll important for photosynthesis?",
+   "a": "Chlorophyll, present in the thylakoid membranes of chloroplasts, absorbs sunlight (mainly blue and red wavelengths) and converts light energy into chemical energy. When it absorbs light, its electrons become high-energy electrons, which pass through the electron transport chain to make ATP and to reduce NADP to NADPH."
+  },
+  {
+   "q": "How is oxygen produced during photosynthesis?",
+   "a": "During the light reactions, light breaks water molecules. Oxygen is released as a by-product, while the hydrogen atoms give electrons to chlorophyll and become hydrogen ions that are later used to form NADPH."
+  },
+  {
+   "q": "Which organisms carry out photosynthesis? Which cell organelle is responsible for the absorption of light for photosynthesis?",
+   "a": "Photosynthesis is carried out by autotrophic organisms: all plants, algae and some bacteria. The chloroplast, whose thylakoid membranes contain chlorophyll and other pigments, absorbs light."
+  },
+  {
+   "q": "Define anaerobic and aerobic respiration.",
+   "a": "Aerobic respiration is cellular respiration in the presence of oxygen; it is the complete oxidation of glucose with maximum release of energy. Anaerobic respiration is cellular respiration in the absence of oxygen; glucose is incompletely oxidised with release of less energy."
+  },
+  {
+   "q": "What are the end products of anaerobic respiration in animals and yeast?",
+   "a": "In animals (e.g. skeletal muscles) pyruvic acid is converted to lactic acid (lactic acid fermentation). In yeast and some bacteria pyruvic acid is converted to ethyl alcohol (ethanol) and carbon dioxide (alcoholic fermentation)."
+  },
+  {
+   "q": "How do muscles respond to oxygen deficiency during intense exercise?",
+   "a": "When skeletal muscles work hard and the oxygen supply is not enough to meet the demand, the muscle cells carry out anaerobic respiration to get energy. Pyruvic acid is converted to lactic acid in the muscles."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Outline the light reactions of photosynthesis.",
+     "m": 4,
+     "a": "Photosynthesis is the synthesis of glucose from carbon dioxide and water in the presence of sunlight and chlorophyll, with oxygen as by-product: 6CO_{2} + 12H_{2}O + light energy -> C_{6}H_{12}O_{6} + 6O_{2} + 6H_{2}O. It occurs in two phases. Light reactions take place on the thylakoid membranes of chloroplasts:\n1. Chlorophyll absorbs light and two of its electrons become high-energy electrons and are released.\n2. The electrons pass through an electron transport chain; as they move from higher to lower energy level they release energy, which is used to make ATP.\n3. Light also breaks water; oxygen is released while hydrogen atoms give electrons to chlorophyll and become hydrogen ions.\n4. The electrons and hydrogen ions are used to reduce NADP to NADPH.\nProducts: ATP, NADPH and oxygen."
+    },
+    {
+     "q": "Outline the dark reactions (Calvin cycle) of photosynthesis.",
+     "m": 4,
+     "a": "Dark reactions take place in the stroma of chloroplasts; carbon dioxide is reduced to make glucose. Their details were discovered by Melvin Calvin.\n1. CO_{2} combines with 5-carbon compounds to form 6-carbon compounds; this unstable 6-carbon compound splits into two 3-carbon compounds.\n2. The 3-carbon compounds are reduced to 3-carbon carbohydrates using ATP and hydrogen from NADPH produced in the light reactions.\n3. The 3-carbon carbohydrates are used to make glucose, and also to regenerate the original 5-carbon compounds, a step that again uses ATP.\nDiagram (in words): a circle with 3 CO_{2} entering, 3 molecules of 5C compounds -> 3 of 6C -> 6 of 3C -> 6 of 3C carbohydrates (with ATP and NADPH entering); some leave as glucose and the rest return as 5C compounds."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Explain the types of anaerobic respiration.",
+     "m": 4,
+     "a": "Anaerobic respiration (fermentation) is cellular respiration without oxygen. Glucose (6C) is broken into two molecules of pyruvic acid exactly as in aerobic respiration; then pyruvic acid is treated in two ways.\n1. Alcoholic fermentation: in yeast and bacteria, pyruvic acid is broken into ethyl alcohol and CO_{2}: 2C_{3}H_{4}O_{3} -> 2C_{2}H_{5}OH + 2CO_{2}.\n2. Lactic acid fermentation: in skeletal muscles of humans and other animals, pyruvic acid is converted to lactic acid: 2C_{3}H_{4}O_{3} + 4H -> 2C_{3}H_{6}O_{3}."
+    },
+    {
+     "q": "Explain the importance of anaerobic respiration (fermentation).",
+     "m": 4,
+     "a": "1. Early organisms lived when the Earth had no free oxygen and obtained energy anaerobically; even today some bacteria and fungi (anaerobes) obtain energy this way.\n2. Skeletal muscles carry out anaerobic respiration to get energy when oxygen supply is not enough during hard work or exercise.\n3. Fermentation in bacteria is used to make cheese and yogurt.\n4. Fermentation in yeast is used in brewing and baking.\n5. Soy sauce is produced by fermentation by a fungus."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Outline the first two steps of aerobic respiration (glycolysis and Krebs cycle).",
+     "m": 4,
+     "a": "Aerobic respiration is the complete oxidation of glucose in the presence of oxygen: C_{6}H_{12}O_{6} + 6O_{2} -> 6CO_{2} + 6H_{2}O + energy. It has three steps.\n1. Glycolysis: occurs in the cytoplasm and does not need oxygen. A glucose (6C) molecule is broken into two molecules of pyruvic acid (3C), with two ATP and two NADH.\n2. Krebs cycle (discovered by Sir Hans Krebs): when oxygen is available, pyruvic acid moves into the matrix of mitochondria. Each pyruvic acid is first converted into acetyl coenzyme-A, carbon dioxide and NADH. In the Krebs cycle acetyl coenzyme-A is completely oxidised to carbon dioxide, forming ATP and the energy-rich compounds NADH and FADH_{2}."
+    },
+    {
+     "q": "Describe the electron transport chain and state the overall equation of aerobic respiration.",
+     "m": 4,
+     "a": "3. Electron transport chain: occurs on the inner membranes of mitochondria. NADH and FADH_{2} change back to NAD and FAD by releasing electrons and hydrogen ions. The electrons pass through a chain of electron carriers and release energy, which is used to make ATP from ADP. At the end of the chain, electrons and hydrogen ions combine with oxygen to form water.\nOverall equation: glucose + oxygen -> carbon dioxide + water + energy (C_{6}H_{12}O_{6} + 6O_{2} -> 6CO_{2} + 6H_{2}O + energy)."
+    }
+   ]
+  }
+ ]
+}

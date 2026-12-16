@@ -9,10 +9,10 @@
 | 5 | Energetics | https://forms.cloud.microsoft/r/HbJ5kjqAAf |
 | 6 | Equilibria | https://forms.cloud.microsoft/r/390sYunC32 |
 | 7 | Acid Base Chemistry | https://forms.cloud.microsoft/r/KUj3pJurCP |
-| 8 | Periodic Table and Periodicity | PENDING (question file ready; Forms import was erroring) |
-| 9 | Group Properties and Elements | PENDING (question file ready) |
-| 10 | Environmental Chemistry | PENDING (question file ready) |
-| 11 | Hydrocarbons | PENDING (question file ready) |
+| 8 | Periodic Table and Periodicity | https://forms.cloud.microsoft/r/xK7cPnfGKA |
+| 9 | Group Properties and Elements | https://forms.cloud.microsoft/r/FQUdN5JM2y |
+| 10 | Environmental Chemistry | https://forms.cloud.microsoft/r/1UFbg9WErJ |
+| 11 | Hydrocarbons | https://forms.cloud.microsoft/r/0yz5YUwxfu |
 
 Chapters 12 and 13 are fully deleted from the syllabus, so they have no quiz.
 

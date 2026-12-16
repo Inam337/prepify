@@ -1,0 +1,83 @@
+{
+ "chapter": 9,
+ "title": "Plant Physiology",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Define macronutrients and micronutrients and give examples.",
+   "a": "Mineral nutrients are chemical elements absorbed from soil that are essential for plants to grow. Macronutrients are required in larger quantities, e.g. carbon, hydrogen, oxygen, phosphorus, potassium, nitrogen, sulphur, calcium and magnesium. Micronutrients are required in lower quantities, e.g. iron, molybdenum, boron, copper, manganese, zinc, chlorine and nickel."
+  },
+  {
+   "q": "Define transpiration and its types.",
+   "a": "Transpiration is the loss of water in the form of vapours from the plant surface. Its types are stomatal transpiration (through stomata of leaves, the most common), cuticular transpiration (through the cuticle present on leaf epidermis) and lenticular transpiration (through lenticels present in the stems of some plants)."
+  },
+  {
+   "q": "How is the transpirational pull important in plants?",
+   "a": "Roots cannot push water to the leaves. Loss of water from the leaves creates a tension on the continuous water column in the xylem, so the entire column is pulled upwards from root to leaf. This transpirational pull is responsible for the upward transport of water and salts from roots to leaves."
+  },
+  {
+   "q": "Transpiration is the loss of water from plants. Is it a harmful phenomenon? If no, what is its importance?",
+   "a": "Transpiration is a necessary evil, not entirely harmful. Although water is lost from the plant, it creates a pull on the water columns in the xylem tissue of leaves, stem and root. This pull is responsible for the transport of water and salts from root to leaves. It also helps the plant remove extra water."
+  },
+  {
+   "q": "Differentiate between xylem and phloem.",
+   "a": "Xylem is a one-way passage that carries water and mineral salts from roots to leaves. Phloem is a two-way passage that carries food (mostly sucrose) from the sources to the sinks; the direction of movement is decided by supply and demand."
+  },
+  {
+   "q": "Differentiate between transpiration and guttation.",
+   "a": "Transpiration is the loss of water as vapour from plant surfaces, mainly through stomata during the day. Guttation is the release of water droplets (liquid) through small pores at the tips or edges of leaves at night, when stomata are closed and excess water is stored in the xylem (e.g. in grasses)."
+  },
+  {
+   "q": "Differentiate between hydrophytes and halophytes.",
+   "a": "Hydrophytes live in fresh water or wet soil, absorb water through the whole surface and remove extra water through stomata on the upper surface of broad floating leaves (e.g. water lily). Halophytes live in salty habitats such as sea or salty marshes; they absorb salts to make their bodies hypertonic so water does not move out of cells, and may excrete excess salt through salt glands on leaves (e.g. many sea grasses)."
+  },
+  {
+   "q": "How do the plants of rubber and keekar excrete their wastes?",
+   "a": "Some plants remove metabolic wastes through special pores by applying force. The rubber plant excretes its waste as latex and the keekar (Acacia) tree excretes it as gum."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Describe the events involved in the opening of stomata.",
+     "m": 4,
+     "a": "Stomata open and close because of changes in the turgor pressure of their guard cells. Guard cells are sausage (bean) shaped, are the only epidermal cells containing chloroplasts and have a cell wall thicker on the inner side than elsewhere.\nOpening (daytime): the guard cells take in potassium ions from the surrounding cells by active transport. The solute concentration of guard cells increases compared with other epidermal cells, so water moves from epidermal cells into guard cells by osmosis. The guard cells become turgid and bean-shaped, the inner sides of their walls move away from each other and the stoma between them opens. The solute concentration remains high because guard cells photosynthesise and prepare glucose, so water stays in them and they remain turgid."
+    },
+    {
+     "q": "Describe the events involved in the closing of stomata.",
+     "m": 4,
+     "a": "At evening, the glucose concentration in guard cells falls and potassium ions also move back to the epidermal cells. As a result the solute concentration of guard cells falls, water moves out of the guard cells and they lose turgor. Their inner sides touch each other and the stoma closes.\nDiagram (in words): two kidney-shaped guard cells with chloroplasts and a nucleus around a gap (stoma); the gap is wide when open (arrows of H_{2}O entering and K^+ in the guard cells) and the cells are pressed together when closed (H_{2}O and K^+ moving out)."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the internal structure of the root with a labelled diagram description.",
+     "m": 4,
+     "a": "A cross-section of the root shows, from outside to inside: epidermis (a single layer of cells; many cells have tiny hair-like extensions, the root hairs), cortex (a broad zone of cells just inside the epidermis), endodermis (innermost boundary of cortex), pericycle (a narrow layer of cells on the inner side of the endodermis) and the vascular tissues, xylem and phloem, in the innermost region, connected to the similar tissues of the stem.\nDiagram (in words): a circle with the outer epidermis bearing a long root hair, then a wide cortex, then endodermis, pericycle and the central xylem and phloem."
+    },
+    {
+     "q": "Explain how the root takes up water and salts.",
+     "m": 4,
+     "a": "Root hairs are extensions of epidermal cells with a large surface area, in direct contact with soil water. The soil water has a lower concentration of salts than the root hairs, so root hairs take in salts by active transport. Because of the difference in concentration of salts between soil and root hair, water moves into the root hairs by osmosis (passive transport). From the root hairs, water with dissolved salts moves to the other cells of the epidermis, then to the cortex, endodermis and pericycle, and finally into the xylem of the root, from where it is transported to the xylem of the stem. Inside the root, water and salts reach the centre by two pathways: through the cells, and through cell walls and intercellular spaces."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the mechanism of transport of water and salts in plants.",
+     "m": 4,
+     "a": "Roots cannot push water to the leaves; instead the leaves pull water by transpiration (transpirational pull). Water evaporates from the moist walls of mesophyll cells into the air spaces of the leaf and passes out through stomata. When mesophyll cells lose water, more water enters them from the xylem vessels. Inside the xylem there is a continuous water column from leaves to stem and roots, created by (i) the forces of attraction among water molecules, (ii) the narrow diameter of xylem vessels and (iii) the force by which water molecules adhere to the walls of xylem vessels. When water leaves at the top, tension is produced on the whole column and it is pulled upwards. Salts are carried dissolved in this water."
+    },
+    {
+     "q": "Explain the mechanism of food translocation in plants by the pressure flow mechanism.",
+     "m": 4,
+     "a": "Food (mainly sucrose) is transported in the phloem from a source (photosynthetic tissue such as mesophyll of leaves, or storage tissue such as roots) to a sink (sites of food utilization such as growing tips of roots and stems, or storage tissues).\n1. At the source, sucrose enters the sieve tubes by active transport, using energy provided by companion cells.\n2. Because of the higher solute concentration in sieve tubes than in nearby xylem, water flows into the sieve tubes by osmosis; fluid pressure in the sieve tubes increases and the solution of food flows towards the sink.\n3. At the sink, sucrose is actively unloaded from the sieve tubes into the sink tissues; water moves out by osmosis into the xylem, which reduces fluid pressure in sieve tubes.\n4. Due to higher fluid pressure at the source than at the sink, food flows in bulk from source to sink."
+    }
+   ]
+  }
+ ]
+}

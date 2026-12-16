@@ -1,0 +1,83 @@
+{
+ "chapter": 5,
+ "title": "Tissues, Organs and Organ Systems",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Enlist the levels of organization from cells to organ systems.",
+   "a": "Cell, tissue, organ and organ system. Cells make tissues, tissues make organs and organs work together to form organ systems, which together make the organism."
+  },
+  {
+   "q": "What are the major roles of the epithelial tissue present in the stomach?",
+   "a": "The epithelial tissue of the inner wall of the stomach is glandular. It secretes mucus, which lines the wall and protects it from acid, and gastric juice containing pepsinogen for protein digestion and hydrochloric acid for activating pepsinogen to pepsin."
+  },
+  {
+   "q": "How do the smooth muscles contribute to the stomach's function?",
+   "a": "The stomach wall has three layers of smooth muscle: outer longitudinal, middle circular and inner oblique. These muscles contract and relax to mix the food with the gastric juice, which helps in the breakdown of food."
+  },
+  {
+   "q": "What is the function of the palisade mesophyll in the leaf?",
+   "a": "The palisade mesophyll lies just beneath the upper epidermis and consists of tightly packed elongated cells rich in chloroplasts. It is the main site of photosynthesis in the leaf."
+  },
+  {
+   "q": "What is homeostasis, and why is it important for organisms?",
+   "a": "Homeostasis is the ability of an organism to maintain a stable internal environment despite changes in the external environment, e.g. regulation of temperature, blood pressure, blood sugar and pH. It is important because cells can function properly only when conditions such as temperature, pH and the concentrations of salts, glucose and oxygen are kept in the normal range."
+  },
+  {
+   "q": "Differentiate between a tissue and an organ.",
+   "a": "A tissue is a group of similar cells that work together to perform one or more specific functions, e.g. epithelial or muscle tissue. An organ is a structure made up of two or more related tissues working together to perform specific functions, e.g. the heart or the leaf."
+  },
+  {
+   "q": "Differentiate between the root system and the shoot system of a plant.",
+   "a": "The root system consists of roots, which anchor the plant in the soil, absorb water and salts from it and in some cases store food. The shoot system consists of stems, branches, leaves and flowers (and fruits formed from flowers); it supports the plant and carries out photosynthesis and reproduction."
+  },
+  {
+   "q": "Differentiate between palisade mesophyll and spongy mesophyll.",
+   "a": "Palisade mesophyll is located just beneath the upper epidermis and consists of tightly packed elongated cells. Spongy mesophyll lies below the palisade layer and is composed of loosely arranged cells with air spaces between them, which facilitate diffusion of gases throughout the leaf."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "Explain the levels of organization in a multicellular organism. How does each level contribute to the overall functioning of the organism?",
+     "m": 4,
+     "a": "Organisms are built on a pattern of increasing complexity, each level built upon the previous one.\n(i) Atom: the smallest unit of matter, e.g. carbon, hydrogen.\n(ii) Molecule: atoms combine to form molecules such as water, protein and nucleic acid.\n(iii) Organelle: molecules make subcellular structures, each specialized for a function, e.g. mitochondria for respiration and ribosomes for protein synthesis.\n(iv) Cell: organelles together make the smallest unit with characteristics of life, which carries out life activities and reproduces.\n(v) Tissue: similar cells working together, e.g. muscle tissue.\n(vi) Organ: related tissues working together, e.g. heart.\n(vii) Organ system: organs working together, e.g. digestive system.\n(viii) Organism: a living entity that functions independently through its organ systems, e.g. human or tree."
+    },
+    {
+     "q": "What is the tissue level of organization? Explain plant and animal tissues with examples.",
+     "m": 4,
+     "a": "In multicellular organisms cells make tissues. A tissue is a group of similar cells that work together to perform one or more specific functions.\nAnimal tissues: epithelial tissue covers body surfaces and lines cavities, e.g. skin; muscle tissue is made of cells that contract and enables movement, e.g. cardiac muscle in the heart. Connective tissue gives support and nervous tissue conducts messages.\nPlant tissues: epidermal tissue protects the underlying parts, e.g. epidermis of the leaf; vascular tissue transports water and nutrients, e.g. xylem and phloem; mesophyll tissue carries out photosynthesis in the leaf.\nTissues combine in different arrangements to form organs."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe the tissue composition of the stomach. How does each tissue contribute to the digestive function of the stomach?",
+     "m": 4,
+     "a": "The stomach is an organ of the digestive system that partially digests proteins and stores food. It is composed of four tissues:\n(i) Epithelial tissue: the glandular inner wall; secretes mucus to protect the lining from acid, and gastric juice containing pepsinogen and hydrochloric acid, which activates pepsinogen to pepsin for protein digestion.\n(ii) Connective tissue: lies beneath the epithelium; provides structural support and contains blood vessels, nerves and lymphatics.\n(iii) Muscle tissue: three layers of smooth muscle (outer longitudinal, middle circular, inner oblique) that contract and relax to mix the food with gastric juice.\n(iv) Outer connective tissue: the outermost layer that encircles the stomach and supports it."
+    },
+    {
+     "q": "Describe the tissue composition of the leaf. How does each tissue contribute to the functions of the leaf?",
+     "m": 4,
+     "a": "The leaf is a complex organ made of three major tissues:\n(i) Epidermal tissue: the outermost layer. The upper epidermis is usually covered by a waxy cuticle, which reduces water loss and protects the leaf. The lower epidermis contains guard cells; the pore between two guard cells is a stoma, which controls gas exchange and loss of water vapour.\n(ii) Mesophyll tissue: lies between the upper and lower epidermis and has cells rich in chloroplasts; it is the site of photosynthesis. Palisade mesophyll has tightly packed elongated cells, and spongy mesophyll has loosely arranged cells with air spaces for gas diffusion.\n(iii) Vascular tissue: in the midrib and veins; xylem conducts water and minerals to the leaf cells and phloem carries sugars from the leaf to the stem."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "How do the organ systems come together to form the human body? Describe any four organ systems.",
+     "m": 4,
+     "a": "An organ system consists of several organs that work together to perform related functions, and the organ systems together make up the human body.\n(i) Skeletal system: bones, cartilages and tendons; gives structure, support and protection, allows movement, stores minerals and produces blood cells.\n(ii) Digestive system: mouth, oesophagus, stomach, small and large intestine; digests food and absorbs the digested food.\n(iii) Respiratory system: lungs, trachea (windpipe) and bronchi; exchange of oxygen and carbon dioxide between the body and the environment.\n(iv) Nervous system: brain, spinal cord and nerves; coordinates and controls body functions through nerve impulses.\nThe muscular and blood circulatory systems also work in the body."
+    },
+    {
+     "q": "Explain the functions of the various plant organs.",
+     "m": 4,
+     "a": "A plant has two organ systems, the root system and the shoot system, made of the following organs:\n(i) Roots: anchor the plant in the soil, absorb water and essential minerals from it, and store nutrients that the plant uses for growth.\n(ii) Stems: support the leaves, flowers and fruits; they contain vascular tissues (xylem and phloem) that move water, minerals and nutrients between the roots and leaves.\n(iii) Leaves: the primary sites of photosynthesis and transpiration, which is loss of water vapour through the stomata.\n(iv) Flower: the reproductive part of the plant; it plays a crucial role in sexual reproduction.\nFruits formed from flowers protect the seeds."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "chapter": 10,
+ "title": "Reproduction in Plants",
+ "time": "60 Minutes",
+ "short": [
+  {
+   "q": "Write a short note on budding in yeast.",
+   "a": "Budding is a very common method of asexual reproduction in yeast, a unicellular fungus. A part of the parent organism grows out from its body; this part is called a bud. When the bud has grown big, it may separate from the parent body or may remain attached."
+  },
+  {
+   "q": "Write a short note on spore formation in fungi.",
+   "a": "Most fungi (e.g. Rhizopus, bread mould) produce spores, which are thick-walled asexual reproductive cells, in special sac-like structures called sporangia. When the spores mature, the sporangium bursts and releases them. Spores tolerate unfavourable conditions due to their thick walls and germinate to produce a new fungus when favourable conditions are available."
+  },
+  {
+   "q": "Describe how vegetative propagation occurs through runners.",
+   "a": "A runner (stolon) is a horizontal stem that grows above the ground and has nodes. At a node new leaves and roots grow: leaves grow upwards and roots grow downwards, so a new plant is formed at the node. Strawberry reproduces by runners."
+  },
+  {
+   "q": "State how potatoes reproduce through tubers.",
+   "a": "A tuber is a fleshy stem that grows underground. It has 'eyes', which are actually its buds. The eyes can grow into new plants, so potatoes reproduce by tubers."
+  },
+  {
+   "q": "Describe the advantages and disadvantages of vegetative propagation.",
+   "a": "Advantages: many new plants are produced in a short time; the new plants are exactly like the parent plant, so useful qualities such as good fruit or strong growth are passed on. Disadvantage: there are no genetic differences, so all the offspring are equally sensitive to environmental changes and prone to the same diseases or pests."
+  },
+  {
+   "q": "Name the four whorls present in a flower and also tell the components of each whorl.",
+   "a": "Calyx: the outermost whorl, made of green sepals. Corolla: the second whorl, made of petals. Androecium: the third whorl, made of male reproductive structures called stamens (each has an anther and a filament). Gynoecium: the innermost whorl, made of female reproductive structures called carpels (ovary, style and stigma)."
+  },
+  {
+   "q": "Briefly describe the formation of egg cell and polar nuclei within the embryo sac of a flower.",
+   "a": "A diploid megaspore mother cell in the ovule divides by meiosis to form four haploid megaspores; only one remains alive. Inside it, eight haploid nuclei are formed by mitosis. Two nuclei migrate to the centre and fuse to form the fusion (polar) nucleus, and one of the remaining six forms the egg cell."
+  },
+  {
+   "q": "Differentiate between asexual and sexual reproduction.",
+   "a": "Asexual reproduction does not involve the fusion of gametes, and the offspring are genetically identical to the parent (e.g. binary fission, budding, spores). Sexual reproduction involves the fusion of male and female gametes, and the offspring have variations among themselves and with the parents."
+  }
+ ],
+ "long": [
+  {
+   "parts": [
+    {
+     "q": "What do you mean by vegetative propagation? Differentiate among the stem structures modified for vegetative propagation.",
+     "m": 4,
+     "a": "Vegetative propagation is a method of asexual reproduction in which a new plant is produced from a vegetative part (root, stem or leaf) of the parent plant. It takes much less time than sexual reproduction and the offspring are genetically identical to the parent.\nModified stems: (1) Stolon (runner): horizontal stem above ground with nodes, which produce new plants (strawberry). (2) Tuber: fleshy underground stem with eyes (buds) (potato). (3) Rhizome: horizontal underground stem with nodes giving new leaves and roots (ferns, ginger, sugar cane). (4) Bulb: very short underground stem with a bud and fleshy leaves (tulip, onion, lily). (5) Corm: resembles a bulb but has no fleshy leaves; it consists almost entirely of stem with a few brown non-functional leaves (dasheen, garlic)."
+    },
+    {
+     "q": "Describe the other plant parts modified for vegetative propagation (suckers and leaves).",
+     "m": 4,
+     "a": "Suckers are new shoots that emerge from the base of the parent plant or from its underground roots. They grow into new plants while still attached to the parent and become independent when they develop their own root system; examples are banana and raspberry plants. Modified leaves: the leaves of some plants (e.g. Bryophyllum) have buds at their margins. When such a leaf falls on the ground, the buds grow into new plants."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Explain the process of binary fission in bacteria and describe how it leads to the formation of two daughter bacteria.",
+     "m": 4,
+     "a": "Binary fission means division into two and is the usual method of reproduction in bacteria.\n1. The bacterial DNA replicates.\n2. The two DNA molecules move to opposite sides of the cell.\n3. The cell membrane pinches in.\n4. A new cell wall is synthesised in the middle, and two identical daughter cells are produced.\nDiagram (in words): a parent bacterium; the same cell with duplicated DNA; the membrane pinching in at the middle; two separate daughter bacteria."
+    },
+    {
+     "q": "Define sporophyte and gametophyte. State their roles in the life cycle of plants.",
+     "m": 4,
+     "a": "The sporophyte is the diploid (2n) generation which produces haploid (1n) spores by meiosis. The gametophyte is the haploid (1n) generation which develops from spores and produces haploid gametes by mitosis. The gametes fuse to form a diploid zygote, which develops into the next sporophyte generation. This regular succession is called alternation of generations. In a flowering plant, the plant body is the sporophyte, and the male and female gametophytes (pollen grain and embryo sac) are small structures of a few cells."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "Describe how the female gametophyte (embryo sac) develops within the ovule of a flower.",
+     "m": 4,
+     "a": "The ovule acts as the megasporangium and contains a diploid megaspore mother cell. This cell undergoes meiosis and produces four haploid megaspores; only one remains alive. Inside this megaspore, eight haploid nuclei are formed by mitosis. Two nuclei migrate to the centre and fuse to form a fusion nucleus; one nucleus out of the remaining six forms the egg cell. The resulting structure, the embryo sac, contains seven cells: one egg cell, one large central cell with the fusion nucleus and five non-functional cells. Diagram (in words): an ovule with the micropyle at one end and integuments around it, and the embryo sac inside labelled with egg cell, fusion nucleus and other cells."
+    },
+    {
+     "q": "Describe the development of the male gametophyte, pollination and double fertilization.",
+     "m": 4,
+     "a": "Male gametophyte: pollen sacs in the anther contain diploid microspore mother cells; each undergoes meiosis to produce four haploid microspores. Each microspore undergoes mitosis to give a two-celled pollen grain with a tube cell (forms the pollen tube) and a generative cell (forms two sperms).\nPollination is the transfer of pollen grains from the anther to the stigma.\nFertilization: the tube cell forms a pollen tube that grows through the stigma and style towards the ovary and enters the ovule through the micropyle. One sperm fuses with the egg to form a diploid zygote; the second sperm fuses with the fusion nucleus to form a triploid (3n) nucleus, which develops into the endosperm. This fusion of two sperms in the embryo sac is called double fertilization, a unique characteristic of angiosperms. The zygote develops into the embryo, the ovule becomes the seed and the ovary becomes the fruit."
+    }
+   ]
+  }
+ ]
+}

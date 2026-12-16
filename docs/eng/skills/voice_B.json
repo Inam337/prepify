@@ -1,0 +1,40 @@
+{
+ "title": "Change the Voice – Active / Passive – Set B",
+ "marks": 5,
+ "time": "10 Minutes",
+ "sections": [
+  {
+   "head": "Q.1  Change the voice of the following sentences.",
+   "marks": "1 × 5 = 5",
+   "items": [
+    {
+     "q": "Do they sell fruit here?",
+     "ur": false,
+     "a": "Is fruit sold here by them? [Rule: question, do/does -> is/are + V3]"
+    },
+    {
+     "q": "The principal gave Ali a prize.",
+     "ur": false,
+     "a": "A prize was given to Ali by the principal. [Rule: was/were + V3; two objects, either may become subject]"
+    },
+    {
+     "q": "The mechanic is repairing my car.",
+     "ur": false,
+     "a": "My car is being repaired by the mechanic. [Rule: is/am/are + being + V3]"
+    },
+    {
+     "q": "Was the match won by our team?",
+     "ur": false,
+     "a": "Did our team win the match? [Rule: Did + subject + V1]"
+    },
+    {
+     "q": "The poem will be recited by Sara.",
+     "ur": false,
+     "a": "Sara will recite the poem. [Rule: Subject + will + V1]"
+    }
+   ],
+   "style": "rom",
+   "or": false
+  }
+ ]
+}

@@ -12,7 +12,7 @@ MCQ_N={1:1,2:1,3:2,4:2,5:1,6:2,7:1,8:1,9:1}                                    #
 SHORT_Q=[('Q.2',{1:3,2:2,3:3}),('Q.3',{4:3,5:3,6:2}),('Q.4',{7:3,8:3,9:2})]     # 8 each, attempt 5
 # Part III: (a) 4 marks = one long-question part; (b) 5 marks = one numerical (4) + 1 mark for units / working shown
 LONG={'morning':{'Q.5':((1,'long',0,0),(3,'num',0)),'Q.6':((4,'long',1,0),(5,'num',0)),'Q.7':((8,'long',2,0),(7,'num',0))},
-      'evening':{'Q.5':((2,'long',0,1),(3,'num',1)),'Q.6':((6,'long',1,1),(4,'num',1)),'Q.7':((9,'long',2,1),(7,'num',1))}}
+      'evening':{'Q.5':((2,'long',1,0),(3,'num',1)),'Q.6':((6,'long',0,0),(4,'num',1)),'Q.7':((9,'long',2,0),(7,'num',1))}}
 def load(n):
     return (json.load(open(SRC+'mcqs/ch%02d.json'%n,encoding='utf-8'))['questions'],json.load(open(SRC+'subjective/ch%02d.json'%n,encoding='utf-8')))
 def pick(session):
@@ -30,7 +30,7 @@ def pick(session):
         sq.append((qn,grp))
     for qn,(a,b) in LONG[session].items():
         n,_,li,pi=a; q,s=load(n); pa=dict(s['long'][li]['parts'][pi]); pa['ch']=n; pa['src']=pa.get('src','Long question')
-        n2,_,ni=b; q2,s2=load(n2); nb=dict(s2['numerical'][ni]); nb['ch']=n2
+        n2,_,ni=b; q2,s2=load(n2); nb=dict(s2['numerical'][ni] if s2['numerical'] else s2['long'][ni]['parts'][1]); nb['ch']=n2
         lq[qn]=[pa,nb]
     return mq,sq,lq
 def objective(session,mq,key):
