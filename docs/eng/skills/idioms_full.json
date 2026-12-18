@@ -1,174 +1,208 @@
 {
- "title": "Idioms – Full Test (Attempt 30 out of 40)",
+ "title": "Idioms and Expressive Words – Full Test (Attempt 30 out of 36)",
  "marks": 30,
  "time": "45 Minutes",
  "sections": [
   {
-   "head": "Q.1  Write the meaning of any thirty of the following idioms and use each in a sentence.",
-   "marks": "1 × 30 = 30",
+   "head": "Q.1  Complete any ten of the following idiomatic comparisons.",
+   "marks": "1 × 10 = 10",
+   "style": "rom",
    "items": [
     {
-     "q": "a piece of cake",
-     "a": "Meaning: something very easy.\nSentence: He thought the test was a piece of cake."
+     "q": "as bitter as ______",
+     "ur": false,
+     "a": "as bitter as gall"
     },
     {
-     "q": "break the ice",
-     "a": "Meaning: to start a conversation in an awkward situation.\nSentence: She told a joke to break the ice at the party."
+     "q": "as black as ______",
+     "ur": false,
+     "a": "as black as coal / night"
     },
     {
-     "q": "once in a blue moon",
-     "a": "Meaning: very rarely.\nSentence: We eat at a restaurant once in a blue moon."
+     "q": "as blind as ______",
+     "ur": false,
+     "a": "as blind as a bat"
     },
     {
-     "q": "hit the nail on the head",
-     "a": "Meaning: to say exactly the right thing.\nSentence: You hit the nail on the head when you said we need more time."
+     "q": "as bold as ______",
+     "ur": false,
+     "a": "as bold as a lion"
     },
     {
-     "q": "under the weather",
-     "a": "Meaning: feeling slightly ill.\nSentence: I stayed home because I was under the weather."
+     "q": "as brittle as ______",
+     "ur": false,
+     "a": "as brittle as glass"
     },
     {
-     "q": "beat around the bush",
-     "a": "Meaning: to avoid coming to the main point.\nSentence: Stop beating around the bush and tell me the truth."
+     "q": "as busy as ______",
+     "ur": false,
+     "a": "as busy as a bee"
     },
     {
-     "q": "burn the midnight oil",
-     "a": "Meaning: to work late into the night.\nSentence: Hina burned the midnight oil before her exam."
+     "q": "as clear as ______",
+     "ur": false,
+     "a": "as clear as crystal"
     },
     {
-     "q": "a blessing in disguise",
-     "a": "Meaning: something good that seems bad at first.\nSentence: Losing that job was a blessing in disguise."
+     "q": "as cold as ______",
+     "ur": false,
+     "a": "as cold as ice"
     },
     {
-     "q": "bite the bullet",
-     "a": "Meaning: to face something unpleasant bravely.\nSentence: He bit the bullet and told his father the truth."
+     "q": "as dry as ______",
+     "ur": false,
+     "a": "as dry as bone / dust"
     },
     {
-     "q": "cost an arm and a leg",
-     "a": "Meaning: to be very expensive.\nSentence: That new phone costs an arm and a leg."
+     "q": "as firm as ______",
+     "ur": false,
+     "a": "as firm as a rock"
     },
     {
-     "q": "let the cat out of the bag",
-     "a": "Meaning: to reveal a secret by mistake.\nSentence: Ali let the cat out of the bag about the surprise party."
+     "q": "as green as ______",
+     "ur": false,
+     "a": "as green as grass"
     },
     {
-     "q": "on cloud nine",
-     "a": "Meaning: extremely happy.\nSentence: She was on cloud nine after winning the prize."
-    },
-    {
-     "q": "call it a day",
-     "a": "Meaning: to stop working for the day.\nSentence: We were tired, so we called it a day."
-    },
-    {
-     "q": "add fuel to the fire",
-     "a": "Meaning: to make a bad situation worse.\nSentence: Shouting at him will only add fuel to the fire."
-    },
-    {
-     "q": "the ball is in your court",
-     "a": "Meaning: it is your turn to decide or act.\nSentence: I have made my offer; now the ball is in your court."
-    },
-    {
-     "q": "a drop in the ocean",
-     "a": "Meaning: a very small amount compared with what is needed.\nSentence: Our donation was only a drop in the ocean."
-    },
-    {
-     "q": "turn over a new leaf",
-     "a": "Meaning: to begin behaving in a better way.\nSentence: After the warning, he turned over a new leaf."
-    },
-    {
-     "q": "kill two birds with one stone",
-     "a": "Meaning: to achieve two things with one action.\nSentence: I killed two birds with one stone by shopping on my way home."
-    },
-    {
-     "q": "back to square one",
-     "a": "Meaning: back at the beginning.\nSentence: The plan failed, so we were back to square one."
-    },
-    {
-     "q": "in hot water",
-     "a": "Meaning: in trouble.\nSentence: He got into hot water for breaking the rules."
-    },
-    {
-     "q": "face the music",
-     "a": "Meaning: to accept punishment for one's actions.\nSentence: He broke the window and had to face the music."
-    },
-    {
-     "q": "pull someone's leg",
-     "a": "Meaning: to joke or tease someone.\nSentence: Don't believe him, he is only pulling your leg."
-    },
-    {
-     "q": "see eye to eye",
-     "a": "Meaning: to agree with someone.\nSentence: The two brothers do not see eye to eye on money."
-    },
-    {
-     "q": "crocodile tears",
-     "a": "Meaning: false sorrow.\nSentence: The thief wept crocodile tears before the judge."
-    },
-    {
-     "q": "the apple of one's eye",
-     "a": "Meaning: a dearly loved person.\nSentence: The little girl is the apple of her father's eye."
-    },
-    {
-     "q": "a white elephant",
-     "a": "Meaning: a costly possession that is of no use.\nSentence: The old building became a white elephant for the town."
-    },
-    {
-     "q": "at the eleventh hour",
-     "a": "Meaning: at the very last moment.\nSentence: He submitted the form at the eleventh hour."
-    },
-    {
-     "q": "cry over spilt milk",
-     "a": "Meaning: to worry about what cannot be changed.\nSentence: It is no use crying over spilt milk; try again."
-    },
-    {
-     "q": "a storm in a teacup",
-     "a": "Meaning: a big fuss over a small matter.\nSentence: Their quarrel was just a storm in a teacup."
-    },
-    {
-     "q": "bury the hatchet",
-     "a": "Meaning: to end a quarrel and make peace.\nSentence: The two friends buried the hatchet and shook hands."
-    },
-    {
-     "q": "a hot potato",
-     "a": "Meaning: a difficult issue that nobody wants to handle.\nSentence: The fee increase became a hot potato for the school."
-    },
-    {
-     "q": "break a leg",
-     "a": "Meaning: good luck (said before a performance).\nSentence: Break a leg in your speech today!"
-    },
-    {
-     "q": "by the skin of one's teeth",
-     "a": "Meaning: only just; very narrowly.\nSentence: He passed the exam by the skin of his teeth."
-    },
-    {
-     "q": "cut corners",
-     "a": "Meaning: to do something in a cheap or careless way to save time or money.\nSentence: Never cut corners when you build a house."
-    },
-    {
-     "q": "feel blue",
-     "a": "Meaning: to feel sad.\nSentence: She felt blue after her best friend moved away."
-    },
-    {
-     "q": "get cold feet",
-     "a": "Meaning: to become too nervous to do something planned.\nSentence: He got cold feet just before the speech."
-    },
-    {
-     "q": "go the extra mile",
-     "a": "Meaning: to make a special effort.\nSentence: Our teacher always goes the extra mile to help weak students."
-    },
-    {
-     "q": "hold your horses",
-     "a": "Meaning: wait and be patient.\nSentence: Hold your horses; we have not read the instructions yet."
-    },
-    {
-     "q": "jump the gun",
-     "a": "Meaning: to act too soon.\nSentence: Don't jump the gun; wait for the results."
-    },
-    {
-     "q": "a leopard cannot change its spots",
-     "a": "Meaning: a person cannot change his basic nature.\nSentence: He is still lazy; a leopard cannot change its spots."
+     "q": "as hard as ______",
+     "ur": false,
+     "a": "as hard as stone / flint"
     }
-   ],
-   "style": "num"
+   ]
+  },
+  {
+   "head": "Q.2  Fill in the blanks with the correct collective noun (any ten).",
+   "marks": "1 × 10 = 10",
+   "style": "rom",
+   "items": [
+    {
+     "q": "a ______ of people",
+     "ur": false,
+     "a": "a assembly of people"
+    },
+    {
+     "q": "a ______ of chickens",
+     "ur": false,
+     "a": "a brood of chickens / hens"
+    },
+    {
+     "q": "a ______ of directors",
+     "ur": false,
+     "a": "a board of directors"
+    },
+    {
+     "q": "a ______ of flowers",
+     "ur": false,
+     "a": "a bunch of flowers / grapes / keys"
+    },
+    {
+     "q": "a ______ of hay",
+     "ur": false,
+     "a": "a bundle of hay / sticks"
+    },
+    {
+     "q": "a ______ of singers",
+     "ur": false,
+     "a": "a choir of singers"
+    },
+    {
+     "q": "a ______ of sailors",
+     "ur": false,
+     "a": "a crew of sailors"
+    },
+    {
+     "q": "a ______ of ships",
+     "ur": false,
+     "a": "a fleet of ships"
+    },
+    {
+     "q": "a ______ of geese",
+     "ur": false,
+     "a": "a flock of geese / sheep"
+    },
+    {
+     "q": "a ______ of pictures",
+     "ur": false,
+     "a": "a gallery of pictures"
+    },
+    {
+     "q": "a ______ of labourers",
+     "ur": false,
+     "a": "a gang of labourers / robbers / thieves"
+    },
+    {
+     "q": "a ______ of cattle",
+     "ur": false,
+     "a": "a herd of cattle"
+    }
+   ]
+  },
+  {
+   "head": "Q.3  Write the correct word for the sound made by each (any ten).",
+   "marks": "1 × 10 = 10",
+   "style": "rom",
+   "items": [
+    {
+     "q": "dogs ______",
+     "ur": false,
+     "a": "dogs bark"
+    },
+    {
+     "q": "bulls ______",
+     "ur": false,
+     "a": "bulls bellow"
+    },
+    {
+     "q": "goats / kids ______",
+     "ur": false,
+     "a": "goats / kids bleat"
+    },
+    {
+     "q": "donkeys ______",
+     "ur": false,
+     "a": "donkeys bray"
+    },
+    {
+     "q": "flies / bees ______",
+     "ur": false,
+     "a": "flies / bees buzz"
+    },
+    {
+     "q": "geese ______",
+     "ur": false,
+     "a": "geese cackle"
+    },
+    {
+     "q": "crows / rooks ______",
+     "ur": false,
+     "a": "crows / rooks caw"
+    },
+    {
+     "q": "hens ______",
+     "ur": false,
+     "a": "hens cluck"
+    },
+    {
+     "q": "doves / pigeons ______",
+     "ur": false,
+     "a": "doves / pigeons coo"
+    },
+    {
+     "q": "frogs / ravens ______",
+     "ur": false,
+     "a": "frogs / ravens croak"
+    },
+    {
+     "q": "cocks ______",
+     "ur": false,
+     "a": "cocks crow"
+    },
+    {
+     "q": "bears / tigers ______",
+     "ur": false,
+     "a": "bears / tigers growl"
+    }
+   ]
   }
  ]
 }

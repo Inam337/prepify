@@ -6,42 +6,49 @@
   {
    "head": "Q.1  Use any five out of eight words / phrases / idioms in your sentences.",
    "marks": "1 × 5 = 5",
+   "style": "rom",
    "items": [
     {
-     "q": "eloquence",
-     "a": "Meaning: the ability to use language and express your opinions well. (Unit 1)\nSentence: The speaker's eloquence moved the whole audience."
+     "q": "as busy as a bee",
+     "ur": false,
+     "a": "Meaning: always working hard.\nSentence: My mother is as busy as a bee before Eid."
     },
     {
-     "q": "jocund",
-     "a": "Meaning: cheerful. (Unit 3)\nSentence: The children were in a jocund mood on the picnic."
+     "q": "as quick as lightning",
+     "ur": false,
+     "a": "Meaning: very fast.\nSentence: The cheetah ran as quick as lightning."
     },
     {
-     "q": "perilous",
-     "a": "Meaning: dangerous. (Unit 4)\nSentence: The climbers began the perilous journey up the icy mountain."
+     "q": "as sweet as honey",
+     "ur": false,
+     "a": "Meaning: very pleasant.\nSentence: Her voice is as sweet as honey."
     },
     {
-     "q": "knave",
-     "a": "Meaning: a dishonest man or a boy. (Unit 7)\nSentence: The knave cheated the poor villagers of their money."
+     "q": "a flock of sheep",
+     "ur": false,
+     "a": "Meaning: a group of sheep.\nSentence: The shepherd was guarding a flock of sheep."
     },
     {
-     "q": "sinew",
-     "a": "Meaning: a strong band of tissue in the body that joins a muscle to a bone. (Unit 7)\nSentence: The athlete strained every sinew to win the race."
+     "q": "a bunch of keys",
+     "ur": false,
+     "a": "Meaning: a number of keys tied together.\nSentence: The watchman carried a bunch of keys."
     },
     {
-     "q": "literacy",
-     "a": "Meaning: the ability to read and write. (Unit 9)\nSentence: Literacy is the key to a country's progress."
+     "q": "the lion roars",
+     "ur": false,
+     "a": "Meaning: the lion makes a deep loud sound.\nSentence: We heard the lion roar in the zoo."
     },
     {
-     "q": "prosperity",
-     "a": "Meaning: the state of being successful, especially in making money. (Unit 9)\nSentence: Hard work brings prosperity to a nation."
+     "q": "a pack of wolves",
+     "ur": false,
+     "a": "Meaning: a group of wolves.\nSentence: A pack of wolves attacked the village at night."
     },
     {
-     "q": "gallivanting",
-     "a": "Meaning: going from place to place enjoying yourself. (Unit 11)\nSentence: He was gallivanting around the town instead of studying."
+     "q": "as stubborn as a donkey",
+     "ur": false,
+     "a": "Meaning: very obstinate.\nSentence: He is as stubborn as a donkey and never listens to advice."
     }
-   ],
-   "style": "rom",
-   "or": false
+   ]
   }
  ]
 }

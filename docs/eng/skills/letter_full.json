@@ -1,42 +1,49 @@
 {
- "title": "Letter Writing – Any 4 out of 7",
+ "title": "Letters and Applications – Any 4 out of 7",
  "marks": 32,
  "time": "60 Minutes",
  "sections": [
   {
    "head": "Q.1  Write any four of the following letters / applications.",
    "marks": "8 × 4 = 32",
+   "style": "num",
    "items": [
     {
-     "q": "Write a letter to your friend inviting him to your birthday party.",
-     "a": "House No. 12, Street 5,\nRawalpindi.\n10 March 2027.\n\nDear Hamza,\nAssalam-o-Alaikum! I hope you are well. My birthday is on Saturday, 20 March, and I am arranging a small party at my house at 5 p.m. Some of our school friends will also come. We will have cake, games and dinner. Please come on time and bring your cricket bat, because we shall play a match in the garden. Your presence will make the day special for me. Please convey my regards to your parents.\n\nYour sincere friend,\nBilal"
+     "q": "Write a letter to your mother who is worried about your health.",
+     "a": "2, Old Hostel,\nLahore.\n18 March 2027.\n\nDear Mother,\nAssalam-o-Alaikum! I received your letter yesterday. I am glad to know that you are fine. I was running a fever due to a bad throat, but it was a temporary ailment and I have recovered now.\n\nYou need not worry about my health. I am perfectly all right. I am taking good care of my diet and I exercise regularly. I hope that after these assurances you will stop worrying about me.\n\nPay my regards to all at home.\n\nYours affectionately,\nNaveed Ahmad",
+     "ur": false
     },
     {
-     "q": "Write an application to the Principal for sick leave for three days.",
-     "a": "The Principal,\nGovernment High School,\nRawalpindi.\n\nSubject: Application for sick leave\n\nRespected Sir,\nI most respectfully state that I am a student of class 9. I have been suffering from fever since yesterday, and the doctor has advised me to take complete rest for three days. Therefore, I cannot attend school from 12 to 14 March. Kindly grant me leave for these three days. I shall be very thankful to you.\n\nYours obediently,\nAli Raza\nClass 9, Roll No. 24\n12 March 2027"
+     "q": "Write a letter to your sister congratulating her on her success in the exams.",
+     "a": "15-C, Wahdat Colony,\nLahore.\n28 March 2027.\n\nDear Najma,\nYour letter brought the happy news of your excellent result in the final examination of class 9. I am very happy to learn that you have got an outstanding result. I am very proud of you.\n\nYou have always been a hard-working student and I hope you will work even harder next year to maintain a high standard. Accept my heartiest congratulations on your success. Pay my compliments to Naila and other friends.\n\nYours affectionately,\nAfshan",
+     "ur": false
     },
     {
-     "q": "Write a letter to your father asking him to send you some money for books.",
-     "a": "Hostel Room 4,\nGovernment High School,\nMultan.\n15 March 2027.\n\nMy dear Abbu Jan,\nAssalam-o-Alaikum! I hope you and Ammi are in good health and spirits. I am studying hard and my exams will start next month. I need some new books and notebooks to prepare well, and they cost about two thousand rupees. Kindly send me this amount as soon as you can. I promise to take good care of the money and to make you proud with good marks. Please give my love to my brothers and sisters.\n\nYour obedient son,\nUsman"
+     "q": "Write a letter to your father requesting him to send you some extra funds for the payment of hostel dues.",
+     "a": "16, Crescent Hostel,\nGulberg, Lahore.\n15 March 2027.\n\nDear Father,\nAssalam-o-Alaikum! I have been planning to write to you for many days but could not find time. My exams are drawing near and I am busy preparing for them. I have already revised my course, so you need not worry about my studies.\n\nThe only problem I face these days is that I have run short of money, as I bought some books which upset my budget. I shall be very grateful if you send me at least ten thousand rupees to pay my hostel dues and to meet my other needs.\n\nYours affectionately,\nAnas Ali",
+     "ur": false
     },
     {
-     "q": "Write a letter to the Editor of a newspaper about the problem of load-shedding in your area.",
-     "a": "The Editor,\nDaily Jang,\nRawalpindi.\n\nSubject: Load-shedding in our area\n\nSir,\nThrough the columns of your esteemed newspaper, I want to draw the attention of the authorities to the long hours of load-shedding in our locality. The electricity goes off for eight to ten hours every day. Students cannot study at night, shopkeepers suffer losses and patients face great difficulty. I request the officials to solve this problem soon so that people can live in comfort.\n\nYours truly,\nKamran Shah\nSatellite Town, Rawalpindi"
+     "q": "Write a letter to your friend requesting her to spend her spring holidays with you.",
+     "a": "13-C, GOR-III,\nLahore.\n6 February 2027.\n\nDear Sadia,\nAssalam-o-Alaikum! You know that our spring holidays are approaching. I would like you to spend these holidays with me. In your last letter you promised to come to me during these holidays. Now it is time to fulfil your promise.\n\nWe shall visit our common friends and do some shopping. Please inform me as early as possible about the exact date of your arrival so that I may make further arrangements accordingly.\n\nWith love,\nYours sincerely,\nShazia",
+     "ur": false
     },
     {
-     "q": "Write an application to the Principal for the remission of fee.",
-     "a": "The Principal,\nGovernment High School,\nLahore.\n\nSubject: Application for fee concession\n\nRespected Sir,\nWith due respect, I beg to state that I am a student of class 9. My father is a poor labourer with a small income and finds it very hard to pay my school fee and run the house. I am a regular and hardworking student and secured 80 percent marks in the last exam. Kindly grant me a full fee concession so that I may continue my studies. I shall always be grateful to you.\n\nYours obediently,\nSara Khan\nClass 9"
+     "q": "Write a letter to your friend condoling the death of his mother.",
+     "a": "4/5-II-E, Nazimabad,\nKarachi.\n21 March 2027.\n\nDear Aamer,\nI have just received the news of your mother's death. I am really shocked to hear it. She was a very noble lady and I had a special attachment to her. She loved me as her own son. But the laws of nature are absolute and we have to bow before them.\n\nAll my sympathies are with you. I hope that you will bear this loss with patience and courage. May her soul rest in peace!\n\nYours truly,\nToor",
+     "ur": false
     },
     {
-     "q": "Write a letter to your friend telling him how you spent your summer vacation.",
-     "a": "House No. 7, Model Town,\nLahore.\n20 August 2027.\n\nDear Faisal,\nAssalam-o-Alaikum! I am fine and hope the same for you. I spent this summer vacation very happily. First, I went with my family to Murree for a week, where we enjoyed the cool weather and the green hills. After returning home, I learnt computer skills in the morning and read story books in the afternoon. I also helped my father at his shop. Do write to me about your holidays.\n\nYour loving friend,\nZeeshan"
+     "q": "Write a letter to a bookseller requesting him to send you some books per V.P.P.",
+     "a": "85, Qasim Street,\nGujranwala.\n26 November 2027.\n\nThe Manager,\nUnited Publishers,\nThe Mall, Lahore.\n\nDear Sir,\nI shall be glad if you will provide me with the following books as early as possible:\n  Civics for class X  -  1 copy\n  Economics for class X  -  1 copy\n  Zindan Nama by Faiz Ahmad Faiz  -  1 copy\n\nI hope you will allow me the special concession for students. Please send these books to me by V.P.P.\n\nYours faithfully,\nAtif Hafeez",
+     "ur": false
     },
     {
-     "q": "Write a letter to your younger brother advising him to study regularly.",
-     "a": "House No. 3, Garden Town,\nIslamabad.\n5 April 2027.\n\nMy dear Ahmed,\nAssalam-o-Alaikum! I was happy to hear that you are doing well, but I am worried about your studies. Your teacher told me that you do not do your homework regularly. Dear brother, success comes only through hard work. Make a time-table, study every day, and avoid wasting time on mobile games. Respect your teachers and listen to them carefully. If you work hard, you will surely stand first in the class. Give my love to Ammi and Abbu.\n\nYour loving brother,\nHassan"
+     "q": "Write an application to the Principal for leave for two days because you are suffering from fever.",
+     "a": "The Principal,\nGovernment High School,\nNarang.\n\nSubject: Application for leave\n\nSir,\nRespectfully, it is stated that I am suffering from fever and the doctor has advised me complete rest. Kindly grant me leave for two days, from 2 December to 3 December 2027.\n\nThanking you,\nYours obediently,\nArsalan Bashir\nRoll No. 212, Class IX\n1 December 2027",
+     "ur": false
     }
-   ],
-   "style": "num"
+   ]
   }
  ]
 }

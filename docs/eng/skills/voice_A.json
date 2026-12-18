@@ -4,18 +4,39 @@
  "time": "10 Minutes",
  "sections": [
   {
-   "head": "Q.1  Change the voice of the following sentences.",
+   "head": "Q.1  Change the voice of any five of the following sentences.",
    "marks": "1 × 5 = 5",
+   "style": "rom",
    "items": [
     {
-     "q": "She writes a letter every day.",
+     "q": "The teacher praises the students.",
      "ur": false,
-     "a": "A letter is written by her every day. [Rule: is/am/are + V3]"
+     "a": "The students are praised by the teacher. [Rule: is/am/are + V3]"
     },
     {
-     "q": "The boys were playing football.",
+     "q": "The boys are flying kites.",
      "ur": false,
-     "a": "Football was being played by the boys. [Rule: was/were + being + V3]"
+     "a": "Kites are being flown by the boys. [Rule: is/am/are + being + V3]"
+    },
+    {
+     "q": "The farmer has sold the cow.",
+     "ur": false,
+     "a": "The cow has been sold by the farmer. [Rule: has/have + been + V3]"
+    },
+    {
+     "q": "The girl sang a song.",
+     "ur": false,
+     "a": "A song was sung by the girl. [Rule: was/were + V3]"
+    },
+    {
+     "q": "They were repairing the road.",
+     "ur": false,
+     "a": "The road was being repaired by them. [Rule: was/were + being + V3]"
+    },
+    {
+     "q": "He will invite us.",
+     "ur": false,
+     "a": "We shall be invited by him. [Rule: will/shall + be + V3]"
     },
     {
      "q": "You must obey your parents.",
@@ -23,18 +44,11 @@
      "a": "Your parents must be obeyed by you. [Rule: modal + be + V3]"
     },
     {
-     "q": "The window was broken by the thief.",
+     "q": "The letter was written by Ahmad.",
      "ur": false,
-     "a": "The thief broke the window. [Rule: Subject + V2 + object]"
-    },
-    {
-     "q": "The homework has been completed by Ali.",
-     "ur": false,
-     "a": "Ali has completed the homework. [Rule: has/have + V3]"
+     "a": "Ahmad wrote the letter. [Rule: Subject + verb (active)]"
     }
-   ],
-   "style": "rom",
-   "or": false
+   ]
   }
  ]
 }

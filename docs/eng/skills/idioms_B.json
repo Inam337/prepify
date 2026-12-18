@@ -6,42 +6,49 @@
   {
    "head": "Q.1  Use any five out of eight words / phrases / idioms in your sentences.",
    "marks": "1 × 5 = 5",
+   "style": "rom",
    "items": [
     {
-     "q": "verge",
-     "a": "Meaning: the edge of a path, a road, etc. (Unit 1)\nSentence: The car stopped on the verge of the road."
+     "q": "as cold as ice",
+     "ur": false,
+     "a": "Meaning: very cold.\nSentence: The water of the river was as cold as ice."
     },
     {
-     "q": "devoid",
-     "a": "Meaning: completely without something. (Unit 2)\nSentence: The desert land was devoid of any greenery."
+     "q": "as firm as a rock",
+     "ur": false,
+     "a": "Meaning: very firm and steady.\nSentence: Quaid-e-Azam's will was as firm as a rock."
     },
     {
-     "q": "elucidate",
-     "a": "Meaning: to make something clearer by explaining it more fully. (Unit 6)\nSentence: The teacher elucidated the difficult lesson with examples."
+     "q": "as white as snow",
+     "ur": false,
+     "a": "Meaning: perfectly white.\nSentence: The bride's dress was as white as snow."
     },
     {
-     "q": "stoop",
-     "a": "Meaning: to bend your body forwards and downwards. (Unit 7)\nSentence: She had to stoop to pass through the low door."
+     "q": "a shoal of fish",
+     "ur": false,
+     "a": "Meaning: a large group of fish.\nSentence: We saw a shoal of fish swimming in the pond."
     },
     {
-     "q": "virtue",
-     "a": "Meaning: behaviour or attitudes that show high moral standards. (Unit 7)\nSentence: Honesty is a great virtue."
+     "q": "a herd of cattle",
+     "ur": false,
+     "a": "Meaning: a group of cattle.\nSentence: A herd of cattle was grazing in the field."
     },
     {
-     "q": "cohesion",
-     "a": "Meaning: the act or state of keeping together. (Unit 9)\nSentence: Unity brings cohesion among the members of a society."
+     "q": "the cock crows",
+     "ur": false,
+     "a": "Meaning: the cock makes its loud call.\nSentence: The cock crows early in the morning."
     },
     {
-     "q": "precocious",
-     "a": "Meaning: having developed particular abilities at a much younger age than usual. (Unit 11)\nSentence: The precocious child could read newspapers at the age of five."
+     "q": "as bold as a lion",
+     "ur": false,
+     "a": "Meaning: very brave.\nSentence: The soldier was as bold as a lion in the battle."
     },
     {
-     "q": "shabby",
-     "a": "Meaning: (of clothes, objects, etc.) in poor condition because they have been used a lot. (Unit 11)\nSentence: He wore a shabby old coat in the cold weather."
+     "q": "a swarm / hive of bees",
+     "ur": false,
+     "a": "Meaning: a group of bees.\nSentence: The boy ran away when a hive of bees buzzed over him."
     }
-   ],
-   "style": "rom",
-   "or": false
+   ]
   }
  ]
 }

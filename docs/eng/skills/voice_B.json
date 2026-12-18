@@ -4,37 +4,51 @@
  "time": "10 Minutes",
  "sections": [
   {
-   "head": "Q.1  Change the voice of the following sentences.",
+   "head": "Q.1  Change the voice of any five of the following sentences.",
    "marks": "1 × 5 = 5",
+   "style": "rom",
    "items": [
     {
-     "q": "Do they sell fruit here?",
+     "q": "Hamid drives the car.",
      "ur": false,
-     "a": "Is fruit sold here by them? [Rule: question, do/does -> is/are + V3]"
+     "a": "The car is driven by Hamid. [Rule: is/am/are + V3]"
     },
     {
-     "q": "The principal gave Ali a prize.",
+     "q": "The cook is preparing dinner.",
      "ur": false,
-     "a": "A prize was given to Ali by the principal. [Rule: was/were + V3; two objects, either may become subject]"
+     "a": "Dinner is being prepared by the cook. [Rule: is/am/are + being + V3]"
     },
     {
-     "q": "The mechanic is repairing my car.",
+     "q": "The students have finished their work.",
      "ur": false,
-     "a": "My car is being repaired by the mechanic. [Rule: is/am/are + being + V3]"
+     "a": "Their work has been finished by the students. [Rule: has/have + been + V3]"
     },
     {
-     "q": "Was the match won by our team?",
+     "q": "The police caught the robbers.",
      "ur": false,
-     "a": "Did our team win the match? [Rule: Did + subject + V1]"
+     "a": "The robbers were caught by the police. [Rule: was/were + V3]"
     },
     {
-     "q": "The poem will be recited by Sara.",
+     "q": "Nasir had written the letter.",
      "ur": false,
-     "a": "Sara will recite the poem. [Rule: Subject + will + V1]"
+     "a": "The letter had been written by Nasir. [Rule: had + been + V3]"
+    },
+    {
+     "q": "She will bake a cake.",
+     "ur": false,
+     "a": "A cake will be baked by her. [Rule: will/shall + be + V3]"
+    },
+    {
+     "q": "Honesty is praised by everyone.",
+     "ur": false,
+     "a": "Everyone praises honesty. [Rule: Subject + verb (active)]"
+    },
+    {
+     "q": "The tree was cut down by the woodcutter.",
+     "ur": false,
+     "a": "The woodcutter cut down the tree. [Rule: Subject + verb (active)]"
     }
-   ],
-   "style": "rom",
-   "or": false
+   ]
   }
  ]
 }

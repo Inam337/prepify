@@ -41,6 +41,11 @@
           '<p class="meta">' + (b ? App.esc(b.publisher) + " · PDF · " + b.size : "Will be added soon") + "</p>" +
           (b ? '<a class="btn btn-primary btn-sm" href="../' + encodeURI(b.file) + '" download>Download PDF</a> <a class="btn btn-outline btn-sm" href="../' + encodeURI(b.file) + '" target="_blank">Read online</a>'
              : '<span class="btn btn-outline btn-sm disabled">Not yet available</span>') + "</div></div>";
+        (s.extraBooks || []).forEach(function (x) {
+          h += '<div class="card book"><div class="cover"><div>' + s.name + "<small>" + k.short + '</small></div></div><div><span class="tag live">Available</span>' +
+            '<h3 style="margin-top:8px">' + App.esc(x.title) + "</h3><p class=\"meta\">" + App.esc(x.publisher) + " · PDF · " + x.size + "</p>" +
+            '<a class="btn btn-primary btn-sm" href="../' + encodeURI(x.file) + '" download>Download PDF</a> <a class="btn btn-outline btn-sm" href="../' + encodeURI(x.file) + '" target="_blank">Read online</a></div></div>';
+        });
       });
       document.getElementById("out").innerHTML = h;
     }

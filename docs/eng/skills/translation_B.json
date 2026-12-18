@@ -6,62 +6,61 @@
   {
    "head": "Q.1  Translate any five of the following sentences into English.",
    "marks": "1 × 5 = 5",
+   "style": "rom",
    "items": [
     {
-     "q": "بارش کی وجہ سے آج اسکول بند ہے۔",
+     "q": "وہ ہر روز سکول وقت پر پہنچتا ہے۔",
      "ur": true,
-     "a": "The school is closed today because of the rain."
+     "a": "He reaches school in time every day."
     },
     {
-     "q": "ہم ہر جمعے کو مسجد میں نماز پڑھنے جاتے ہیں۔",
+     "q": "چوزے دوڑ رہے ہیں۔",
      "ur": true,
-     "a": "We go to the mosque to offer prayers every Friday."
+     "a": "The chicks are running."
     },
     {
-     "q": "وہ تین سال سے لاہور میں رہ رہا ہے۔",
+     "q": "ہم نے یہ گیت سنے ہیں۔",
      "ur": true,
-     "a": "He has been living in Lahore for three years."
+     "a": "We have heard the songs."
     },
     {
-     "q": "استاد نے طلبہ کو سبق یاد کرنے کو کہا۔",
+     "q": "کھلاڑی صبح سے فٹ بال کھیل رہے ہیں۔",
      "ur": true,
-     "a": "The teacher told the students to learn the lesson."
+     "a": "The players have been playing football since morning."
     },
     {
-     "q": "ہمیں صاف پانی کو ضائع نہیں کرنا چاہیے۔",
+     "q": "ہم نے ریل گاڑی پکڑ لی۔",
      "ur": true,
-     "a": "We should not waste clean water."
+     "a": "We boarded the train."
     },
     {
-     "q": "میری بہن کل رات بازار سے کتابیں خرید کر لائی۔",
+     "q": "ہم گہری نیند سو رہے تھے۔",
      "ur": true,
-     "a": "My sister bought books from the market last night."
+     "a": "We were sleeping soundly."
     },
     {
-     "q": "اگر آج بارش نہ ہوتی تو ہم پکنک پر چلے جاتے۔",
+     "q": "کھانا کھایا جا چکا ہے۔",
      "ur": true,
-     "a": "If it had not rained today, we would have gone on a picnic."
+     "a": "The meal has been eaten."
     },
     {
-     "q": "کسان صبح سے کھیتوں میں کام کر رہے ہیں۔",
+     "q": "وہ کل اپنے دوست کو خط لکھے گا۔",
      "ur": true,
-     "a": "The farmers have been working in the fields since morning."
+     "a": "He will write a letter to his friend tomorrow."
     }
-   ],
-   "style": "rom",
-   "or": false
+   ]
   },
   {
-   "head": "Write a paragraph of ten (10) sentences on the following topic: The Importance of Trees",
+   "head": "Write a paragraph of ten (10) sentences on the following topic: My School",
    "marks": "5",
+   "style": "none",
    "items": [
     {
-     "q": "The Importance of Trees",
-     "ur": false,
-     "a": "Trees are one of the greatest blessings of Allah for human beings. They give us fresh air, shade, fruit and wood. Trees take in carbon dioxide and release oxygen, which we need to breathe. They also keep the environment clean and cool. Their roots hold the soil and stop floods and landslides. In Pakistan, forests are decreasing because people cut trees without planting new ones. This causes pollution and rising temperatures in our cities. Every year, the government and students plant trees in the monsoon season. We should plant at least one tree in our home or school. If we protect trees today, our future generations will live in a green and healthy Pakistan."
+     "q": "",
+     "a": "My School\n\nI study in Government High School. It is a large two-storey building with a green playground. Our school has about thirty rooms, a library, a science laboratory and a computer lab. There are about one thousand students and forty teachers. Our Principal is a kind and hard-working man. Our teachers are well qualified and take great interest in our studies. We start the day with the national anthem. Besides studies, we take part in games, debates and speech competitions. Every year our school stands first in the annual examination of the Board. I love my school very much and I am proud of it.",
+     "ur": false
     }
    ],
-   "style": "none",
    "or": true
   }
  ]

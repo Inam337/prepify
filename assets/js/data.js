@@ -137,18 +137,25 @@
           {
             id: "english", name: "English", icon: "📖", status: "live", subjNote: "short questions + translation / rewriting", unit: "Unit",
             book: { title: "English 9", publisher: "Punjab Textbook Board (2025-26)", file: "assets/books/9 English BISEPAKISTAN.pdf", size: "19 MB" },
+            extraBooks: [
+              { title: "English Glossary – Idioms, Expressive Words and Spellings (Prepify, from the Grammar book)", publisher: "Prepify", file: "assets/papers/9-english/glossary.pdf", size: "0.3 MB" }
+            ],
+            modelPapers: [
+              { set: "Morning", label: "Morning Session", title: "Model Paper 2026 – Morning (Objective 19 MCQs + Subjective 56 marks)", paper: "assets/papers/9-english/model-morning-objective.pdf", key: "assets/papers/9-english/model-morning-objective-key.pdf", subj: "assets/papers/9-english/model-morning-subjective.pdf", subjKey: "assets/papers/9-english/model-morning-subjective-key.pdf" },
+              { set: "Evening", label: "Evening Session", title: "Model Paper 2026 – Evening (Objective 19 MCQs + Subjective 56 marks)", paper: "assets/papers/9-english/model-evening-objective.pdf", key: "assets/papers/9-english/model-evening-objective-key.pdf", subj: "assets/papers/9-english/model-evening-subjective.pdf", subjKey: "assets/papers/9-english/model-evening-subjective-key.pdf" }
+            ],
             skillTests: [
               { title: "Poems – Full Test (Daffodils and If)", marks: 30, time: "60 Minutes", paper: "assets/papers/9-english/skills/poem_full-test.pdf", key: "assets/papers/9-english/skills/poem_full-key.pdf" },
               { title: "Translation – Urdu to English (Attempt 40 out of 50)", marks: 40, time: "50 Minutes", paper: "assets/papers/9-english/skills/translation_full-test.pdf", key: "assets/papers/9-english/skills/translation_full-key.pdf" },
-              { title: "Letter Writing – Any 4 out of 7", marks: 32, time: "60 Minutes", paper: "assets/papers/9-english/skills/letter_full-test.pdf", key: "assets/papers/9-english/skills/letter_full-key.pdf" },
+              { title: "Letters and Applications – Any 4 out of 7", marks: 32, time: "60 Minutes", paper: "assets/papers/9-english/skills/letter_full-test.pdf", key: "assets/papers/9-english/skills/letter_full-key.pdf" },
               { title: "Passage Comprehension – Any 4 out of 7", marks: 40, time: "90 Minutes", paper: "assets/papers/9-english/skills/passage_full-test.pdf", key: "assets/papers/9-english/skills/passage_full-key.pdf" },
               { title: "Story Writing – Any 4 out of 7", marks: 32, time: "60 Minutes", paper: "assets/papers/9-english/skills/story_full-test.pdf", key: "assets/papers/9-english/skills/story_full-key.pdf" },
-              { title: "Idioms – Full Test (Attempt 30 out of 40)", marks: 30, time: "45 Minutes", paper: "assets/papers/9-english/skills/idioms_full-test.pdf", key: "assets/papers/9-english/skills/idioms_full-key.pdf" },
+              { title: "Idioms and Expressive Words – Full Test (Attempt 30 out of 36)", marks: 30, time: "45 Minutes", paper: "assets/papers/9-english/skills/idioms_full-test.pdf", key: "assets/papers/9-english/skills/idioms_full-key.pdf" },
               { title: "Change the Voice – Full Test (Attempt 30 out of 40)", marks: 30, time: "40 Minutes", paper: "assets/papers/9-english/skills/voice_full-test.pdf", key: "assets/papers/9-english/skills/voice_full-key.pdf" },
               { title: "Idioms, Phrases and Words – Set A", marks: 5, time: "12 Minutes", paper: "assets/papers/9-english/skills/idioms_A-test.pdf", key: "assets/papers/9-english/skills/idioms_A-key.pdf" },
               { title: "Idioms, Phrases and Words – Set B", marks: 5, time: "12 Minutes", paper: "assets/papers/9-english/skills/idioms_B-test.pdf", key: "assets/papers/9-english/skills/idioms_B-key.pdf" },
-              { title: "Poem – Summary / Stanza – Set A", marks: 5, time: "12 Minutes", paper: "assets/papers/9-english/skills/poem_A-test.pdf", key: "assets/papers/9-english/skills/poem_A-key.pdf" },
-              { title: "Poem – Summary / Stanza – Set B", marks: 5, time: "12 Minutes", paper: "assets/papers/9-english/skills/poem_B-test.pdf", key: "assets/papers/9-english/skills/poem_B-key.pdf" },
+              { title: "Poem – Summary / Stanza – Set A", marks: 10, time: "25 Minutes", paper: "assets/papers/9-english/skills/poem_A-test.pdf", key: "assets/papers/9-english/skills/poem_A-key.pdf" },
+              { title: "Poem – Summary / Stanza – Set B", marks: 10, time: "25 Minutes", paper: "assets/papers/9-english/skills/poem_B-test.pdf", key: "assets/papers/9-english/skills/poem_B-key.pdf" },
               { title: "Letter / Story / Dialogue – Set A", marks: 8, time: "20 Minutes", paper: "assets/papers/9-english/skills/writing_A-test.pdf", key: "assets/papers/9-english/skills/writing_A-key.pdf" },
               { title: "Letter / Story / Dialogue – Set B", marks: 8, time: "20 Minutes", paper: "assets/papers/9-english/skills/writing_B-test.pdf", key: "assets/papers/9-english/skills/writing_B-key.pdf" },
               { title: "Passage Comprehension – Set A", marks: 10, time: "25 Minutes", paper: "assets/papers/9-english/skills/passage_A-test.pdf", key: "assets/papers/9-english/skills/passage_A-key.pdf" },

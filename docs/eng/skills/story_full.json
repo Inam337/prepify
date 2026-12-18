@@ -4,39 +4,56 @@
  "time": "60 Minutes",
  "sections": [
   {
-   "head": "Q.1  Write any four of the following stories and write the moral of each.",
+   "head": "Q.1  Develop any four of the following outlines into stories and write the moral of each.",
    "marks": "8 × 4 = 32",
+   "style": "num",
    "items": [
     {
-     "q": "The Hare and the Tortoise",
-     "a": "A hare often laughed at a tortoise for being slow. One day the tortoise challenged him to a race. The hare agreed at once, sure of an easy win. When the race began, he ran far ahead, then lay down under a tree and fell asleep. The tortoise did not stop. He moved step by step, steadily and patiently. When the hare woke up, he saw the tortoise already at the finishing line. The hare had lost because of his pride and laziness.\nMoral: Slow and steady wins the race."
+     "q": "A dog steals a piece of meat ... runs away ... comes to a bridge ... calm and clear water under the bridge ... sees his reflection ... thinks it is another dog with a bigger piece of meat ... barks at it ... loses his own piece as well.",
+     "a": "The Greedy Dog\n\nOnce a dog stole a piece of meat from a butcher's shop and ran away with it. He wanted to eat it in a quiet place. On the way he came to a bridge over a stream. The water under the bridge was calm and clear.\n\nAs the dog looked down, he saw his own reflection in the water. He thought that it was another dog carrying a bigger piece of meat. Greed took hold of him. He barked loudly at the other dog to snatch the meat from him. The moment he opened his mouth, his own piece fell into the water and sank. The dog stood sadly on the bridge. He had lost even what he had.\n\nMoral: Greed brings loss. (Grasp all, lose all.)",
+     "ur": false
     },
     {
-     "q": "The Lion and the Mouse",
-     "a": "One day a lion was sleeping in the forest when a tiny mouse ran over his face. The angry lion caught it, but the mouse begged for mercy and promised to help him one day. The lion laughed and set it free. Some days later, hunters trapped the lion in a strong net. His roars reached the mouse, who hurried to him and gnawed through the ropes until the lion was free. The lion thanked his small friend.\nMoral: No kindness is ever wasted, and even the small can help the great."
+     "q": "A hungry fox goes about in search of food ... reaches a garden ... bunches of ripe grapes hanging down a high wall ... tries to reach again and again but cannot get at them ... goes away disappointed.",
+     "a": "The Fox and the Grapes\n\nA hungry fox was going about in search of food. At last he reached a garden. High up on a wall hung bunches of ripe, juicy grapes. The fox's mouth began to water.\n\nHe jumped to reach them, but they were too high. He tried again and again, and each time he fell back on the ground. At last he was tired and gave up. He said to himself, \"These grapes are sour. They are not worth the trouble.\" Then he walked away with his head held high, pretending that he did not care.\n\nMoral: It is easy to despise what we cannot get.",
+     "ur": false
     },
     {
-     "q": "The Boy Who Cried Wolf",
-     "a": "A shepherd boy watched the villagers' sheep on a hill. Feeling bored, he shouted, \"Wolf! Wolf!\" The villagers ran up with sticks, but there was no wolf, and the boy laughed at them. He played the same trick again the next day. Then one evening a real wolf attacked the flock. The boy cried out in terror, but this time nobody came, because they thought he was lying again. The wolf scattered the sheep.\nMoral: A liar is not believed even when he tells the truth."
+     "q": "A flock of pigeons comes flying to vast green fields ... see plenty of food grain ... ask their chief to alight ... he does not agree, fears lest a hunter should have set a net ... pigeons say the fear is imaginary ... they land and are caught in the net ... \"O chief, what shall we do now?\" ... he says, \"Pull the net up together and fly away with it.\"",
+     "a": "United We Escape\n\nA flock of pigeons was flying over vast green fields when they saw plenty of food grain scattered on the ground. They asked their chief to let them alight. The wise chief did not agree. He feared that some hunter might have spread a net there.\n\nThe hungry pigeons said that his fear was only imaginary. They would not listen, and the chief had to go down with them. As soon as they landed, they were caught in a net. They cried, \"O chief, what shall we do now?\"\n\nThe chief said calmly, \"Dear friends, do not lose heart. Exert together, pull the net up and fly away with it.\" The pigeons did as they were told. They flew off with the net and were saved.\n\nMoral: Unity is strength.",
+     "ur": false
     },
     {
-     "q": "The Ant and the Grasshopper",
-     "a": "All summer long a grasshopper sang and danced in the fields, while an ant worked hard, carrying grains to her nest. The grasshopper laughed at her and told her to rest. When winter came, snow covered the ground and the grasshopper found nothing to eat. Hungry and shivering, he went to the ant and asked for food. The ant replied, \"I worked while you played. You should have saved for the winter.\" The grasshopper felt sorry for his laziness.\nMoral: Hard work today brings comfort tomorrow."
+     "q": "A farmer has four lazy sons ... they do nothing ... he advises them to work but they do not follow ... the farmer falls seriously ill ... calls all the sons ... tells them of a treasure buried somewhere in the fields and passes away ... his sons dig deep in the fields ... bumper crop ... they realize the wisdom of their father ... become rich.",
+     "a": "The Buried Treasure\n\nA farmer had four sons, all of them lazy. They did nothing but pass their time in idle talk. The father advised them again and again to work, but they paid no attention.\n\nOne day the farmer fell seriously ill. He called his sons to his bed and said, \"My sons, there is a treasure buried somewhere in our fields. Dig for it when I am gone.\" Saying this, he passed away.\n\nAfter the funeral the sons began to dig the whole field deep, but found no treasure. Then, as the rains came, they sowed seeds in the dug-up soil. The crop that year was a bumper one and they sold it for a large sum. Now they understood their father's wisdom. The real treasure was hard work.\n\nMoral: Hard work is the key to wealth.",
+     "ur": false
     },
     {
-     "q": "The Fox and the Grapes",
-     "a": "One hot day a hungry fox saw a bunch of ripe, juicy grapes hanging from a high vine. His mouth watered. He jumped again and again, but the grapes were too high to reach. At last, tired and disappointed, he walked away, saying, \"Those grapes are surely sour. I do not want them anyway.\" A bird sitting nearby heard him and smiled at his excuse.\nMoral: It is easy to hate what we cannot have."
+     "q": "A young cricket sings on merrily throughout spring and summer ... winter comes ... snow covers everything ... no food ... begins to starve ... goes to an ant living close by ... begs for food ... ant says, \"We ants neither lend nor borrow.\" ... \"Why did you not store food in summer?\" ... cricket replies, \"I sang away the summer.\" ... ant says, \"Now dance away the winter.\"",
+     "a": "The Cricket and the Ant\n\nA young cricket sang merrily throughout spring and summer. He never thought of the days to come. Then winter set in. Snow covered everything and there was no food to be found. The cricket began to starve.\n\nIn despair he went to an ant who lived close by and begged for some food. The ant said, \"We ants neither lend nor borrow.\" Then she asked, \"Why did you not store food in summer?\" The cricket replied, \"I sang away the summer.\" The ant answered, \"Then dance away the winter. No work, no food.\" The cricket went away hungry, sorry for his idleness.\n\nMoral: Make hay while the sun shines.",
+     "ur": false
     },
     {
-     "q": "The Greedy Dog",
-     "a": "A dog found a big bone and carried it home across a wooden bridge. While crossing, he looked down and saw another dog in the water with a bigger bone. In fact, it was his own reflection. Greedy for both bones, he barked at the dog. As he opened his mouth, his bone fell into the stream and sank. He stood there hungry and sad, with nothing to take home.\nMoral: Greed brings loss; be satisfied with what you have."
+     "q": "A lion kills many animals ... all animals are terrified ... a hare offers to save them ... reaches the den of the lion late ... lion asks in rage why so late ... the hare tells him of another lion who stopped him ... lion asks the hare to take him to the other lion ... the hare takes him to a well ... lion sees his reflection, jumps down and is drowned.",
+     "a": "The Clever Hare\n\nA lion used to kill many animals every day in a jungle. The animals were terrified and decided to send one animal daily to the lion for his meal. When the turn of a small hare came, he thought of a plan to save everyone.\n\nThe hare reached the lion's den very late. The hungry lion roared, \"Why are you so late?\" The hare said, \"Sir, another lion stopped me on the way. He says he is the king of this jungle.\" The angry lion asked the hare to take him to that lion at once.\n\nThe hare led him to a deep well and said, \"He lives in there.\" The lion looked in and saw his own reflection in the water. Thinking it was his rival, he jumped into the well and was drowned. The animals lived happily ever after.\n\nMoral: Brain is better than brawn.",
+     "ur": false
     },
     {
-     "q": "The Goose with the Golden Eggs",
-     "a": "A poor farmer had a goose that laid one golden egg every day. He sold the eggs and slowly grew rich. But he became greedy and wanted all the gold at once. He thought, \"If I cut open the goose, I will find a lot of gold inside.\" He killed the goose, but found nothing inside, and the golden eggs stopped forever. The farmer cried over his foolishness.\nMoral: Greed destroys what we already have."
+     "q": "A merchant earns a large sum of money by selling his goods ... has to go a long way ... already getting dark ... a nail falls from his horse's shoe, the inn boy warns him ... he does not care ... hurries away ... the horse becomes lame ... robbers appear ... kill him and make away with the money.",
+     "a": "For Want of a Nail\n\nA merchant sold his goods at a fair and earned a large sum of money. He had a long way to go and it was already getting dark. As he was about to leave the inn, the inn boy noticed that a nail had fallen from the horse's shoe. He warned the merchant to get it fixed, but the merchant did not care. He said, \"It is only a small nail,\" and hurried away.\n\nA few miles later the loose shoe came off and the horse became lame. It could not go any further. At that very moment some robbers appeared from behind the trees. They killed the merchant and made away with his money.\n\nMoral: A stitch in time saves nine. (Never neglect small things.)",
+     "ur": false
+    },
+    {
+     "q": "A kind-hearted man passes through a forest ... finds a tiger caught in a trap ... the tiger begs for his help to get out ... the man is afraid of the beast ... at last sets him free ... the tiger knocks him down ... the man calls the tiger ungrateful ... both go to the peepal tree for opinion ... the tree says man is ungrateful ... they go to a bullock ... it upholds the decision ... next they ask a jackal ... it says how could that big beast be contained in that small cage ... the tiger jumps into the cage to prove ... the jackal shuts it ... the man goes away thanking the jackal.",
+     "a": "The Tiger and the Jackal\n\nA kind-hearted man was passing through a forest when he saw a tiger caught in a cage trap. The tiger begged him to open the door and promised never to harm him. The man was afraid, but at last his pity won and he set the tiger free.\n\nThe ungrateful tiger at once knocked him down and said, \"Now I shall eat you.\" The man cried, \"How ungrateful you are!\" They went to a peepal tree for its opinion. The tree said, \"Man is ungrateful. We give him shade and he cuts us down.\" A bullock upheld the same view.\n\nThen they met a jackal. He said, \"I cannot believe that such a big beast could be inside such a small cage. Show me how it happened.\" The proud tiger jumped into the cage to prove it. At once the jackal bolted the door. The man thanked the jackal and went home safe.\n\nMoral: Cleverness defeats ingratitude. (One should not do good to the wicked.)",
+     "ur": false
+    },
+    {
+     "q": "A farmer had three sons ... they kept on quarrelling ... father advised again and again but to no effect ... fell seriously ill ... sent for the sons ... asked them to bring a handful of sticks ... tied them into a bundle ... asked them to break it turn by turn ... they all failed ... untied the bundle ... asked them to break the sticks one by one ... they easily broke them ... lesson: united we stand, divided we fall.",
+     "a": "A Farmer and His Sons\n\nOnce a farmer had three grown-up sons. They always quarrelled among themselves. Their father advised them to live in peace, but it had no effect. He was worried about their future.\n\nOne day the farmer fell seriously ill. He sent for his sons and asked them to bring a handful of sticks. He tied the sticks into a bundle and asked the sons to break it, one by one. They tried hard, but none could break it. Then the farmer untied the bundle and asked each of them to break a single stick. They did so quite easily.\n\nHe said, \"My dear sons, you could not break the sticks while they were tied together, but you broke each stick easily. Remember: united we stand, divided we fall.\" This had a deep effect on the sons. They gave up quarrelling and lived in peace.\n\nMoral: United we stand, divided we fall.",
+     "ur": false
     }
-   ],
-   "style": "num"
+   ]
   }
  ]
 }

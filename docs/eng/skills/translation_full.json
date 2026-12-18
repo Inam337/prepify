@@ -6,259 +6,259 @@
   {
    "head": "Q.1  Translate any forty of the following sentences into English.",
    "marks": "1 × 40 = 40",
+   "style": "num",
    "items": [
     {
-     "q": "میں روزانہ صبح پانچ بجے اٹھتا ہوں۔",
+     "q": "پاکستان میرا پیارا وطن ہے۔",
      "ur": true,
-     "a": "I get up at five o'clock every morning."
+     "a": "Pakistan is my dear homeland."
     },
     {
-     "q": "ہمارا سکول صبح آٹھ بجے شروع ہوتا ہے۔",
+     "q": "وہ بہت چالاک آدمی تھا۔",
      "ur": true,
-     "a": "Our school starts at eight o'clock in the morning."
+     "a": "He was a very cunning man."
     },
     {
-     "q": "وہ ہر روز مسجد جاتا ہے۔",
+     "q": "ہمارے سپاہی بہادر تھے۔",
      "ur": true,
-     "a": "He goes to the mosque every day."
+     "a": "Our soldiers were brave."
     },
     {
-     "q": "میری والدہ بہت مزے دار کھانا پکاتی ہیں۔",
+     "q": "ان کے پاس بہت سی کتابیں ہیں۔",
      "ur": true,
-     "a": "My mother cooks very tasty food."
+     "a": "They have many books."
     },
     {
-     "q": "اساتذہ طلبہ کو سبق پڑھا رہے ہیں۔",
+     "q": "بھکاری کے پاس ایک پیالہ تھا۔",
      "ur": true,
-     "a": "The teachers are teaching the lesson to the students."
+     "a": "The beggar had a bowl."
     },
     {
-     "q": "بچے پارک میں کھیل رہے تھے۔",
+     "q": "وہ اچھی کتابیں پڑھتا ہے۔",
      "ur": true,
-     "a": "The children were playing in the park."
+     "a": "He reads good books."
     },
     {
-     "q": "کل رات بہت تیز بارش ہوئی۔",
+     "q": "ہم اپنا کام خود کرتے ہیں۔",
      "ur": true,
-     "a": "It rained very heavily last night."
+     "a": "We do our work ourselves."
     },
     {
-     "q": "میں نے اپنا ہوم ورک مکمل کر لیا ہے۔",
+     "q": "بکری دودھ دیتی ہے۔",
      "ur": true,
-     "a": "I have completed my homework."
+     "a": "The goat gives milk."
     },
     {
-     "q": "اگر تم محنت کرو گے تو کامیاب ہو جاؤ گے۔",
+     "q": "ہم باکسنگ پسند نہیں کرتے۔",
      "ur": true,
-     "a": "If you work hard, you will succeed."
+     "a": "We do not like boxing."
     },
     {
-     "q": "پاکستان ہمارا پیارا وطن ہے۔",
+     "q": "اچھے لڑکے کسی کو گالی نہیں دیتے۔",
      "ur": true,
-     "a": "Pakistan is our beloved homeland."
+     "a": "Good boys do not abuse anyone."
     },
     {
-     "q": "قائداعظم نے پاکستان بنایا۔",
+     "q": "لڑکا امتحان کی اچھی تیاری کر رہا ہے۔",
      "ur": true,
-     "a": "Quaid-e-Azam founded Pakistan."
+     "a": "The boy is preparing well for the examination."
     },
     {
-     "q": "ہمیں اپنے بزرگوں کی عزت کرنی چاہیے۔",
+     "q": "ماہی گیر مچھلیاں پکڑ رہے ہیں۔",
      "ur": true,
-     "a": "We should respect our elders."
+     "a": "The fishermen are catching fish."
     },
     {
-     "q": "سچ بولنا ایک اچھی عادت ہے۔",
+     "q": "میں اپنی گھڑی تلاش کر رہا ہوں۔",
      "ur": true,
-     "a": "Speaking the truth is a good habit."
+     "a": "I am looking for my watch."
     },
     {
-     "q": "وقت بہت قیمتی چیز ہے۔",
+     "q": "کیا بچہ سو رہا ہے؟",
      "ur": true,
-     "a": "Time is a very precious thing."
+     "a": "Is the baby sleeping?"
     },
     {
-     "q": "میرے والد صاحب ایک ڈاکٹر ہیں۔",
+     "q": "مہمان یہاں کب پہنچ رہے ہیں؟",
      "ur": true,
-     "a": "My father is a doctor."
+     "a": "When are the guests arriving here?"
     },
     {
-     "q": "ہم کل لاہور جائیں گے۔",
+     "q": "اس لڑکے نے سبق یاد کر لیا ہے۔",
      "ur": true,
-     "a": "We will go to Lahore tomorrow."
+     "a": "That boy has learnt the lesson."
     },
     {
-     "q": "تم کب سے انتظار کر رہے ہو؟",
+     "q": "امجد نے انعام جیت لیا ہے۔",
      "ur": true,
-     "a": "Since when have you been waiting?"
+     "a": "Amjad has won the prize."
     },
     {
-     "q": "یہ کتاب میز پر رکھ دو۔",
+     "q": "برسات کا موسم شروع ہو گیا ہے۔",
      "ur": true,
-     "a": "Put this book on the table."
+     "a": "The rainy season has set in."
     },
     {
-     "q": "علی نے مجھے ایک خط لکھا۔",
+     "q": "کیا تم نے اپنا کام مکمل کر لیا ہے؟",
      "ur": true,
-     "a": "Ali wrote me a letter."
+     "a": "Have you finished your work?"
     },
     {
-     "q": "سورج مشرق سے نکلتا ہے۔",
+     "q": "انہوں نے اپنا کام مکمل کیوں نہیں کیا؟",
      "ur": true,
-     "a": "The sun rises in the east."
+     "a": "Why have they not completed their work?"
     },
     {
-     "q": "پانی زندگی کے لیے بہت ضروری ہے۔",
+     "q": "ہم کئی دنوں سے تمہارا انتظار کر رہے ہیں۔",
      "ur": true,
-     "a": "Water is very necessary for life."
+     "a": "We have been waiting for you for several days."
     },
     {
-     "q": "درخت ہمیں تازہ ہوا دیتے ہیں۔",
+     "q": "اسلم دوپہر سے پتنگ اڑا رہا ہے۔",
      "ur": true,
-     "a": "Trees give us fresh air."
+     "a": "Aslam has been flying the kite since noon."
     },
     {
-     "q": "ہمیں روزانہ ورزش کرنی چاہیے۔",
+     "q": "وہ دو دن سے ورزش نہیں کر رہا۔",
      "ur": true,
-     "a": "We should exercise daily."
+     "a": "He has not been taking exercise for two days."
     },
     {
-     "q": "میں نے کبھی جھوٹ نہیں بولا۔",
+     "q": "ہم نے دریا عبور کیا۔",
      "ur": true,
-     "a": "I have never told a lie."
+     "a": "We crossed the river."
     },
     {
-     "q": "وہ کل سکول نہیں آیا تھا۔",
+     "q": "حامد نے انعام جیتا۔",
      "ur": true,
-     "a": "He had not come to school yesterday."
+     "a": "Hamid won a prize."
     },
     {
-     "q": "بچوں کو رات کو جلدی سو جانا چاہیے۔",
+     "q": "تم نے اپنا وعدہ پورا نہیں کیا۔",
      "ur": true,
-     "a": "Children should go to bed early at night."
+     "a": "You did not fulfil your promise."
     },
     {
-     "q": "امتحان اگلے ہفتے شروع ہوں گے۔",
+     "q": "پولیس نے چور کو گرفتار نہیں کیا۔",
      "ur": true,
-     "a": "The examinations will begin next week."
+     "a": "The police did not arrest the thief."
     },
     {
-     "q": "وہ بہت اچھی تقریر کرتا ہے۔",
+     "q": "اس نے تمہیں کیوں بے عزت کیا؟",
      "ur": true,
-     "a": "He delivers a very good speech."
+     "a": "Why did he insult you?"
     },
     {
-     "q": "مجھے کرکٹ کھیلنا بہت پسند ہے۔",
+     "q": "وہ تیز دوڑ رہا تھا۔",
      "ur": true,
-     "a": "I like playing cricket very much."
+     "a": "He was running fast."
     },
     {
-     "q": "لائبریری میں خاموشی رکھنی چاہیے۔",
+     "q": "بچے شور مچا رہے تھے۔",
      "ur": true,
-     "a": "Silence should be kept in the library."
+     "a": "Children were making a noise."
     },
     {
-     "q": "ہمارے ملک میں چار موسم ہوتے ہیں۔",
+     "q": "میرے والد اپنے دوستوں کا انتظار کر رہے تھے۔",
      "ur": true,
-     "a": "There are four seasons in our country."
+     "a": "My father was waiting for his friends."
     },
     {
-     "q": "محنت کرنے والے کبھی ناکام نہیں ہوتے۔",
+     "q": "صبح بارش ہو رہی تھی۔",
      "ur": true,
-     "a": "Hardworking people never fail."
+     "a": "It was raining in the morning."
     },
     {
-     "q": "کیا تم نے آج اخبار پڑھا ہے؟",
+     "q": "ہم یہ خبر پہلے ہی سن چکے تھے۔",
      "ur": true,
-     "a": "Have you read the newspaper today?"
+     "a": "We had already heard this news."
     },
     {
-     "q": "بارش کی وجہ سے میچ منسوخ ہو گیا۔",
+     "q": "میں نے 1986ء سے پہلے اپنی جائیداد فروخت نہیں کی تھی۔",
      "ur": true,
-     "a": "The match was cancelled because of rain."
+     "a": "I had not sold my property before 1986."
     },
     {
-     "q": "میں نے اپنے دوست کو تحفہ دیا۔",
+     "q": "وہ کل لاہور جائے گا۔",
      "ur": true,
-     "a": "I gave a gift to my friend."
+     "a": "He will go to Lahore tomorrow."
     },
     {
-     "q": "ہمیں اپنے ماحول کو صاف رکھنا چاہیے۔",
+     "q": "ہم اپنا فرض ادا کریں گے۔",
      "ur": true,
-     "a": "We should keep our environment clean."
+     "a": "We shall do our duty."
     },
     {
-     "q": "وہ کتاب پڑھ رہی ہے۔",
+     "q": "وہ خط لکھ رہا ہو گا۔",
      "ur": true,
-     "a": "She is reading a book."
+     "a": "He will be writing a letter."
     },
     {
-     "q": "ہم نے کل ایک فلم دیکھی۔",
+     "q": "ہر سال قذافی سٹیڈیم میں میچ کھیلے جاتے ہیں۔",
      "ur": true,
-     "a": "We watched a film yesterday."
+     "a": "Matches are played at the Gaddafi Stadium every year."
     },
     {
-     "q": "غریبوں کی مدد کرنا نیکی ہے۔",
+     "q": "صبح کے وقت گائے کا دودھ دوہا جاتا ہے۔",
      "ur": true,
-     "a": "Helping the poor is a good deed."
+     "a": "The cow is milked in the morning."
     },
     {
-     "q": "اگر بارش نہ ہوتی تو ہم پکنک پر جاتے۔",
+     "q": "دریاؤں پر ڈیم بنائے جاتے ہیں۔",
      "ur": true,
-     "a": "If it had not rained, we would have gone on a picnic."
+     "a": "Dams are built on rivers."
     },
     {
-     "q": "استاد نے طالب علم کو شاباش دی۔",
+     "q": "خطوط ڈاک میں ڈالے جا رہے ہیں۔",
      "ur": true,
-     "a": "The teacher praised the student."
+     "a": "Letters are being posted."
     },
     {
-     "q": "میرا بھائی بہت تیز دوڑتا ہے۔",
+     "q": "پتنگیں اڑائی جا رہی ہیں۔",
      "ur": true,
-     "a": "My brother runs very fast."
+     "a": "Kites are being flown."
     },
     {
-     "q": "دریا کا پانی بہت ٹھنڈا ہے۔",
+     "q": "آپ کی درخواست پر غور کیا جا رہا ہے۔",
      "ur": true,
-     "a": "The water of the river is very cold."
+     "a": "Your application is being considered."
     },
     {
-     "q": "ہمیں وقت ضائع نہیں کرنا چاہیے۔",
+     "q": "طلبہ کی جوابی کاپیاں جانچی جا چکی ہیں۔",
      "ur": true,
-     "a": "We should not waste time."
+     "a": "Students' answer books have been marked."
     },
     {
-     "q": "تم نے کھانا کھا لیا ہے یا نہیں؟",
+     "q": "بہت سی کتابیں اس موضوع پر لکھی گئی ہیں۔",
      "ur": true,
-     "a": "Have you eaten your meal or not?"
+     "a": "Many books have been written on this topic."
     },
     {
-     "q": "چاند رات کو روشنی دیتا ہے۔",
+     "q": "یہ خط واپس نہیں کیا گیا۔",
      "ur": true,
-     "a": "The moon gives light at night."
+     "a": "This letter has not been returned."
     },
     {
-     "q": "کسان کھیتوں میں کام کر رہے ہیں۔",
+     "q": "دشمن کا قلعہ فتح کیا گیا۔",
      "ur": true,
-     "a": "The farmers are working in the fields."
+     "a": "The enemy fort was captured."
     },
     {
-     "q": "میں آپ کی بات سمجھ گیا ہوں۔",
+     "q": "چور کو پکڑ لیا گیا۔",
      "ur": true,
-     "a": "I have understood what you said."
+     "a": "The thief was caught."
     },
     {
-     "q": "علامہ اقبال ہمارے قومی شاعر ہیں۔",
+     "q": "کھانا پکایا جا رہا تھا۔",
      "ur": true,
-     "a": "Allama Iqbal is our national poet."
+     "a": "The food was being cooked."
     },
     {
-     "q": "صبح کی سیر صحت کے لیے مفید ہے۔",
+     "q": "خط ڈاکیے نے پہنچا دیا ہو گا۔",
      "ur": true,
-     "a": "A morning walk is good for health."
+     "a": "The letter will have been delivered by the postman."
     }
-   ],
-   "style": "num"
+   ]
   }
  ]
 }

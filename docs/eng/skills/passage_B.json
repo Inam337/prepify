@@ -6,30 +6,35 @@
   {
    "head": "Q.1  Read the passage carefully and answer the questions at the end.",
    "marks": "2 × 5 = 10",
-   "intro": "Abdul Sattar Edhi was one of the greatest humanitarians Pakistan has ever produced. He was born in 1928 in a small town of Gujarat, India, and moved to Karachi after the Partition. His mother, who often gave him two paisas, one for himself and one to give to someone in need, taught him the habit of helping others.\nAs a young man, Edhi saw that poor people in Karachi had no one to take them to hospital or bury their dead with respect. He started a small dispensary with the help of a few friends. Slowly his work grew into the Edhi Foundation, which today runs the largest ambulance service in the world. It also provides shelter homes, orphanages and free food to thousands of people without any difference of religion or caste.\nEdhi himself lived a very simple life. He wore plain clothes, slept in a small room and never used the money of the foundation for personal needs. People lovingly called him the Angel of Mercy. He died in 2016, but his service to humanity will always be remembered.",
+   "style": "rom",
+   "intro": "A man is known by the company he keeps. A good student should avoid the company of those who keep playing all the time. Many students miss their classes and seldom do their homework because some other fellow students do the same. There are hard-working students also, who work while others play. They know when to study and when to play. They play when it is time to play. They enjoy the games of their choice because they know that playing games is essential for health. A sick student is not so quick in learning his lesson as is a healthy one.",
    "items": [
     {
-     "q": "Who taught Edhi the habit of helping others and how?",
-     "a": "His mother taught him by giving him two paisas, one to spend on himself and one to give to someone in need."
+     "q": "What kind of company should a good student keep?",
+     "a": "A good student should keep good company and avoid those who play all the time.",
+     "ur": false
     },
     {
-     "q": "What problem did Edhi notice among the poor people of Karachi?",
-     "a": "They had no one to carry them to hospital or to bury their dead with respect."
+     "q": "Why do some students miss their classes?",
+     "a": "They miss their lessons because some other fellow students do the same.",
+     "ur": false
     },
     {
-     "q": "Which service of the Edhi Foundation is the largest in the world?",
-     "a": "Its ambulance service is the largest in the world."
+     "q": "Why do good students enjoy good health?",
+     "a": "Because they work and play at the proper times.",
+     "ur": false
     },
     {
-     "q": "What does the phrase 'without any difference of religion or caste' suggest about Edhi's work?",
-     "a": "It suggests that he helped everyone equally, whatever their religion or social group."
+     "q": "Why are games necessary for students?",
+     "a": "Games keep students healthy, and a healthy student learns quickly.",
+     "ur": false
     },
     {
-     "q": "Give a suitable title for the passage and say what quality of Edhi impressed you most.",
-     "a": "Title: The Angel of Mercy. His simplicity and selfless service impressed me most because he lived plainly and used all money for the poor."
+     "q": "What does the proverb \"A man is known by the company he keeps\" mean?",
+     "a": "It means that a person's character is judged by the kind of friends he has.",
+     "ur": false
     }
    ],
-   "style": "rom",
    "or": false
   }
  ]

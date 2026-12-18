@@ -6,169 +6,209 @@
   {
    "head": "Q.1  Change the voice of any thirty of the following sentences.",
    "marks": "1 × 30 = 30",
+   "style": "num",
    "items": [
     {
-     "q": "The teacher praises the students.",
-     "a": "The students are praised by the teacher.  [Active -> Passive; Simple present]"
+     "q": "She likes apples.",
+     "ur": false,
+     "a": "Apples are liked by her. [Rule: is/am/are + V3]"
     },
     {
-     "q": "The door was opened by the servant.",
-     "a": "The servant opened the door.  [Passive -> Active; Simple past]"
+     "q": "The boy is climbing the wall.",
+     "ur": false,
+     "a": "The wall is being climbed by the boy. [Rule: is/am/are + being + V3]"
     },
     {
-     "q": "Farmers grow wheat in Punjab.",
-     "a": "Wheat is grown by farmers in Punjab.  [Active -> Passive; Simple present]"
+     "q": "We did not hear a sound.",
+     "ur": false,
+     "a": "A sound was not heard by us. [Rule: was/were + V3]"
     },
     {
-     "q": "English is spoken all over the world.",
-     "a": "People speak English all over the world.  [Passive -> Active; Simple present]"
+     "q": "They have bought a horse.",
+     "ur": false,
+     "a": "A horse has been bought by them. [Rule: has/have + been + V3]"
     },
     {
-     "q": "My mother cooked dinner last night.",
-     "a": "Dinner was cooked by my mother last night.  [Active -> Passive; Simple past]"
+     "q": "The Board has given me a gold medal.",
+     "ur": false,
+     "a": "I have been given a gold medal by the Board. [Rule: has/have + been + V3]"
     },
     {
-     "q": "The letter will be posted by Zain.",
-     "a": "Zain will post the letter.  [Passive -> Active; Simple future]"
+     "q": "He praised the boy for his courage.",
+     "ur": false,
+     "a": "The boy was praised by him for his courage. [Rule: was/were + V3]"
     },
     {
-     "q": "The boys broke the window.",
-     "a": "The window was broken by the boys.  [Active -> Passive; Simple past]"
+     "q": "The teacher was helping the students.",
+     "ur": false,
+     "a": "The students were being helped by the teacher. [Rule: was/were + being + V3]"
     },
     {
-     "q": "The lesson is being explained by the teacher.",
-     "a": "The teacher is explaining the lesson.  [Passive -> Active; Present continuous]"
+     "q": "Why were they beating the boy?",
+     "ur": false,
+     "a": "Why was the boy being beaten by them? [Rule: was/were + being + V3]"
     },
     {
-     "q": "The manager will sign the letter.",
-     "a": "The letter will be signed by the manager.  [Active -> Passive; Simple future]"
+     "q": "They have not done their job.",
+     "ur": false,
+     "a": "Their job has not been done by them. [Rule: has/have + been + V3]"
     },
     {
-     "q": "The match was being watched by thousands of fans.",
-     "a": "Thousands of fans were watching the match.  [Passive -> Active; Past continuous]"
+     "q": "A car ran over an old man.",
+     "ur": false,
+     "a": "An old man was run over by a car. [Rule: was/were + V3]"
     },
     {
-     "q": "They are building a new bridge.",
-     "a": "A new bridge is being built by them.  [Active -> Passive; Present continuous]"
+     "q": "He will give you a box of chocolates.",
+     "ur": false,
+     "a": "You will be given a box of chocolates by him. [Rule: will/shall + be + V3]"
     },
     {
-     "q": "The room has been cleaned by the maid.",
-     "a": "The maid has cleaned the room.  [Passive -> Active; Present perfect]"
+     "q": "He had told me to do it.",
+     "ur": false,
+     "a": "I had been told by him to do it. [Rule: had + been + V3]"
     },
     {
-     "q": "The children were flying kites.",
-     "a": "Kites were being flown by the children.  [Active -> Passive; Past continuous]"
+     "q": "They had not done their home task.",
+     "ur": false,
+     "a": "Their home task had not been done by them. [Rule: had + been + V3]"
     },
     {
-     "q": "The tree had been cut down by the villagers.",
-     "a": "The villagers had cut down the tree.  [Passive -> Active; Past perfect]"
+     "q": "We shall have finished our work by March next.",
+     "ur": false,
+     "a": "Our work will have been finished by us by March next. [Rule: will/shall + have + been + V3]"
     },
     {
-     "q": "Ali has written an essay.",
-     "a": "An essay has been written by Ali.  [Active -> Passive; Present perfect]"
+     "q": "He took away my books.",
+     "ur": false,
+     "a": "My books were taken away by him. [Rule: was/were + V3]"
     },
     {
-     "q": "The homework should be finished by tonight.",
-     "a": "You should finish the homework by tonight.  [Passive -> Active; Modal]"
+     "q": "The sudden noise frightened the child.",
+     "ur": false,
+     "a": "The child was frightened by the sudden noise. [Rule: was/were + V3]"
     },
     {
-     "q": "The police had arrested the thief.",
-     "a": "The thief had been arrested by the police.  [Active -> Passive; Past perfect]"
+     "q": "We use milk for making cheese.",
+     "ur": false,
+     "a": "Milk is used by us for making cheese. [Rule: is/am/are + V3]"
     },
     {
-     "q": "Was the car repaired by the mechanic?",
-     "a": "Did the mechanic repair the car?  [Passive -> Active; Interrogative]"
+     "q": "Why is he mending the chair?",
+     "ur": false,
+     "a": "Why is the chair being mended by him? [Rule: is/am/are + being + V3]"
     },
     {
-     "q": "You must obey the rules.",
-     "a": "The rules must be obeyed by you.  [Active -> Passive; Modal]"
+     "q": "The doctor asked her to stay in bed.",
+     "ur": false,
+     "a": "She was asked by the doctor to stay in bed. [Rule: was/were + V3]"
     },
     {
-     "q": "Is the report written by Bilal?",
-     "a": "Does Bilal write the report?  [Passive -> Active; Interrogative]"
+     "q": "They caught the thief.",
+     "ur": false,
+     "a": "The thief was caught by them. [Rule: was/were + V3]"
     },
     {
-     "q": "Do they sell fresh fruit here?",
-     "a": "Is fresh fruit sold here by them?  [Active -> Passive; Interrogative]"
+     "q": "The mother loves the children.",
+     "ur": false,
+     "a": "The children are loved by the mother. [Rule: is/am/are + V3]"
     },
     {
-     "q": "By whom was the Quaid's tomb designed?",
-     "a": "Who designed the Quaid's tomb?  [Passive -> Active; Wh-question]"
+     "q": "They are buying this house.",
+     "ur": false,
+     "a": "This house is being bought by them. [Rule: is/am/are + being + V3]"
     },
     {
-     "q": "Did Sara break the glass?",
-     "a": "Was the glass broken by Sara?  [Active -> Passive; Interrogative]"
+     "q": "She has not beaten the dog.",
+     "ur": false,
+     "a": "The dog has not been beaten by her. [Rule: has/have + been + V3]"
     },
     {
-     "q": "The song was not sung by her.",
-     "a": "She did not sing the song.  [Passive -> Active; Negative]"
+     "q": "She bought five video films.",
+     "ur": false,
+     "a": "Five video films were bought by her. [Rule: was/were + V3]"
     },
     {
-     "q": "Who wrote this poem?",
-     "a": "By whom was this poem written?  [Active -> Passive; Wh-question]"
+     "q": "Why did she write such a letter?",
+     "ur": false,
+     "a": "Why was such a letter written by her? [Rule: was/were + V3]"
     },
     {
-     "q": "The poor are helped by kind people.",
-     "a": "Kind people help the poor.  [Passive -> Active; Simple present]"
+     "q": "She was teaching the students.",
+     "ur": false,
+     "a": "The students were being taught by her. [Rule: was/were + being + V3]"
     },
     {
-     "q": "He did not finish the work.",
-     "a": "The work was not finished by him.  [Active -> Passive; Negative]"
+     "q": "They had gained nothing.",
+     "ur": false,
+     "a": "Nothing had been gained by them. [Rule: had + been + V3]"
     },
     {
-     "q": "The fort was built by Shah Jahan.",
-     "a": "Shah Jahan built the fort.  [Passive -> Active; Simple past]"
+     "q": "He will write a letter.",
+     "ur": false,
+     "a": "A letter will be written by him. [Rule: will/shall + be + V3]"
     },
     {
-     "q": "The principal gave Ahmad a prize.",
-     "a": "Ahmad was given a prize by the principal.  [Active -> Passive; Two objects]"
+     "q": "We shall have killed the snake.",
+     "ur": false,
+     "a": "The snake will have been killed by us. [Rule: will/shall + have + been + V3]"
     },
     {
-     "q": "A new school will be opened by the Chief Minister.",
-     "a": "The Chief Minister will open a new school.  [Passive -> Active; Simple future]"
+     "q": "Khurshid helps Naushaba.",
+     "ur": false,
+     "a": "Naushaba is helped by Khurshid. [Rule: is/am/are + V3]"
     },
     {
-     "q": "The workers are painting the wall.",
-     "a": "The wall is being painted by the workers.  [Active -> Passive; present continuous]"
+     "q": "Matches are played at the Gaddafi Stadium every year.",
+     "ur": false,
+     "a": "People play matches at the Gaddafi Stadium every year. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "The window was broken by a stone.",
-     "a": "A stone broke the window.  [Passive -> Active; simple past]"
+     "q": "The cow is milked in the morning.",
+     "ur": false,
+     "a": "They milk the cow in the morning. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "She will invite all her friends.",
-     "a": "All her friends will be invited by her.  [Active -> Passive; simple future]"
+     "q": "Letters are being posted.",
+     "ur": false,
+     "a": "They are posting letters. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "The bill has been paid by my uncle.",
-     "a": "My uncle has paid the bill.  [Passive -> Active; present perfect]"
+     "q": "Your application is being considered.",
+     "ur": false,
+     "a": "They are considering your application. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "The cat has eaten the fish.",
-     "a": "The fish has been eaten by the cat.  [Active -> Passive; present perfect]"
+     "q": "A warrant has been issued against him.",
+     "ur": false,
+     "a": "The court has issued a warrant against him. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "This book is read by many students.",
-     "a": "Many students read this book.  [Passive -> Active; simple present]"
+     "q": "The door of the car was opened by the driver.",
+     "ur": false,
+     "a": "The driver opened the door of the car. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "We should respect our elders.",
-     "a": "Our elders should be respected by us.  [Active -> Passive; modal]"
+     "q": "The picture is made by the boy.",
+     "ur": false,
+     "a": "The boy makes the picture. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "The prize will be given by the chief guest.",
-     "a": "The chief guest will give the prize.  [Passive -> Active; simple future]"
+     "q": "Naushaba is helped by Khurshid.",
+     "ur": false,
+     "a": "Khurshid helps Naushaba. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "The students were cleaning the classroom.",
-     "a": "The classroom was being cleaned by the students.  [Active -> Passive; past continuous]"
+     "q": "A letter was written by Ali.",
+     "ur": false,
+     "a": "Ali wrote a letter. [Rule: Subject + verb (active)]"
     },
     {
-     "q": "The lights are being switched off by the guard.",
-     "a": "The guard is switching off the lights.  [Passive -> Active; present continuous]"
+     "q": "The lesson will be learnt by the students.",
+     "ur": false,
+     "a": "The students will learn the lesson. [Rule: Subject + verb (active)]"
     }
-   ],
-   "style": "num"
+   ]
   }
  ]
 }

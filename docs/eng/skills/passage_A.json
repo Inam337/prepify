@@ -6,30 +6,35 @@
   {
    "head": "Q.1  Read the passage carefully and answer the questions at the end.",
    "marks": "2 × 5 = 10",
-   "intro": "Time is the most valuable gift that Allah has given us. Once it is gone, it never returns. Wealth that is lost can be earned again, and a lost friend may be found, but a wasted hour can never be brought back. Successful people in every field understand this truth, and they plan their days with great care.\nDiscipline is closely linked with the proper use of time. A disciplined student wakes up early, completes homework on time and gives fixed hours to study and play. Such a student does not need to worry before examinations, because he has prepared steadily throughout the year. On the other hand, a careless student leaves everything to the last moment. He becomes anxious and often fails to show his real ability.\nThe Quaid-e-Azam, Muhammad Ali Jinnah, is a fine example of punctuality and discipline. He never wasted a single moment and always kept his appointments exactly on time. His motto of 'Unity, Faith and Discipline' still guides our nation. If we follow his example, we can achieve great things in our own lives.",
+   "style": "rom",
+   "intro": "Some ants are social insects. It means that they live in societies, cooperate with one another and do only the work assigned to them. They go out in search of food in an orderly fashion, marching in lines and columns like soldiers. Different groups of social ants have different jobs to do. They manage their affairs through division of labour. Some ants guard and protect their community. They fight with the other insects who attack them or raid their colony. They are called soldier ants. Another group gathers food for the whole community. The social ants have not learnt this division of labour. They have inherited it.",
    "items": [
     {
-     "q": "Why is time called the most valuable gift?",
-     "a": "Because once it is gone it never comes back, while lost wealth or a lost friend can be found again."
+     "q": "What do we mean by social insects?",
+     "a": "Social insects live in societies, cooperate with one another and do only the work assigned to them.",
+     "ur": false
     },
     {
-     "q": "How does a disciplined student prepare for examinations?",
-     "a": "He studies steadily throughout the year, finishing homework on time and keeping fixed hours for study, so he is not worried before the exams."
+     "q": "How do ants go out in search of food?",
+     "a": "They march in an orderly fashion, in lines and columns like soldiers.",
+     "ur": false
     },
     {
-     "q": "Why does a careless student fail to show his real ability?",
-     "a": "He leaves everything to the last moment, so he becomes anxious and cannot perform well."
+     "q": "What principle do they follow while doing their work?",
+     "a": "They follow the principle of division of labour.",
+     "ur": false
     },
     {
-     "q": "What does the word 'punctuality' mean as used in the passage? Why is the Quaid-e-Azam an example of it?",
-     "a": "Punctuality means being on time. The Quaid never wasted a moment and always kept his appointments exactly on time."
+     "q": "Why are some ants called soldier ants?",
+     "a": "Because they guard and protect their community and fight with insects that attack it.",
+     "ur": false
     },
     {
-     "q": "Suggest a suitable title for the passage and give a one-sentence summary.",
-     "a": "Title: The Value of Time and Discipline. Summary: Time cannot be recovered, so we should follow discipline and punctuality, as the Quaid-e-Azam did, to succeed."
+     "q": "Have the ants learnt the division of labour?",
+     "a": "No, they have inherited it.",
+     "ur": false
     }
    ],
-   "style": "rom",
    "or": false
   }
  ]

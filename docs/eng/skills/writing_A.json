@@ -4,39 +4,41 @@
  "time": "20 Minutes",
  "sections": [
   {
-   "head": "Q.1  Write a letter",
+   "head": "Q.1  Write a letter / application",
    "marks": "8",
+   "style": "none",
    "items": [
     {
-     "q": "Write a letter to your friend Hamza who lives in Multan, inviting him to spend the summer vacation with you in Lahore. Mention the places you will visit together.",
-     "a": "House No. 14, Model Town\nLahore\n10 June 2027\n\nDear Hamza,\n\nAssalam-o-Alaikum! I hope you and your family are well. My annual examinations have just finished, and I am happy that the summer vacation has begun.\n\nI am writing to invite you to spend two weeks with me in Lahore. My parents will be very pleased to see you. We can visit the Badshahi Mosque, the Lahore Fort and the Shalimar Gardens. We can also go to the Lahore Museum and enjoy the delicious food of Food Street. In the evenings we can play cricket in the nearby park.\n\nPlease ask your parents' permission and tell me the date of your arrival. I shall come to the railway station to receive you.\n\nGive my regards to your parents.\n\nYour sincere friend,\nBilal"
+     "q": "Write a letter to your brother advising him to take steps to improve his health.",
+     "a": "B-22, GOR-I,\nLahore.\n20 March 2027.\n\nDear Hamid,\nAssalam-o-Alaikum! I met Munir last night and he told me that you are over-working in your studies. You stay awake till late at night and have become very weak. I appreciate your love for knowledge, but it must not be allowed to damage your health. First take care of your health, then of your studies.\n\nTry to sleep early and develop the habit of a morning walk. I also suggest light exercise every morning. I hope you will give attention to my advice.\n\nYours affectionately,\nUmar",
+     "ur": false
     }
-   ],
-   "style": "none",
-   "or": false
+   ]
   },
   {
    "head": "Write a story",
    "marks": "8",
+   "style": "none",
    "items": [
     {
-     "q": "Write a story with the title 'The Honest Woodcutter' using these hints: a poor woodcutter - his axe falls into a river - a fairy appears and shows a golden axe - he refuses it and asks for his own - the fairy rewards him. Moral: Honesty is the best policy.",
-     "a": "Once there lived a poor woodcutter near a river. He worked hard every day to feed his family. One morning he was cutting a tree on the bank when his old iron axe slipped from his hand and fell into the deep water. He sat down and began to cry, because he had no money to buy another axe.\n\nSuddenly a fairy appeared. She asked why he was weeping. He told her the sad story. The fairy dived into the river and came back with a shining golden axe. 'Is this yours?' she asked. 'No,' said the woodcutter, 'mine was an old iron axe.' The fairy brought a silver axe, but he again refused. At last she brought his own axe, and he accepted it with joy.\n\nThe fairy was pleased with his honesty and gave him the golden and silver axes as a gift. The woodcutter became rich and lived happily.\n\nMoral: Honesty is the best policy."
+     "q": "Write a story with the moral \"No one trusts a liar\" (The Boy Who Cried \"Wolf\").",
+     "a": "The Boy Who Cried \"Wolf\"\n\nThere lived a shepherd boy in a village near a pasture. He took the village sheep and goats to graze and looked after them carefully, so all the villagers trusted him.\n\nOne fine morning he thought of making fun of the villagers. He climbed a hill and cried aloud, \"Wolf! Wolf!\" The villagers rushed to the pasture armed with sticks, but found no wolf. The naughty boy laughed at them. After a few days he repeated the trick and the worried villagers again came running, only to find him laughing.\n\nOne day a wolf really did come. The boy cried at the top of his voice, but the villagers thought that he was joking again and no one came. The wolf killed some sheep and goats and injured the boy. He learnt his lesson and never tricked anyone again.\n\nMoral: No one trusts a liar.",
+     "ur": false
     }
    ],
-   "style": "none",
    "or": true
   },
   {
    "head": "Write a dialogue",
    "marks": "8",
+   "style": "none",
    "items": [
     {
-     "q": "Write a dialogue between two friends, Ali and Usman, on the importance of reading newspapers daily.",
-     "a": "Ali: Assalam-o-Alaikum, Usman! What are you reading?\nUsman: Walaikum Assalam, Ali. I am reading the morning newspaper.\nAli: Do you read it every day?\nUsman: Yes, I do. It keeps me informed about what is happening in the world.\nAli: But I think it is a waste of time. I get news from my mobile phone.\nUsman: Mobile news is often not reliable. Newspapers check facts before printing them.\nAli: That is true. Are there any other benefits?\nUsman: Certainly. It improves my vocabulary and my English writing.\nAli: I had not thought about that. Which page do you like most?\nUsman: I like the editorial and the sports page.\nAli: Then I will also start reading a newspaper from tomorrow.\nUsman: Excellent! It will be a good habit. Khuda Hafiz."
+     "q": "Write a dialogue between a teacher and a student who comes late to school because the school bus got a flat tyre.",
+     "a": "Teacher: Hello Fauzia! You are a bit late today.\nFauzia: Yes, Madam, I am sorry.\nTeacher: Well, what happened?\nFauzia: The school bus was right on schedule. It was about to cross the canal bridge when it came to a halt with a jerk. The tyre had gone flat.\nTeacher: I see. It is not your fault.\nFauzia: One thing more, Madam. The driver had no jack with him. He waved to other vehicles but they would not stop.\nTeacher: What did you do then? Did you come by another bus?\nFauzia: No, Madam, we left the bus where it was and walked up to school.\nTeacher: Well done! You are a brave girl. But remember, always be careful while crossing roads. Now, girls, let us get going with our lesson.",
+     "ur": false
     }
    ],
-   "style": "none",
    "or": true
   }
  ]
